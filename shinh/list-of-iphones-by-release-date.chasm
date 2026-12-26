@@ -1,0 +1,9 @@
+read unused eof eof
+out "iPhone (1st gen)\niPhone 3G\niPhone 3GS\niPhone 4\niPhone 4S\niPhone 5\niPhone 5C\niPhone 5S\niP"
+out "hone 6\niPhone 6 Plus\niPhone 6S\niPhone 6S Plus\niPhone SE (1st gen)\niPhone 7\niPhone 7 Plus"
+out "\niPhone 8\niPhone 8 Plus\niPhone X\niPhone XR\niPhone XS\niPhone XS Max\niPhone 11\niPhone 11 P"
+out "ro\niPhone 11 Pro Max\niPhone SE (2nd gen)\niPhone 12\niPhone 12 mini\niPhone 12 Pro\niPhone 1"
+out "2 Pro Max\niPhone 13\niPhone 13 mini\niPhone 13 Pro\niPhone 13 Pro Max\niPhone SE (3rd gen)\ni"
+out "Phone 14\niPhone 14 Plus\niPhone 14 Pro\niPhone 14 Pro Max\niPhone 15\niPhone 15 Plus\niPhone "
+out "15 Pro\niPhone 15 Pro Max"
+halt

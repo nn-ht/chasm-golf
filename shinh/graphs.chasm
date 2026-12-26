@@ -1,0 +1,12 @@
+.input 3 "2,2:2,3:4,4:6,5:8" "5,2:3,3:8,4:8,5:3"
+.input 20 eof eof
+read b
+read b
+read a
+beq a 50 answer1
+answer0:
+out "    - -  \n    # #  \n    # #  \n-   # #  \n#   # #  \n# - # # -\n# # # # #\n# # # # #"
+halt
+answer1:
+out "        -\n        #\n      - #\n      # #\n    - # #\n    # # #\n- - # # #\n# # # # #"
+halt

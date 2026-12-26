@@ -1,0 +1,17 @@
+.input 1 "255.255.255.0" "255.255.255.128" "255.255.255.255"
+.input 16 eof eof eof
+read a
+read b 12
+case50:
+beq b 48 answer0
+beq b 49 answer1
+jmp answer2
+answer0:
+out "/24"
+halt
+answer1:
+out "/25"
+halt
+answer2:
+out "/32"
+halt

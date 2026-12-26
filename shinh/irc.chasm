@@ -1,0 +1,5 @@
+.input 1 "irc://irc.freenode.net/anagol"
+.input 30 eof
+out "[INFO]\tChannel view for \xe2\x80\x9c#anagol\xe2\x80\x9d opened.\n\t=-=\tUser mode for xxx is now +i\n\t-->|\tYOU"
+out " (xxx) have joined #anagol"
+halt

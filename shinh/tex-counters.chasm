@@ -1,0 +1,22 @@
+.input 11 "a\n\x5ca=132\n\x5cthe\x5ca\n\x5cbye\n" "a\n\x5cnewcount\x5cb\n\x5cnewcount\x5cc\n\x5cthe\x5cb\n\x5cadvance\x5cb by 38\n" "b\n\x5cadvance\x5cb by -4\n\x5cthe\x5cb\n\x5cadvance\x5cb by -3\n\x5cthe\x5cb\n"
+.input 1 "\x5cnewcount\x5c" "\x5cnewcount\x5c" "\x5cnewcount\x5c"
+.input 61 "" "\\advance\\c by 4\n\\a=385\n\\the\\c\n\\advance\\a by -144\n\\the\\a\n\\the" "\\newcount\\b\n\\the\\b\n\\b=48\n\\the\\b\n\\bye\n"
+.input 121 "" "\\b\n\\the\\c\n\\bye\n" ""
+.input 136 eof eof eof
+read b 10
+read a
+read b 3
+beq a 97 case97
+jmp answer0
+case97:
+beq b 97 answer1
+jmp answer2
+answer0:
+out "-4-7048"
+halt
+answer1:
+out "132"
+halt
+answer2:
+out "04241384"
+halt

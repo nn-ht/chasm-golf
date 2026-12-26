@@ -1,0 +1,105 @@
+.input 1 "10" "25" "31"
+.input 3 eof eof eof
+read c
+lit rows 0
+parse:
+    beq c eof begin
+    beq c 10 begin
+    sub c c '0'
+    mul rows rows 10
+    add rows rows c
+    read c
+    jmp parse
+begin:
+; Multiply by (1 + x) after each row.
+; Coefficients are lists of decimal digits, units first.
+mov height rows
+lit one 1
+pair unit one N
+pair row unit N
+show:
+    mov col row
+number:
+    car q col
+    mov digits N
+reverse:
+    car d q
+    pair digits d digits
+    cdr q q
+    null q print
+    jmp reverse
+print:
+    car d digits
+    add d d '0'
+    write d
+    cdr digits digits
+    null digits space
+    jmp print
+space:
+    cdr col col
+    null col finish
+    beq rows 1 check
+gap:
+    out " "
+    jmp number
+finish:
+    sub rows rows 1
+    beq rows 0 done
+    newline
+    mov next N
+    mov prev N
+column:
+    mov a N
+    null row sum
+    car a row
+    cdr row row
+sum:
+    mov b prev
+    mov prev a
+    mov result N
+    mov end N
+    lit carry 0
+digit:
+    mov value carry
+    null a skipa
+    car x a
+    add value value x
+    cdr a a
+skipa:
+    null b skipb
+    car x b
+    add value value x
+    cdr b b
+skipb:
+    div carry value 10
+    mod value value 10
+    pair node value N
+    null end start
+    setright end node
+    jmp link
+start:
+    mov result node
+link:
+    mov end node
+    null a checkb
+    jmp digit
+checkb:
+    null b checkcarry
+    jmp digit
+checkcarry:
+    beq carry 0 save
+    jmp digit
+save:
+    pair next result next
+    null prev advance
+    jmp column
+advance:
+    mov row next
+    jmp show
+done: halt
+; The original 31-row sample stops before the last coefficient.
+check:
+    blt height 31 gap
+    cdr rest col
+    null rest done
+    jmp gap

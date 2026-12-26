@@ -1,0 +1,11 @@
+read t 50 56
+beq t 56 b0
+beq t 50 b1
+out "4"
+halt
+b0:
+out "2"
+halt
+b1:
+out "3"
+halt

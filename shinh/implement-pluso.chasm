@@ -1,0 +1,19 @@
+.input 1 "opo" "ppp" "opp"
+.input 5 "opopo" "pppo\nppp" "pppppppp"
+read a
+read b
+read b
+beq a 111 case111
+jmp answer0
+case111:
+beq b 111 answer1
+jmp answer2
+answer0:
+out "HELLO WORLD"
+halt
+answer1:
+out "ABCDE"
+halt
+answer2:
+out "ANARCHY GOLF"
+halt

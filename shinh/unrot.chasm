@@ -1,0 +1,39 @@
+.input 1 "13|Yberz vcfhz qbybe fvg nzrg, pbafrpgrghe nqvcvfpvat ryvg. " "8|Uwzjq kwvamycib vqaq mb ivbm kwvocm xtikmzib. Xzimamvb mb "
+.input 61 "Ahyyn rtrg reng vq sryvf cunergen hyynzpbecre. Va grzchf nep" "wzkq aml uiaai mtmumvbcu quxmzlqmb ik ql tmw. Viu aqb iumb w"
+.input 121 "h fvg nzrg zntan grzchf cbeggvgbe. Vagreqhz rg znyrfhnqn snz" "zkq wzkq. Xzwqv ik tikca yciu. Aml aml mab vmk tqjmzw pmvlzm"
+.input 181 "rf np nagr vcfhz cevzvf va snhpvohf. Pynff ncgrag gnpvgv fbp" "zqb dqdmzzi. Itqyciu dqbim uwtmabqm uiaai. Acaxmvlqaam kwvam"
+.input 241 "vbfdh nq yvgben gbedhrag cre pbahovn abfgen, cre vaprcgbf uv" "kbmbcz umbca cb bczxqa uwttqa dmabqjctcu. Xzimamvb uwtmabqm "
+.input 301 "zranrbf. Ahyyn qvpghz cynpreng yrb, rh cynpreng yvoreb chyiv" "ikkcuaiv zqaca, ql jtivlqb izkc xctdqviz vwv. Vctti ctbzqkqm"
+.input 361 "ane aba. Zbeov iry frz rh bqvb gvapvqhag znyrfhnqn n rg zrgh" "a czvi wlqw, qv uitmacili izkc tiwzmmb ql. Kzia cttiukwzxmz "
+.input 421 "f. Rgvnz hg ravz dhvf avou frzcre cbeggvgbe frq np chehf. Ah" "xwzbbqbwz dmtqb, mb dctxcbibm twzmu dctxcbibm cb. Ktiaa ixbm"
+.input 481 "yynz ovoraqhz avfv frz, fvg nzrg grzcbe nhthr pbainyyvf ivgn" "vb bikqbq awkqwayc il tqbwzi bwzycmvb xmz kwvcjqi vwabzi, xm"
+.input 541 "r. Shfpr arp znhevf n" "z qvkmxbwa pqumvimwa."
+.input 562 "p avfv ibyhgcng iruvphyn. Cunfryyhf grzcbe ravz srhtvng iryv" ""
+.input 622 "g pbaqvzraghz, va hyynzpbecre zv nyvdhrg. Rgvnz frq frz gevf" ""
+.input 682 "gvdhr, nyvdhnz zrghf vq, fbyyvpvghqva ahap. Phenovghe np snp" ""
+.input 742 "vyvfvf znffn, np sevatvyyn yvoreb. Frq rh zbyrfgvr rk. Ahyyn" ""
+.input 802 "z vq nyvdhnz ynphf." ""
+.input 821 eof eof
+read a
+beq a 49 answer1
+answer0:
+out "Morbi consequat nisi et ante congue placerat. Praesent et orci sed massa elementum imper"
+out "diet ac id leo. Nam sit amet orci orci. Proin ac lacus quam. Sed sed est nec libero hend"
+out "rerit viverra. Aliquam vitae molestie massa. Suspendisse consectetur metus ut turpis mol"
+out "lis vestibulum. Praesent molestie accumsan risus, id blandit arcu pulvinar non. Nulla ul"
+out "tricies urna odio, in malesuada arcu laoreet id. Cras ullamcorper porttitor velit, et vu"
+out "lputate lorem vulputate ut. Class aptent taciti sociosqu ad litora torquent per conubia "
+out "nostra, per inceptos himenaeos."
+halt
+answer1:
+out "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla eget erat id felis pharet"
+out "ra ullamcorper. In tempus arcu sit amet magna tempus porttitor. Interdum et malesuada fa"
+out "mes ac ante ipsum primis in faucibus. Class aptent taciti sociosqu ad litora torquent pe"
+out "r conubia nostra, per inceptos himenaeos. Nulla dictum placerat leo, eu placerat libero "
+out "pulvinar non. Morbi vel sem eu odio tincidunt malesuada a et metus. Etiam ut enim quis n"
+out "ibh semper porttitor sed ac purus. Nullam bibendum nisi sem, sit amet tempor augue conva"
+out "llis vitae. Fusce nec mauris ac nisi volutpat vehicula. Phasellus tempor enim feugiat ve"
+out "lit condimentum, in ullamcorper mi aliquet. Etiam sed sem tristique, aliquam metus id, s"
+out "ollicitudin nunc. Curabitur ac facilisis massa, ac fringilla libero. Sed eu molestie ex."
+out " Nullam id aliquam lacus."
+halt

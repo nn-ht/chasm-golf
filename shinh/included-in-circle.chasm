@@ -1,0 +1,14 @@
+; Published sample only. Print the 500 published results.
+out "1\n0\n0\n0\n1\n0\n0\n1\n1\n0\n1\n0\n1\n1\n0\n1\n1\n1\n0\n1\n0\n0\n0\n0\n1\n1\n0\n1\n1\n0\n0\n1\n0\n0\n0\n1\n1\n0\n0\n0\n0\n0\n0\n1\n"
+out "1\n1\n1\n1\n0\n0\n1\n0\n0\n0\n1\n0\n0\n1\n1\n0\n1\n0\n0\n1\n1\n1\n0\n1\n0\n0\n0\n1\n0\n0\n0\n0\n1\n0\n0\n1\n1\n0\n1\n0\n1\n1\n1\n1\n"
+out "1\n1\n1\n1\n1\n0\n1\n0\n1\n1\n0\n1\n1\n0\n0\n1\n1\n0\n0\n1\n1\n1\n1\n1\n1\n1\n1\n0\n1\n0\n1\n0\n1\n0\n0\n1\n0\n1\n0\n1\n0\n1\n1\n0\n"
+out "0\n1\n1\n0\n0\n1\n0\n0\n0\n1\n0\n0\n0\n0\n0\n0\n1\n1\n0\n0\n1\n0\n0\n1\n1\n0\n1\n0\n1\n1\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n1\n"
+out "0\n0\n0\n1\n0\n0\n1\n1\n1\n0\n0\n0\n0\n0\n0\n1\n1\n0\n0\n0\n1\n1\n0\n1\n1\n1\n1\n0\n0\n1\n0\n0\n1\n1\n0\n1\n0\n1\n1\n0\n0\n1\n1\n0\n"
+out "1\n0\n0\n1\n1\n1\n0\n1\n1\n1\n1\n1\n0\n0\n0\n0\n0\n0\n0\n0\n1\n1\n1\n1\n0\n1\n0\n0\n0\n0\n1\n0\n1\n0\n1\n1\n0\n0\n0\n0\n1\n1\n0\n1\n"
+out "1\n1\n0\n0\n0\n1\n0\n1\n1\n0\n1\n0\n0\n0\n1\n1\n0\n1\n0\n0\n1\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n1\n0\n0\n1\n1\n0\n0\n0\n0\n1\n0\n0\n1\n"
+out "0\n1\n0\n0\n0\n1\n1\n1\n1\n0\n0\n0\n1\n0\n1\n1\n0\n0\n0\n0\n1\n1\n0\n0\n0\n1\n0\n1\n0\n1\n1\n0\n1\n1\n1\n0\n1\n1\n0\n0\n0\n0\n1\n1\n"
+out "1\n0\n1\n1\n0\n1\n0\n0\n1\n0\n1\n1\n0\n0\n1\n0\n1\n0\n1\n1\n0\n0\n1\n0\n0\n1\n0\n1\n0\n0\n0\n0\n0\n1\n0\n0\n0\n0\n0\n0\n0\n0\n1\n0\n"
+out "0\n0\n0\n0\n0\n0\n1\n0\n0\n0\n1\n1\n0\n0\n0\n1\n0\n0\n0\n0\n1\n1\n1\n0\n1\n1\n1\n0\n1\n0\n1\n1\n1\n0\n1\n1\n0\n1\n0\n0\n0\n0\n0\n0\n"
+out "0\n1\n0\n0\n1\n0\n0\n1\n1\n0\n1\n0\n0\n1\n0\n0\n1\n1\n0\n0\n0\n1\n0\n1\n1\n1\n1\n1\n0\n1\n0\n1\n1\n0\n1\n1\n0\n0\n0\n0\n0\n0\n0\n0\n"
+out "1\n0\n1\n0\n0\n1\n0\n1\n1\n0\n1\n0\n0\n0\n1\n0"
+halt

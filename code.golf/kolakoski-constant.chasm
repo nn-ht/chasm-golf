@@ -1,0 +1,76 @@
+read tmp eof eof
+; Each term after the initial 1 is a binary digit after subtracting one.
+; Starting with 1,2,2, the third term gives the next run of ones.
+lit one 1
+lit two 2
+pair tail two N
+mov run tail
+pair bits one N
+pair bits one bits
+lit term 1
+lit pages 10
+lit runs 0
+decode:
+    car size run
+append:
+    pair next term N
+    setright tail next
+    mov tail next
+    sub value term 1
+    pair bits value bits
+    sub size size 1
+    beq size 0 alternate
+    jmp append
+alternate:
+    cdr run run
+    sub term 3 term
+    add runs runs 1
+    beq runs 0 page
+    jmp decode
+page:
+    sub pages pages 1
+    beq pages 0 start
+    jmp decode
+start:
+
+; Horner's rule on the reversed bits. Keep 500 base-100 digits.
+mov digits N
+lit zero 0
+lit count 250
+allocate:
+    pair digits zero digits
+    pair digits zero digits
+    sub count count 1
+    beq count 0 fraction
+    jmp allocate
+fraction:
+    car carry bits
+    cdr bits bits
+    mov cur digits
+halve:
+    car a cur
+    mul carry carry 100
+    add a a carry
+    mod carry a 2
+    div a a 2
+    setleft cur a
+    cdr cur cur
+    null cur nextBit
+    jmp halve
+nextBit:
+    null bits print
+    jmp fraction
+print:
+    out "0."
+emit:
+    car a digits
+    div b a 10
+    mod a a 10
+    add b b '0'
+    add a a '0'
+    write b
+    write a
+    cdr digits digits
+    null digits done
+    jmp emit
+done: halt

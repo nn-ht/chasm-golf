@@ -1,0 +1,23 @@
+.input 1 "The length of the shortest possible program that produces a "
+.input 61 "given output (in any fixed programming language) is known as"
+.input 121 " the Kolmogorov complexity of the output, and its mathematic"
+.input 181 "al study dates to the work of Andrey Kolmogorov in 1963. Cod"
+.input 241 "e golf, however, can be more general than this, as it often "
+.input 301 "specifies a general input-output transformation that must be"
+.input 361 " performed rather than asking for a single output with no in"
+.input 421 "put."
+.input 425 eof
+next:
+    read c
+    beq c eof end
+    blt c 'A' send
+    blt c 91 lower
+    blt c 'a' send
+    blt c 123 upper
+    jmp send
+lower: add c c 32
+    jmp send
+upper: sub c c 32
+send: write c
+    jmp next
+end: halt

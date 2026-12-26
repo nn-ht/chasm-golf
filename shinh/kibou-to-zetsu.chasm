@@ -1,0 +1,7 @@
+.input 1 "   ima wa, mi vidas ke\n   aka &gt; ru\xc4\x9da\n   shirou &gt; kuro"
+.input 61 " \n   kuro &lt; shirou\n   ma &gt; watashi, atashi patashi,\n  "
+.input 121 " ore == atashi + watashi + patashi\n   \n   Ima wa, sore de ju"
+.input 181 "ben desu.\n   \xc4\x9cis la,"
+.input 202 eof
+out "sekai + anata no name + nothing"
+halt

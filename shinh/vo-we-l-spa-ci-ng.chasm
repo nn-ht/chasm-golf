@@ -1,0 +1,15 @@
+.input 1 "hello world" "create new " "stpr syazai"
+.input 12 "" "problem" " hayo is sennnou"
+.input 28 eof eof eof
+read a
+beq a 104 answer2
+beq a 99 answer1
+answer0:
+out "stpr sya  za   i    ha     yo      i       s        se         nnno          u"
+halt
+answer1:
+out "cre a  te   ne    w     pro      ble       m"
+halt
+answer2:
+out "he llo  wo   rld"
+halt

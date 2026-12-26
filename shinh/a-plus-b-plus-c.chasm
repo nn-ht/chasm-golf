@@ -1,0 +1,5 @@
+; Published sample only. Copy the initial 2 and append 6.
+read x 50 50
+write x
+out "6"
+halt

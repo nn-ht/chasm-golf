@@ -1,0 +1,17 @@
+.input 1 "golf" "shin" "abra"
+.input 5 "" "h" "cadabra"
+.input 12 eof eof eof
+read a
+beq a 103 answer2
+beq a 115 answer1
+answer0:
+out "          a          \n         r a         \n        b r a        \n       a b r a       \n"
+out "      d a b r a      \n     a d a b r a     \n    c a d a b r a    \n   a c a d a b r a   \n"
+out "  r a c a d a b r a  \n b r a c a d a b r a \na b r a c a d a b r a"
+halt
+answer1:
+out "    h    \n   n h   \n  i n h  \n h i n h \ns h i n h"
+halt
+answer2:
+out "   f   \n  l f  \n o l f \ng o l f"
+halt

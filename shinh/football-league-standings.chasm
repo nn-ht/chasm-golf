@@ -1,0 +1,21 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "foo 1-0 0-1\nbar 0-0 1-0\nbaz 0-1 0-0" "hoge 1-0 1-2 2-2 0-0 2-0 0-1\nfuga 2-0 0-0 2-2 0-1 2-3 1-0\npi" "SH 1-0 1-3 7-0 2-2 5-1 1-2\nJI 0-0 0-0 0-1 0-1 2-2 2-1\nAN 1-2"
+.input 61 "" "yo 0-2 2-1 1-1 1-0 0-2 0-0\nmoge 0-1 0-0 1-1 0-0 3-2 0-0" " 0-0 0-2 0-3 1-5 1-2\nOT 0-0 1-1 3-3 2-2 2-2 2-1\nOA 2-1 0-0 1"
+.input 121 "" "" "-0 0-7 1-3 2-6\nUR 0-1 1-0 1-1 2-0 1-0 6-2\nYM 0-0 0-1 3-1 3-3"
+.input 181 "" "" " 3-0 3-1"
+.input 189 eof eof eof
+read x
+beq x 102 result0
+beq x 104 result1
+out "      P Pt  W  D  L  F  A  GD\n1 UR  6 13  4  1  1 11  4  +7\n2 YM  6 11  3  2  1 12  6  +"
+out "6\n3 SH  6 10  3  1  2 17  8  +9\n4 OT  6  8  1  5  0 10  9  +1\n5 OA  6  7  2  1  3  6 17 "
+out "-11\n6 JI  6  6  1  3  2  4  5  -1\n7 AN  6  1  0  1  5  3 14 -11"
+halt
+result0:
+out "       P Pt  W  D  L  F  A  GD\n1 bar  2  4  1  1  0  1  0  +1\n2 foo  2  3  1  0  1  1  1"
+out "   0\n3 baz  2  1  0  1  1  0  1  -1"
+halt
+result1:
+out "        P Pt  W  D  L  F  A  GD\n1 fuga  6  8  2  2  2  7  6  +1\n2 hoge  6  8  2  2  2  6"
+out "  5  +1\n3 piyo  6  8  2  2  2  4  6  -2\n4 moge  6  7  1  4  1  4  4   0"
+halt

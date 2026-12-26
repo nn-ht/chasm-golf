@@ -1,0 +1,75 @@
+.input 1 "1" "4" "13"
+.input 3 eof eof eof
+; Measure width and distance from the left edge of the white cross.
+    lit n 0
+parse:
+    read c
+    beq c eof begin
+    mul n n 10
+    sub c c '0'
+    add n n c
+    jmp parse
+begin:
+    mul width n 10
+    lit row 0
+    lit letter 0
+band:
+    lit left 0
+    lit spaces 0
+    beq row 0 start
+    beq row 4 start
+    mul left n 4
+    beq row 2 wide
+    mul spaces n 2
+    jmp start
+wide:
+    mul left n 2
+    mul spaces n 6
+start:
+    add right left spaces
+    lit y 0
+line:
+    lit x 0
+pixel:
+    blt x left draw
+    blt x right white
+draw:
+    beq letter 0 E
+    beq letter 1 A
+    beq letter 2 S
+    beq letter 3 T
+    beq letter 4 small
+    beq letter 5 R
+    beq letter 6 H
+    beq letter 7 small
+    out 'g'
+    jmp step
+E:  out 'E'
+    jmp step
+A:  out 'a'
+    jmp step
+S:  out 's'
+    jmp step
+T:  out 't'
+    jmp step
+small:
+    out 'e'
+    jmp step
+R:  out 'r'
+    jmp step
+H:  out 'h'
+step:
+    add letter letter 1
+    mod letter letter 10
+    jmp advance
+white:
+    out ' '
+advance:
+    add x x 1
+    blt x width pixel
+    newline
+    add y y 1
+    blt y n line
+    add row row 1
+    blt row 5 band
+    halt

@@ -1,0 +1,32 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "A hearing I ask\nof all humankind\nthe higher and lower\nkin of" "We've organized this material into three sections: One-to-on" "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed"
+.input 61 " Heimdall;\nThey, Father of the Fallen,\nwanted me to recount\n" "e\ncommunication, which includes mail and talk; One-to-many\nc" " do eiusmod tempor incididunt ut labore et dolore magna aliq"
+.input 121 "the ancient deeds of heroes\nI recall from time's dawn.\n\nI re" "ommunications, which includes mailing lists and NetNews; and" "ua. Ut enim ad minim veniam, quis nostrud exercitation ullam"
+.input 181 "member giants\nborn of yore\nwho long ago\nreared and raised me" "\nInformation Services, which includes ftp, WWW, Wais, Gopher" "co laboris nisi ut aliquip ex ea commodo consequat. Duis aut"
+.input 241 ";\nnine worlds I recall,\nnine ogresses,\nthe famed tree of fat" ", MUDs and\nMOOs.   Finally, we have a Selected Bibliography," "e irure dolor in reprehenderit in voluptate velit esse cillu"
+.input 301 "e\nbeneath the earth.\n" " which may be used\nfor reference.\n" "m dolore eu fugiat nulla pariatur. Excepteur sint occaecat c"
+.input 361 "" "" "upidatat non proident, sunt in culpa qui officia deserunt mo"
+.input 421 "" "" "llit anim id est laborum.\n"
+.input 447 eof eof eof
+read x
+beq x 65 result0
+beq x 87 result1
+out "Lorem ipsu4 d9l1r 7it a9e3, c9n954621ur adip1sc2ng el4t, 84d 0o 37u7m57 t74p5r inc2d11u6"
+out "t 21 labore 07 d59176 magn2 09iqu4. Ut en7m 6d 24613 ve44a5, qu4s 7o2tr7d ex15ci9a13on u"
+out "l07mc7 44b3ris n221 ut al4q52p ex 19 com02d1 61nsequat. D3i8 536e 5r414 dol15 9n 28p22h1"
+out "7d26it 16 volup7a1e 818i5 3s02 c680um do41re 08 f1giat n5l05 p1ri2t94. Excep7288 sin6 oc"
+out "0ae227 2upid6611 no1 9r3ide6t, su33 82 c5lpa q48 of03c19 des1runt mol0i5 a838 1d es8 l9b"
+out "orum."
+halt
+result0:
+out "A hearing I 5sk\nof 4l0 hum5nki2d\nt9e 16g24r and low77\nki8 6f H75mdal0;\nTh8y, F7t55r of 5"
+out "55 Fal04n,\nw52t5d m2 4o r3c3un7\n0h7 a59i438 d302s of h5r427\nI 43cal0 f6om ti2e's dawn.\n\n"
+out "I r7911b26 giants\n8o85 2f y25e\nwh4 l1ng a14\nre422d 3n2 53is85 m2;\n9613 worlds I 48ca70,\n"
+out "ni17 ogr3s021,\nth3 fam3d 7r30 o9 0a75\nb1n166h 115 06r55."
+halt
+result1:
+out "We'v1 organiz7d th5s ma58r64l 2n7o 1h9e0 s1c7ion6: O28-76-044\nc3m0u6i6at396, wh482 263lu"
+out "des ma97 2n8 t35k; O6e-6o-m85y\nc550u6i6at396s, wh592 273ludes ma971ng 339t1 a7d Ne622w9;"
+out " 999\nI2form8ti58 Se8v6c4s, wh552 2n3ludes ftp, W00, 0ai9, Go9her, MUD9 and\n6O06.   Fi79l"
+out "0y, we h6v3 2 S2l1ct2d Bib82ography, w29c2 m97 be us2d\nfor 054131nc2."
+halt

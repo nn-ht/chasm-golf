@@ -1,0 +1,25 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "q\nw\ne\nr\ne\ne\nw\nr\nq\n" "Forth\nLMNtal\nvi\nsed\nCurry\nBrainfuck\nIo\nLogo\nLMNtal\ngas\nWhirl"
+.input 61 "" "\nPerl6\nCOBOL\nArc\nGo\nC\nQCL\nFlogScript\nTcl\nZsh\nGo\nJava\nPefunge"
+.input 121 "" "\nScala\nObjC\nArc\nScheme\nUnlambda\nvi\nDOS\nGo\nVHDL\nGrass\nGroovy\n"
+.input 181 "" "QCL\nZsh\nLilyPond\nAda\nPostscript\nwake\nLilyPond\nAda\nPerl\nPefun"
+.input 241 "" "ge\nCommon LISP\nCyan\nwake\nD-compile-time\nDOS\nWhirl\nPascal\nVHD"
+.input 301 "" "L\nBASIC\nHaskell\nD-compile-time\nRuby\nx86\nD\nForth\nJ\nGolfScript"
+.input 361 "" "\nLilyPond\nSmalltalk\nMind\nFerNANDo\nx86\nMinus\nArc\nPerl\nSmallta"
+.input 421 "" "lk\nCommon LISP\nPascal\nPerl6\nm4\nSmalltalk\nForth\ndc\nZsh\nPefung"
+.input 481 "" "e\nBrainfuck\nC#\nCyan\nC++\nJava\nMaxima\nClojure\nPostscript\nPytho"
+.input 541 "" "n\nR\nRuby\nGo\nsed\nm4\nbc\nDOS\nArc\nWhirl\nTcl\nZsh\nGolfScript\n"
+.input 596 eof eof
+read x
+beq x 113 result0
+out "Forth\nForth\nForth\nLMNtal\nLMNtal\nvi\nvi\nsed\nsed\nCurry\nBrainfuck\nBrainfuck\nIo\nLogo\ngas\nWhir"
+out "l\nWhirl\nWhirl\nPerl6\nPerl6\nCOBOL\nArc\nArc\nArc\nArc\nGo\nGo\nGo\nGo\nC\nQCL\nQCL\nFlogScript\nTcl\nTcl"
+out "\nZsh\nZsh\nZsh\nZsh\nJava\nJava\nPefunge\nPefunge\nPefunge\nScala\nObjC\nScheme\nUnlambda\nDOS\nDOS\nDO"
+out "S\nVHDL\nVHDL\nGrass\nGroovy\nLilyPond\nLilyPond\nLilyPond\nAda\nAda\nPostscript\nPostscript\nwake\nw"
+out "ake\nPerl\nPerl\nCommon LISP\nCommon LISP\nCyan\nCyan\nD-compile-time\nD-compile-time\nPascal\nPas"
+out "cal\nBASIC\nHaskell\nRuby\nRuby\nx86\nx86\nD\nJ\nGolfScript\nGolfScript\nSmalltalk\nSmalltalk\nSmallt"
+out "alk\nMind\nFerNANDo\nMinus\nm4\nm4\ndc\nC#\nC++\nMaxima\nClojure\nPython\nR\nbc"
+halt
+result0:
+out "q\nq\nw\nw\ne\ne\ne\nr\nr"
+halt

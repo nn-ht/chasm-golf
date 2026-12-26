@@ -1,0 +1,26 @@
+.input 1 "Aarhus -- " "The Need f" "Ill111||||"
+.input 11 "city in     Deenmark..." "or This Book;\nIn early 2002, both Java 1.4 (with java.util.r" ""
+.input 71 "" "egex) and Microsoft's .NET were released, and Perl 5.8 was r" ""
+.input 131 "" "eleased that summer;\nWe'll start by making occurrences of \"J" ""
+.input 191 "" "effs\" possessive by\nreplacing them with \"Jeff\xe2\x80\x99s\";\nOne appr" ""
+.input 251 "" "oach is to replace From with [Ff][Rr][Oo][Mm];\n22 C is 71.59" ""
+.input 311 "" "9999999999994316 F;\n$text =~ s/(?<=\\d)(?=(\\d\\d\\d)+(?!\\d))/,/" ""
+.input 371 "" "g;\nActually, any of these match \" ... in 1970 ... ,\" which i" ""
+.input 431 "" "s not good;" ""
+.input 442 eof eof eof
+read a
+beq a 65 answer2
+beq a 84 answer1
+answer0:
+out "Il1|"
+halt
+answer1:
+out "The Ned for This Bok;\nIn early 202, both Java 1.4 (with java.util.regex) and Microsoft's"
+out " .NET were released, and Perl 5.8 was released that sumer;\nWe'l start by making ocurence"
+out "s of \"Jefs\" posesive by\nreplacing them with \"Jef's\";\nOne aproach is to replace From with"
+out " [Ff][Rr][Oo][Mm];\n2 C is 71.594316 F;\n$text =~ s/(?<=\\d)(?=(\\d\\d\\d)+(?!\\d)/,/g;\nActualy"
+out ", any of these match \" . in 1970 . ,\" which is not god;"
+halt
+answer2:
+out "Aarhus - city in Denmark."
+halt

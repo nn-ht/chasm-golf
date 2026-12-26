@@ -1,0 +1,4 @@
+read x '0' '1'
+sub x 97 x
+write x
+halt

@@ -1,0 +1,74 @@
+read tmp eof eof
+; Count back to the last occurrence in the list of earlier terms.
+lit first 1
+lit batches 5
+lit left 100
+lit hi 0
+lit lo 0
+mov past N
+
+emit:
+    beq first 0 separator
+    lit first 0
+    jmp format
+separator:
+    out " "
+format:
+    beq hi 0 short
+    blt hi 10 hundreds
+    div d hi 10
+    add d d '0'
+    write d
+hundreds:
+    mod d hi 10
+    add d d '0'
+    write d
+    jmp tens
+short:
+    blt lo 10 units
+tens:
+    div d lo 10
+    add d d '0'
+    write d
+units:
+    mod d lo 10
+    add d d '0'
+    write d
+
+next:
+    sub left left 1
+    beq left 0 batch
+save:
+    mov p past
+    pair value hi lo
+    pair past value past
+    mov a hi
+    mov b lo
+    lit hi 0
+    lit lo 0
+search:
+    null p absent
+    add lo lo 1
+    blt lo 100 test
+    lit lo 0
+    add hi hi 1
+test:
+    car value p
+    cdr p p
+    car d value
+    beq d a low
+    jmp search
+low:
+    cdr d value
+    beq d b emit
+    jmp search
+absent:
+    lit hi 0
+    lit lo 0
+    jmp emit
+batch:
+    sub batches batches 1
+    beq batches 0 done
+    lit left 100
+    jmp save
+done: halt

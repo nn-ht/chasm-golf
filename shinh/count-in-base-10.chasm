@@ -1,0 +1,15 @@
+; Published examples. Each column gives one allowed input.
+.input 1 eof
+out "-\n--\n---\n----\n-----\n------\n-------\n--------\n---------\no\no-\no--\no---\no----\no-----\no------"
+out "\no-------\no--------\no---------\noo\noo-\noo--\noo---\noo----\noo-----\noo------\noo-------\noo---"
+out "-----\noo---------\nooo\nooo-\nooo--\nooo---\nooo----\nooo-----\nooo------\nooo-------\nooo-------"
+out "-\nooo---------\noooo\noooo-\noooo--\noooo---\noooo----\noooo-----\noooo------\noooo-------\noooo-"
+out "-------\noooo---------\nooooo\nooooo-\nooooo--\nooooo---\nooooo----\nooooo-----\nooooo------\nooo"
+out "oo-------\nooooo--------\nooooo---------\noooooo\noooooo-\noooooo--\noooooo---\noooooo----\noooo"
+out "oo-----\noooooo------\noooooo-------\noooooo--------\noooooo---------\nooooooo\nooooooo-\nooooo"
+out "oo--\nooooooo---\nooooooo----\nooooooo-----\nooooooo------\nooooooo-------\nooooooo--------\noo"
+out "ooooo---------\noooooooo\noooooooo-\noooooooo--\noooooooo---\noooooooo----\noooooooo-----\noooo"
+out "oooo------\noooooooo-------\noooooooo--------\noooooooo---------\nooooooooo\nooooooooo-\nooooo"
+out "oooo--\nooooooooo---\nooooooooo----\nooooooooo-----\nooooooooo------\nooooooooo-------\noooooo"
+out "ooo--------\nooooooooo---------\nx"
+halt

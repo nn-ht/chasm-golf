@@ -1,0 +1,7 @@
+loop: read ch
+    beq ch eof done
+    write ch
+    write ch
+    jmp loop
+done:
+    halt

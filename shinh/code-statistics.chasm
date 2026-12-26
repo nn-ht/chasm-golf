@@ -1,0 +1,33 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "?D WP{-\n(\n\xe5\x85\xad0DdO* w{tc^ L?I#\"j F6J[zSQr,BU! >W@g(h`M\xe4\xb9\x9d\xe4\xb8\x89h" "os\xe4\xb8\x835\xe4\xb8\x80>\xe5\x8d\x81FPqU\nHv\n-C7$}8C\xe5\x8d\x81~ JPY /Bt9e= b# \xe5\x9b\x9bw\xe4\xba\x94.  *~{" "i T}\xe5\x85\xadG =;-&E\xe5\x85\xab\xe4\xb9\x9d~0\nt[bO\xe4\xba\x94Qb$\xe4\xb8\x89 \xe5\x85\xadB=e \\@ zEG@\ny/zs/T`X"
+.input 61 "W\\\n}<vY \xe5\x8d\x81O?H \xe4\xb9\x9dQt*r:6M) G| SZ L>\\ {T%F\n/1,:&qfz\xe5\x9b\x9bP\xe5\x8d\x81\xe4\xb8\x89" " dBV%  D?E(Mf'b\nNg\"\xe4\xba\x94\\/U\xe5\x85\xadpu*D\n\xe5\x9b\x9be7_Ie9A5!u$j\" M9\n\xe5\x8d\x81 !\\ " "{B\xe4\xb8\x89{7B[mW`r\xe4\xba\x8c=N]>LIsqR\xe4\xb8\x89gqb_ IT1[s\n\xe5\x8d\x81K1\xe4\xb8\x89w>O;\xe4\xb9\x9dWHfKM%"
+.input 121 "aP$U9Es\xe4\xb8\x89NE3q\"\xe5\x9b\x9b\xe5\x85\xadTWt 0/\xe4\xba\x94!\n!\xe4\xb8\x80x%@oz:GU\xe5\x85\xad \xe4\xb8\x89\xe4\xb8\x80'\n\xe5\x85\xab~" "X:f\nG8 rr=\xe5\x9b\x9b;LU 1M  /QG!A\xe5\x9b\x9b _?\xe4\xb9\x9df'9 @1? 1\xe4\xb8\x80Cpb6.HqZ6B= |" " \xe5\x8d\x81Bs%@c\xe4\xba\x8cP-i =g`qs^yk\nz\\{ syR45\xe4\xb9\x9d3x[u J\xe5\x85\xab\\%@o\\L\" j?j=*{"
+.input 181 "sG>*Q O2u6KV+n{z%Tq%H\xe4\xb8\x80T\nYT tCo:dE1{-?\xe4\xba\x8cZOh@\xe5\x8d\x81GA}Z\xe4\xb8\x80Aj g" "\n\"\n#4:z RuXC_>>'7ry1P)5GI\xe4\xb8\x89   G z3ooU+x{`K2\xe4\xb9\x9dO3u]n\nD\xe5\x9b\x9bS(I" "?~l{*\n@\xe5\x85\xad\xe4\xb8\x80Q\\\xe5\x9b\x9bGhG1n\nt\xe4\xb9\x9dW$EJDK\xe5\x8d\x81KOi[:WY@P#mKa0iS\xe4\xb8\x80OX\xe5\x85"
+.input 241 "&vCS \xe5\x85\xad\\\xe4\xb8\x83a8rX|\xe5\x85\xab\nZo `\xe4\xb8\x80)WF\"8\n\xe5\x85\xad2\n\xe4\xba\x94?r4Yi;}F^x5r\xe5\x85\xab  e" "G7D2MTQ\xe4\xb9\x9d\xe4\xb9\x9d aX| a }b \xe5\x8d\x81eF&$62wy[-\\c$:^9\xe4\xba\x8cPf~\nI$?c:PHms!V" "\xabB Wjna  +k/\nJ$v@+j{\xe4\xb9\x9dBfwHu3>&O\xe4\xb8\x83Aw Y-\xe4\xba\x8ct _8q\xe4\xb8\x83 &8\n5isTX"
+.input 301 "gTp#'\xe4\xb8\x89\ncRs+h e_S NK MPimUIt( D!zz\n[\xe4\xba\x94 ?m\nC(e YA Z\"q<q wzs" "Rn&\xe5\x85\xab Z 6|M\xe5\x85\xad; \xe4\xb8\x83O\xe5\x85\xabg6sX~/bD h\nb\\OBC\xe5\x85\xab\" \xe4\xb8\x830Lg\xe4\xba\x94\xe5\x85\xad #E" "s\n#1( IVg\xe4\xba\x94e .fz\xe5\x85\xab\xe5\x9b\x9b \xe5\x85\xab\n\"2tSD[ 2\xe4\xb9\x9d\xe5\x85\xabI\xe5\x85\xad_J\xe4\xb8\x80-MZ Ry*X'"
+.input 361 "5J i'9$s&Q\xe4\xba\x94VqP.H\n1Zbg\ny* 1 /eD \\\xe5\x85\xab*C\n}d!hCwI}o_#pk=8kS\\5y" "F\xe4\xb8\x83\xe5\x8d\x81Hc\xe4\xb8\x83}cNS`IC{2\xe4\xb8\x80k&xp<Fn pY^}iJe\n?d~V2A*5\xe5\x85\xadL*D#Z{ tP" "}nt&if#!>%^\xe5\x8d\x81kd73Q sft\nQH\xe5\x85\xadti\xe5\x9b\x9bb\n\xe5\x8d\x81VpD) ~7+}|CDig -\xe5\x8d\x81=D"
+.input 421 "hy\xe5\x85\xad> 14<h jt\n_\\iK COYK\xe4\xb8\x80  L\xe5\x8d\x81visGyUDPtGKVL Te{&\xe4\xb8\x83 ~+8!&" "5\"P&Ui#V?d1)am?s0&`\n=2d*z\xe4\xb8\x89 +\n\xe4\xb8\x836R?j f_\xe5\x8d\x81wgj'_^tmh\n@\xe4\xb8\x83\xe4\xb8" "E-qk\nO\xe4\xb8\x89 @.^b#H\xe4\xba\x8ca(%wJ` Xc\"Z\nZ0gN Ss\xe4\xb9\x9du *#Q\xe4\xba\x8c~@{XP!4;;s\xe5"
+.input 481 "\\t.\n& r'Ta fPn ZZ0B\nh3:Y&/mF\xe4\xb8\x80)U#Z`P0qJq*tk5,, \xe4\xba\x8ckHYe#\\L& " "\x83q=nt]\n*>N  zE#( V.cy2T/[D-D5ZKM/x%iD\xe5\x8d\x81_\xe4\xb9\x9dF BcU\nEp|mhh|%J\n" "\x9b\x9bcN \xe5\x8d\x81/VzA`re>H\xe4\xba\x94\n~$|m_ y5Sb[72GwdoG6AU`yf <U2*Ky\npdm8~[@"
+.input 541 "h[bZ+9s\xe4\xba\x94!BfzH\n" "N$9'?[n3H\xe5\x85\xab|i  ;l<0  n YUd[M~r %\xe4\xba\x94kqK\xe4\xb9\x9dy\nq\"B#\\@vnKyHL  ^Q" "fE *HldB\n~ivW|O uR@>G/K;.\xe4\xb9\x9d#8zl'qQ 0K\xe4\xb9\x9dXEK1K\xe5\x9b\x9bomZ9%7 7o'O"
+.input 601 "" "n\xe4\xb8\x8992\n" "\xe4\xb9\x9dAGZ%\n)\xe5\x85\xadm X@\xe4\xba\x8cPhe\xe5\x85\xad*Td\n\xe4\xb8\x80 u\xe4\xb8\x89Ru?tla\xe4\xb8\x83=\n"
+.input 649 eof eof eof
+read x
+beq x 63 result0
+beq x 111 result1
+out "9B / 5B / 6B\n9B / 10B / 6B\n9B / 24B / 12B\n15B / 19B / 9B\n6B / 15B / 16B\n9B / 6B / 2B\n12B"
+out " / 26B / 7B\n12B / 17B / 9B\n0B / 6B / 0B\n12B / 7B / 3B\n15B / 24B / 13B\n6B / 5B / 0B\n6B / "
+out "12B / 8B\n6B / 9B / 8B\n15B / 20B / 11B\n0B / 21B / 8B\n0B / 10B / 4B\n12B / 31B / 12B\n9B / 7"
+out "B / 3B\n9B / 6B / 2B"
+halt
+result0:
+out "0B / 3B / 3B\n0B / 0B / 1B\n9B / 25B / 14B\n6B / 15B / 11B\n21B / 19B / 8B\n12B / 5B / 5B\n6B "
+out "/ 15B / 7B\n18B / 24B / 9B\n3B / 5B / 3B\n3B / 1B / 0B\n9B / 12B / 6B\n0B / 18B / 4B\n3B / 1B "
+out "/ 2B\n3B / 20B / 7B\n0B / 4B / 0B\n3B / 5B / 4B\n3B / 20B / 9B\n9B / 24B / 10B\n0B / 10B / 2B\n"
+out "9B / 29B / 15B"
+halt
+result1:
+out "9B / 7B / 1B\n0B / 2B / 0B\n9B / 21B / 15B\n6B / 6B / 4B\n3B / 11B / 4B\n3B / 2B / 3B\n12B / 2"
+out "4B / 12B\n0B / 0B / 1B\n6B / 27B / 11B\n15B / 24B / 12B\n12B / 20B / 9B\n24B / 27B / 10B\n3B /"
+out " 21B / 14B\n3B / 3B / 3B\n6B / 10B / 5B\n6B / 3B / 3B\n6B / 21B / 11B\n0B / 6B / 3B\n9B / 18B "
+out "/ 10B\n3B / 12B / 5B"
+halt

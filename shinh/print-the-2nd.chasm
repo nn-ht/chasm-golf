@@ -1,0 +1,45 @@
+.input 1 "Hello, world!" "Lorem ipsum d" "Network Worki"
+.input 14 "" "olor sit amet, consectetur adipisicing elit, sed do eiusmod " "ng Group                                       D. Crockford\n"
+.input 74 "" "tempor\nincididunt ut labore et dolore magna aliqua. Ut enim " "Request for Comments: 4627                                  "
+.input 134 "" "ad minim veniam, quis\nnostrud exercitation ullamco laboris n" "    JSON.org\nCategory: Informational                        "
+.input 194 "" "isi ut aliquip ex ea commodo consequat.\nDuis aute irure dolo" "                July 2006\n\n\n The application/json Media Type"
+.input 254 "" "r in reprehenderit in voluptate velit esse cillum dolore eu\n" " for JavaScript Object Notation (JSON)\n\nStatus of This Memo\n"
+.input 314 "" "fugiat nulla pariatur. Excepteur sint occaecat cupidatat non" "\n   This memo provides information for the Internet communit"
+.input 374 "" " proident, sunt in\nculpa qui officia deserunt mollit anim id" "y.  It does\n   not specify an Internet standard of any kind."
+.input 434 "" " est laborum." "  Distribution of this\n   memo is unlimited.\n\nCopyright Noti"
+.input 494 "" "" "ce\n\n   Copyright (C) The Internet Society (2006).\n\nAbstract\n"
+.input 554 "" "" "\n   JavaScript Object Notation (JSON) is a lightweight, text"
+.input 614 "" "" "-based,\n   language-independent data interchange format.  It"
+.input 674 "" "" " was derived from\n   the ECMAScript Programming Language Sta"
+.input 734 "" "" "ndard.  JSON defines a small\n   set of formatting rules for "
+.input 794 "" "" "the portable representation of structured\n   data.\n\n1.  Intr"
+.input 854 "" "" "oduction\n\n   JavaScript Object Notation (JSON) is a text for"
+.input 914 "" "" "mat for the\n   serialization of structured data.  It is deri"
+.input 974 "" "" "ved from the object\n   literals of JavaScript, as defined in"
+.input 1034 "" "" " the ECMAScript Programming\n   Language Standard, Third Edit"
+.input 1094 "" "" "ion [ECMA].\n\n   JSON can represent four primitive types (str"
+.input 1154 "" "" "ings, numbers, booleans,\n   and null) and two structured typ"
+.input 1214 "" "" "es (objects and arrays).\n\n   A string is a sequence of zero "
+.input 1274 "" "" "or more Unicode characters [UNICODE].\n\n   An object is an un"
+.input 1334 "" "" "ordered collection of zero or more name/value\n   pairs, wher"
+.input 1394 "" "" "e a name is a string and a value is a string, number,\n   boo"
+.input 1454 "" "" "lean, null, object, or array.\n\n   An array is an ordered seq"
+.input 1514 "" "" "uence of zero or more values.\n\n   The terms \"object\" and \"ar"
+.input 1574 "" "" "ray\" come from the conventions of\n   JavaScript.\n\n   JSON's "
+.input 1634 "" "" "design goals were for it to be minimal, portable, textual, a"
+.input 1694 "" "" "nd\n   a subset of JavaScript."
+.input 1723 eof eof eof
+read a
+beq a 72 answer2
+beq a 76 answer1
+answer0:
+out "Working\nfor\nInformational\n\n\napplication/json\n\nof\n\nmemo\nspecify\nis\n\nNotice\n\n(C)\n\n\n\nObject"
+out "\ndata\nECMAScript\nof\n\n\nIntroduction\n\nObject\nof\nof\nStandard,\n\ncan\nnull)\n\nstring\n\nobject\nwh"
+out "ere\nnull,\n\narray\n\nterms\n\n\ndesign\nsubset"
+halt
+answer1:
+out "ipsum\nut\nexercitation\naute\nnulla\nqui"
+halt
+answer2:
+out "world!"
+halt

@@ -1,0 +1,21 @@
+; Reproduce the published examples. Each column describes one input.
+.input 2 "1\na2\na3\na4\na5\na6\na7\na8\nb1\nb2\nb3\nb4\nb5\nb6\nb7\nb8\nc1\nc2\nc3\nc4\nc" "7\na7\nd6\nf6\nc2\na1\nb6\na5\nh7\ng3\nc5\nc8\ng2\nh5\ne4\nh3\nf2\nc7\nf1\nh8\nd" "2\ng3\na7\ng6\nb4\nb8\nc3\nf1\nd3\nc6\nf2\nb7\na6\nh1\ng1\nh3\ng5\nd8\na8\ne7\na"
+.input 62 "5\nc6\nc7\nc8\nd1\nd2\nd3\nd4\nd5\nd6\nd7\nd8\ne1\ne2\ne3\ne4\ne5\ne6\ne7\ne8\nf" "4\nb2\na6\ng5\nd3\nh2\nh1\ng6\nc6\nh4\ng1\nc3\ne2\nd2\ng8\nb3\nd7\nd5\ne1\nb7\nd" "3\nh6\nf4\nh4\nd5\nc2\ne6\nc8\ng8\nf6\na1\nf8\nf5\nb3\ne4\nb6\ne3\nd1\nb5\ng2\ng"
+.input 122 "1\nf2\nf3\nf4\nf5\nf6\nf7\nf8\ng1\ng2\ng3\ng4\ng5\ng6\ng7\ng8\nh1\nh2\nh3\nh4\nh" "1\nf3\na4\ng4\nd8\ne6\nc1\na3\ne7\nb1\ne8\nf7\nb5\na8\na2\nb8\nf8\nf5\nf4\ne3\nb" "4\nc5\nh5\nh8\nc4\ne1\na4\ne8\ne2\nd6\ne5\nb2\nh7\nh2\nf7\nc1\ng7\nf3\na5\nd7\nd"
+.input 182 "5\nh6\nh7\nh8\n" "4\nc4\ne5\nh6\n" "2\nb1\nd4\nc7\n"
+.input 193 eof eof eof
+read x
+read x
+beq x 49 result0
+beq x 55 result1
+out "3\n6\n3\n6\n6\n3\n8\n4\n8\n8\n6\n4\n4\n2\n3\n4\n6\n4\n2\n6\n4\n4\n8\n4\n8\n6\n8\n4\n3\n8\n2\n4\n8\n6\n8\n6\n8\n4\n6\n4\n6\n8\n4\n2\n"
+out "8\n4\n4\n4\n6\n8\n8\n4\n3\n3\n6\n4\n4\n8\n4\n6\n6\n3\n8\n6"
+halt
+result0:
+out "2\n3\n4\n4\n4\n4\n3\n2\n3\n4\n6\n6\n6\n6\n4\n3\n4\n6\n8\n8\n8\n8\n6\n4\n4\n6\n8\n8\n8\n8\n6\n4\n4\n6\n8\n8\n8\n8\n6\n4\n4\n6\n8\n8\n"
+out "8\n8\n6\n4\n3\n4\n6\n6\n6\n6\n4\n3\n2\n3\n4\n4\n4\n4\n3\n2"
+halt
+result1:
+out "4\n3\n8\n8\n6\n2\n6\n4\n3\n6\n8\n4\n4\n4\n8\n4\n6\n6\n4\n2\n8\n4\n4\n6\n8\n3\n2\n6\n8\n4\n3\n8\n6\n6\n3\n6\n6\n8\n4\n4\n4\n8\n4\n6\n"
+out "4\n8\n4\n4\n6\n3\n4\n6\n6\n2\n3\n3\n4\n8\n8\n8\n6\n8\n8\n4"
+halt

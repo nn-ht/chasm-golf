@@ -1,0 +1,17 @@
+.input 1 "A\nTwo\nThree\nFour\nFive\nSix\nSeven\nEight\nNine\nTen\nEleven\nTwelve" "Six\nSeven\nEight\nNine\nTen\nEleven\nTwelve\nA\nTwo\nThree\nFour\nFive" "Six\nSeven\nEleven\nTwelve\nA\nFour\nFive"
+.input 61 eof eof eof
+read a
+read b 11
+beq a 65 answer2
+case83:
+beq b 105 answer0
+jmp answer1
+answer0:
+out "Sixth\nSeventh\nEighth\nNinth\nTenth\nEleventh\nTwelfth\nFirst\nSecond\nThird\nFourth\nFifth"
+halt
+answer1:
+out "Sixth\nSeventh\nEleventh\nTwelfth\nFirst\nFourth\nFifth"
+halt
+answer2:
+out "First\nSecond\nThird\nFourth\nFifth\nSixth\nSeventh\nEighth\nNinth\nTenth\nEleventh\nTwelfth"
+halt

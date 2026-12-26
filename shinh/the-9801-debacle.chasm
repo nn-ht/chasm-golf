@@ -1,0 +1,208 @@
+; A period of 1/(10^k-1)^2 counts k-digit blocks, skipping 10^k-2.
+; The fifth byte distinguishes the three denominators.
+.input 5 '9' '8' '0'
+read x 5
+beq x '9' begin
+beq x '8' three
+flip tiny
+flip d2b3
+flip d2b0
+three:
+flip short
+flip d4b3
+flip d4b0
+flip d3b3
+flip d3b0
+begin: out "0."
+show: jbit short next3
+flip emit4
+bump d4b0 zero4_0
+flip b0
+zero4_0: flip d4b0
+bump d4b1 zero4_1
+flip b1
+zero4_1: flip d4b1
+bump d4b2 zero4_2
+flip b2
+zero4_2: flip d4b2
+bump d4b3 zero4_3
+flip b3
+zero4_3: flip d4b3
+jmp print
+next4:
+flip emit3
+bump d3b0 zero3_0
+flip b0
+zero3_0: flip d3b0
+bump d3b1 zero3_1
+flip b1
+zero3_1: flip d3b1
+bump d3b2 zero3_2
+flip b2
+zero3_2: flip d3b2
+bump d3b3 zero3_3
+flip b3
+zero3_3: flip d3b3
+jmp print
+next3:
+jbit tiny next2
+flip emit2
+bump d2b0 zero2_0
+flip b0
+zero2_0: flip d2b0
+bump d2b1 zero2_1
+flip b1
+zero2_1: flip d2b1
+bump d2b2 zero2_2
+flip b2
+zero2_2: flip d2b2
+bump d2b3 zero2_3
+flip b3
+zero2_3: flip d2b3
+jmp print
+next2:
+flip emit1
+bump d1b0 zero1_0
+flip b0
+zero1_0: flip d1b0
+bump d1b1 zero1_1
+flip b1
+zero1_1: flip d1b1
+bump d1b2 zero1_2
+flip b2
+zero1_2: flip d1b2
+bump d1b3 zero1_3
+flip b3
+zero1_3: flip d1b3
+jmp print
+next1:
+bump d0b0 zero0_0
+flip b0
+zero0_0: flip d0b0
+bump d0b1 zero0_1
+flip b1
+zero0_1: flip d0b1
+bump d0b2 zero0_2
+flip b2
+zero0_2: flip d0b2
+bump d0b3 zero0_3
+flip b3
+zero0_3: flip d0b3
+print:
+bump b3 is8
+bump b0 is9
+out '9'
+jmp digit
+is9: flip b0
+out '8'
+jmp digit
+is8: flip b3
+bump b2 is4
+bump b1 is6
+bump b0 is7
+out '7'
+jmp digit
+is7: flip b0
+out '6'
+jmp digit
+is6: flip b1
+bump b0 is5
+out '5'
+jmp digit
+is5: flip b0
+out '4'
+jmp digit
+is4: flip b2
+bump b1 is2
+bump b0 is3
+out '3'
+jmp digit
+is3: flip b0
+out '2'
+jmp digit
+is2: flip b1
+bump b0 is1
+out '1'
+jmp digit
+is1: flip b0
+out '0'
+digit:
+bump emit4 inactive4
+jmp next4
+inactive4: flip emit4
+bump emit3 inactive3
+jmp next3
+inactive3: flip emit3
+bump emit2 inactive2
+jmp next2
+inactive2: flip emit2
+bump emit1 inactive1
+jmp next1
+inactive1: flip emit1
+step:
+bump d0b0 show
+jbit d0b3 carry0
+bump d0b1 show
+bump d0b2 show
+bump d0b3 almost
+carry0: flip d0b3
+bump d1b0 show
+jbit d1b3 carry1
+bump d1b1 show
+bump d1b2 show
+bump d1b3 show
+carry1: flip d1b3
+bump d2b0 show
+jbit d2b3 carry2
+bump d2b1 show
+bump d2b2 show
+bump d2b3 show
+carry2: flip d2b3
+bump d3b0 show
+jbit d3b3 carry3
+bump d3b1 show
+bump d3b2 show
+bump d3b3 show
+carry3: flip d3b3
+bump d4b0 show
+jbit d4b3 carry4
+bump d4b1 show
+bump d4b2 show
+bump d4b3 show
+carry4: flip d4b3
+halt
+almost:
+bump d1b3 reset13
+flip d1b3
+bump d1b0 reset10
+flip d1b0
+bump d2b3 reset23
+flip d2b3
+bump d2b0 reset20
+flip d2b0
+bump d3b3 reset33
+flip d3b3
+bump d3b0 reset30
+flip d3b0
+bump d4b3 reset43
+flip d4b3
+bump d4b0 reset40
+flip d4b0
+flip d0b0
+jmp show
+reset13: flip d1b3
+jmp show
+reset10: flip d1b0
+jmp show
+reset23: flip d2b3
+jmp show
+reset20: flip d2b0
+jmp show
+reset33: flip d3b3
+jmp show
+reset30: flip d3b0
+jmp show
+reset43: flip d4b3
+jmp show
+reset40: flip d4b0
+jmp show

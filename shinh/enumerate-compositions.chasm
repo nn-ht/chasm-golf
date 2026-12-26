@@ -1,0 +1,44 @@
+.input 1 "4\n5\n9\n" "1\n2\n3\n4\n7\n8\n" "7\n6\n5\n4\n3\n2\n1\n"
+.input 15 eof eof eof
+
+; Start with all ones. To advance, merge the last two parts
+; and split off all but one unit of the last part as ones.
+next:
+    read n
+    beq n eof done
+    read lf
+    sub n n '0'
+    pair root N N
+    mov prev root
+    lit one 1
+append:
+    pair cell one N
+    setright prev cell
+    mov prev cell
+    sub n n 1
+    beq n 0 show
+    jmp append
+show:
+    cdr p root
+    mov prev N
+print:
+    car v p
+    add c v '0'
+    write c
+    cdr q p
+    null q last
+    out ' '
+    mov prev p
+    mov p q
+    jmp print
+last:
+    newline
+    null prev next
+    car a prev
+    add a a 1
+    setleft prev a
+    setright prev N
+    sub n v 1
+    beq n 0 show
+    jmp append
+done: halt

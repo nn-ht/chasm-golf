@@ -1,0 +1,201 @@
+; Store n and digit powers in two base-64 limbs. A third digit is
+; possible only for bases at most 31.
+read tmp eof eof
+lit zero 0
+mov digits N
+lit d 10
+reserve:
+    pair digits N digits
+    sub d d 1
+    blt zero d reserve
+lit hi 0
+lit lo 1
+lit first 1
+start:
+    ; For two digits n=a*b+c=a*a+c*c, so b=a+c*(c-1)/a.
+    ; Scan the possible sums of two squares from opposite ends.
+    lit a 1
+    lit c 31
+    lit ah 0
+    lit al 1
+    lit ch 15
+    lit cl 1
+sum:
+    add x ah ch
+    add y al cl
+    blt y 64 ordered
+    sub y y 64
+    add x x 1
+ordered:
+    blt hi x down
+    blt x hi up
+    blt lo y down
+    blt y lo up
+    ; Divisibility of c*c-c by a determines whether the base exists.
+    mov x ch
+    mov y cl
+    blt y c decHigh
+    jmp decLow
+decHigh:
+    sub x x 1
+    add y y 64
+decLow:
+    sub y y c
+quotient:
+    blt y a borrow
+    sub y y a
+    jmp quotient
+borrow:
+    beq x 0 check
+    sub x x 1
+    add y y 64
+    jmp quotient
+check:
+    beq y 0 root
+    jmp down
+root:
+    ; c>=2 and a+c(c-1)/a>c by the negative discriminant.
+    jmp print
+up:
+    beq a 31 multi
+    add a a 1
+    mul t a 2
+    sub t t 1
+    add al al t
+    blt al 64 sum
+    sub al al 64
+    add ah ah 1
+    jmp sum
+down:
+    beq c 2 multi
+    mul t c 2
+    sub t t 1
+    sub c c 1
+    blt cl t dec
+    jmp adjust
+dec:
+    sub ch ch 1
+    add cl cl 64
+adjust:
+    sub cl cl t
+    jmp sum
+
+multi:
+    lit base 2
+baseLoop:
+    mov x hi
+    mov y lo
+    mov p digits
+    lit count 0
+divide:
+    ; Divide by the base, bringing down three bits at a time.
+    mod t x base
+    div x x base
+    mul t t 8
+    div u y 8
+    add t t u
+    div v t base
+    mod t t base
+    mul t t 8
+    mod u y 8
+    add t t u
+    mod u t base
+    div t t base
+    mul y v 8
+    add y y t
+    setleft p u
+    cdr p p
+    add count count 1
+    blt zero x divide
+    blt zero y divide
+    blt count 3 step
+    mov p digits
+    mov left count
+    lit sh 0
+    lit sl 0
+digit:
+    car d p
+    cdr p p
+    beq d 0 next
+    lit x 0
+    lit y 1
+    mov exponent count
+    div limit 15 d
+power:
+    blt limit x fail
+    mod u y 8
+    mul u u d
+    div v y 8
+    mul v v d
+    div t u 8
+    add v v t
+    mul x x d
+    div t v 8
+    add x x t
+    blt hi x fail
+    mod v v 8
+    mul v v 8
+    mod u u 8
+    add y v u
+    sub exponent exponent 1
+    blt zero exponent power
+    add sh sh x
+    add sl sl y
+    blt sl 64 next
+    sub sl sl 64
+    add sh sh 1
+next:
+    blt hi sh fail
+    sub left left 1
+    blt zero left digit
+    blt sh hi fail
+    beq sl lo print
+fail:
+    add base base 1
+    blt base 32 baseLoop
+    jmp step
+print:
+    beq first 1 format
+    newline
+format:
+    lit first 0
+    mov x hi
+    mov y lo
+    lit h 0
+hundreds:
+    blt x 1 decimal
+    sub x x 1
+    add y y 64
+    blt y 100 hundreds
+    add h h 1
+    sub y y 100
+    jmp hundreds
+decimal:
+    beq h 0 small
+    beq h 10 thousand
+    add t h 48
+    write t
+    jmp tens
+thousand:
+    out 49
+    out 48
+    jmp tens
+small:
+    blt y 10 units
+tens:
+    div t y 10
+    add t t 48
+    write t
+units:
+    mod t y 10
+    add t t 48
+    write t
+step:
+    add lo lo 1
+    blt lo 64 boundary
+    lit lo 0
+    add hi hi 1
+boundary:
+    blt hi 15 start
+    blt lo 41 start
+    halt

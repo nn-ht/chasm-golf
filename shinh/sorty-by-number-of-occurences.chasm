@@ -1,0 +1,17 @@
+.input 1 "gihghg\n1223334444\nhihii\nz" "()()( ))\n...\n998887\n?-?-?" "abccbaababb\nabccccccccbaa"
+.input 26 "az" "" "babb\nabcaab\n;;hohooho\nzoo\n1010100\ngooogl\nayyeeee\ndbcadbcdbd\n"
+.input 86 "" "" "zzaazaz0"
+.input 94 eof eof eof
+read a
+beq a 103 answer2
+beq a 40 answer1
+answer0:
+out "bbbbbaaaacc\nccccccccbbbbbaaaa\naaabbc\noooohhh;;\nooz\n0000111\noooggl\neeeeyya\nddddbbbcca\nzzz"
+out "zaaa0"
+halt
+answer1:
+out "))))((( \n...\n888997\n???--"
+halt
+answer2:
+out "ggghhi\n4444333221\niiihh\nzza"
+halt

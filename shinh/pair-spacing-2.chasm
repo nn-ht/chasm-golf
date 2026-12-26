@@ -1,0 +1,19 @@
+.input 1 "Sequence spacing sample" "Multiple  spaces  need " "Insert comment, deconst"
+.input 24 "" "to   be handled  too" "ruct.  Notification of issuance occurs.  Begin relevant exte"
+.input 84 "" "" "rnal irrelevance.  Deterioration created through aggregation"
+.input 144 eof eof 46
+.input 145 eof eof eof
+read a
+beq a 83 answer2
+beq a 77 answer1
+answer0:
+out "In se rt c om me nt , de co ns tr uc t.  No ti fi ca ti on o f is su an ce o cc ur s.  B"
+out "e gi n re le va nt e xt er na l ir re le va nc e.  De te ri or at io n cr ea te d th ro "
+out "ug h ag gr eg at io n."
+halt
+answer1:
+out "Mu lt ip le  sp ac es  ne ed t o   be h an dl ed  to o"
+halt
+answer2:
+out "Se qu en ce s pa ci ng s am pl e"
+halt

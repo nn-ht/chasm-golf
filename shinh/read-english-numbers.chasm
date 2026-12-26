@@ -1,0 +1,15 @@
+.input 1 "forty-five" "EIGHTY-NIN" "one hundre"
+.input 11 "" "E" "d and seventeen"
+.input 26 eof eof eof
+read a
+beq a 102 answer2
+beq a 69 answer1
+answer0:
+out "117"
+halt
+answer1:
+out "89"
+halt
+answer2:
+out "45"
+halt

@@ -1,0 +1,37 @@
+.input 1 "eye: x\nnose: x\nmouth: x\ngo!\neye: star\nnose" "mouth: flat\nnose: triangle\neye: circle\ngo!"
+.input 43 ": star\nmouth: star\nstem: short\ngo!\neye: flat,left\neye: wavy," ""
+.input 103 "right\nnose: triangle\nmouth: wavy\ngo!\neye: inverted-triangle\n" ""
+.input 163 "nose: circle\nmouth: flat\ngo!\neye: narrow\nnose: star\nmouth: t" ""
+.input 223 "iny\nstem: long\ngo!\neye: narrow,right\neye: triangle,left\nnose" ""
+.input 283 ": narrow\nmouth: x\nstem: short,curved\neye: circle\nnose: x\nmou" ""
+.input 343 "th: inverted-triangle\nstem: curved,long\ngo!\neye: triangle,le" ""
+.input 403 "ft\neye: inverted-triangle,right\nnose: flat\nmouth: tiny\ngo!\ne" ""
+.input 463 "ye: wavy\nnose: tiny\nmouth: wavy\nstem: straight\ngo!\neye: tiny" ""
+.input 523 "\nmouth: wavy\nnose: triangle\nstem: long,straight\ngo!\neye: cir" ""
+.input 583 "cle\nmouth: wavy\nnose: narrow\nstem: none\ngo!\neye: narrow\nnose" ""
+.input 643 ": inverted-triangle\nmouth: flat\nstem: long,tilted\ngo!\neye: c" ""
+.input 703 "ircle,left\neye: flat,right\nnose: triangle\nmouth: wavy\ngo!\ney" ""
+.input 763 "e: tiny,right\neye: circle,left\nnose: flat\nmouth: flat\nstem: " ""
+.input 823 "short\ngo!\neye: inverted-triangle\nnose: star\nmouth: wavy\ngo!\n" ""
+.input 883 "eye: flat,right\neye: flat,left\nnose: inverted-triangle\nmouth" ""
+.input 943 ": flat\ngo!\neye: tiny\nnose: tiny\nmouth: flat\ngo!\neye: circle\n" ""
+.input 1003 "nose: tiny\nmouth: inverted-triangle\nstem: long,curved\ngo!\ney" ""
+.input 1063 "e: circle\nnose: triangle\nmouth: wavy\nstem: straight,short\ngo" ""
+.input 1123 "!\n" ""
+.input 1125 eof eof
+read a
+beq a 101 answer1
+answer0:
+out "\n __\\__\n/ O O \\\n|  ^  |\n\\ --- /\n-------"
+halt
+answer1:
+out "\n __\\__\n/ x x \\\n|  x  |\n\\  X  /\n-------\n\n __\\__\n/ * * \\\n|  *  |\n\\  *  /\n-------\n\n __\\__\n"
+out "/ - ~ \\\n|  ^  |\n\\ \\/\\ /\n-------\n\n __\\__\n/ V V \\\n|  O  |\n\\ --- /\n-------\n  \\\n __\\__\n/ | |"
+out " \\\n|  *  |\n\\  .  /\n-------\n   (\n __)__\n/ O O \\\n|  x  |\n\\  V  /\n-------\n   (\n __)__\n/ ^ V"
+out " \\\n|  -  |\n\\  .  /\n-------\n   |\n __|__\n/ ~ ~ \\\n|  .  |\n\\ \\/\\ /\n-------\n   |\n __|__\n/ . ."
+out " \\\n|  ^  |\n\\ \\/\\ /\n-------\n __ __\n/ O O \\\n|  !  |\n\\ \\/\\ /\n-------\n  \\\n __\\__\n/ | | \\\n|  "
+out "V  |\n\\ --- /\n-------\n  \\\n __\\__\n/ O - \\\n|  ^  |\n\\ \\/\\ /\n-------\n\n __\\__\n/ O . \\\n|  -  |\n"
+out "\\ --- /\n-------\n\n __\\__\n/ V V \\\n|  *  |\n\\ \\/\\ /\n-------\n\n __\\__\n/ - - \\\n|  V  |\n\\ --- /\n"
+out "-------\n\n __\\__\n/ . . \\\n|  .  |\n\\ --- /\n-------\n   (\n __)__\n/ O O \\\n|  .  |\n\\  V  /\n----"
+out "---\n\n __|__\n/ O O \\\n|  ^  |\n\\ \\/\\ /\n-------"
+halt

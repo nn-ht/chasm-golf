@@ -1,0 +1,38 @@
+read tmp eof eof
+lit one 1
+pair seq one N
+lit rows 20
+row:
+    mov node seq
+    mov next N
+    mov tail N
+run:
+    car x node
+    lit count 0
+repeat:
+    add digit x '0'
+    write digit
+    add count count 1
+    cdr node node
+    null node emit
+    car y node
+    beq x y repeat
+emit:
+    pair last x N
+    pair first count last
+    null tail start
+    setright tail first
+    jmp link
+start:
+    mov next first
+link:
+    mov tail last
+    null node finish
+    jmp run
+finish:
+    sub rows rows 1
+    beq rows 0 done
+    newline
+    mov seq next
+    jmp row
+done: halt

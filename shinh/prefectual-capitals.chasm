@@ -1,0 +1,35 @@
+.input 1 "hokkaido\naomori\nakita\niwate\nyamagata\nmiyagi\nfukushima\ngumma\n" "aichi\nakita\naomori\nchiba\nehime\nfukui\nfukuoka\nfukushima\ngifu\n" "hokkaido\naomori\naichi\nakita\nakita\niwate\nkagawa\nkagoshima\nshi"
+.input 61 "tochigi\nibaraki\nsaitama\nchiba\ntokyo\nkanagawa\nyamanashi\nnagan" "gumma\nhiroshima\nhokkaido\nhyogo\nibaraki\nishikawa\niwate\nkagawa" "ga\nmiyagi\ntottori\nfukushima\nkagoshima\ngumma\nfukushima\ntochig"
+.input 121 "o\nniigata\nshizuoka\naichi\nmie\ngifu\ntoyama\nishikawa\nfukui\nshig" "\nkagoshima\nkanagawa\nkochi\nkumamoto\nkyoto\nmie\nmiyagi\nmiyazaki" "i\noita\nibaraki\nhiroshima\nhyogo\nishikawa\nchiba\nkumamoto\ntokyo"
+.input 181 "a\nkyoto\nosaka\nwakayama\nnara\nhyogo\ntokushima\nkochi\nehime\nkaga" "\nnagano\nnagasaki\nnara\nniigata\noita\nokayama\nokinawa\nosaka\nsag" "\ntottori\nkanagawa\nkyoto\nmiyazaki\ntochigi\nnagano\ntokyo\nniigat"
+.input 241 "wa\nokayama\nhiroshima\nyamaguchi\ntottori\nshimane\nfukuoka\noita\n" "a\nsaitama\nshiga\nshimane\nshizuoka\ntochigi\ntokushima\ntokyo\ntot" "a\nniigata\nshizuoka\ngifu\naichi\nnagasaki\nmie\nshimane\ngifu\nkoch"
+.input 301 "saga\nnagasaki\nkumamoto\nmiyazaki\nkagoshima\nokinawa" "tori\ntoyama\nwakayama\nyamagata\nyamaguchi\nyamanashi" "i\nfukuoka\nhiroshima\nishikawa\nmiyazaki\nfukui\nokinawa\nshiga"
+.input 358 eof eof eof
+read a
+read b 17
+beq a 104 case104
+jmp answer0
+case104:
+beq b 107 answer1
+jmp answer2
+answer0:
+out "nagoya\nakita\naomori\nchiba\nmatsuyama\nfukui\nfukuoka\nfukushima\ngifu\nmaebashi\nhiroshima\nsapp"
+out "oro\nkobe\nmito\nkanazawa\nmorioka\ntakamatsu\nkagoshima\nyokohama\nkochi\nkumamoto\nkyoto\ntsu\nsen"
+out "dai\nmiyazaki\nnagano\nnagasaki\nnara\nniigata\noita\nokayama\nnaha\nosaka\nsaga\nsaitama\notsu\nmats"
+out "ue\nshizuoka\nutsunomiya\ntokushima\nshinjuku\ntottori\ntoyama\nwakayama\nyamagata\nyamaguchi\nkof"
+out "u"
+halt
+answer1:
+out "sapporo\naomori\nakita\nmorioka\nyamagata\nsendai\nfukushima\nmaebashi\nutsunomiya\nmito\nsaitama\n"
+out "chiba\nshinjuku\nyokohama\nkofu\nnagano\nniigata\nshizuoka\nnagoya\ntsu\ngifu\ntoyama\nkanazawa\nfuk"
+out "ui\notsu\nkyoto\nosaka\nwakayama\nnara\nkobe\ntokushima\nkochi\nmatsuyama\ntakamatsu\nokayama\nhiros"
+out "hima\nyamaguchi\ntottori\nmatsue\nfukuoka\noita\nsaga\nnagasaki\nkumamoto\nmiyazaki\nkagoshima\nnah"
+out "a"
+halt
+answer2:
+out "sapporo\naomori\nnagoya\nakita\nakita\nmorioka\ntakamatsu\nkagoshima\notsu\nsendai\ntottori\nfukush"
+out "ima\nkagoshima\nmaebashi\nfukushima\nutsunomiya\noita\nmito\nhiroshima\nkobe\nkanazawa\nchiba\nkuma"
+out "moto\nshinjuku\ntottori\nyokohama\nkyoto\nmiyazaki\nutsunomiya\nnagano\nshinjuku\nniigata\nniigata"
+out "\nshizuoka\ngifu\nnagoya\nnagasaki\ntsu\nmatsue\ngifu\nkochi\nfukuoka\nhiroshima\nkanazawa\nmiyazaki"
+out "\nfukui\nnaha\notsu"
+halt

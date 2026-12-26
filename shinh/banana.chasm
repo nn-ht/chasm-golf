@@ -1,0 +1,14 @@
+.input 1 48 49 50
+.input 2 eof eof eof
+read a
+beq a 48 answer2
+beq a 49 answer1
+answer0:
+out "2 bananas"
+halt
+answer1:
+out "1 banana"
+halt
+answer2:
+out "0 bananas"
+halt

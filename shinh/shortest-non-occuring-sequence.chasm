@@ -1,0 +1,28 @@
+.input 4 "d\naabbbcccdddeee\neacdbdcaabbb" "acadae\nbbccacbebceaaeeabaddd\na\ndadbec\ndeadbeeaaab" "cbbdbecbcebacbadaeacbacdaeacb\naaacbcbacbaeacaeaceaddadaeaead"
+.input 64 "" "" "ac\nacbacababcadadaeaeacacacaaeababc\naabeeeddecdccbebdbbabaaa"
+.input 124 "" "" "cbcbacbaeacaeaceaddadaeaeadac\naabeaaeeeddecdccbebdbbabaaacbc"
+.input 184 "" "" "bacbaeacaeaceaddadaeaaadeadac\nabbcaaacbbdbecbcebacbadaeacbac"
+.input 244 "" "" "daeacb\ndcabbcaaacbbdbecbcebacbadaeacbacdaeaccb\nabaaaeaadeedc"
+.input 304 "" "" "aabbcaaacbbdbecbcebacbadaeacbacdaeaccbdd\needcdccecdddaccbdeb"
+.input 364 "" "" "eddbbacababcadadaeaeacacacaaeababc\nbaeaeeaedaecaebaddadcadba"
+.input 424 "" "" "cdacbabeabdabbaadeeaacedcdccecdddaccbdebeddbbacababcadadaeae"
+.input 484 "" "" "acacacaaeaaababc\nbecbddbdcbcebcdbccbbebbdbbcbbbaeaeeaedaecae"
+.input 544 "" "" "baddadcadbacdacbabeabdabbaadeeaacedcdccecdddaccbdebeddbbacab"
+.input 604 "" "" "abcadadaeaeacacacaaeaaababc\neeedeebebddecdeaddcdcedaaceeceac"
+.input 664 "" "" "cdccabecbddbdcbcebcdbccbbebbdbbcbbbaeaeeaedaecaebaddadcadbac"
+.input 724 "" "" "dacbabeabdabbaadeeaacedcdccecdddaccbdebeddbbacababcadadaeaea"
+.input 784 "" "" "cacacaaeaaababcbeeccccdedbeddede"
+.input 816 eof eof eof
+read b 3
+read a
+beq a 100 answer2
+beq a 97 answer1
+answer0:
+out "aa\nab\nbb\naad\nabb\ncc\ndd\nabc\naaa\nbbb\nbee\naaaa"
+halt
+answer1:
+out "bb\nbd\nb\naa\nc"
+halt
+answer2:
+out "e\nac\nad"
+halt

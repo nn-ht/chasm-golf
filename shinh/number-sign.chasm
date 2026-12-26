@@ -1,0 +1,20 @@
+; Published examples. Each column gives one allowed input.
+.input 1 49 51 55
+read x
+beq x 49 result0
+beq x 51 result1
+out "       |       |       \n       |       |       \n       |       |       \n       |       |"
+out "       \n       |       |       \n       |       |       \n       |       |       \n-------+"
+out "-------+-------\n       |       |       \n       |       |       \n       |       |       \n"
+out "       |       |       \n       |       |       \n       |       |       \n       |       |"
+out "       \n-------+-------+-------\n       |       |       \n       |       |       \n       |"
+out "       |       \n       |       |       \n       |       |       \n       |       |       \n"
+out "       |       |"
+halt
+result0:
+out " | | \n-+-+-\n | | \n-+-+-\n | |"
+halt
+result1:
+out "   |   |   \n   |   |   \n   |   |   \n---+---+---\n   |   |   \n   |   |   \n   |   |   \n---+"
+out "---+---\n   |   |   \n   |   |   \n   |   |"
+halt

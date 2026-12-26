@@ -1,0 +1,40 @@
+.input 1 "1 1 1 0 1 0 1 0 1 1\n0\n1\n0\n1\n0\n1\n1\n1\n0\n" "8 1 2 0 8 9 4 4 9 7 1 5 6 4 1 8\n4\n3\n4\n" "n v y l x i s h c b r g w q a t y h f "
+.input 39 "" "8\n8\n4\n7\n9\n3\n3\n2\n7\n1\n8\n0\n" "r\nr\ns\nj\nt\nt\nw\nx\nw\no\ne\nr\nr\nw\nl\nr\nj\ng\no\nj\n"
+.input 79 eof eof eof
+read c
+mov row N
+mov end N
+lit n 0
+first:
+    pair cell c N
+    add n n 1
+    null end start
+    setright end cell
+    jmp link
+start:
+    mov row cell
+link:
+    mov end cell
+    read c
+    beq c 10 show
+    read c
+    jmp first
+show:
+    mov node row
+    mov left n
+print:
+    car c node
+    write c
+    sub left left 1
+    beq left 0 next
+    out " "
+    cdr node node
+    jmp print
+next:
+    read c
+    beq c eof done
+    newline
+    pair row c row
+    read c
+    jmp show
+done: halt

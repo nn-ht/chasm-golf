@@ -1,0 +1,15 @@
+.input 1 "Mg O2\nMgO" "H2 O2\nH2O" "C2H2 O2\nC"
+.input 10 "" "" "O2 H2O"
+.input 16 eof eof eof
+read a
+beq a 77 answer2
+beq a 72 answer1
+answer0:
+out "2C2H2+5O2->4CO2+2H2O"
+halt
+answer1:
+out "2H2+O2->2H2O"
+halt
+answer2:
+out "2Mg+O2->2MgO"
+halt

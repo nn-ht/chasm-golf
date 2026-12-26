@@ -1,0 +1,16 @@
+.input 1 "hello" "foodf" "This "
+.input 6 "" "ood" "is a very long input for this challenge. Your program should"
+.input 66 "" "" " output a number with no trailing new-line."
+.input 109 eof eof eof
+read a
+beq a 104 answer2
+beq a 102 answer1
+answer0:
+out "108"
+halt
+answer1:
+out "8"
+halt
+answer2:
+out "5"
+halt

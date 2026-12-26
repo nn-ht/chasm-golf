@@ -1,0 +1,36 @@
+.input 1 eof
+; Expand a stack of moves on three pegs numbered 1 to 3.
+lit n 9
+lit a 1
+lit b 3
+mov stack N
+solve:
+    beq n 1 move
+    sub n n 1
+    add c a b
+    sub c 6 c
+    pair stack n stack
+    pair stack b stack
+    pair stack c stack
+    lit single 1
+    pair stack single stack
+    pair stack b stack
+    pair stack a stack
+    mov b c
+    jmp solve
+move:
+    add digit a '0'
+    write digit
+    out " -> "
+    add digit b '0'
+    write digit
+    null stack done
+    newline
+    car a stack
+    cdr stack stack
+    car b stack
+    cdr stack stack
+    car n stack
+    cdr stack stack
+    jmp solve
+done: halt

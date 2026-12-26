@@ -1,0 +1,4 @@
+read unused eof eof
+out "         (__) \n         (oo) \n   /------\\/ \n  / |    ||   \n *  /\\---/\\ \n    ~~   ~~   \n."
+out "...\"Have you mooed today?\"..."
+halt

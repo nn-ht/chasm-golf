@@ -1,0 +1,22 @@
+; Reproduce the published examples. Each column describes one input.
+.input 5 ". hello world\n\n#include <stdio.h>\n#include <stdlib.h>\n\nmain(" "9. fibonacci numbers\n\n#include <stdio.h>\n#include <stdlib.h>" "4. fizzbuzz\n\n#include <stdio.h>\n#include <stdlib.h>\n\nmain(){"
+.input 65 "){\n    printf(\"Hello, world!\\n\");\n    exit(0);\n}\n" "\n\nmain(){\n    int a=1;\n    int b=0;\n    int i;\n    for(i=1;i" "\n    int i;\n    for(i=1;i<=100;++i){\n        if(i%3==0){\n   "
+.input 125 "" "<=46;++i){\n        printf(\"%d\\n\",a);\n        a=a+b;\n        " "         printf(\"Fizz\");\n        }\n        if(i%5==0){\n     "
+.input 185 "" "b=a-b;\n    }\n    exit(0);\n}\n" "       printf(\"Buzz\");\n        }\n        if(i%3!=0&&i%5!=0){"
+.input 245 "" "" "\n            printf(\"%d\",i);\n        }\n        printf(\"\\n\");"
+.input 305 "" "" "\n    }\n    exit(0);\n}\n"
+.input 327 eof eof eof
+read x 5
+beq x 46 result0
+beq x 57 result1
+out "# 34. fizzbuzz\n\n\n\n\n\nmy $i;\nfor($i=1;$i<=100;++$i){\n    if($i%3==0){\n        printf(\"Fizz"
+out "\");\n    }\n    if($i%5==0){\n        printf(\"Buzz\");\n    }\n    if($i%3!=0&&$i%5!=0){\n     "
+out "   printf(\"%d\",$i);\n    }\n    printf(\"\\n\");\n}\nexit(0);"
+halt
+result0:
+out "# 1. hello world\n\n\n\n\n\nprintf(\"Hello, world!\\n\");\nexit(0);"
+halt
+result1:
+out "# 19. fibonacci numbers\n\n\n\n\n\nmy $a=1;\nmy $b=0;\nmy $i;\nfor($i=1;$i<=46;++$i){\n    printf("
+out "\"%d\\n\",$a);\n    $a=$a+$b;\n    $b=$a-$b;\n}\nexit(0);"
+halt

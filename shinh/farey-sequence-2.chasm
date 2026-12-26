@@ -1,0 +1,38 @@
+.input 1 eof
+; Adjacent fractions a/b and c/d have determinant one.
+lit a 0
+lit b 1
+lit c 1
+lit d 50
+row:
+    mov x a
+    lit part 0
+print:
+    blt x 10 units
+    div digit x 10
+    add digit digit '0'
+    write digit
+units:
+    mod digit x 10
+    add digit digit '0'
+    write digit
+    beq part 1 next
+    out "/"
+    mov x b
+    lit part 1
+    jmp print
+next:
+    beq a b done
+    newline
+    add k b 50
+    div k k d
+    mul x k c
+    sub x x a
+    mul y k d
+    sub y y b
+    mov a c
+    mov b d
+    mov c x
+    mov d y
+    jmp row
+done: halt

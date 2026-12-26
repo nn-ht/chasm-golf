@@ -1,0 +1,123 @@
+; Enumerate x^y + y^x below 10^11 with 2 <= x <= y.
+read tmp eof eof
+mov list N
+lit x 2
+start: mov y x
+again:
+    mov base x
+    mov exponent y
+    mov left N
+power:
+    lit i 10
+    lit zero 0
+    mov digits N
+pad:
+    pair digits zero digits
+    sub i i 1
+    beq i 0 one
+    jmp pad
+one:
+    lit t 1
+    pair digits t digits
+    div tens base 10
+    mod units base 10
+multiply:
+    lit carry 0
+    mov p digits
+step:
+    car d p
+    mul u units d
+    add u u carry
+    div carry u 10
+    mod u u 10
+    mul t tens d
+    add carry carry t
+    setleft p u
+    cdr p p
+    null p test
+    jmp step
+test:
+    beq carry 0 more
+    jmp overflow
+more:
+    sub exponent exponent 1
+    beq exponent 0 ready
+    jmp multiply
+ready:
+    null left other
+    mov sum N
+add:
+    car a digits
+    car b left
+    add a a b
+    add a a carry
+    div carry a 10
+    mod a a 10
+    pair sum a sum
+    cdr digits digits
+    cdr left left
+    null left complete
+    jmp add
+other:
+    mov left digits
+    mov base y
+    mov exponent x
+    jmp power
+complete:
+    beq carry 0 search
+overflow:
+    jeq x y print
+    add x x 1
+    jmp start
+
+; Insert the sum in numeric order, most significant digit first.
+search:
+    mov prev N
+    mov p list
+seek:
+    null p insert
+    car q p
+    mov r sum
+compare:
+    car a q
+    car b r
+    blt b a insert
+    blt a b less
+    cdr q q
+    cdr r r
+    null q next
+    jmp compare
+less:
+    mov prev p
+    cdr p p
+    jmp seek
+insert:
+    pair entry sum p
+    null prev front
+    setright prev entry
+    jmp next
+front: mov list entry
+next:
+    add y y 1
+    jmp again
+print:
+    car p list
+skip:
+    car a p
+    cdr p p
+    beq a 0 skip
+    jmp emit
+digit:
+    car a p
+    cdr p p
+emit:
+    add a a '0'
+    write a
+    null p done
+    jmp digit
+done:
+    cdr list list
+    null list end
+    newline
+    jmp print
+end: halt

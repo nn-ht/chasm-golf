@@ -1,0 +1,16 @@
+.input 1 "20\nThis is a test of golf server. You can enjoy short coding" "45\nThis is a test of golf server. \nYou can enjoy short codin"
+.input 61 " here in several languages (55 languages). The purpose of th" "g here in several languages (55 languages). \nThe purpose of "
+.input 121 "is server is not serious competition. Joke problems are welc" "this server is not serious competition. \nJoke problems are w"
+.input 181 "omed and you can speak freely about problems and can release" "elcomed and you can speak freely about problems and can rele"
+.input 241 " spoilers. For serious competition with ranking, enter Code " "ase spoilers. For serious competition with ranking, enter Co"
+.input 301 "Golf." "de Go"
+.input 306 "" "lf."
+.input 309 eof eof
+read a
+beq a 50 answer1
+answer0:
+out "This is a test of golf server. You can enjoy short coding"
+halt
+answer1:
+out "This is a test of golf server."
+halt

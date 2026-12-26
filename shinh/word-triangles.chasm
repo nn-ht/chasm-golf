@@ -1,0 +1,32 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "Hello, world!\n" "yo-deru yo-deru yo-deru yo-deru youkai deruken deraren ken\n" "ari no mama no sugata miseru no yo ari no mama no jibun ni n"
+.input 61 "" "" "aru no nanimo kowakunai kaze yo fuke sukoshi mo samukunai wa"
+.input 121 eof eof 10
+.input 122 eof eof eof
+read x
+beq x 72 result0
+beq x 121 result1
+out "ari no mama no sugata miseru no yo ari no mama no jibun ni naru no nanimo kowakunai kaze"
+out " yo fuke sukoshi mo samukunai wa\n ri  o  ama  o  ugata  iseru  o  o  ri  o  ama  o  ibun"
+out "  i  aru  o  animo  owakunai  aze  o  uke  ukoshi  o  amukunai  a\n  i      ma      gata "
+out "  seru         i      ma      bun      ru      nimo   wakunai   ze      ke   koshi      "
+out "mukunai   \n          a       ata    eru                 a       un       u       imo    "
+out "akunai    e       e    oshi       ukunai   \n                   ta     ru                "
+out "          n                mo     kunai                  shi        kunai   \n           "
+out "         a      u                                            o      unai                "
+out "   hi         unai   \n                                                                  "
+out "              nai                    i          nai   \n                                 "
+out "                                                ai                                ai   \n"
+out "                                                                                  i     "
+out "                            i"
+halt
+result0:
+out "Hello, world!\n ello,  orld!\n  llo,   rld!\n   lo,    ld!\n    o,     d!\n     ,      !"
+halt
+result1:
+out "yo-deru yo-deru yo-deru yo-deru youkai deruken deraren ken\n o-deru  o-deru  o-deru  o-de"
+out "ru  oukai  eruken  eraren  en\n  -deru   -deru   -deru   -deru   ukai   ruken   raren   n"
+out "\n   deru    deru    deru    deru    kai    uken    aren    \n    eru     eru     eru     "
+out "eru     ai     ken     ren    \n     ru      ru      ru      ru      i      en      en   "
+out " \n      u       u       u       u              n       n"
+halt

@@ -1,0 +1,17 @@
+.input 2 " was the shadow of the waxwing slain by the false azure in t" "he cold passed reluctantly from the earth and the retiring f" "t was a bright cold day in april and the clocks were strikin"
+.input 62 "he windowpane" "ogs revealed an army stretched out on the hills resting" "g thirteen"
+.input 117 eof eof eof
+read b
+read a
+beq a 32 answer2
+beq a 104 answer1
+answer0:
+out "tw asa b rightc oldd ayi na prila ndt hec locksw eres trikingt hirteeni"
+halt
+answer1:
+out "hec oldp assedr eluctantlyf romt hee artha ndt her etiringf ogsr evealeda na rmys tretch"
+out "edo uto nt heh illsr estingt"
+halt
+answer2:
+out "w ast hes hadowo ft hew axwings lainb yt hef alsea zurei nt hew indowpanei"
+halt

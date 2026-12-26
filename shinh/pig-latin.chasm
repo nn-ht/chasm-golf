@@ -1,0 +1,7 @@
+.input 1 "english\npiglatin\ngolfing\ntsundere\nbanana\nshinh\npopcorn\nfortn"
+.input 61 "ite\nstring\nsupercalifragilisticexpialidocious\nmoist\nanime\nya"
+.input 121 "y\nteebee"
+.input 129 eof
+out "englishyay\niglatinpay\nolfinggay\nunderetsay\nananabay\ninhshay\nopcornpay\nortnitefay\ningstra"
+out "y\nupercalifragilisticexpialidocioussay\noistmay\nanimeyay\nayyay\neebeetay"
+halt

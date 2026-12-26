@@ -1,0 +1,22 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "VCGOCOVA\nGTCOVGGTTV\nOGVOAVC\nAOGGATO\nCOVAG\nVACCGTT\nCVOCOVV\nOT" "AOOOCOVOA\nOGGAC\nG\nCCOVOTVT\nVVGCOVAA\nOOCOTCOVV\nGACVCOVGAOC\nOA" "CAAVOCOVTCOC\nCC\nCCAO\nTOCGACOVTCA\nVGCVGTCT\nTVG\nTCOVGVT\nCACAOV"
+.input 61 "CVGC\nCGVTV\nTGCGCOVVCOGT\nTGVTVAOTCGVO\nVCT\nATCOVO\nAA\nAOCOVCA\nC" "V\nOOCCVVVC\nTGCOVAGA\nAGOVTCCOT\nGAOOOGACCTAT\nCCOVCT\nGAVVOOGOCV" "GA\nGTGCOVTT\nVCGCOVTCT\nGAOCATCTOGC\nTTGCOVC\nGCOV\nTGTATCTCVG\nOV"
+.input 121 "AOCCOVCVAV\nGCCOVGA\nACOVVCAGT\nTCGTATGV\nGCOVOCTV\n" "\nGCOVOV\nCOCOV\nGOTACOVCO\nAAVVCGGCGO\nTOGTCOVGAV\nGVV\n" "T\nVAGTAVAGGA\nAVCGTG\nACOVCOVVTA\nVAATOVGAGGO\nOVOACOV\n"
+.input 172 eof eof eof
+read x
+beq x 86 result0
+beq x 65 result1
+out "Veikur!\nEkki veikur!\nEkki veikur!\nVeikur!\nEkki veikur!\nEkki veikur!\nVeikur!\nEkki veikur!"
+out "\nVeikur!\nVeikur!\nEkki veikur!\nVeikur!\nVeikur!\nEkki veikur!\nEkki veikur!\nEkki veikur!\nEkk"
+out "i veikur!\nVeikur!\nEkki veikur!\nVeikur!"
+halt
+result0:
+out "Veikur!\nVeikur!\nEkki veikur!\nEkki veikur!\nVeikur!\nEkki veikur!\nVeikur!\nEkki veikur!\nEkki"
+out " veikur!\nVeikur!\nEkki veikur!\nEkki veikur!\nVeikur!\nEkki veikur!\nVeikur!\nVeikur!\nVeikur!\n"
+out "Veikur!\nEkki veikur!\nVeikur!"
+halt
+result1:
+out "Veikur!\nEkki veikur!\nEkki veikur!\nVeikur!\nVeikur!\nVeikur!\nVeikur!\nEkki veikur!\nEkki veik"
+out "ur!\nVeikur!\nEkki veikur!\nEkki veikur!\nVeikur!\nEkki veikur!\nVeikur!\nVeikur!\nVeikur!\nEkki "
+out "veikur!\nVeikur!\nEkki veikur!"
+halt

@@ -1,0 +1,119 @@
+; Each decimal digit points to its successor.
+mov zero N
+lit t '9'
+pair zero t zero
+lit t '8'
+pair zero t zero
+lit t '7'
+pair zero t zero
+lit t '6'
+pair zero t zero
+lit t '5'
+pair zero t zero
+lit t '4'
+pair zero t zero
+lit t '3'
+pair zero t zero
+lit t '2'
+pair zero t zero
+lit t '1'
+pair zero t zero
+lit t '0'
+pair zero t zero
+; Convert the decimal input to a unary count.
+mov n N
+readnum: read digit
+    beq digit eof ready
+    beq digit 10 ready
+    mov old n
+    mov n N
+grow: mov p zero
+    null old units
+    cdr old old
+ten: pair n Y n
+    cdr p p
+    null p grow
+    jmp ten
+units: car v p
+    beq v digit readnum
+    pair n Y n
+    cdr p p
+    jmp units
+ready: mov z zero
+    cdr one z
+    car oneByte one
+    pair unit one N
+    mov row N
+; A second list points back one digit from each successor.
+    mov p z
+    mov previous N
+build: car b p
+    pair entry b previous
+    setleft p entry
+    mov previous p
+    cdr p p
+    null p next
+    jmp build
+next: null n end
+cdr n n
+mov old row
+mov row N
+mov previous N
+null old edge
+column: car current old
+mov u previous
+mov v current
+mov previous current
+mov carry N
+mov stash N
+digit:
+    mov a z
+    mov b z
+    null u other
+    car a u
+    cdr u u
+other: null v plus
+    car b v
+    cdr v v
+; Change digit a by b and the incoming carry.
+plus: null carry pluscount
+mov carry N
+jmp plusunit
+pluscount: car entry b
+    cdr b entry
+    null b store
+plusunit: cdr a a
+    null a wrap
+    jmp pluscount
+wrap: mov carry Y
+    mov a z
+    jmp pluscount
+; Reverse the sum to print high digits first and rebuild its list.
+store: pair stash a stash
+    null u test
+    jmp digit
+test: null v high
+    jmp digit
+high:
+    mov sum N
+    null carry unroll
+    pair stash one stash
+unroll:
+    car a stash
+    cdr stash stash
+    car entry a
+    car v entry
+    write v
+    pair sum a sum
+    null stash number
+    jmp unroll
+number: pair row sum row
+separator: out " "
+cdr old old
+null old edge
+jmp column
+edge: pair row unit row
+write oneByte
+newline
+jmp next
+end: halt

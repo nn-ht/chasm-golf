@@ -1,0 +1,15 @@
+.input 1 "6c-ab\n15 23 321\n2 87 54\n88 21 666\n32 -1 56" "a%b+32c\n654 12 4\n321 78 13\n964 123 54\n424 " "4a^2+b^3+c/10\n19 21 30\n65 23 6\n84 12 88\n13"
+.input 43 "" "88 78" "2 17 60"
+.input 50 eof eof eof
+read a
+beq a 54 answer2
+beq a 97 answer1
+answer0:
+out "10708\n29067.6\n29960.8\n74615"
+halt
+answer1:
+out "134\n425\n1831\n2568"
+halt
+answer2:
+out "1581\n150\n2148\n368"
+halt

@@ -1,0 +1,24 @@
+.input 1 eof
+; Recurring expansion of 1/998001 in base 1000.
+out "0."
+lit h 0
+lit l 0
+number:
+    add c h '0'
+    write c
+    div c l 10
+    add c c '0'
+    write c
+    mod c l 10
+    add c c '0'
+    write c
+    add l l 1
+    blt l 98 number
+    beq h 9 last
+    blt l 100 number
+    add h h 1
+    lit l 0
+    jmp number
+last:
+    out "999"
+    halt

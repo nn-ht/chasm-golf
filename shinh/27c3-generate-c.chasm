@@ -1,0 +1,22 @@
+; Published examples. Each column gives one allowed input.
+.input 1 "1" "3" "27"
+.input 3 eof eof eof
+read x
+beq x 49 result0
+beq x 51 result1
+out "   ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  #"
+out "#  ##  ##  ##  ##  ##\n #   #   #   #   #   #   #   #   #   #   #   #   #   #   #   #   #"
+out "   #   #   #   #   #   #   #   #   #   #\n#   #   #   #   #   #   #   #   #   #   #   #  "
+out " #   #   #   #   #   #   #   #   #   #   #   #   #   #   #\n#   #   #   #   #   #   #   #"
+out "   #   #   #   #   #   #   #   #   #   #   #   #   #   #   #   #   #   #   #\n#   #   #  "
+out " #   #   #   #   #   #   #   #   #   #   #   #   #   #   #   #   #   #   #   #   #   #  "
+out " #   #\n #   #   #   #   #   #   #   #   #   #   #   #   #   #   #   #   #   #   #   #   "
+out "#   #   #   #   #   #   #\n   ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  ## "
+out " ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  ##  ##"
+halt
+result0:
+out "   ##\n #\n#\n#\n#\n #\n   ##"
+halt
+result1:
+out "   ##  ##  ##\n #   #   #\n#   #   #\n#   #   #\n#   #   #\n #   #   #\n   ##  ##  ##"
+halt

@@ -1,0 +1,21 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "27yqHBT\nGvmDcbE\nLHfRD8h\ntZ4ZBrP\n1y2rg0U\nMfIo7aD\nM3wXVFE" "Z7erGiX2M2wXQ9\nC4x7hMYZx7XDfa\nEf55WflP5E5OQS\nVfowI0yWJ7zs0A\n" "v70YH7wweaxCR2v4AxiN5\nlpbGgmvsMUzjna7pc300J\njBmLm1D3yRykymSe"
+.input 61 "" "hTDYG3q9oliSUV\nZetdTNmLNPZu1b\nq3MfQUIHxaXdBO\ng33txBmdSQl5Hu\n" "JaQ0u\nxBJh8YPgSSX1bVkuSud4a\nipRJKjaxK4zzZrMkkM3W2\nOQ6144bYPa"
+.input 121 "" "RLTAsIrUnzeX7R\nkClonT3vGgYtCI\nThlBHJ6p35S7yI\nUwl4FgMqAJbGNl\n" "JIx3EDoDqm3\nmjeYOsusosXBpGKM2TTV9\nVWtspeirlmQnXr5VJRc2X\nTuXc"
+.input 181 "" "AhdoppUZHHbz8T\n67f1Orj6PJAZ3D" "JHJMnwOMy2eM3hCV6\nkltdIYiUir1KT7KcOV0tY\njETFVMQJJ9ZsAfAIvW4B"
+.input 241 "" "" "g\nquvW6CjlUSgvTuSD6hGzw\nyfX92BgtHsjSaBGN4hPk7\nwXhFf67pGIpqjV"
+.input 301 "" "" "98akDnR\n8t4LxBaxSYEB4KDaWhm4V\nPmxOn11x0qp23ekoMifNt\nK1v7Z5SD"
+.input 361 "" "" "UB1hPnW56T4Ey\nKDqUhnw1Uh8FAlA71tqdS\nLfWOGNGCG1b70vZGtfIcP\noI"
+.input 421 "" "" "QUMaymfBEgpbWNxhHVz\nes95hduampjBY5PD7sbKy"
+.input 462 eof eof eof
+read x
+beq x 50 result0
+beq x 90 result1
+out "vpmhK4urnrZvaVDo6tIVy"
+halt
+result0:
+out "2vfZgaE"
+halt
+result1:
+out "Z45wGNIdngSG8D"
+halt

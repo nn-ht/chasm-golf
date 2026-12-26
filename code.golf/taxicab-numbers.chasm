@@ -1,0 +1,223 @@
+; Merge the increasing rows x^3 + y^3 for 1 <= x <= y.
+; Keep one cursor per row and sort only one million at a time.
+read ignored eof eof
+lit a 0
+lit b 0
+lit c 0
+lit d 1
+lit u 0
+lit v 0
+lit w 7
+lit h 0
+lit l 12
+mov jobs N
+pair tail N N
+
+; Generate cubes below 10^8 by third differences in base 100.
+cube:
+    pair digits d N
+    pair digits c digits
+    pair digits b digits
+    pair digits a digits
+    pair x digits N
+    setright tail x
+    mov tail x
+    pair row x x
+    pair jobs row jobs
+    add d d w
+    div t d 100
+    mod d d 100
+    add c c v
+    add c c t
+    div t c 100
+    mod c c 100
+    add b b u
+    add b b t
+    div t b 100
+    mod b b 100
+    add a a t
+    add w w l
+    div t w 100
+    mod w w 100
+    add v v h
+    add v v t
+    div t v 100
+    mod v v 100
+    add u u t
+    add l l 6
+    div t l 100
+    mod l l 100
+    add h h t
+    blt a 100 cube
+
+mov buckets N
+lit i 100
+bucket:
+    pair buckets N buckets
+    sub i i 1
+    beq i 0 ready
+    jmp bucket
+ready:
+    mov free N
+    lit first 1
+    lit band 0
+start:
+    mov todo jobs
+row:
+    null todo scan
+    car task todo
+    cdr todo todo
+    cdr y task
+    null y row
+    car x task
+    car p x
+    car e p
+    cdr p p
+    car f p
+    cdr p p
+    car g p
+    cdr p p
+    car h p
+sum:
+    car p y
+    car a p
+    cdr p p
+    car b p
+    cdr p p
+    car c p
+    cdr p p
+    car d p
+    add d d h
+    div t d 100
+    mod d d 100
+    add c c g
+    add c c t
+    div t c 100
+    mod c c 100
+    add b b f
+    add b b t
+    div t b 100
+    mod b b 100
+    add a a e
+    add a a t
+    jeq a band store
+    setright task y
+    jmp row
+
+; Each bucket is a list of two-digit pairs in ascending order.
+store:
+    mov box buckets
+    mov i b
+locate:
+    beq i 0 found
+    cdr box box
+    sub i i 1
+    jmp locate
+found:
+    null free fresh
+    mov entry free
+    cdr free free
+    car value entry
+    setleft value c
+    setright value d
+    jmp link
+fresh:
+    pair value c d
+    pair entry value N
+link:
+    mov prev N
+    car node box
+seek:
+    null node insert
+    car p node
+    car j p
+    blt c j insert
+    blt j c advance
+    cdr j p
+    blt d j insert
+advance:
+    mov prev node
+    cdr node node
+    jmp seek
+insert:
+    setright entry node
+    null prev front
+    setright prev entry
+    jmp next
+front: setleft box entry
+next:
+    cdr y y
+    null y exhausted
+    jmp sum
+exhausted:
+    setright task N
+    jmp row
+
+; Emit a sum on its second occurrence and recycle its list cells.
+scan:
+    mov box buckets
+    lit b 0
+take:
+    car node box
+    setleft box N
+    lit last 255
+check:
+    null node empty
+    car p node
+    mov entry node
+    cdr node node
+    setright entry free
+    mov free entry
+    car c p
+    cdr d p
+    jeq last c same
+remember:
+    mov last c
+    mov low d
+    jmp check
+same:
+    jeq low d show
+    jmp remember
+show:
+    lit low 255
+    beq first 1 number
+    newline
+number:
+    lit first 0
+    lit seen 0
+    mov digit band
+    lit place 3
+print:
+    div j digit 10
+    beq seen 1 tens
+    beq j 0 units
+tens:
+    add j j '0'
+    write j
+    lit seen 1
+units:
+    mod j digit 10
+    beq seen 1 unit
+    beq j 0 skip
+unit:
+    add j j '0'
+    write j
+    lit seen 1
+skip:
+    beq place 0 check
+    sub place place 1
+    mov digit b
+    beq place 2 print
+    mov digit c
+    beq place 1 print
+    mov digit d
+    jmp print
+empty:
+    cdr box box
+    add b b 1
+    null box finish
+    jmp take
+finish:
+    add band band 1
+    blt band 100 start
+    halt

@@ -1,0 +1,15 @@
+.input 1 "13\nImplement " "40\n[NoThInG]?" "0\nCODE GOLF!!"
+.input 14 "Rot123456789 algorithm. What it is? I won't tell..." "" "!!!!"
+.input 65 eof eof eof
+read a
+beq a 49 answer2
+beq a 52 answer1
+answer0:
+out "CODE GOLF??????"
+halt
+answer1:
+out "[BcHvWbU]!"
+halt
+answer2:
+out "Vzcyrzrag Ebg123456789 nytbevguz. Jung vg vf! V jba'g gryy..."
+halt

@@ -1,0 +1,17 @@
+.input 1 "((0, 0), (2, 1))\n((0, 0), (2, 0))\n((0, 0), (0, 1))" "((5, 5), (5, 6))\n((4, 4), (5, 5))\n((0, 0), (1, 1))" "((0, 0), (6, 6))\n((0, 0), (0, 0))"
+.input 51 eof eof eof
+read a
+read b 10
+case40:
+beq b 50 answer0
+beq b 53 answer1
+jmp answer2
+answer0:
+out "1\n2\n3"
+halt
+answer1:
+out "3\n2\n4"
+halt
+answer2:
+out "4\n0"
+halt

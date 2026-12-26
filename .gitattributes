@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.pad binary
+*.mal binary
+*.mb binary
+*.dis binary
+*.mu binary
+*.lisp -text
+*.in -text

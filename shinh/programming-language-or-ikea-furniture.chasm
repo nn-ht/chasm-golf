@@ -1,0 +1,35 @@
+; Published examples. Each column gives one allowed input.
+.input 1 "fortran\nmorbylanga\nhaxe\nruby\ngroovy\nanrik\nerlang\nphp\nsvarta\n" "lillasjon\npowershell\nf#\njavascript\nlean\nbarbar\nfjadermoln\nve" "dart\nstenlille\nexpedit\nperl\nfniss\nlogos\nobjective-c\nbarbar\nf"
+.input 61 "besta\nsockerkaka\nkyrre\nemacs\npowershell\nlillasjon\nlogos\nfjad" "rilog\nhemnes\nelm\nstuk\nbjorksnas\nfniss\nperl\nrodask\nbrainfuck\n" "#\nnissedal\njavascript\nscala\ngodmorgon\nfrojered\nkotlin\neket\nl"
+.input 121 "ermoln\nidealisk\nscala\nrisatorp\nbrainfuck\nlua\nelixir\nswift\nda" "elixir\nnissedal\nrust\nypperlig\nscala\nvarmer\nfrojered\nvittsjo\n" "ua\nminnen\nfjadermoln\nc#\nklammemacka\nvim\ninbjuden\nbrimnes\nsoc"
+.input 181 "rt\nbekvam\nrust\nhaskell\nfjallbo\nfniss\ninbjuden\nviktigt\nshell\n" "c++\nhaskell\norfjall\nstenlille\njulia\nobjective-c\ncoffeescript" "kerkaka\nc++\nsystemverilog\nelm\nerlang\nbesta\nr\napplaro\ngroovy\n"
+.input 241 "objective-c\ngodmorgon\nocaml\nstenlille\nc\nvariera\nfriheten\njav" "\nrisatorp\nkotlin\nruby\nbesta\nshell\nekolsund\nkyrre\njava\nc\nsvar" "orfjall\nypperlig\nclojure\nstuk\nphp\nswift\nc\nrust\nbrainfuck\neko"
+.input 301 "ascript\nbarbar\nkvartal\nelm\npython\nstuk\nc++\napplaro\nr\norfjall" "ta\nviktigt\nmatlab\nsockerkaka\nanrik\nnojig\nsockerbit\neket\ngroo" "lsund\nruby\nvittsjo\nrisatorp\nviktigt\nhemnes\nemacs\nverilog\nfri"
+.input 361 "\nekolsund\nlean\nsystemverilog\nperl\nminnen\nf#\nfrojered\nhemnes\n" "vy\nerlang\nocaml\nr\nhaxe\npython\ngodmorgon\nfriheten\nlua\nlogos\ni" "heten\nocaml\nmatlab\ncoffeescript\nsvarta\nvarmer\npowershell\nide"
+.input 421 "java\neket\njulia\nklammemacka\nvittsjo\nbrimnes\nvim\nnojig\nkotlin" "dealisk\nc#\nvariera\nexpedit\nphp\nswift\nemacs\nclojure\nminnen\nfo" "alisk\nkyrre\nvariera\nnojig\nbjorksnas\nhaxe\nfjallbo\nkvartal\ngo\n"
+.input 481 "\nypperlig\ngo\nclojure\nexpedit\nc#\ncoffeescript\nmatlab\nrodask\nn" "rtran\ngo\ndart\nmorbylanga\nsystemverilog\nklammemacka\nvim\nfjall" "julia\nhaskell\nbekvam\nshell\njava\nrodask\nfortran\nsockerbit\nlea"
+.input 541 "issedal\nvarmer\nbjorksnas\nsockerbit\nverilog\n" "bo\ninbjuden\nkvartal\nbrimnes\napplaro\nbekvam\n" "n\nmorbylanga\nelixir\nlillasjon\npython\nanrik\n"
+.input 584 eof eof eof
+read x
+beq x 102 result0
+beq x 108 result1
+out "prog\nikea\nikea\nprog\nikea\nprog\nprog\nikea\nprog\nikea\nprog\nprog\nikea\nikea\nprog\nikea\nprog\nike"
+out "a\nikea\nprog\nikea\nprog\nikea\nikea\nikea\nprog\nprog\nprog\nprog\nikea\nprog\nikea\nprog\nikea\nikea\np"
+out "rog\nikea\nprog\nprog\nprog\nprog\nprog\nikea\nprog\nikea\nikea\nikea\nikea\nprog\nprog\nikea\nprog\nprog"
+out "\nprog\nikea\nikea\nprog\nikea\nikea\nikea\nikea\nikea\nprog\nikea\nikea\nprog\nprog\nprog\nikea\nprog\npr"
+out "og\nikea\nprog\nikea\nprog\nikea\nprog\nikea\nprog\nikea"
+halt
+result0:
+out "prog\nikea\nprog\nprog\nprog\nikea\nprog\nprog\nikea\nikea\nikea\nikea\nprog\nprog\nikea\nprog\nikea\nike"
+out "a\nprog\nikea\nprog\nprog\nprog\nprog\nprog\nikea\nprog\nprog\nikea\nikea\nikea\nikea\nprog\nprog\nikea\np"
+out "rog\nikea\nprog\nikea\nikea\nprog\nikea\nikea\nprog\nprog\nikea\nprog\nikea\nprog\nikea\nikea\nprog\nprog"
+out "\nprog\nikea\nprog\nikea\nikea\nprog\nikea\nprog\nikea\nikea\nikea\nprog\nikea\nprog\nikea\nprog\nprog\nik"
+out "ea\nprog\nprog\nprog\nikea\nikea\nikea\nikea\nikea\nprog"
+halt
+result1:
+out "ikea\nprog\nprog\nprog\nprog\nikea\nikea\nprog\nikea\nprog\nikea\nikea\nikea\nprog\nikea\nprog\nprog\nike"
+out "a\nprog\nikea\nprog\nikea\nikea\nikea\nprog\nprog\nikea\nikea\nprog\nprog\nprog\nikea\nprog\nprog\nikea\np"
+out "rog\nikea\nikea\nprog\nprog\nikea\nikea\nprog\nikea\nikea\nikea\nikea\nikea\nprog\nprog\nprog\nprog\nprog"
+out "\nprog\nikea\nikea\nprog\nprog\nikea\nprog\nikea\nikea\nprog\nprog\nprog\nprog\nikea\nprog\nprog\nprog\nik"
+out "ea\nprog\nikea\nprog\nikea\nikea\nikea\nikea\nikea\nikea"
+halt

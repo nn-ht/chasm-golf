@@ -1,0 +1,5 @@
+read unused eof eof
+out "A0   841mm x 1189mm\nA1   594mm x  841mm\nA2   420mm x  594mm\nA3   297mm x  420mm\nA4   210"
+out "mm x  297mm\nA5   148mm x  210mm\nA6   105mm x  148mm\nA7    74mm x  105mm\nA8    52mm x   7"
+out "4mm\nA9    37mm x   52mm\nA10   26mm x   37mm"
+halt

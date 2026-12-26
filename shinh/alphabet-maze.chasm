@@ -1,0 +1,18 @@
+; Reproduce the published examples. Each column describes one input.
+.input 3 "pormnlwb\nbuvtgexoks\ncdinykerld\nmexufhaqzj\nsfkrtoxvyb\nughijac" "cyqrstik\nrhdapbhuev\ngfelomwvqc\nhostnixagd\nijklmuyplb\nkvotayz" "atqjervd\nxconphuyzi\nsdfmijklrb\nzefghopmfe\ncghablwnyu\nxirsphu"
+.input 63 "bxm\nndfekvuowv\nagerlhognu\npwqamytcdt\novzynopqrs\n" "irs\ndgwpxgajce\nyihqkntrbm\nofzadbnpxl\nmrtcwzfuyb\n" "oxt\nakfvzmepjc\ntbzhursqbo\nwlyxkdaraz\niunwvutsmg\n"
+.input 111 eof eof eof
+read x 3
+beq x 112 result0
+beq x 99 result1
+out "  atqjervd\nx onphuyzi\ns fm    rb\nz    op fe\ncghablw yu\nxirsphu xt\nakfvzme jc\ntb hurs bo\n"
+out "wl  kda az\niun     mg"
+halt
+result0:
+out " zpormnlwb\n uvtgexoks\n  inykerld\nm xufhaq j\ns krtoxv b\nu    acb m\nndfe vuo  \nager hogn \n"
+out "pwqa ytcd \novzy"
+halt
+result1:
+out "   y    ik\nrh a bh ev\n   l m  qc\n ost i agd\n     u plb\nkvotay irs\ndgwpxgajce\nyihqkntrbm\n"
+out "ofzadbnpxl\nmrtcwzfuyb"
+halt

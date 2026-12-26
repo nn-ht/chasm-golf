@@ -1,0 +1,22 @@
+.input 1 "doko\nzun\nzun\nzun\nzun\ndoko\nzun\nzun\ndoko\nzun\ndoko\ndoko\ndoko\nzu" "doko\nzun\nzun\nzun\nzun\ndoko\nzun\nzun\ndoko\nzun\nzun\nzun\nzun\nzun\nz" "doko\ndoko\nzun\ndoko\nzun\ndoko\ndoko\ndoko\nzun\nzun\nzun\nzun\ndoko\nz"
+.input 61 "n\nzun\ndoko\ndoko\nzun\nzun\nzun\ndoko\ndoko\nzun\nzun\nzun\nzun\nzun\nzu" "un\nzun\nzun\nzun\nzun\nzun\nzun\nzun\nzun\nzun\nzun\nzun\nzun\ndoko\ndoko" "un\nzun\ndoko\nzun\nzun\nzun\nzun\nzun\nzun\nzun\nzun\nzun\nzun\nzun\nzun\n"
+.input 121 "n\nzun\ndoko\n" "\ndoko\n" "zun\nzun\n"
+.input 132 eof eof eof
+read a
+read b 43
+case100:
+beq b 100 answer0
+beq b 122 answer1
+jmp answer2
+answer0:
+out "doko\nzun\nzun\nzun\nzun\ndoko\nKI-YO-SHI!\nzun\nzun\ndoko\nzun\ndoko\ndoko\ndoko\nzun\nzun\ndoko\ndoko\nz"
+out "un\nzun\nzun\ndoko\ndoko\nzun\nzun\nzun\nzun\nzun\nzun\nzun\ndoko\nKI-YO-SHI!"
+halt
+answer1:
+out "doko\nzun\nzun\nzun\nzun\ndoko\nKI-YO-SHI!\nzun\nzun\ndoko\nzun\nzun\nzun\nzun\nzun\nzun\nzun\nzun\nzun\nzu"
+out "n\nzun\nzun\nzun\nzun\nzun\nzun\nzun\nzun\ndoko\nKI-YO-SHI!\ndoko\ndoko"
+halt
+answer2:
+out "doko\ndoko\nzun\ndoko\nzun\ndoko\ndoko\ndoko\nzun\nzun\nzun\nzun\ndoko\nKI-YO-SHI!\nzun\nzun\ndoko\nzun\nz"
+out "un\nzun\nzun\nzun\nzun\nzun\nzun\nzun\nzun\nzun\nzun\nzun\nzun"
+halt

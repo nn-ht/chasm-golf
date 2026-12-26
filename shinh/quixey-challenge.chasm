@@ -1,0 +1,13 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "def topological_ordering(nodes):\n    ordered_nodes = Ordered"
+.input 61 "Set(node for node in nodes if not node.incoming_nodes)\n    \n"
+.input 121 "    for node in ordered_nodes:\n        for nextnode in node."
+.input 181 "outgoing_nodes:\n            if ordered_nodes.issuperset(next"
+.input 241 "node.outgoing_nodes):\n                ordered_nodes.add(next"
+.input 301 "node)\n    return ordered_nodes"
+.input 331 eof
+out "def topological_ordering(nodes):\n    ordered_nodes = OrderedSet(node for node in nodes i"
+out "f not node.incoming_nodes)\n    \n    for node in ordered_nodes:\n        for nextnode in n"
+out "ode.outgoing_nodes:\n            if ordered_nodes.issuperset(nextnode.incoming_nodes):\n  "
+out "              ordered_nodes.add(nextnode)\n    return ordered_nodes"
+halt

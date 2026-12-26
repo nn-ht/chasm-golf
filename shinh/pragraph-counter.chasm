@@ -1,0 +1,38 @@
+.input 1 "caddy - a testing/squeezing/submission helper tool for golfe" "This ranking is not fair (especially for new comers). Please" "Anarchy Golf\n\nThis is a golf server. You can enjoy short cod"
+.input 61 "rs\n\n* setup\n\nAdd alias to your .bashrc or something:\n\n alias" " don't consider this so seriously, the intention of this ran" "ing here in several languages (94 languages). The purpose of"
+.input 121 " caddy='ruby ~/src/gtester/caddy.rb'\n\nRun ca" "king is to show how eager you are golfing :)" " this server is not serious competition. Jok"
+.input 165 "ddy update:\n\n % caddy update\n\nThis command downloads the pro" "" "e problems are welcomed and you can speak freely about probl"
+.input 225 "blem information in golf.shinh.org. Please run this command " "" "ems and can release spoilers. For serious competition with r"
+.input 285 "again if another challenge is added in golf.shinh.org. Note " "" "anking, enter Code Golf.\n\nIRC channel for this golf server: "
+.input 345 "that you will be asked your name for submission if this is t" "" "#anagol in freenode. Please feel free to join the channel to"
+.input 405 "he first run." "" " talk about various things around golf.\n\nMark Byers kindly p"
+.input 465 "" "" "repared a site for this golf server. If you would like to jo"
+.input 525 "" "" "in to add tips, please ask Mark to add you as a collaborator"
+.input 585 "" "" " (supposedly, in IRC?).\n\nUser ranking\n\nThe score is the sum "
+.input 645 "" "" "of 10000 * <size of best solution> / <size of your solution>"
+.input 705 "" "" " for each problems. Only submissions before the deadline are"
+.input 765 "" "" " considered if the problem has the deadline. Parentheses aft"
+.input 825 "" "" "er your name will be removed before the aggregation. If you "
+.input 885 "" "" "submitted multiple solutions into a problem, the better one "
+.input 945 "" "" "will be calculated. (E.g., suppose you submitted as \"shinh ("
+.input 1005 "" "" "cheat)\" and \"shinh\" and earned 10000 and 8000, respectively."
+.input 1065 "" "" " Then, your total score will be added by 10000) \n\nset PID\n\nY"
+.input 1125 "" "" "ou can set the PID by this interface. Note that some PIDs wi"
+.input 1185 "" "" "ll be consumed by golf system after you set a PID. The numbe"
+.input 1245 "" "" "r of PIDs the system consumes depends on the language you ar"
+.input 1305 "" "" "e using. For example, if you set PID=3000 and then you submi"
+.input 1365 "" "" "t a ruby code, your program's PID would be 3004 in the first"
+.input 1425 "" "" " run."
+.input 1430 eof eof eof
+read a
+beq a 99 answer2
+beq a 84 answer1
+answer0:
+out "8"
+halt
+answer1:
+out "1"
+halt
+answer2:
+out "7"
+halt

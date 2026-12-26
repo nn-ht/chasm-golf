@@ -1,0 +1,75 @@
+.input 1 "10" "30" "60"
+.input 3 eof eof eof
+; Row y has squared half-width y * (2r - y).
+; Add odd differences and take the integer root by subtraction.
+read a
+read b
+sub a a '0'
+sub b b '0'
+mul radius a 10
+add radius radius b
+mul size radius 2
+lit y 0
+lit hi 0
+lit lo 0
+row:
+    mov high hi
+    mov low lo
+    lit dx 0
+    lit odd 1
+root:
+    blt low odd borrow
+    jmp subtract
+borrow:
+    beq high 0 draw
+    sub high high 1
+subtract:
+    sub low low odd
+    add odd odd 2
+    add dx dx 1
+    jmp root
+draw:
+    sub blank radius dx
+    mov k blank
+left:
+    beq k 0 stars
+    out ' '
+    sub k k 1
+    jmp left
+stars:
+    out '*'
+    sub odd odd 1
+    beq odd 0 right
+    jmp stars
+right:
+    beq blank 0 step
+    out ' '
+    sub blank blank 1
+    jmp right
+step:
+    jeq y size done
+    newline
+    blt y radius up
+    sub delta y radius
+    mul delta delta 2
+    add delta delta 1
+    blt lo delta down
+    jmp minus
+down:
+    sub hi hi 1
+minus:
+    sub lo lo delta
+    jmp next
+up:
+    sub delta radius y
+    mul delta delta 2
+    sub delta delta 1
+    add lo lo delta
+    blt lo delta carry
+    jmp next
+carry:
+    add hi hi 1
+next:
+    add y y 1
+    jmp row
+done: halt

@@ -1,0 +1,17 @@
+.input 1 "K10" "G1\n" "E5\n"
+.input 4 "" "H1\nH2\nJ2\nJ3\nK1\nK2\n" "F5\nF6\nG6\nG7\nH4\nH5\nH6\nH7\nJ5\nJ6\nK6\nK7\nK8\nL7\nL8\nM7\nM8\nN7\nO6\nO7\n"
+.input 64 "" "" "P5\nP6\nQ4\nQ5\nR3\nR4\nS2\nS3\nT1\nT2"
+.input 93 eof eof eof
+read a
+beq a 75 answer2
+beq a 71 answer1
+answer0:
+out "D5\nE4\nE6\nF4\nF7\nG4\nG5\nG8\nH3\nH8\nJ4\nJ7\nJ8\nK5\nK9\nL6\nL9\nM6\nM9\nN6\nN8\nO5\nO8\nP4\nP7\nQ3\nQ6\nR2\nR5\nS"
+out "1\nS4\nT3"
+halt
+answer1:
+out "F1\nG2\nH3\nJ1\nJ4\nK3\nL1\nL2"
+halt
+answer2:
+out "J10\nK9\nK11\nL10"
+halt

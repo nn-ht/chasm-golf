@@ -1,0 +1,136 @@
+; Grow every fixed polyomino by one edge at a time. Coordinates
+; are 8*y+x. Keep each translated shape in reading order.
+read tmp eof eof
+lit zero 0
+pair shape zero N
+pair parents shape N
+lit size 1
+lit first 1
+layer:
+    mov children N
+parent:
+    car shape parents
+    cdr parents parents
+    beq first 1 draw
+    newline
+    newline
+draw:
+    lit first 0
+    lit row 0
+    lit col 0
+    mov p shape
+square:
+    car a p
+    cdr p p
+    div y a 8
+    mod x a 8
+    jeq y row space
+    newline
+    lit col 0
+    mov row y
+space:
+    jeq col x mark
+    out ' '
+    add col col 1
+    jmp space
+mark:
+    out '#'
+    add col col 1
+    null p expand
+    jmp square
+expand:
+    beq size 6 next
+    mov cell shape
+grow:
+    car a cell
+    cdr cell cell
+    lit way 0
+try:
+    lit delta 0
+    beq way 0 down
+    beq way 1 up
+    beq way 2 right
+    jmp left
+up:
+    blt a 8 raise
+    sub new a 8
+    jmp clone
+raise:
+    lit delta 8
+    mov new a
+    jmp clone
+left:
+    mod x a 8
+    beq x 0 shift
+    sub new a 1
+    jmp clone
+shift:
+    lit delta 1
+    mov new a
+    jmp clone
+right:
+    add new a 1
+    jmp clone
+down:
+    add new a 8
+clone:
+    mov p shape
+    mov head N
+insert:
+    null p last
+    car b p
+    add b b delta
+    jeq b new skip
+    blt new b place
+    cdr p p
+    jmp append
+last:
+    beq new 255 check
+place:
+    mov b new
+    lit new 255
+append:
+    pair link b N
+    null head begin
+    setright tail link
+    jmp advance
+begin:
+    mov head link
+advance:
+    mov tail link
+    jmp insert
+
+; A shape can be reached from more than one parent.
+check:
+    mov list children
+test:
+    null list keep
+    car p list
+    cdr list list
+    mov q head
+compare:
+    car x p
+    car y q
+    jeq x y same
+    jmp test
+same:
+    cdr p p
+    cdr q q
+    null p skip
+    jmp compare
+keep:
+    pair children head children
+skip:
+    add way way 1
+    blt way 4 try
+    null cell next
+    jmp grow
+next:
+    null parents complete
+    jmp parent
+complete:
+    add size size 1
+    mov parents children
+    null parents end
+    jmp layer
+end: halt

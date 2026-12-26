@@ -1,0 +1,40 @@
+; Published examples. Each column gives one allowed input.
+.input 1 "This is a test of the space shifter program." "Each letter is a context to chains of subscript and superscr" "An IPv4 address space walks in to a bar: \"A strong CIDR plea"
+.input 61 "" "ipt characters." "se. I'm exhausted.\""
+.input 80 eof eof eof
+read x
+beq x 84 result0
+beq x 69 result1
+out "An IPv4 address space walks in to a bar: \"A strong CIDR please. I'm exhausted.\"\nAnIPv4 a"
+out "ddress space walks in to a bar: \"A strong CIDR please. I'm exhausted.\"\nAnIPv4address spa"
+out "ce walks in to a bar: \"A strong CIDR please. I'm exhausted.\"\nAnIPv4addressspace walks in"
+out " to a bar: \"A strong CIDR please. I'm exhausted.\"\nAnIPv4addressspacewalks in to a bar: \""
+out "A strong CIDR please. I'm exhausted.\"\nAnIPv4addressspacewalksin to a bar: \"A strong CIDR"
+out " please. I'm exhausted.\"\nAnIPv4addressspacewalksinto a bar: \"A strong CIDR please. I'm e"
+out "xhausted.\"\nAnIPv4addressspacewalksintoa bar: \"A strong CIDR please. I'm exhausted.\"\nAnIP"
+out "v4addressspacewalksintoabar: \"A strong CIDR please. I'm exhausted.\"\nAnIPv4addressspacewa"
+out "lksintoabar:\"A strong CIDR please. I'm exhausted.\"\nAnIPv4addressspacewalksintoabar:\"Astr"
+out "ong CIDR please. I'm exhausted.\"\nAnIPv4addressspacewalksintoabar:\"AstrongCIDR please. I'"
+out "m exhausted.\"\nAnIPv4addressspacewalksintoabar:\"AstrongCIDRplease. I'm exhausted.\"\nAnIPv4"
+out "addressspacewalksintoabar:\"AstrongCIDRplease.I'm exhausted.\"\nAnIPv4addressspacewalksinto"
+out "abar:\"AstrongCIDRplease.I'mexhausted.\""
+halt
+result0:
+out "This is a test of the space shifter program.\nThisis a test of the space shifter program."
+out "\nThisisa test of the space shifter program.\nThisisatest of the space shifter program.\nTh"
+out "isisatestof the space shifter program.\nThisisatestofthe space shifter program.\nThisisate"
+out "stofthespace shifter program.\nThisisatestofthespaceshifter program.\nThisisatestofthespac"
+out "eshifterprogram."
+halt
+result1:
+out "Each letter is a context to chains of subscript and superscript characters.\nEachletter i"
+out "s a context to chains of subscript and superscript characters.\nEachletteris a context to"
+out " chains of subscript and superscript characters.\nEachletterisa context to chains of subs"
+out "cript and superscript characters.\nEachletterisacontext to chains of subscript and supers"
+out "cript characters.\nEachletterisacontextto chains of subscript and superscript characters."
+out "\nEachletterisacontexttochains of subscript and superscript characters.\nEachletterisacont"
+out "exttochainsof subscript and superscript characters.\nEachletterisacontexttochainsofsubscr"
+out "ipt and superscript characters.\nEachletterisacontexttochainsofsubscriptand superscript c"
+out "haracters.\nEachletterisacontexttochainsofsubscriptandsuperscript characters.\nEachletteri"
+out "sacontexttochainsofsubscriptandsuperscriptcharacters."
+halt

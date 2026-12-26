@@ -1,0 +1,56 @@
+.input 1 "5\n" "7\n" "8\n"
+.input 3 eof eof eof
+read c
+sub n c '0'
+lit first 1
+mov board N
+lit placed 0
+push:
+    lit row 0
+try:
+    add row row 1
+    blt n row back
+    mov scan board
+    lit distance 1
+check:
+    null scan accept
+    car other scan
+    beq row other try
+    add x other distance
+    beq row x try
+    sub x other distance
+    beq row x try
+    cdr scan scan
+    add distance distance 1
+    jmp check
+accept:
+    pair board row board
+    add placed placed 1
+    blt placed n push
+    beq first 1 show
+    newline
+show:
+    lit first 0
+    mov scan board
+    mov answer N
+reverse:
+    car x scan
+    pair answer x answer
+    cdr scan scan
+    null scan print
+    jmp reverse
+print:
+    car x answer
+    add x x 47
+    write x
+    cdr answer answer
+    null answer back
+    out " "
+    jmp print
+back:
+    null board next
+    car row board
+    cdr board board
+    sub placed placed 1
+    jmp try
+next: halt

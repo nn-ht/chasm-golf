@@ -1,0 +1,30 @@
+read unused eof eof
+; Generate Thue-Morse by updating parity on each changed counter bit.
+loop: jbit parity one
+out 48
+jmp inc
+one: out 49
+inc:
+flip parity
+bump bit0 next
+flip parity
+bump bit1 next
+flip parity
+bump bit2 next
+flip parity
+bump bit3 next
+flip parity
+bump bit4 next
+flip parity
+bump bit5 next
+flip parity
+bump bit6 next
+flip parity
+bump bit7 next
+flip parity
+bump bit8 next
+flip parity
+bump bit9 next
+halt
+next: newline
+jmp loop

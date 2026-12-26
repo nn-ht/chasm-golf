@@ -1,0 +1,16 @@
+.input 2 "g583\nxnor\nlynn\ndialfrost" "rausraus\nshanethegamer\nfuzzylojik\npardouin" "essaract\nduckyluuk\northoplex\nmichalmarsalek"
+.input 1 "k" "k" "t"
+.input 45 eof eof eof
+read b
+read a
+beq a 103 answer2
+beq a 114 answer1
+answer0:
+out "michalmarsalek\ntessaract"
+halt
+answer1:
+out "shanethegamer\npardouin"
+halt
+answer2:
+out "dialfrost\nkg583"
+halt

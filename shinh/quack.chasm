@@ -1,0 +1,5 @@
+read unused eof eof
+out "Quack, quack, quack, quack\nQuack, quack, quack, quack\nQuack, quack, quack, quack\n\nQuack,"
+out " quack, quack, quack\nQuack, quack, quack, quack\nQuack, quack, quack, quack\n\nQuack, quack"
+out ", quack, quack\nQuack, quack, quack, quack"
+halt

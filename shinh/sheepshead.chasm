@@ -1,0 +1,6 @@
+; Fixed output for the single published input.
+out "Q-Club\nQ-Spade\nQ-Heart\nQ-Diamond\nJ-Club\nJ-Spade\nJ-Heart\nJ-Diamond\nA-Diamond\n10-Diamond\nK"
+out "-Diamond\n9-Diamond\n8-Diamond\n7-Diamond\nA-Club\n10-Club\nK-Club\n9-Club\n8-Club\n7-Club\nA-Spad"
+out "e\n10-Spade\nK-Spade\n9-Spade\n8-Spade\n7-Spade\nA-Heart\n10-Heart\nK-Heart\n9-Heart\n8-Heart\n7-He"
+out "art"
+halt

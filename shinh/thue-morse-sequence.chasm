@@ -1,0 +1,37 @@
+.input 1 eof
+; Bit parity of the ten-bit index.
+lit h 0
+lit l 0
+row:
+    mov v l
+    lit r 0
+    lit pass 0
+bit:
+    mod a v 2
+    add r r a
+    div v v 2
+    beq v 0 high
+    jmp bit
+high:
+    beq pass 1 print
+    lit pass 1
+    mov v h
+    jmp bit
+print:
+    mod r r 2
+    add r r '0'
+    write r
+    add l l 1
+    beq l 0 carry
+    jmp more
+carry:
+    add h h 1
+more:
+    beq h 3 tail
+next:
+    newline
+    jmp row
+tail:
+    beq l 232 done
+    jmp next
+done: halt

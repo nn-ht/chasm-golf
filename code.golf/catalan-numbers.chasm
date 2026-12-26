@@ -1,0 +1,96 @@
+read tmp eof eof
+; C(n) = C(n-1) * 2 * (2n-1) / (n+1).
+; Keep the decimal digits least significant first between terms.
+lit n 0
+lit one 1
+pair digits one N
+out "1"
+next:
+    add n n 1
+    mul factor n 2
+    sub factor factor 1
+    lit multiplier 2
+scale:
+    div hi multiplier 10
+    mod lo multiplier 10
+    lit carry 0
+    mov p digits
+    mov product N
+times:
+    car x p
+    mul y x lo
+    div k carry 10
+    mod carry carry 10
+    add y y carry
+    mul carry x hi
+    add carry carry k
+    div k y 10
+    add carry carry k
+    mod d y 10
+    pair product d product
+    cdr p p
+    null p finish
+    jmp times
+finish:
+    beq carry 0 scaled
+    mod d carry 10
+    pair product d product
+    div carry carry 10
+    jmp finish
+scaled:
+    beq multiplier 2 flip
+    newline
+    mov digits N
+    add divisor n 1
+    div hi divisor 10
+    mod lo divisor 10
+    lit rest 0
+divide:
+    mov a rest
+    car b product
+    lit digit 0
+subtract:
+    blt a hi remainder
+    blt hi a take
+    blt b lo remainder
+take:
+    sub a a hi
+    blt b lo borrow
+reduce:
+    sub b b lo
+    add digit digit 1
+    jmp subtract
+borrow:
+    sub a a 1
+    add b b 10
+    jmp reduce
+remainder:
+    mul rest a 10
+    add rest rest b
+    null digits check
+save:
+    pair digits digit digits
+    add digit digit '0'
+    write digit
+advance:
+    cdr product product
+    null product end
+    jmp divide
+check:
+    beq digit 0 advance
+    jmp save
+end:
+    beq n 99 done
+    jmp next
+flip:
+    mov digits N
+reverse:
+    car d product
+    pair digits d digits
+    cdr product product
+    null product second
+    jmp reverse
+second:
+    mov multiplier factor
+    jmp scale
+done: halt

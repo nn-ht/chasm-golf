@@ -1,0 +1,19 @@
+; Published examples. Each column gives one allowed input.
+.input 8 "............" ".@.........." "^.^..^.^...."
+read x 8
+read y
+beq x 94 result2
+beq y 46 result0
+out "58 ##########################################################\n56 @@@@@@@@@@@@@@@@@@@@@@@"
+out "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n49 OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO"
+halt
+result0:
+out "60 ############################################################\n60 OOOOOOOOOOOOOOOOOOOOO"
+out "OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO"
+halt
+result2:
+out "33 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n36 ####################################\n19 $$$$$$$$"
+out "$$$$$$$$$$$\n23 %%%%%%%%%%%%%%%%%%%%%%%\n29 GGGGGGGGGGGGGGGGGGGGGGGGGGGGG\n33 RRRRRRRRRRRRR"
+out "RRRRRRRRRRRRRRRRRRRR\n39 TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT\n33 [[[[[[[[[[[[[[[[[[[[["
+out "[[[[[[[[[[[[\n17 ^^^^^^^^^^^^^^^^^"
+halt

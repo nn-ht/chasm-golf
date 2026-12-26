@@ -1,0 +1,264 @@
+; Addition agrees with OR precisely when the operands share no set bit.
+; Enumerate in lexical order on the two seven-bit fields.
+test0:
+    jbit a0 check0
+test1:
+    jbit a1 check1
+test2:
+    jbit a2 check2
+test3:
+    jbit a3 check3
+test4:
+    jbit a4 check4
+test5:
+    jbit a5 check5
+test6:
+    jbit a6 check6
+left:
+; Load 127 minus the operand. Count the steps up to the final carry.
+    jbit a0 nexta0
+    flip x0
+nexta0:
+    jbit a1 nexta1
+    flip x1
+nexta1:
+    jbit a2 nexta2
+    flip x2
+nexta2:
+    jbit a3 nexta3
+    flip x3
+nexta3:
+    jbit a4 nexta4
+    flip x4
+nexta4:
+    jbit a5 nexta5
+    flip x5
+nexta5:
+    jbit a6 nexta6
+    flip x6
+nexta6:
+    jmp count
+check0:
+    jbit b0 advance
+    jmp test1
+check1:
+    jbit b1 advance
+    jmp test2
+check2:
+    jbit b2 advance
+    jmp test3
+check3:
+    jbit b3 advance
+    jmp test4
+check4:
+    jbit b4 advance
+    jmp test5
+check5:
+    jbit b5 advance
+    jmp test6
+check6:
+    jbit b6 advance
+    jmp left
+right:
+; Load 127 minus the operand. Count the steps up to the final carry.
+    jbit b0 nextb0
+    flip x0
+nextb0:
+    jbit b1 nextb1
+    flip x1
+nextb1:
+    jbit b2 nextb2
+    flip x2
+nextb2:
+    jbit b3 nextb3
+    flip x3
+nextb3:
+    jbit b4 nextb4
+    flip x4
+nextb4:
+    jbit b5 nextb5
+    flip x5
+nextb5:
+    jbit b6 nextb6
+    flip x6
+nextb6:
+count:
+    bump x0 increment
+    bump x1 increment
+    bump x2 increment
+    bump x3 increment
+    bump x4 increment
+    bump x5 increment
+    bump x6 increment
+    jbit addMore more
+    jbit hundred high
+    jbit visible tens
+    jmp units
+more:
+    flip addMore
+    jmp right
+; The third field accumulates both operands before printing.
+increment:
+    bump u0 count
+    jbit u3 carryu
+    bump u1 count
+    bump u2 count
+    flip u3
+    jmp count
+carryu:
+    flip u3
+    jbit visible addTens
+    flip visible
+addTens:
+    bump t0 count
+    jbit t3 carryt
+    bump t1 count
+    bump t2 count
+    flip t3
+    jmp count
+carryt:
+    flip t3
+    flip hundred
+    jmp count
+high:
+    flip hundred
+    out '1'
+tens:
+    jbit t3 tvalue8
+    jbit t2 tvalue4
+    jbit t1 tvalue2
+    jbit t0 tvalue1
+    jmp digit0
+tvalue1:
+    flip t0
+    jmp digit1
+tvalue2:
+    flip t1
+    jbit t0 tvalue3
+    jmp digit2
+tvalue3:
+    flip t0
+    jmp digit3
+tvalue4:
+    flip t2
+    jbit t1 tvalue6
+    jbit t0 tvalue5
+    jmp digit4
+tvalue5:
+    flip t0
+    jmp digit5
+tvalue6:
+    flip t1
+    jbit t0 tvalue7
+    jmp digit6
+tvalue7:
+    flip t0
+    jmp digit7
+tvalue8:
+    flip t3
+    jbit t0 tvalue9
+    jmp digit8
+tvalue9:
+    flip t0
+    jmp digit9
+ones:
+    flip visible
+units:
+    jbit u3 uvalue8
+    jbit u2 uvalue4
+    jbit u1 uvalue2
+    jbit u0 uvalue1
+    jmp digit0
+uvalue1:
+    flip u0
+    jmp digit1
+uvalue2:
+    flip u1
+    jbit u0 uvalue3
+    jmp digit2
+uvalue3:
+    flip u0
+    jmp digit3
+uvalue4:
+    flip u2
+    jbit u1 uvalue6
+    jbit u0 uvalue5
+    jmp digit4
+uvalue5:
+    flip u0
+    jmp digit5
+uvalue6:
+    flip u1
+    jbit u0 uvalue7
+    jmp digit6
+uvalue7:
+    flip u0
+    jmp digit7
+uvalue8:
+    flip u3
+    jbit u0 uvalue9
+    jmp digit8
+uvalue9:
+    flip u0
+    jmp digit9
+digit0:
+    out '0'
+    jmp emitted
+digit1:
+    out '1'
+    jmp emitted
+digit2:
+    out '2'
+    jmp emitted
+digit3:
+    out '3'
+    jmp emitted
+digit4:
+    out '4'
+    jmp emitted
+digit5:
+    out '5'
+    jmp emitted
+digit6:
+    out '6'
+    jmp emitted
+digit7:
+    out '7'
+    jmp emitted
+digit8:
+    out '8'
+    jmp emitted
+digit9:
+    out '9'
+emitted:
+    jbit visible ones
+    jbit sum newline
+    jbit second colon
+    out ' '
+    flip second
+    jmp right
+colon:
+    out ':'
+    flip second
+    flip sum
+    flip addMore
+    jmp left
+newline:
+    flip sum
+    newline
+advance:
+    bump b0 test0
+    bump b1 test0
+    bump b2 test0
+    bump b3 test0
+    bump b4 test0
+    bump b5 test0
+    bump b6 test0
+    bump a0 test0
+    bump a1 test0
+    bump a2 test0
+    bump a3 test0
+    bump a4 test0
+    bump a5 test0
+    bump a6 test0
+    halt

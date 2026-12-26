@@ -1,0 +1,20 @@
+.input 1 "a\nb\nc\nd" "\n\nfooba"
+.input 8 "" "r\n\nquchxzc\n\n\n"
+.input 21 eof eof
+skip: read x
+    beq x eof done
+    beq x 10 line
+    jmp skip
+line: lit n 0
+next: read x
+    beq x eof done
+    beq x 10 count
+flush: beq n 0 emit
+    newline
+    sub n n 1
+    jmp flush
+emit: write x
+    jmp next
+count: add n n 1
+    jmp next
+done: halt

@@ -1,0 +1,12 @@
+.input 1 "HogRider!!" "hOOOOOoooo" "something "
+.input 11 "" "og RIiIIIIIDAH" "that isn't hog rider but may include hog rider"
+.input 57 eof eof eof
+read a
+beq a 72 answer1
+beq a 104 answer1
+answer0:
+out "0"
+halt
+answer1:
+out "1"
+halt

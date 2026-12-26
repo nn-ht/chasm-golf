@@ -1,0 +1,110 @@
+read tmp eof eof
+; Test each candidate for primality, then count the multiples of
+; each power of the prime in 1000 factorial.
+lit hi 0
+lit lo 2
+test:
+    lit d 2
+divide:
+    beq hi 0 small
+    mod r hi d
+    mul r r 5
+    mod r r d
+    add r r r
+    mod r r d
+    mul r r 5
+    mod r r d
+    add r r r
+    jmp reduce
+small:
+    beq lo d prime
+    lit r 0
+reduce:
+    add r r lo
+    mod r r d
+    beq r 0 next
+    add d d 1
+    blt d 32 divide
+prime:
+    lit h 10
+    lit l 0
+    lit e 0
+    lit f 0
+power:
+    lit q 0
+    lit r 0
+subtract:
+    blt h hi remainder
+    beq h hi check
+    jmp step
+check:
+    blt l lo remainder
+step:
+    sub h h hi
+    blt l lo borrow
+    jmp lower
+borrow:
+    sub h h 1
+    add l l 100
+lower:
+    sub l l lo
+    add r r 1
+    blt r 100 count
+    add q q 1
+    lit r 0
+count:
+    add f f 1
+    blt f 100 subtract
+    lit f 0
+    add e e 1
+    jmp subtract
+remainder:
+    mov h q
+    mov l r
+    add any q r
+    beq any 0 emit
+    jmp power
+emit:
+    beq hi 0 separator
+    jmp star
+separator:
+    beq lo 2 base
+star:
+    out '*'
+base:
+    mov a hi
+    mov b lo
+    lit exponent 0
+print:
+    beq a 0 short
+    add ch a '0'
+    write ch
+    jmp tens
+short:
+    blt b 10 units
+tens:
+    div ch b 10
+    add ch ch '0'
+    write ch
+units:
+    mod ch b 10
+    add ch ch '0'
+    write ch
+    beq exponent 1 next
+    beq e 0 checkOne
+    jmp caret
+checkOne:
+    beq f 1 next
+caret:
+    out '^'
+    lit exponent 1
+    mov a e
+    mov b f
+    jmp print
+next:
+    add lo lo 1
+    blt lo 100 test
+    lit lo 0
+    add hi hi 1
+    blt hi 10 test
+    halt

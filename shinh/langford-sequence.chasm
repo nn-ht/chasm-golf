@@ -1,0 +1,81 @@
+; Fill the leftmost free cell. Try unused digits in increasing order,
+; placing the second copy one step beyond the required gap.
+.input 1 eof
+lit zero 0
+lit mask 255
+mov row N
+lit n 16
+allocate:
+    pair row zero row
+    sub n n 1
+    beq n 0 begin
+    jmp allocate
+begin:
+    mov cell row
+scan:
+    car value cell
+    beq value 0 first
+    cdr cell cell
+    jmp scan
+first:
+    lit digit 1
+    lit bit 1
+try:
+    div test mask bit
+    mod test test 2
+    beq test 0 next
+    mov gap digit
+    mov far cell
+skip:
+    cdr far far
+    null far undo
+    sub gap gap 1
+    beq gap 0 place
+    jmp skip
+place:
+    cdr far far
+    null far undo
+    car value far
+    beq value 0 take
+next:
+    add digit digit 1
+    add bit bit bit
+    beq bit 0 undo
+    jmp try
+take:
+    push cell
+    push far
+    push digit
+    push bit
+    add value digit '0'
+    setleft cell value
+    setleft far value
+    sub mask mask bit
+    beq mask 0 solution
+    cdr cell cell
+    jmp scan
+solution:
+    jbit seen separate
+    flip seen
+    jmp show
+separate:
+    newline
+show:
+    mov p row
+writeRow:
+    car value p
+    write value
+    cdr p p
+    null p undo
+    jmp writeRow
+undo:
+    null K done
+    pop bit
+    pop digit
+    pop far
+    pop cell
+    add mask mask bit
+    setleft cell zero
+    setleft far zero
+    jmp next
+done: halt

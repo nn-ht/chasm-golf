@@ -1,0 +1,91 @@
+.input 1 eof
+; A non-axis norm must be prime. On an axis the distance
+; from zero must be prime and congruent to three modulo four.
+lit row 0
+line:
+    blt row 23 upper
+    sub y row 23
+    jmp start
+upper:
+    sub y 23 row
+start:
+    lit col 0
+cell:
+    blt col 23 left
+    sub x col 23
+    jmp point
+left:
+    sub x 23 col
+point:
+    lit h 0
+    beq x 0 vertical
+    beq y 0 horizontal
+    lit l 0
+    mov z x
+    lit pass 0
+square:
+    mov i z
+add:
+    add l l z
+    blt l 100 next
+    sub l l 100
+    add h h 1
+next:
+    sub i i 1
+    beq i 0 second
+    jmp add
+second:
+    beq pass 1 prime
+    mov z y
+    lit pass 1
+    jmp square
+vertical:
+    mov l y
+    jmp axis
+horizontal:
+    mov l x
+axis:
+    mod r l 4
+    beq r 3 prime
+    jmp blank
+prime:
+    lit d 2
+factor:
+    beq h 0 small
+    jmp begin
+small:
+    jeq d l mark
+begin:
+    mov a h
+    mov b l
+test:
+    blt b d borrow
+    sub b b d
+    jmp test
+borrow:
+    beq a 0 remainder
+    sub a a 1
+    add b b 100
+    jmp test
+remainder:
+    beq b 0 blank
+    add d d 1
+    blt d 33 factor
+mark:
+    out "[]"
+    jmp more
+blank:
+    beq row 46 final
+space:
+    out "  "
+    jmp more
+final:
+    beq col 46 done
+    jmp space
+more:
+    add col col 1
+    blt col 47 cell
+    newline
+    add row row 1
+    jmp line
+done: halt

@@ -1,0 +1,42 @@
+.input 1 eof
+; Count in base 100, keeping the residue modulo 73 separately.
+lit h 0
+lit l 1
+lit r 1
+lit first 1
+test:
+    beq r 0 next
+    beq l 73 next
+    beq h 7 high
+    jmp print
+high:
+    blt l 30 print
+    blt l 40 next
+print:
+    beq first 1 begin
+    newline
+begin:
+    lit first 0
+    beq h 0 short
+    add c h '0'
+    write c
+    jmp tens
+short:
+    blt l 10 units
+tens:
+    div c l 10
+    add c c '0'
+    write c
+units:
+    mod c l 10
+    add c c '0'
+    write c
+next:
+    add r r 1
+    mod r r 73
+    add l l 1
+    blt l 100 test
+    lit l 0
+    add h h 1
+    blt h 10 test
+    halt

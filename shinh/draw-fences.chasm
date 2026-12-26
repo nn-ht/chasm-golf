@@ -1,0 +1,27 @@
+; Reproduce the published examples. Each column describes one input.
+.input 4 "\nOOX\nXXO" "OO\nOXXXO\nXXXOX\nOOXOO\nOXOOO" "XOOOOXXXOOX\nXOXXXOXXOXXXOX\nXOOOXXOOXXOXXX\nXXOOOXOOXOXOXO\nXXO"
+.input 64 "" "" "OXOXXOOOXOO\nOOXOOOXOOXOXXX\nOXOXXXXOXOXXOX\nOXOOOXXXOOXOXX\nOOX"
+.input 124 "" "" "XXXOXXOXOXX\nXOOXXOXOOXXOXO\nOXXXOOXXXXOXXO\nOOXXXXOXXXXXOO\nXOX"
+.input 184 "" "" "OOOOXXXOXXO\nXXXOXXOOXOXOXX"
+.input 210 eof eof eof
+read x 4
+beq x 10 result0
+beq x 79 result1
+out "+-+---+-+-------+-----+---+-+\n|X|O O|X|O O O O|X X X|O O|X|\n| | +-+ +-+ +---+-+   +-+ | "
+out "|\n|X|O|X X X|O|X X|O|X X X|O|X|\n| | +---+ +-+---+-+ +-+ +-+ |\n|X|O O O|X X|O O|X X|O|X X"
+out " X|\n| +-+   +-+ |   | +-+-+-+ +-+\n|X X|O O O|X|O O|X|O|X|O|X|O|\n|   |   +-+-+---+-+ +-+-"
+out "+-+ |\n|X X|O O|X|O|X X|O O O|X|O O|\n+---+-+ +-+ | +-+ +-+ | +---+\n|O O|X|O O O|X|O O|X|O"
+out "|X X X|\n| +-+-+-----+ | +-+-+-+ +-+ |\n|O|X|O|X X X X|O|X|O|X X|O|X|\n| | | +---+   +-+-+ "
+out "| +-+-+ |\n|O|X|O O O|X X X|O O|X|O|X X|\n| +-+-----+ +-+ +-+ | | |   |\n|O O|X X X X|O|X X"
+out "|O|X|O|X X|\n+-+ +-+   +-+-+---+-+ | | +-+\n|X|O O|X X|O|X|O O|X X|O|X|O|\n+-+---+ +-+ | +-"
+out "--+ +-+-+ | |\n|O|X X X|O O|X X X X|O|X X|O|\n| +-+   +---+-+     +-+ +-+ |\n|O O|X X X X|O"
+out "|X X X X X|O O|\n+-+ | +-----+ |     +-+ +-+ |\n|X|O|X|O O O O|X X X|O|X X|O|\n| +-+ | +---"
+out "+ +-+ +-+-+-+ +-+\n|X X X|O|X X|O O|X|O|X|O|X X|\n+-----+-+---+---+-+-+-+-+---+"
+halt
+result0:
+out "+-+-+-+\n|X|O|X|\n+-+ | |\n|O O|X|\n+---+-+\n|X X|O|\n+---+-+"
+halt
+result1:
+out "+-----+---+\n|X X X|O O|\n+-+   +-+ |\n|O|X X X|O|\n+-+   +-+-+\n|X X X|O|X|\n+---+ | +-+\n|O O"
+out "|X|O O|\n| +-+-+   |\n|O|X|O O O|\n+-+-+-----+"
+halt

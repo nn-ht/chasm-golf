@@ -1,0 +1,58 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "Holding a cup and overfilling it\nCannot be as good as stoppi" "This is a golf server. You can enjoy short coding here in se" "Factoring polynomial expressions is not quite the same as fa"
+.input 61 "ng short\nPounding a blade and sharpening it\nCannot be kept f" "veral languages (98 languages). The purpose of this server i" "ctoring numbers, but the concept is very similar. When facto"
+.input 121 "or long\n\nGold and jade fill up the room\nNo one is able to pr" "s not serious competition. Joke problems are welcomed and yo" "ring numbers or factoring polynomials, you are finding numbe"
+.input 181 "otect them\nWealth and position bring arrogance\nAnd leave dis" "u can speak freely about problems and can release spoilers. " "rs or polynomials that divide out evenly from the original n"
+.input 241 "asters upon oneself\n\nWhen achievement is completed, fame is " "For serious competition with ranking, enter Code Golf.\n\nIRC " "umbers or polynomials. But in the case of polynomials, you a"
+.input 301 "attained\nWithdraw oneself\nThis is the Tao of Heaven\n" "channel for this golf server: #anagol in freenode. Please fe" "re dividing numbers and variables out of expressions, not ju"
+.input 361 "" "el free to join the channel to talk about various things aro" "st dividing numbers out of numbers.\n\nPreviously, you have si"
+.input 421 "" "und golf.\n\nMark Byers kindly prepared a site for this golf s" "mplified expressions by distributing through parentheses, su"
+.input 481 "" "erver. If you would like to join to add tips, please ask Mar" "ch as:\n\n    2(x + 3) = 2(x) + 2(3) = 2x + 6\n\nSimple factorin"
+.input 541 "" "k to add you as a collaborator (supposedly, in IRC?).\n" "g in the context of polynomial expressions is backwards from"
+.input 601 "" "" " distributing. That is, instead of multiplying something thr"
+.input 661 "" "" "ough a parentheses, you will be seeing what you can take bac"
+.input 721 "" "" "k out and put in front of a parentheses, such as:\n\n    2x + "
+.input 781 "" "" "6 = 2(x) + 2(3) = 2(x + 3)\n\nThe trick is to see what can be "
+.input 841 "" "" "factored out of every term in the expression. Warning: Don't"
+.input 901 "" "" " make the mistake of thinking that \"factoring\" means \"dividi"
+.input 961 "" "" "ng something off and making it magically disappear\". Remembe"
+.input 1021 "" "" "r that \"factoring\" means \"dividing out and putting in front "
+.input 1081 "" "" "of the parentheses\". Nothing \"disappears\" when you factor; t"
+.input 1141 "" "" "hings merely get rearranged.\n"
+.input 1170 eof eof eof
+read x
+beq x 72 result0
+beq x 84 result1
+out "Factorin polynomial expressions aint like tha same as factorin numbers yo, but tha conce"
+out "pt is straight-up similar. Shiiit, dis aint no joke. When factorin numbers or factorin p"
+out "olynomials, yo ass is findin numbers or polynomials dat divide up evenly from tha origin"
+out "al gangsta numbers or polynomials. But up in tha case of polynomials, yo ass is dividin "
+out "numbers n' variablez outta expressions, not just dividin numbers outta numbers.\n\nPreviou"
+out "sly, you have simplified expressions by distributin all up in parentheses, such as:\n\n   "
+out " 2(x + 3) = 2(x) + 2(3) = 2x + 6\n\nSimple factorin up in tha context of polynomial expres"
+out "sions is backwardz from distributing. That is, instead of multiplyin suttin' all up in a"
+out " parentheses, yo big-ass booty is ghon be seein what tha fuck you can take back up n' pu"
+out "t up in front of a parentheses, such as:\n\n    2x + 6 = 2(x) + 2(3) = 2(x + 3)\n\nDa trick "
+out "is ta peep what tha fuck can be factored outta every last muthafuckin term up in tha exp"
+out "ression. I aint talkin' bout chicken n' gravy biatch. Warning: Don't make tha fuck up of"
+out " thankin dat \"factoring\" means \"dividin suttin' off n' makin it magically disappear\". Re"
+out "member dat \"factoring\" means \"dividin up n' puttin up in front of tha parentheses\". Noth"
+out "ang \"disappears\" when you factor; thangs merely git rearranged."
+halt
+result0:
+out "Holdin a cold-ass lil cup n' overfillin dat shit\nCannot be as phat as stoppin short\nPoun"
+out "din a funky-ass blade n' sharpenin dat shit\nCannot be kept fo' long\n\nGold n' jade fill u"
+out "p tha room\nNo one be able ta protect them\nWealth n' posizzle brang arrogance\nAnd leave f"
+out "uck ups upon oneself\n\nWhen achievement is completed, hype be attained\nWithdraw oneself\nT"
+out "his is tha Tao of Heaven"
+halt
+result1:
+out "This be a golf server. Yo ass can trip off short codin here up in nuff muthafuckin langu"
+out "ages (98 languages). Da purpose of dis server aint straight-up competition. Joke problem"
+out "s is welcomed and you can drop a rhyme freely bout problems n' can release spoilers. For"
+out " straight-up competizzle wit ranking, enter Code Golf.\n\nIRC channel fo' dis golf server:"
+out " #anagol up in freenode. Please feel free ta join tha channel ta rap bout various thangs"
+out " round golf.\n\nMark Byers kindly prepared a site fo' dis golf server n' shit. If you wann"
+out "a join ta add tips, please ask Mark ta add you as a cold-ass lil collaborator (supposedl"
+out "y, up in IRC?)."
+halt

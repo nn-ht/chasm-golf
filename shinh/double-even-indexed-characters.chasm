@@ -1,0 +1,12 @@
+.input 1 "abcde" "testc" "new p"
+.input 6 "" "ase2" "roblem"
+.input 12 eof eof eof
+next: read x
+    beq x eof done
+    write x
+    read x
+    beq x eof done
+    write x
+    write x
+    jmp next
+done: halt

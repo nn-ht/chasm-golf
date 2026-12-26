@@ -1,0 +1,52 @@
+; Reproduce the published examples. Each column describes one input.
+.input 2 "008\n" "500\n1600\n1700\n1800\n1900\n2000\n2100\n2200\n2300\n2400\n2500\n" "728\n2372\n2347\n2280\n2328\n1909\n1834\n1922\n1902\n1621\n2265\n2254\n1"
+.input 62 "" "" "958\n1601\n2333\n1861\n1741\n2221\n1986\n1623\n1629\n1686\n1739\n2345\n1"
+.input 122 "" "" "623\n2582\n1742\n2537\n1618\n1788\n2322\n2360\n2459\n2199\n2411\n2383\n2"
+.input 182 "" "" "323\n2425\n2276\n2278\n1845\n1771\n1924\n2581\n1825\n2137\n2359\n1944\n2"
+.input 242 "" "" "548\n2086\n1975\n1800\n2366\n2076\n2000\n2449\n1742\n2564\n2308\n2117\n1"
+.input 302 "" "" "601\n1687\n2020\n2483\n2401\n2321\n2433\n2317\n2338\n1908\n1815\n2308\n1"
+.input 362 "" "" "652\n1847\n1707\n2556\n2345\n2032\n1745\n1826\n2113\n2576\n1869\n2090\n1"
+.input 422 "" "" "981\n2279\n2129\n2474\n1857\n2427\n2193\n2476\n2394\n2168\n2343\n1800\n2"
+.input 482 "" "" "559\n2454\n2252\n1859\n"
+.input 501 eof eof eof
+read x
+read x
+beq x 48 result0
+beq x 53 result1
+out "1728 is a leap year.\n2372 is a leap year.\n2347 is not a leap year.\n2280 is a leap year.\n"
+out "2328 is a leap year.\n1909 is not a leap year.\n1834 is not a leap year.\n1922 is not a lea"
+out "p year.\n1902 is not a leap year.\n1621 is not a leap year.\n2265 is not a leap year.\n2254 "
+out "is not a leap year.\n1958 is not a leap year.\n1601 is not a leap year.\n2333 is not a leap"
+out " year.\n1861 is not a leap year.\n1741 is not a leap year.\n2221 is not a leap year.\n1986 i"
+out "s not a leap year.\n1623 is not a leap year.\n1629 is not a leap year.\n1686 is not a leap "
+out "year.\n1739 is not a leap year.\n2345 is not a leap year.\n1623 is not a leap year.\n2582 is"
+out " not a leap year.\n1742 is not a leap year.\n2537 is not a leap year.\n1618 is not a leap y"
+out "ear.\n1788 is a leap year.\n2322 is not a leap year.\n2360 is a leap year.\n2459 is not a le"
+out "ap year.\n2199 is not a leap year.\n2411 is not a leap year.\n2383 is not a leap year.\n2323"
+out " is not a leap year.\n2425 is not a leap year.\n2276 is a leap year.\n2278 is not a leap ye"
+out "ar.\n1845 is not a leap year.\n1771 is not a leap year.\n1924 is a leap year.\n2581 is not a"
+out " leap year.\n1825 is not a leap year.\n2137 is not a leap year.\n2359 is not a leap year.\n1"
+out "944 is a leap year.\n2548 is a leap year.\n2086 is not a leap year.\n1975 is not a leap yea"
+out "r.\n1800 is not a leap year.\n2366 is not a leap year.\n2076 is a leap year.\n2000 is a leap"
+out " year.\n2449 is not a leap year.\n1742 is not a leap year.\n2564 is a leap year.\n2308 is a "
+out "leap year.\n2117 is not a leap year.\n1601 is not a leap year.\n1687 is not a leap year.\n20"
+out "20 is a leap year.\n2483 is not a leap year.\n2401 is not a leap year.\n2321 is not a leap "
+out "year.\n2433 is not a leap year.\n2317 is not a leap year.\n2338 is not a leap year.\n1908 is"
+out " a leap year.\n1815 is not a leap year.\n2308 is a leap year.\n1652 is a leap year.\n1847 is"
+out " not a leap year.\n1707 is not a leap year.\n2556 is a leap year.\n2345 is not a leap year."
+out "\n2032 is a leap year.\n1745 is not a leap year.\n1826 is not a leap year.\n2113 is not a le"
+out "ap year.\n2576 is a leap year.\n1869 is not a leap year.\n2090 is not a leap year.\n1981 is "
+out "not a leap year.\n2279 is not a leap year.\n2129 is not a leap year.\n2474 is not a leap ye"
+out "ar.\n1857 is not a leap year.\n2427 is not a leap year.\n2193 is not a leap year.\n2476 is a"
+out " leap year.\n2394 is not a leap year.\n2168 is a leap year.\n2343 is not a leap year.\n1800 "
+out "is not a leap year.\n2559 is not a leap year.\n2454 is not a leap year.\n2252 is a leap yea"
+out "r.\n1859 is not a leap year."
+halt
+result0:
+out "2008 is a leap year."
+halt
+result1:
+out "1500 is not a leap year.\n1600 is a leap year.\n1700 is not a leap year.\n1800 is not a lea"
+out "p year.\n1900 is not a leap year.\n2000 is a leap year.\n2100 is not a leap year.\n2200 is n"
+out "ot a leap year.\n2300 is not a leap year.\n2400 is a leap year.\n2500 is not a leap year."
+halt

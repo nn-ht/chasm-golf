@@ -1,0 +1,9 @@
+.input 1 "thequickbrownfoxjumpsoverthelazydog"
+.input 36 eof
+out "tttttttttttttttttttt\nhhhhhhhh\neeeee\nqqqqqqqqqqqqqqqqq\nuuuuuuuuuuuuuuuuuuuuu\niiiiiiiii\ncc"
+out "c\nkkkkkkkkkkk\nbb\nrrrrrrrrrrrrrrrrrr\nooooooooooooooo\nwwwwwwwwwwwwwwwwwwwwwww\nnnnnnnnnnnnn"
+out "nn\nffffff\nooooooooooooooo\nxxxxxxxxxxxxxxxxxxxxxxxx\njjjjjjjjjj\nuuuuuuuuuuuuuuuuuuuuu\nmmmm"
+out "mmmmmmmmm\npppppppppppppppp\nsssssssssssssssssss\nooooooooooooooo\nvvvvvvvvvvvvvvvvvvvvvv\nee"
+out "eee\nrrrrrrrrrrrrrrrrrr\ntttttttttttttttttttt\nhhhhhhhh\neeeee\nllllllllllll\na\nzzzzzzzzzzzzzz"
+out "zzzzzzzzzzzz\nyyyyyyyyyyyyyyyyyyyyyyyyy\ndddd\nooooooooooooooo\nggggggg"
+halt

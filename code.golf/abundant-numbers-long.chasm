@@ -1,0 +1,115 @@
+read tmp eof eof
+; Add each proper divisor to its multiples, in base 100.
+lit zero 0
+lit pages 10
+mov list N
+page:
+    lit left 100
+cell:
+    pair sum zero zero
+    pair list sum list
+    sub left left 1
+    beq left 0 close
+    jmp cell
+close:
+    sub pages pages 1
+    beq pages 0 start
+    jmp page
+start:
+    lit a 0
+    lit b 1
+factor:
+    mov p list
+    lit skip 1
+multiple:
+    mov i a
+    mov j b
+walk:
+    beq j 0 group
+decrement:
+    sub j j 1
+    beq j 0 test
+move:
+    cdr p p
+    null p advance
+    jmp walk
+group:
+    sub i i 1
+    lit j 100
+    jmp decrement
+test:
+    blt zero i move
+    beq skip 1 own
+    car sum p
+    car x sum
+    cdr y sum
+    add x x a
+    add y y b
+    blt y 100 put
+    add x x 1
+    sub y y 100
+put:
+    setleft sum x
+    setright sum y
+own:
+    lit skip 0
+    cdr p p
+    null p advance
+    jmp multiple
+advance:
+    beq a 5 output
+    add b b 1
+    blt b 100 factor
+    lit b 0
+    add a a 1
+    jmp factor
+output:
+    lit first 1
+    lit hi 0
+    lit lo 1
+entry:
+    car sum list
+    car x sum
+    cdr y sum
+    blt hi x emit
+    blt x hi next
+    blt lo y emit
+    jmp next
+
+emit:
+    beq first 0 separator
+    lit first 0
+    jmp format
+separator:
+    newline
+format:
+    beq hi 0 short
+    blt hi 10 hundreds
+    div d hi 10
+    add d d '0'
+    write d
+hundreds:
+    mod d hi 10
+    add d d '0'
+    write d
+    jmp tens
+short:
+    blt lo 10 units
+tens:
+    div d lo 10
+    add d d '0'
+    write d
+units:
+    mod d lo 10
+    add d d '0'
+    write d
+
+next:
+    cdr list list
+    null list done
+    add lo lo 1
+    blt lo 100 entry
+    lit lo 0
+    add hi hi 1
+    jmp entry
+done: halt

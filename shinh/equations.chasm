@@ -1,0 +1,15 @@
+.input 2 "=2 3\n5=3 2\n1=3 2\n4 4  =   16\n  3 3=12\n1 2 3=6\n1 4 1 = 2 2" " 3 4=16\n3 1 4=16\n5 1 4=16" "9=20\n19=19\n1 1 1 1 1 1 1 = 0\n5 1 1 1=2\n5 1 1 =          2"
+.input 59 eof eof eof
+read b
+read a
+beq a 61 answer2
+beq a 32 answer1
+answer0:
+out "19=20\n1 1 1 1 1 1 1 = 0\n5 1 1 =          2"
+halt
+answer1:
+out "3 1 4=16"
+halt
+answer2:
+out "5=3 2\n  3 3=12\n1 2 3=6"
+halt

@@ -1,0 +1,11 @@
+.input 1 "14\n1\n12" "2\n0\n15\n"
+.input 8 "\n3\n4\n7\n12\n9\n10\n10\n14\n13\n9\n6\n5\n" ""
+.input 38 eof eof
+read a
+beq a 49 answer1
+answer0:
+out "1\n155117520"
+halt
+answer1:
+out "2\n2704156\n20\n70\n3432\n2704156\n48620\n184756\n184756\n40116600\n10400600\n48620\n924\n252"
+halt

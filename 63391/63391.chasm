@@ -1,0 +1,3 @@
+copy n 11
+out "+"
+halt

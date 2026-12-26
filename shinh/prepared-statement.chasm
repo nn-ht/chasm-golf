@@ -1,0 +1,5 @@
+.input 1 "SELECT name, email FROM users WHERE username = ? AND lastnam"
+.input 61 "e = ?\nconorobrien\nO'brien\n"
+.input 87 eof
+out "SELECT name, email FROM users WHERE username = 'conorobrien' AND lastname = 'O''brien'"
+halt

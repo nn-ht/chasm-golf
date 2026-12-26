@@ -1,0 +1,19 @@
+.input 2 "his example would be easy-peasy.\n3" " have said, \x22Please! This example will make it harder!!\x22\n1" "f I were you, I'd say, \x22Aw man! Don't add more terrible exa"
+.input 1 "T" "I" "I"
+.input 61 "" "" "mples!!\"\n3"
+.input 71 eof eof eof
+read b
+read a
+beq a 104 answer2
+beq a 32 answer1
+answer0:
+out "Why do you say, \"Why do you say, 'Why do you say, \"If I were you, I'd say, 'Aw man! Don'"
+out "t add more terrible examples!!'\"?'?\"?"
+halt
+answer1:
+out "Why do you say, \"I have said, 'Please! This example will make it harder!!'\"?"
+halt
+answer2:
+out "Why do you say, \"Why do you say, 'Why do you say, \"This example would be easy-peasy.\"?'?"
+out "\"?"
+halt

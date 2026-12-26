@@ -1,0 +1,45 @@
+.input 2 "30\n120000\n9600000\n5200000\n100000\n9200000\n400000\n6500\n94000\n9" "60\n470\n47\n8\n190\n9400\n15k\n22k\n15000\n680\n68\n47000\n1000\n10M\n6\n4"
+.input 62 "800000\n79000\n75000\n62\n610000\n32000\n150\n93\n9700000\n6000\n15000" ".7\n6.8\n3.3\n200\n.47\n9400\n3.3k\n.22\n.20\n91\n1500\n63\n1.5M\n880000\n"
+.input 122 "0\n6200000\n1600000\n6000000\n3300000\n41\n63\n820000\n820\n460\n2300\n" "125\n12.5k\n22500\n565000\n1.25\n825k\n3.75M\n333k\n4.52\n123000\n5"
+.input 182 "210\n34\n2600000\n9300\n100\n57000\n570\n6600\n930\n30\n52\n6400\n1500\n2" ""
+.input 242 "6000\n48000\n62000\n55000\n280\n2100\n9000000\n85000\n670000\n59\n940\n" ""
+.input 302 "890\n80\n3100\n560000\n1700\n58\n130\n5400\n140000\n4300000\n8100000\n3" ""
+.input 362 "30\n360000\n6600\n510000\n69\n8900000\n16000\n660\n850000\n2300000\n69" ""
+.input 422 "00\n5500\n8000000\n25\n490000\n8600\n9800000\n3200000\n8000000\n91000" ""
+.input 482 "\n15\n46\n6300\n44\n65\n6900000\n20\n62000\n64000\n8200" ""
+.input 527 eof eof
+read b
+read a
+beq a 51 answer1
+answer0:
+out "Green-Blue-Brown\nYellow-Violet-Brown\nYellow-Violet-Black\nGrey-Black-Gold\nBrown-White-Bro"
+out "wn\nWhite-Yellow-Red\nBrown-Green-Orange\nRed-Red-Orange\nBrown-Green-Orange\nBlue-Grey-Brown"
+out "\nBlue-Grey-Black\nYellow-Violet-Orange\nBrown-Black-Red\nBrown-Black-Blue\nBlue-Black-Gold\nY"
+out "ellow-Violet-Gold\nBlue-Grey-Gold\nOrange-Orange-Gold\nRed-Black-Brown\nYellow-Violet-Silver"
+out "\nWhite-Yellow-Red\nOrange-Orange-Red\nRed-Red-Silver\nRed-Black-Silver\nWhite-Brown-Black\nBr"
+out "own-Green-Red\nBlue-Orange-Black\nBrown-Green-Green\nGrey-Grey-Yellow\nBrown-Red-Green-Black"
+out "\nBrown-Red-Green-Red\nRed-Red-Green-Red\nGreen-Blue-Green-Orange\nBrown-Red-Green-Silver\nGr"
+out "ey-Red-Green-Orange\nOrange-Violet-Green-Yellow\nOrange-Orange-Orange-Orange\nYellow-Green-"
+out "Red-Silver\nBrown-Red-Orange-Orange\nGreen-Black-Gold"
+halt
+answer1:
+out "Green-Orange-Brown\nBrown-Red-Yellow\nWhite-Blue-Green\nGreen-Red-Green\nBrown-Black-Yellow\n"
+out "White-Red-Green\nYellow-Black-Yellow\nBlue-Green-Red\nWhite-Yellow-Orange\nWhite-Grey-Green\n"
+out "Violet-White-Orange\nViolet-Green-Orange\nBlue-Red-Black\nBlue-Brown-Yellow\nOrange-Red-Oran"
+out "ge\nBrown-Green-Brown\nWhite-Orange-Black\nWhite-Violet-Green\nBlue-Black-Red\nBrown-Green-Ye"
+out "llow\nBlue-Red-Green\nBrown-Blue-Green\nBlue-Black-Green\nOrange-Orange-Green\nYellow-Brown-B"
+out "lack\nBlue-Orange-Black\nGrey-Red-Yellow\nGrey-Red-Brown\nYellow-Blue-Brown\nRed-Orange-Red\nR"
+out "ed-Brown-Brown\nOrange-Yellow-Black\nRed-Blue-Green\nWhite-Orange-Red\nBrown-Black-Brown\nGre"
+out "en-Violet-Orange\nGreen-Violet-Brown\nBlue-Blue-Red\nWhite-Orange-Brown\nOrange-Black-Black\n"
+out "Green-Red-Black\nBlue-Yellow-Red\nBrown-Green-Red\nRed-Blue-Orange\nYellow-Grey-Orange\nBlue-"
+out "Red-Orange\nGreen-Green-Orange\nRed-Grey-Brown\nRed-Brown-Red\nWhite-Black-Green\nGrey-Green-"
+out "Orange\nBlue-Violet-Yellow\nGreen-White-Black\nWhite-Yellow-Brown\nGrey-White-Brown\nGrey-Bla"
+out "ck-Black\nOrange-Brown-Red\nGreen-Blue-Yellow\nBrown-Violet-Red\nGreen-Grey-Black\nBrown-Oran"
+out "ge-Brown\nGreen-Yellow-Red\nBrown-Yellow-Yellow\nYellow-Orange-Green\nGrey-Brown-Green\nOrang"
+out "e-Orange-Brown\nOrange-Blue-Yellow\nBlue-Blue-Red\nGreen-Brown-Yellow\nBlue-White-Black\nGrey"
+out "-White-Green\nBrown-Blue-Orange\nBlue-Blue-Brown\nGrey-Green-Yellow\nRed-Orange-Green\nBlue-W"
+out "hite-Red\nGreen-Green-Red\nGrey-Black-Green\nRed-Green-Black\nYellow-White-Yellow\nGrey-Blue-"
+out "Red\nWhite-Grey-Green\nOrange-Red-Green\nGrey-Black-Green\nWhite-Brown-Orange\nBrown-Green-Bl"
+out "ack\nYellow-Blue-Black\nBlue-Orange-Red\nYellow-Yellow-Black\nBlue-Green-Black\nBlue-White-Gr"
+out "een\nRed-Black-Black\nBlue-Red-Orange\nBlue-Yellow-Orange\nGrey-Red-Red"
+halt

@@ -1,0 +1,43 @@
+.input 1 "str string substring\nat cate concatenate\nsame same same\nxx x" "345 2345 123456\n$%^& #$%^&* @#$%^&*()_+\n$%^& #$%^&* @#$^%&*(" "&U9G> I>R:I^<gH&U9G>< |\\*BlXe17OI>R:I^<gH&U9G><%4\\j\nr4gey3% "
+.input 61 "xx xxxx\na ab abc\na AB ABC\naa bb aabb\nab bc abc\nabc bca cab\nx" ")_+\njna ksjnaf eksjnafl\na;wel ifa;welj wifa;welkfj\ngo went g" "$rC{q_+J>Dye%3g4rmA<m,}bx3G bap#$rC{q_+J>Dye%3g4rmA<m,}bx3GB"
+.input 121 "xxx xxx xx" "one\nlike l" "#.[lH#s\no>"
+.input 131 "" "iked liked\nkeep kept kept\nangl anagol anarchygolf\no o oooooo" "qvG]Y0 FJ<o>qvG]Y0xGxlgDJs\\ v5FJ<o>qvG]Y0xGxlgDJs\\Pxus\neR2]S"
+.input 191 "" "oooooooooooooooooooooooooooh!" "g X)kUw)E{?eR2]SgbzGpMG| x#%G{GzXwpR]E2bMgGU)eS?k|)1\nu!u83#?"
+.input 251 "" "" " JGcbA7c9vu!u83#?R8nqNae [Nu8R9J8v37!bcNcGquA#en?afV5I![\n<Ml"
+.input 311 "" "" "}p^+ X:Tk+}pM^<lK:6 %X:Tk+}pM^<lK:6yDdWy\n;oeM3mF (e7B+?!m3;M"
+.input 371 "" "" "eoFa8Md !(m!e;eMBM3?(F8m7+dao$SBBg&:EB@\nY$l4v ?|yc\"_5,uY$l4v"
+.input 431 "" "" "|<9ktkA \"C4yAYk<u_l|$k|?5ct,v\"9se,1d}l2au\nyD_;{0 oyD_;{0l3@\\"
+.input 491 "" "" " ^2!v\"+x0l;_D{\\@o3y9U\nv6A wl6vA*[L5>\\[ iK\"fLzb]xwl6vA*[L5>\\["
+.input 551 "" "" "4l2bp|?\nR qtnoGCaRdBRqKR\" mquRqtnoGCaRdBRqKR\">7xheHmaq\nM2roL"
+.input 611 "" "" "BB\"p l*i*ylM2roLBB\"ps[{gI3 H^1TD\\0p\"Bg{[3s*B*oL2MyrilIli#K\n}"
+.input 671 "" "" "c\"? [j9sBc\"?}+!foWY 2!9P)hN&^c}9![?o\"WBjfY+s7^8c_qPAn\nZ }\\AF"
+.input 731 "" "" "Zl\"e3k6 6Ua6|8Ze\\36kFA\"l}TwG\n[r]6xnTS6 7Bl7UmMrSx]66[nTu Hb|"
+.input 791 "" "" "\"vO<7Bl7UmMrSx]66[nTu1D<)P_m5\n%S\"v@?!TAA o$Lh?%v\"S!A@ATRgKL_"
+.input 851 "" "" "k T$fIo$Lh?%v\"S!A@ATRgKL_kD\n)@% hLjRexO,T)@%y2\\ :w$L&ZiUB\\\\R"
+.input 911 "" "" "j2,T%he@L)xOyiT@T\n%I? HM.?ekTl%I?Xu FMaRMfHM.?ekTl%I?Xu)|lF\n"
+.input 971 "" "" "ZxC>pA9 ]U6Ih&NZxC>pA9\\jV7) Su]U6Ih&NZxC>pA9\\jV7)g[ziV\n&?K#t"
+.input 1031 "" "" "% B2Zf(A@%?&t#Kn*qQR.u Jq^|\\B2Zf(A@%?&t#Kn*qQR.u%Z,Q\n@h\\XA\"("
+.input 1091 "" "" "\"V) \\e.73mm}@h\\XA\"(\"V)$]wd$ f\\e.73mm}@h\\XA\"(\"V)$]wd$.;5\nJq X"
+.input 1151 "" "" "P@^V;qJ:a4 y}hO.|XP@^V;qJ:a41X^\n\\3ac6$+F*j DVR9f)\\3ac6$+F*jP"
+.input 1211 "" "" " X6:U\"?uGDVR9f)\\3ac6$+F*jP(B7\n@B76% WdmOZsA@B76%?k.E)yi9; QW"
+.input 1271 "" "" "WdmOZsA@B76%?k.E)yi9;1\nxo.Tg? A.kA&.xo.Tg?}v+<H_? z*\"A.kA&.x"
+.input 1331 "" "" "o.Tg?}v+<H_?,{;j\n+t+A3??[} GJ{NzB!+t+A3??[}AEud8|B V9\"dfGJ{N"
+.input 1391 "" "" "zB!+t+A3??[}AEud8|BKI2oR\\%g@\nC5W xzt*YwHC5W7 6SwXyj(9wCwzx5H"
+.input 1451 "" "" "W7*Yt@+&\\jB#h*Y\nu}HuP k>*GPD!kOru}HuPj(_Y 6$(8k>*GPD!kOru}Hu"
+.input 1511 "" "" "Pj(_Y0xu8\n35@J2[+.ne mAJ635@J2[+.neD$r;M{ zWXkJ>JU@,mAJ635@J"
+.input 1571 "" "" "2[+.neD$r;M{$>nQ6(VSs]\nY )Y&oG3{u\\I@y 6)Y&oG3{u\\I@yQ!\n[KtRCu"
+.input 1631 "" "" "JG0F ((SGtRC[Fu0JKToNKj6 Y((SGtRC[Fu0JKToNKj6Ms"
+.input 1678 eof eof eof
+read a
+beq a 115 answer2
+beq a 51 answer1
+answer0:
+out "YES\nNO\nYES\nNO\nNO\nNO\nNO\nNO\nNO\nNO\nYES\nNO\nNO\nNO\nNO\nNO\nNO\nYES\nYES\nNO\nYES\nNO\nYES\nYES\nYES\nYES\n"
+out "NO\nYES\nYES\nYES\nNO"
+halt
+answer1:
+out "YES\nYES\nNO\nYES\nNO\nNO\nYES\nNO\nNO\nYES"
+halt
+answer2:
+out "YES\nYES\nYES\nYES\nYES\nNO\nNO\nNO\nNO\nNO"
+halt

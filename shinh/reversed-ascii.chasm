@@ -1,0 +1,32 @@
+; The published stream starts with U+00FB. Nonbreaking space and
+; the LF and tab pair become spaces. Carriage return becomes newline.
+read unused eof eof
+out "\xc3\xbb"
+lit c 255
+next:
+    beq c 160 blank
+    beq c 9 blank
+    beq c 10 step
+    beq c 13 line
+    blt c 128 single
+    div b c 64
+    add b b 192
+    write b
+    mod b c 64
+    add b b 128
+    write b
+    jmp step
+single:
+    write c
+    jmp step
+blank:
+    out 32
+    jmp step
+line:
+    newline
+step:
+    sub c c 1
+    beq c 0 end
+    jmp next
+end:
+    halt

@@ -1,0 +1,10 @@
+.input 1 "  #####\n / o o \\\n[  <    ]\n \\ uuu /\n  -----" "\\\\\\\\\\////\n| ===== |\n| u   u |\n\\   ^   /\n \\ ___ /\n  -----"
+.input 57 eof eof
+read a
+beq a 32 answer1
+answer0:
+out "\\\\\\\\\\////\n| == == |\n| u   u |\n\\  \xe2\x80\x97^\xe2\x80\x97  /\n \\ ___ /\n  -----"
+halt
+answer1:
+out "  #####\n / o ~ \\\n[  <    ]\n \\ \xc5\xa9\xc5\xa9\xc5\xa9 /\n  -----"
+halt

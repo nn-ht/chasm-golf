@@ -1,0 +1,26 @@
+.input 1 "apple: $10" "orange: $5" "chicken fi"
+.input 11 "0\norange: $10\napple: $10" "" "nger: $3\nfried rice and beans: $10\nfish: $12\nonion: $12\nonio"
+.input 71 "" "" "n: $6\nchicken noodle soup: $5\njalapeno: $20\nfried rice and b"
+.input 131 "" "" "eans: $12\nfried rice and beans: $100\ndeez nuts: $28179823\npo"
+.input 191 "" "" "tato: $1\nchicken noodle soup: $5\ncake: $1\ndog: $12\njalapeno:"
+.input 251 "" "" " $5\njalapeno: $63\nchicken noodle soup: $5\ntaco: $1023\nsushi:"
+.input 311 "" "" " $39\nsushi: $60\ndog: $12\ntomato juice: $ce123\ncat: $53\nchick"
+.input 371 "" "" "en noodle soup: $5\ndog: $12\ndeadbeef: $deadbeef\nturkey salad"
+.input 431 "" "" ": $efdfefedf\nburger: $f\nburger: $f\nmilk: $5\nice cream: $10\nt"
+.input 491 "" "" "omato juice: $ce123\nsoup: $123\nchicken noodle soup: $5"
+.input 545 eof eof eof
+read a
+beq a 97 answer2
+beq a 111 answer1
+answer0:
+out "chicken finger: $3\nfried rice and beans: $12000\nfish: $12\nonion: $6c\nchicken noodle soup"
+out ": $c35\njalapeno: $3de0\ndeez nuts: $28179823\npotato: $1\ncake: $1\ndog: $16c8\ntaco: $1023\ns"
+out "ushi: $1560\ntomato juice: $a5e1468ac9\ncat: $53\ndeadbeef: $deadbeef\nturkey salad: $efdfef"
+out "edf\nburger: $e1\nmilk: $5\nice cream: $10\nsoup: $123"
+halt
+answer1:
+out "orange: $5"
+halt
+answer2:
+out "apple: $1000\norange: $10"
+halt

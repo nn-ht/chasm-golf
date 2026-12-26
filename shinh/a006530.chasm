@@ -1,0 +1,5 @@
+read unused eof eof
+out "1\n2\n3\n2\n5\n3\n7\n2\n3\n5\n11\n3\n13\n7\n5\n2\n17\n3\n19\n5\n7\n11\n23\n3\n5\n13\n3\n7\n29\n5\n31\n2\n11\n17\n7\n3\n37\n19"
+out "\n13\n5\n41\n7\n43\n11\n5\n23\n47\n3\n7\n5\n17\n13\n53\n3\n11\n7\n19\n29\n59\n5\n61\n31\n7\n2\n13\n11\n67\n17\n23\n7\n71\n"
+out "3\n73\n37\n5\n19\n11\n13\n79\n5\n3\n41\n83\n7\n17\n43\n29\n11\n89\n5\n13\n23\n31\n47\n19\n3\n97\n7\n11\n5"
+halt

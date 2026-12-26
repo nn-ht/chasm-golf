@@ -1,0 +1,4 @@
+read unused eof eof
+out "               1\n                    2\n                         3\n4              5      "
+out "        6"
+halt

@@ -1,0 +1,11 @@
+.input 1 "abbcdd\nabcdexx\naabbccddeex" "michal\nlynn\northoplex\natti"
+.input 27 "" "nat\nduckyluuk"
+.input 40 eof eof
+read a
+beq a 97 answer1
+answer0:
+out "mmiicchhaall\nllyyn\noorrtthhoopplleexx\naatiinnaatt\ndduucckkyyllukk"
+halt
+answer1:
+out "aabccd\naabbccddeex\nabcdexx"
+halt

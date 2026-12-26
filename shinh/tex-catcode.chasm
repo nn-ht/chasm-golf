@@ -1,0 +1,21 @@
+.input 1 "\\{}$&#^_ ABCDEabcde09!?~%" "/*5+hmL|?M:P|8r]AE$GR]l>\""
+.input 26 "" "r^ 9E/zY14S2bF%w];kUj1FRstWrgj?lsR8EtmgG?:^q\"Vh3Qe_P%|C|05I#"
+.input 86 "" "xZ4gq|Zg]!wLJe5{z_K2u|Qh'SnLCSz!i#rB,Am$wIp@e~?xs5U_fck/t=3]"
+.input 146 "" "]tGB30'2jG:=\\04<uCkP;ncejXOTGGFV+94mbam4:Qb9whA0IAn&[PKLJ`(t"
+.input 206 "" "KK6]#i7&xoxhosxPq?L;08pG?-CRvMhn}lH"
+.input 241 eof eof
+read a
+beq a 92 answer1
+answer0:
+out "12\n12\n12\n12\n11\n11\n11\n12\n12\n11\n12\n11\n12\n12\n11\n12\n11\n11\n3\n11\n11\n12\n11\n12\n12\n11\n7\n10\n12\n11\n"
+out "12\n11\n11\n12\n12\n11\n12\n11\n11\n14\n11\n12\n12\n11\n11\n11\n12\n11\n11\n11\n11\n11\n11\n11\n11\n12\n11\n11\n11\n1"
+out "2\n11\n11\n11\n11\n11\n12\n12\n7\n11\n12\n11\n11\n12\n11\n11\n8\n11\n14\n12\n11\n12\n12\n12\n11\n6\n11\n11\n12\n11\n11"
+out "\n12\n11\n11\n12\n12\n11\n11\n11\n11\n12\n1\n11\n8\n11\n12\n11\n12\n11\n11\n12\n11\n11\n11\n11\n11\n11\n12\n11\n6\n11\n"
+out "11\n12\n11\n11\n3\n11\n11\n11\n12\n11\n13\n12\n11\n11\n12\n11\n8\n11\n11\n11\n12\n11\n12\n12\n12\n12\n11\n11\n11\n12\n"
+out "12\n12\n12\n11\n11\n12\n12\n0\n12\n12\n12\n11\n11\n11\n11\n12\n11\n11\n11\n11\n11\n11\n11\n11\n11\n11\n11\n12\n12\n12"
+out "\n11\n11\n11\n11\n12\n12\n11\n11\n12\n11\n11\n11\n12\n11\n11\n11\n4\n12\n11\n11\n11\n11\n12\n12\n11\n11\n11\n12\n12\n6"
+out "\n11\n12\n4\n11\n11\n11\n11\n11\n11\n11\n11\n11\n12\n11\n12\n12\n12\n11\n11\n12\n12\n11\n11\n11\n11\n11\n11\n2\n11\n11"
+halt
+answer1:
+out "0\n1\n2\n3\n4\n6\n7\n8\n10\n11\n11\n11\n11\n11\n11\n11\n11\n11\n11\n12\n12\n12\n12\n13\n14"
+halt

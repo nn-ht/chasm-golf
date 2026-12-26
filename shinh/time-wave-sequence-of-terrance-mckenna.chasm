@@ -1,0 +1,5 @@
+read unused eof eof
+out "0\n0\n0\n2\n7\n4\n3\n2\n6\n8\n13\n5\n26\n25\n24\n15\n13\n16\n14\n19\n17\n24\n20\n25\n63\n60\n56\n55\n47\n53\n36\n38\n39\n"
+out "43\n39\n35\n22\n24\n22\n21\n29\n30\n27\n26\n26\n21\n23\n19\n57\n62\n61\n55\n57\n57\n35\n50\n40\n29\n28\n26\n50\n51\n5"
+out "2\n61\n60\n60\n42\n42\n43\n43\n42\n41\n45"
+halt

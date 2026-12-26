@@ -1,0 +1,32 @@
+.input 7 47 103 97
+read b 6
+read a
+beq a 47 answer1
+beq a 103 answer1
+answer0:
+out "ttp://arclanguage.org/\nttp://asymptote.sourceforge.net/\nttp://catseye.tc/projects/bef/\nt"
+out "tp://en.wikipedia.org/wiki/Brainfuck\nttp://www.mono-project.com/\nttp://code.google.com/p"
+out "/clojure/downloads/list\nttp://www.opencobol.org/\nttp://www.clisp.org/\nttp://www.curry-la"
+out "nguage.org/\nttp://www.geocities.jp/takt0_h/cyan/index.html\nttp://www.digitalmars.com/d/\n"
+out "ttp://www.digitalmars.com/d/\nttp://www.dosemu.org/\nttp://www.erlang.org/\nttp://esolangs."
+out "org/wiki/FerNANDo\nttp://fishshell.org/\nttp://esolangs.org/wiki/FlogScript\nttp://www.comp"
+out "lang.tuwien.ac.at/projects/forth.html\nttp://golang.org/\nttp://www.golfscript.com/golfscr"
+out "ipt/\nttp://ruby-lang.org/\nttp://www.blue.sky.or.jp/grass/\nttp://groovy.codehaus.org/\nttp"
+out "://iolanguage.com/\nttp://www.jsoftware.com/\nttp://java.sun.com/javase/\nttp://www.mozilla"
+out ".org/js/\nttp://java.sun.com/javase/\nttp://www.kite-language.org/\nttp://homepages.cwi.nl/"
+out "~tromp/cl/lazy-k.html\nttp://lilypond.org/\nttp://www.ueda.info.waseda.ac.jp/lmntal/pukiwi"
+out "ki.php?LMNtal\nttp://www.lua.org\nttp://www.scripts-lab.co.jp/mind/whatsmind.html\nttp://ww"
+out "w.golfscript.com/minus/\nttp://nemerle.org\nttp://caml.inria.fr/\nttp://www.octave.org/\nttp"
+out "://d.hatena.ne.jp/ku-ma-me/searchdiary?word=pefunge\nttp://rakudo.org/\nttp://www.php.net/"
+out "\nttp://www.ghostscript.com/\nttp://www.swi-prolog.org\nttp://tph.tuwien.ac.at/~oemer/qcl.h"
+out "tml\nttp://www.r-project.org/\nttp://www.rebol.com/\nttp://www.ruby-lang.org/\nttp://www.sca"
+out "la-lang.org/\nttp://practical-scheme.net/gauche/\nttp://www.gnu.org/software/sed/\nttp://sm"
+out "alltalk.gnu.org\nttp://www.tcl.tk/\nttp://www.golfscript.com/lam/\nttp://www.madore.org/~da"
+out "vid/programs/unlambda/\nttp://ghdl.free.fr\nttp://www.vim.org/\nttp://shinh.skr.jp/wake/\ntt"
+out "p://bigzaphod.org/whirl/\nttp://compsoc.dur.ac.uk/whitespace/\nttp://sourceforge.net/proje"
+out "cts/xmlgawk\nttp://code.google.com/p/xtal-language/\nttp://www.mokehehe.com/z80golf/\nttp:/"
+out "/www.zsh.org/"
+halt
+answer1:
+out "ttp://golf.shinh.org/"
+halt

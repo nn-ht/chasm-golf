@@ -1,0 +1,5 @@
+.input 1 "plexplexplex"
+.input 13 eof
+out "plexplexplex\nll\ne e\nx  x\np   p\nl    l\ne     e\nx      x\np       p\nl        l\ne         e\n"
+out "x          x"
+halt

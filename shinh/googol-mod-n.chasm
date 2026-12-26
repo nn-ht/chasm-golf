@@ -1,0 +1,59 @@
+.input 1 eof
+; Multiplication by ten with a base-100 remainder.
+lit first 1
+lit a 0
+lit b 1
+number:
+    mov hi a
+    mov lo b
+    lit count 100
+start:
+    lit h 0
+    lit l 1
+times:
+    div q l 10
+    mod l l 10
+    mul h h 10
+    add h h q
+    mul l l 10
+compare:
+    blt h hi complete
+    blt hi h reduce
+    blt l lo complete
+reduce:
+    sub l l lo
+    sub h h hi
+    blt l 100 compare
+    add l l 100
+    sub h h 1
+    jmp compare
+complete:
+    sub count count 1
+    beq count 0 print
+    jmp times
+print:
+    beq first 1 begin
+    newline
+begin:
+    lit first 0
+    beq h 0 short
+    add c h '0'
+    write c
+    jmp tens
+short:
+    blt l 10 units
+tens:
+    div c l 10
+    add c c '0'
+    write c
+units:
+    mod c l 10
+    add c c '0'
+    write c
+    beq a 10 done
+    add b b 1
+    blt b 100 number
+    lit b 0
+    add a a 1
+    jmp number
+done: halt

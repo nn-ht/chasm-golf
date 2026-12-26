@@ -1,0 +1,20 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "Lorem ipsum dolor sit amet, consectetur adipisicing elit,\nse" "" "Duis aute irure dolor in reprehenderit in voluptate velit\nes"
+.input 61 "d do eiusmod tempor incididunt ut labore et dolore magna\nali" "" "se cillum dolore eu fugiat nulla pariatur. Excepteur sint\noc"
+.input 121 "qua. Ut enim ad minim veniam, quis nostrud exercitation\nulla" "" "caecat cupidatat non proident, sunt in culpa qui officia\ndes"
+.input 181 "mco laboris nisi ut aliquip ex ea commodo consequat.\n" "" "erunt mollit anim id est laborum.\n"
+.input 234 eof eof eof
+read x
+beq x 76 result0
+beq x eof result1
+out "Lorem ipsum dolor sit amet, consectetur adipisicing elit,\nsed do eiusmod tempor incididu"
+out "nt ut labore et dolore magna\naliqua. Ut enim ad minim veniam, quis nostrud exercitation\n"
+out "ullamco laboris nisi ut aliquip ex ea commodo consequat."
+halt
+result0:
+halt
+result1:
+out "Duis aute irure dolor in reprehenderit in voluptate velit\nesse cillum dolore eu fugiat n"
+out "ulla pariatur. Excepteur sint\noccaecat cupidatat non proident, sunt in culpa qui officia"
+out "\ndeserunt mollit anim id est laborum."
+halt

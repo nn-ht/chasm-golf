@@ -1,0 +1,16 @@
+.input 1 "I was at my neighbor's house watching the football game, dri"
+.input 61 "nking beer, when my favorite defenseman got tackled by the o"
+.input 121 "ther team's center, three meters from the goal!\nThe theater "
+.input 181 "has a three-for-one deal if you enroll in their credit card "
+.input 241 "program.   Sign up this week, and you get a nice beanie!\nIf "
+.input 301 "you don't get enough fiber in your diet, you can enter a beh"
+.input 361 "avior modification program.  It's a pain in the ass, but it "
+.input 421 "worked for my mom."
+.input 439 eof
+out "I was at my neighbour's house watching the football game, drinking maple syrup, when my "
+out "favourite defenceman got tackled by the other team's centre, three metres from the goal!"
+out "\nThe theatre has a three-for-one deal if you enrol in their credit card programme.   Sig"
+out "n up this week, and you get a nice toque!\nIf you don't get enough fibre in your diet, yo"
+out "u can enter a behaviour modification programme.  It's a pain in the ass, but it worked f"
+out "or my mum."
+halt

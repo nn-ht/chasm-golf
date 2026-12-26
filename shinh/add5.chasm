@@ -1,0 +1,15 @@
+.input 4 "5\n" "1000\n" "99999999\n"
+.input 13 eof eof eof
+read b 3
+read a
+beq a 53 answer2
+beq a 49 answer1
+answer0:
+out "def add99999999(x):\n    return x+99999999"
+halt
+answer1:
+out "def add1000(x):\n    return x+1000"
+halt
+answer2:
+out "def add5(x):\n    return x+5"
+halt

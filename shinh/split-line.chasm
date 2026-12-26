@@ -1,0 +1,14 @@
+; Published examples. Each column gives one allowed input.
+.input 1 "Hello, world!" "Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed"
+.input 61 "" " diam nonumy eirmod tempor invidunt ut labore et dolore magn"
+.input 121 "" "a aliquyam."
+.input 132 eof eof
+read x
+beq x 72 result0
+out "L\no\nr\ne\nm\n \ni\np\ns\nu\nm\n \nd\no\nl\no\nr\n \ns\ni\nt\n \na\nm\ne\nt\n,\n \nc\no\nn\ns\ne\nt\ne\nt\nu\nr\n \ns\na\nd\ni\np\n"
+out "s\nc\ni\nn\ng\n \ne\nl\ni\nt\nr\n,\n \ns\ne\nd\n \nd\ni\na\nm\n \nn\no\nn\nu\nm\ny\n \ne\ni\nr\nm\no\nd\n \nt\ne\nm\np\no\nr\n \ni\n"
+out "n\nv\ni\nd\nu\nn\nt\n \nu\nt\n \nl\na\nb\no\nr\ne\n \ne\nt\n \nd\no\nl\no\nr\ne\n \nm\na\ng\nn\na\n \na\nl\ni\nq\nu\ny\na\nm\n."
+halt
+result0:
+out "H\ne\nl\nl\no\n,\n \nw\no\nr\nl\nd\n!"
+halt

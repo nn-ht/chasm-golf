@@ -1,0 +1,16 @@
+.input 3 "b 10\nu v 2" "t 4" "c 1\nd e 5\ng g 7"
+.input 18 eof eof eof
+read b
+read b
+read a
+beq a 98 answer2
+beq a 116 answer1
+answer0:
+out "abc\ndddddeeeee\nggggggg"
+halt
+answer1:
+out "rrrrsssstttt"
+halt
+answer2:
+out "aaaaaaaaaabbbbbbbbbb\nuuvv"
+halt

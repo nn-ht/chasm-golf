@@ -1,0 +1,39 @@
+.input 1 "A man is but the product of his thoughts. What he thinks, he b" "All the world's a stage, and all the men and women merely play" "The quick brown fox jumps over the lazy dog."
+.input 63 "ecomes." "ers: They have their exits and their entrances; and one man in" ""
+.input 125 "" " his time plays many parts..." ""
+.input 154 eof eof eof
+
+; Keep the characters in their original order. Each pass finds the
+; next larger byte while printing all bytes up to the current one.
+pair head N N
+mov last head
+lit limit 255
+collect:
+    read c
+    beq c eof begin
+    pair cell c N
+    setright last cell
+    mov last cell
+    blt limit c collect
+    mov limit c
+    jmp collect
+begin:
+    lit next 255
+    cdr p head
+scan:
+    null p finish
+    car c p
+    cdr p p
+    blt limit c later
+    write c
+    jmp scan
+later:
+    blt next c scan
+    mov next c
+    jmp scan
+finish:
+    newline
+    beq next 255 done
+    mov limit next
+    jmp begin
+done: halt

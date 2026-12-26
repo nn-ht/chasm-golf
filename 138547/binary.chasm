@@ -1,0 +1,199 @@
+; Seven bits, most significant first. '(' is zero, ')' is one.
+; Indices 1..100 give the alternating digits of pi and e in unary.
+.input 1 "(((((()" "((((()(" "((((())" "(((()((" "(((()()" "(((())(" "(((()))" "((()(((" "((()(()" "((()()(" "((()())" "((())((" "((())()" "((()))(" "((())))" "(()((((" "(()((()" "(()(()(" "(()(())" "(()()((" "(()()()" "(()())(" "(()()))" "(())(((" "(())(()" "(())()(" "(())())" "(()))((" "(()))()" "(())))(" "(()))))" "()(((((" "()(((()" "()((()(" "()((())" "()(()((" "()(()()" "()(())(" "()(()))" "()()(((" "()()(()" "()()()(" "()()())" "()())((" "()())()" "()()))(" "()())))" "())((((" "())((()" "())(()(" "())(())" "())()((" "())()()" "())())(" "())()))" "()))(((" "()))(()" "()))()(" "()))())" "())))((" "())))()" "()))))(" "())))))" ")((((((" ")((((()" ")(((()(" ")(((())" ")((()((" ")((()()" ")((())(" ")((()))" ")(()(((" ")(()(()" ")(()()(" ")(()())" ")(())((" ")(())()" ")(()))(" ")(())))" ")()((((" ")()((()" ")()(()(" ")()(())" ")()()((" ")()()()" ")()())(" ")()()))" ")())(((" ")())(()" ")())()(" ")())())" ")()))((" ")()))()" ")())))(" ")()))))" "))(((((" "))(((()" "))((()(" "))((())" "))(()(("
+
+lit index 0
+lit length 7
+bit:
+    read c
+    mul index index 2
+    beq c '(' next
+    add index index 1
+next:
+    sub length length 1
+    beq length 0 ready
+    jmp bit
+ready:
+    mod series index 2
+    sub index index 1
+    div offset index 2
+
+; Compute decimal digits with two integer places and guard digits.
+; Each node holds one digit, most significant first.
+lit zero 0
+mov work N
+lit count 158
+allocate:
+    pair work zero work
+    sub count count 1
+    beq count 0 choose
+    jmp allocate
+choose:
+    lit base 5
+    lit odd 221
+    lit tens 1
+    lit units 6
+    mov prior N
+    mov first N
+    beq series 0 euler
+    jmp square
+; e = 1 + (1 + (1 + ... / 3) / 2) / 1
+euler:
+    lit divisor 100
+    lit phase 0
+    jmp divide
+plusone:
+    cdr node work
+    car digit node
+    add digit digit 1
+    setleft node digit
+    sub divisor divisor 1
+    beq divisor 0 select
+    jmp divide
+
+; pi = 16 atan(1/5) - 4 atan(1/239).
+; Work backwards through the odd denominators of each series.
+; term = coefficient / odd - previous / base / base
+square:
+    mov divisor base
+    lit phase 1
+    jmp divide
+again:
+    lit phase 2
+    jmp divide
+fraction:
+    mov prior work
+    mov work N
+    lit count 156
+pad:
+    pair work zero work
+    sub count count 1
+    beq count 0 leading
+    jmp pad
+leading:
+    pair work units work
+    pair work tens work
+    mov divisor odd
+    lit phase 3
+    jmp divide
+nextterm:
+    beq odd 1 scale
+    sub odd odd 2
+    jmp square
+scale:
+    mov divisor base
+    lit phase 4
+    jmp divide
+scaled:
+    beq base 239 combine
+    mov first work
+    mov work N
+    lit count 158
+clear:
+    pair work zero work
+    sub count count 1
+    beq count 0 second
+    jmp clear
+second:
+    lit base 239
+    lit odd 65
+    lit tens 0
+    lit units 4
+    jmp square
+combine:
+    mov prior work
+    mov work first
+
+; Form a reversed difference, then propagate borrows.
+difference:
+    mov tail N
+subtract:
+    null work normalize
+    car a work
+    car b prior
+    add a a 10
+    sub a a b
+    setleft work a
+    cdr rest work
+    setright work tail
+    mov tail work
+    mov work rest
+    cdr prior prior
+    jmp subtract
+normalize:
+    lit borrow 0
+backwards:
+    null tail positive
+    car a tail
+    sub a a borrow
+    lit borrow 1
+    blt a 10 store
+    sub a a 10
+    lit borrow 0
+store:
+    setleft tail a
+    cdr rest tail
+    setright tail work
+    mov work tail
+    mov tail rest
+    jmp backwards
+positive:
+    beq phase 3 nextterm
+    jmp select
+
+; Divide in place. For a large divisor accumulate ten copies
+; of the remainder, reducing after each to avoid byte overflow.
+divide:
+    mov node work
+    lit rem 0
+place:
+    null node divided
+    car digit node
+    blt divisor 26 small
+    mov part rem
+    mov rem digit
+    lit q 0
+    lit count 10
+repeat:
+    add rem rem part
+    blt rem part carry
+    blt rem divisor reduce
+carry:
+    sub rem rem divisor
+    add q q 1
+reduce:
+    sub count count 1
+    beq count 0 put
+    jmp repeat
+small:
+    mul t rem 10
+    add t t digit
+    div q t divisor
+    mod rem t divisor
+put:
+    setleft node q
+    cdr node node
+    jmp place
+divided:
+    beq phase 0 plusone
+    beq phase 1 again
+    beq phase 2 fraction
+    beq phase 3 difference
+    jmp scaled
+
+select:
+    cdr work work
+seek:
+    beq offset 0 found
+    cdr work work
+    sub offset offset 1
+    jmp seek
+found:
+    car result work
+emit:
+    beq result 0 done
+    out 0
+    sub result result 1
+    jmp emit
+done:
+    halt

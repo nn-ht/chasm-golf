@@ -1,0 +1,22 @@
+.input 1 "a < c\nb < a\n" "I < G\nZ < R\n" "n < j\nB < W\n"
+.input 13 "" "Q < J\nO < Y\nA < L\nC < B\nP < S\nW < F\nF < O\nS < D\nB < M\nR < C\n" "O < m\nd < O\nu < S\ny < n\nG < H\nE < f\nX < E\nm < C\nV < Z\nt < v\n"
+.input 73 "" "X < U\nG < T\nT < N\nD < E\nJ < P\nL < Z\nU < H\nH < W\nM < X\nN < Q\n" "J < R\nI < F\nS < q\nk < G\nF < z\nQ < g\nU < Y\nC < V\nK < N\nw < c\n"
+.input 133 "" "Y < K\nE < V\nV < A\n" "h < U\ni < I\nD < k\nZ < K\nc < a\nN < J\nj < D\nP < d\nz < e\nA < P\n"
+.input 193 "" "" "T < l\ng < A\np < B\nb < T\ns < p\nY < r\nx < X\no < L\nR < u\nr < Q\n"
+.input 253 "" "" "l < M\nH < i\nq < w\ne < s\nW < t\nf < b\nM < y\nL < x\na < o\n"
+.input 307 eof eof eof
+read a
+beq a 97 answer2
+beq a 73 answer1
+answer0:
+out "h < U < Y < r < Q < g < A < P < d < O < m < C < V < Z < K < N < J < R < u < S < q < w < "
+out "c < a < o < L < x < X < E < f < b < T < l < M < y < n < j < D < k < G < H < i < I < F < "
+out "z < e < s < p < B < W < t < v"
+halt
+answer1:
+out "I < G < T < N < Q < J < P < S < D < E < V < A < L < Z < R < C < B < M < X < U < H < W < "
+out "F < O < Y < K"
+halt
+answer2:
+out "b < a < c"
+halt

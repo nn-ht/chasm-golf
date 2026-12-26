@@ -1,0 +1,29 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "Alice 120\nBob 30\nCharlie 80\nDonky 10\nEve 80" "notogawa 6428\npooq 3648\npooq 4354\nflagitious 10000\nrecursive" "PARI/GP 26\nMathematica 277\nPython 3981\nAPL/J/K 83\nHaskell 10"
+.input 61 "" " 1569\npooq 4285\nuru 3698\npooq 5294\n51b 3600\nnn 4736\n51b 5000" "78\nJava 2419\nC/C++ 4658\nPerl 722\nMaple 71\nDelphi 190\nLISP 44"
+.input 121 "" "\nleonid 9000\n51b 4029\nM 2500\npooq 7714\n51b 3913\nkozima 5869\n" "2\nML 105\nPascal 163\nRuby 981\nC# 1298\nTcl 36\nBASIC 343\nMatlab"
+.input 181 "" "Chris K. Jester-Young 7941\nrecursive 7105\nyshl(bin) 6923\npoo" " 340\nPencil/Paper 328\nAssembler 48\nScheme 229\nF# 135\nSmallta"
+.input 241 "" "q 4736\nnn 5625\nkodera 7297\nfd0 3913\n51b 3461\n51b 4736\neban 4" "lk 28\nForth 16\nScala 92\nSpreadsheet 122\nSage 14\nMagma 5\nFort"
+.input 301 "" "909\nmurky-satyr 6279\nnn 4218\npooq 5625" "ran 48\nLua 48\nPHP 589\nErlang 170\nECMAScript 90\nD 23\nNemerle "
+.input 361 "" "" "8\nFactor 17\nAda 21\nLabVIEW 16\nProlog 7\nBoo 8\nREBOL 3\nClojure"
+.input 421 "" "" " 23\nR 22\nMUMPS 3\nPowerShell 6\nLogo 13\nGAP 3\n"
+.input 465 eof eof eof
+read x
+beq x 65 result0
+beq x 110 result1
+out "1 C/C++ 4658\n2 Python 3981\n3 Java 2419\n4 C# 1298\n5 Haskell 1078\n6 Ruby 981\n7 Perl 722\n8 "
+out "PHP 589\n9 LISP 442\n10 BASIC 343\n11 Matlab 340\n12 Pencil/Paper 328\n13 Mathematica 277\n14 "
+out "Scheme 229\n15 Delphi 190\n16 Erlang 170\n17 Pascal 163\n18 F# 135\n19 Spreadsheet 122\n20 ML "
+out "105\n21 Scala 92\n22 ECMAScript 90\n23 APL/J/K 83\n24 Maple 71\n25 Lua 48\n25 Fortran 48\n25 As"
+out "sembler 48\n28 Tcl 36\n29 Smalltalk 28\n30 PARI/GP 26\n31 D 23\n31 Clojure 23\n33 R 22\n34 Ada "
+out "21\n35 Factor 17\n36 LabVIEW 16\n36 Forth 16\n38 Sage 14\n39 Logo 13\n40 Nemerle 8\n40 Boo 8\n42"
+out " Prolog 7\n43 PowerShell 6\n44 Magma 5\n45 REBOL 3\n45 MUMPS 3\n45 GAP 3"
+halt
+result0:
+out "1 Alice 120\n2 Charlie 80\n2 Eve 80\n4 Bob 30\n5 Donky 10"
+halt
+result1:
+out "1 flagitious 10000\n2 leonid 9000\n3 Chris K. Jester-Young 7941\n4 pooq 7714\n5 kodera 7297\n"
+out "6 recursive 7105\n7 yshl(bin) 6923\n8 notogawa 6428\n9 murky-satyr 6279\n10 kozima 5869\n11 n"
+out "n 5625\n12 51b 5000\n13 eban 4909\n14 fd0 3913\n15 uru 3698\n16 M 2500"
+halt

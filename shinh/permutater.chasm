@@ -1,0 +1,12 @@
+.input 1 "hog" "123"
+.input 4 101 eof
+.input 5 eof eof
+read a
+beq a 104 answer1
+answer0:
+out "123\n132\n213\n231\n312\n321"
+halt
+answer1:
+out "hoge\nhoeg\nhgoe\nhgeo\nheog\nhego\nohge\noheg\noghe\nogeh\noehg\noegh\nghoe\ngheo\ngohe\ngoeh\ngeho\ngeo"
+out "h\nehog\nehgo\neohg\neogh\negho\negoh"
+halt

@@ -1,0 +1,15 @@
+.input 1 "School" "Never " "Charac"
+.input 7 "" "gonna give you up" "ter"
+.input 24 eof eof eof
+read a
+beq a 83 answer2
+beq a 78 answer1
+answer0:
+out "Cahartcer"
+halt
+answer1:
+out "Nvereg noang vi eoy uup"
+halt
+answer2:
+out "Shcool"
+halt

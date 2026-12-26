@@ -1,0 +1,34 @@
+read tmp eof eof
+; After 1,2,2 the third term determines the next run.
+out "1 2 2"
+lit n 2
+pair run n N
+mov tail run
+lit term 1
+lit block 9
+lit left 97
+readrun:
+    car n run
+append:
+    out " "
+    add digit term '0'
+    write digit
+    pair node term N
+    setright tail node
+    mov tail node
+    sub left left 1
+    beq left 0 boundary
+    jmp next
+boundary:
+    beq block 0 done
+    sub block block 1
+    lit left 100
+next:
+    sub n n 1
+    beq n 0 change
+    jmp append
+change:
+    sub term 3 term
+    cdr run run
+    jmp readrun
+done: halt

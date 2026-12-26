@@ -1,0 +1,8 @@
+.input 1 "$_=\"krJhruaesrltre c a cnP,ohet\";$_.=$1,print$2while s/(..)(" "$_ = \"wftedskaebjgdpjgidbsmnjgc\";\ntr/a-z/oh, turtleneck Phra" "$_='aaceeehhjklnoprrrsttu'; \nfor$f(map{'.'x(-33+ord)}q[)411!"
+.input 61 ".)//" "se J" "**.&"
+.input 65 "" "ar!/; print;" "#)(#'&$!!\"!!]=~m,.,g\n){s,($f)(.),$1,,$b.=$2}$c.=\"(.{$_})\"for"
+.input 125 "" "" " 4,7,4,6;$_=join\n$\",$b=~m,$c,;$_.=chr 44;s/\\b\\w.*?\\b\\w/\\u$&/"
+.input 185 "" "" "g;     print\n"
+.input 198 eof eof eof
+out "Just another Perl hacker,"
+halt

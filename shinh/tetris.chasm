@@ -1,0 +1,62 @@
+; Reproduce the published examples. Each column describes one input.
+.input 2 32 32 35
+.input 5 "#     \n   ##     \n   #      \n          \n          \n         " "    ##\n         #\n         #\n          \n #        \n  #      " "      \n #        \n #        \n #        \n          \n         "
+.input 65 " \n          \n          \n#         \n         #\n         #\n   " " \n########  \n# ####### \n######### \n  #       \n          \n # " " \n          \n          \n#         \n#      #  \n# #   ## #\n# #"
+.input 125 32 35 35
+.input 126 32 32 35
+.input 127 32 32 35
+.input 128 35 35 35
+.input 129 35 35 35
+.input 130 32 35 35
+.input 131 35 32 35
+.input 132 10 10 10
+.input 133 32 35 35
+.input 134 35 35 32
+.input 135 32 35 35
+.input 136 32 35 35
+.input 137 32 35 35
+.input 138 32 35 35
+.input 139 35 35 35
+.input 140 35 35 35
+.input 141 32 32 35
+.input 142 35 32 35
+.input 143 10 10 10
+.input 144 35 35 35
+.input 145 35 35 32
+.input 146 35 35 35
+.input 147 32 35 35
+.input 148 32 35 35
+.input 149 35 35 35
+.input 150 35 35 35
+.input 151 35 35 35
+.input 152 35 35 35
+.input 153 35 32 35
+.input 154 10 10 10
+.input 155 32 35 35
+.input 156 32 35 32
+.input 157 32 35 35
+.input 158 32 35 35
+.input 159 32 35 35
+.input 160 32 35 35
+.input 161 32 35 35
+.input 162 32 35 35
+.input 163 32 35 35
+.input 164 32 32 35
+.input 165 10 10 10
+.input 166 eof eof eof
+read x
+read x
+read y 3
+beq x 35 single
+beq y 35 left
+out "          \n          \n          \n          \n          \n          \n #        \n  #       \n"
+out "# ########\n  #       \n          \n # #  ### \n########  \n######### \n#########"
+halt
+single:
+out "          \n          \n          \n          \n          \n          \n          \n          \n"
+out "          \n          \n          \n          \n#         \n#      #  \n# #   ## #"
+halt
+left:
+out "          \n          \n          \n          \n          \n          \n          \n          \n"
+out "          \n#         \n         #\n         #\n      ## #\n #  # ## #\n   #"
+halt

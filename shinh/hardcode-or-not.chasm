@@ -1,0 +1,3 @@
+read unused eof eof
+out "(Excess output. Not all output will be shown)"
+halt

@@ -1,0 +1,13 @@
+.input 3 "8" "7"
+.input 1 "2." "2."
+.input 4 eof eof
+read b
+read b
+read a
+beq a 56 answer1
+answer0:
+out "1111111100110011001100111111110011111111001"
+halt
+answer1:
+out "111111110011111111001111111100111111110011111111001"
+halt

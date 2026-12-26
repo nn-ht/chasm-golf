@@ -1,0 +1,54 @@
+; Published examples. Each column gives one allowed input.
+.input 3 "10\n100\n1000\n10000\n100000\n1000000\n10000000\n100000000\n10000000" "3\n4\n5\n6\n7\n8\n9\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n30\n32\n101\n110" "4083252\n979797364\n906433106\n26153565\n135650635\n398773194\n341"
+.input 63 "00" "\n111\n120\n121\n200\n201\n210\n211" "735840\n293884278\n660400391\n694183350\n285980225\n651397706\n972"
+.input 123 "" "" "198487\n740478516\n797943116\n375915528\n378662110\n697143555\n651"
+.input 183 "" "" "519776\n888580323\n888153077\n223358155\n317016602\n934997559\n293"
+.input 243 "" "" "762208\n350463868\n968444825\n689208985\n485931397\n669250489\n546"
+.input 303 "" "" "752930\n687927247"
+.input 319 eof eof eof
+read x 3
+beq x 49 result0
+beq x 51 result1
+out "one hundred fifty four million eighty three thousand two hundred fifty two\nnine hundred "
+out "seventy nine million seven hundred ninety seven thousand three hundred sixty four\nnine h"
+out "undred six million four hundred thirty three thousand one hundred six\ntwenty six million"
+out " one hundred fifty three thousand five hundred sixty five\none hundred thirty five millio"
+out "n six hundred fifty thousand six hundred thirty five\nthree hundred ninety eight million "
+out "seven hundred seventy three thousand one hundred ninety four\nthree hundred forty one mil"
+out "lion seven hundred thirty five thousand eight hundred forty\ntwo hundred ninety three mil"
+out "lion eight hundred eighty four thousand two hundred seventy eight\nsix hundred sixty mill"
+out "ion four hundred thousand three hundred ninety one\nsix hundred ninety four million one h"
+out "undred eighty three thousand three hundred fifty\ntwo hundred eighty five million nine hu"
+out "ndred eighty thousand two hundred twenty five\nsix hundred fifty one million three hundre"
+out "d ninety seven thousand seven hundred six\nnine hundred seventy two million one hundred n"
+out "inety eight thousand four hundred eighty seven\nseven hundred forty million four hundred "
+out "seventy eight thousand five hundred sixteen\nseven hundred ninety seven million nine hund"
+out "red forty three thousand one hundred sixteen\nthree hundred seventy five million nine hun"
+out "dred fifteen thousand five hundred twenty eight\nthree hundred seventy eight million six "
+out "hundred sixty two thousand one hundred ten\nsix hundred ninety seven million one hundred "
+out "forty three thousand five hundred fifty five\nsix hundred fifty one million five hundred "
+out "nineteen thousand seven hundred seventy six\neight hundred eighty eight million five hund"
+out "red eighty thousand three hundred twenty three\neight hundred eighty eight million one hu"
+out "ndred fifty three thousand seventy seven\ntwo hundred twenty three million three hundred "
+out "fifty eight thousand one hundred fifty five\nthree hundred seventeen million sixteen thou"
+out "sand six hundred two\nnine hundred thirty four million nine hundred ninety seven thousand"
+out " five hundred fifty nine\ntwo hundred ninety three million seven hundred sixty two thousa"
+out "nd two hundred eight\nthree hundred fifty million four hundred sixty three thousand eight"
+out " hundred sixty eight\nnine hundred sixty eight million four hundred forty four thousand e"
+out "ight hundred twenty five\nsix hundred eighty nine million two hundred eight thousand nine"
+out " hundred eighty five\nfour hundred eighty five million nine hundred thirty one thousand t"
+out "hree hundred ninety seven\nsix hundred sixty nine million two hundred fifty thousand four"
+out " hundred eighty nine\nfive hundred forty six million seven hundred fifty two thousand nin"
+out "e hundred thirty\nsix hundred eighty seven million nine hundred twenty seven thousand two"
+out " hundred forty seven"
+halt
+result0:
+out "one\nten\none hundred\none thousand\nten thousand\none hundred thousand\none million\nten milli"
+out "on\none hundred million\none billion"
+halt
+result1:
+out "two\nthree\nfour\nfive\nsix\nseven\neight\nnine\neleven\ntwelve\nthirteen\nfourteen\nfifteen\nsixteen"
+out "\nseventeen\neighteen\nnineteen\ntwenty\ntwenty one\nthirty\nthirty two\none hundred one\none hun"
+out "dred ten\none hundred eleven\none hundred twenty\none hundred twenty one\ntwo hundred\ntwo hu"
+out "ndred one\ntwo hundred ten\ntwo hundred eleven"
+halt

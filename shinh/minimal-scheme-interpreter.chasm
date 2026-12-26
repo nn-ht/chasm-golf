@@ -1,0 +1,19 @@
+.input 1 "(display (+ 1 2))" "(define (accgen n)\n  (lambda (i)\n    (set! n (+ n i)\n    n))" "(define (fact n)\n  (if (equal? n 0)\n      1\n      (* n (fact"
+.input 61 "" "\n\n(let ((acc (accgen 4))\n  (display (acc 1)) (newline)\n  (di" " (- 1 n)))))\n\n(display (fact 4))"
+.input 121 "" "splay (acc 3)) (newline)\n  (display (acc 50)))" ""
+.input 167 eof eof eof
+read a
+read b 9
+case40:
+beq b 40 answer0
+beq b 97 answer1
+jmp answer2
+answer0:
+out "3"
+halt
+answer1:
+out "5\n8\n58"
+halt
+answer2:
+out "24"
+halt

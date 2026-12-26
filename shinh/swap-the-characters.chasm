@@ -1,0 +1,45 @@
+.input 1 "abcd ab cd" "WelLdh0r|_" "}`HIyDhuxL"
+.input 11 "" "o Wh do\nabcdefghijklmnopqrstuvwxyz az by cx dw ev fu gt hs i" "McTS^P@ ^h c} TS\n1<rV8vx20#{O4s$ xx ss {4 Vx 8r v# Ov <s 4v "
+.input 71 "" "r jq kp lo mn\n0123456789 01 23 45 67 89" "x4 2v\n%/|;8atO{(PRv PP %| (8 Pa /{ {/ (|\nY5d8kteA^\\v\" 5e ke "
+.input 131 "" "" "dv 8t ev\nznw.C@3g 3n n3 Cn wz @w\n*H'JC!}+ !J J' 'C *H !J CH "
+.input 191 "" "" "HJ '*\noHpCg}Y#mwkyIQ:t7j 7Q ko tC\nWifYrIMp,O3Hu2 MO uu MH if"
+.input 251 "" "" " Wi Yi fu iM Wf\n?WC/@V.hYNKScT$P ?S cT ?h YS NS CV C? .K ?/ "
+.input 311 "" "" "KK $c\n8/<BO\"6>*2 <O << 8/ >* <\" 8O <>\nHEh*Szj-figvV>tk!5 f> "
+.input 371 "" "" "hE H* Hv zv tt jV vz\n8@qS\\h$z,{gkX# kh {h h@ Sk SX z, {k k\\ "
+.input 431 "" "" "qX h,\n+~Lxcb8q=_D 8_ bc bb\nVbNaBs3c?{=4 =? ={ cb\n7^gYnNua~T("
+.input 491 "" "" "*q u( *g *Y\ng&az[tX$2 a$ t[ [X za z$ [[ [X\nXE~nh\"OQk' ~X Qk "
+.input 551 "" "" "kn Qk h\" Ek\n-~Z*2/{}_ ~/ 2/ /Z }{\nw`X.7T+G?WMDYR\"H .. MW ?G "
+.input 611 "" "" "TR ?R R7 WM ?\" T\" wD .G RR\nec'51OBj 11 B1 5O OB 'e ec c5\n;^["
+.input 671 "" "" "!`iB& !i ;^ i;\n(Fw!~|Z},7O !~ ,7 wF ,} |( ~w ,~ F(\nZ;zJQ+oY]"
+.input 731 "" "" "^C.M?f ^? ]Q Zo ]? .? ;C ^] ZJ\n{Q!T0W1N#|zLho}?j) ?# 11 }L o"
+.input 791 "" "" "z Qo Wz j# 1W\nU{`i8Gdyqamue%X U% `8 qy\nKxyMh|5zXa#;8=29\\^ X="
+.input 851 "" "" " hy XX hM\nGv2}>lUb v> UG UU G2 v} >G\nkTJ#US=swF& FU UT wT\nSy"
+.input 911 "" "" "u]Gg6[MZ;lp<%&r! [g lS Su ]; y& <Z ly [[ &M g% lp Zy p&\n>5SP"
+.input 971 "" "" "Z],txrDLw@A' ,@ ]t ]P Dr\n-[tVQ`RX;KxB ;V xK ;Q ;Q -t [V KK\nI"
+.input 1031 "" "" "GH08Wn^XO'Bs,-x!A GW H- Hx X' ', s0 8W n!\n8(>&HSL9?MUZ*F^| L"
+.input 1091 "" "" "U (F ^9 ^S H* SH HH M& F( ZZ H^ H9 (>\n6$e'3lBA B6 '' $B $' B"
+.input 1151 "" "" "l '6 ee el 3$\n5l>SU7~G6nA2 S5 7> 67 AG G6 5A S7 6> 7> n6 n6 "
+.input 1211 "" "" "GG 5>\nv,/XQ5V+ ,v V5 v, 5V XX /v\nj~s'yK^E\\ZpuLQDmI= uy mD Zy"
+.input 1271 "" "" " uD uu '^ IZ ^D Ku DE yp QQ\nh1!C&TFB8l !! BF !B h!\n-A`2T$Oq["
+.input 1331 "" "" "\\KN} qA O2 K- TN qq -2 A\\ O2 -2 Oq KK AN\nL?\\QTq'F=O}v/xKRA ="
+.input 1391 "" "" "q v\\ xv\ncAF[aHK&ClbUfeY(s0 KK &K cb s[ cc &C a& [K Ye (H [C "
+.input 1451 "" "" "Hl fU\n;Fy3SATI!<@w5\" A@ I< yw AS T3 I; 5; <! FT @F SS"
+.input 1504 eof eof eof
+read a
+beq a 97 answer2
+beq a 87 answer1
+answer0:
+out "c`HIyD^uxLM}SThP@\n1s84r#Vv0O2x{<$\n(/%;|PtO{8aRv\nYketv85A^\\d\"\n@Cz.nw3g\nC'!H*J}+\nkHptg}Y#m"
+out "woyI7:CQj\nYufMrIOp,H3iW2\nYWV?@/KCNS.hT$cP\n/O8B\">6*<2\n*hEvSzV->igHjftk!5\n8,X{kq$hz@g\\S#\n+"
+out "~Lxbc_q=8D\nVcNaBs3b{=?4\n7^Y*nN(a~Tugq\ng&zat[X$2\n~kXQ\"hOnE'\n-2/*Z~}{_\nD`XGRT+7.WMwY\"?H\n'e"
+out "5BOc1j\n^i[;`!B&\n|,(w!FZ~7}O\noCzZ.+JYQ^;?M]f\n{o!T0zWN?|Q}h1Lj#)\n%{8i`GdqyamueUX\nKxMhy|5z="
+out "a#;8X29\\^\nUG>v}l2b\nkUJ#FS=sTw&\nZMS;G[6%p<]ulyg&r!\n>5S]Zt@PxDrLw,A'\ntV-;Q`RX[xKB\nI8-sWG!^"
+out ",OXB0'xHnA\n8>(M*9U^?&LZSFH|\n6el3$B'A\n5lGAU6~>Sn72\n/,vXQ5V+\nj~sE^u'D\\pyILQmKZ=\n!1BC&ThF8l"
+out "\nKO`-A$2\\[NqT}\nL?xQT='FqO}\\/vKRA\nbAFs&([CaHcfUYelK0\nITw@AF3!<5Sy;\""
+halt
+answer1:
+out "helLoW0r|_d\nzyxwvutsrqponmlkjihgfedcba\n1032547698"
+halt
+answer2:
+out "badc"
+halt

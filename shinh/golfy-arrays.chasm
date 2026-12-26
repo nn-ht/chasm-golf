@@ -1,0 +1,12 @@
+.input 2 "1" "6" "4"
+.input 1 "[" "[" "["
+read b
+read a
+beq a 49 answer1
+beq a 54 answer1
+answer0:
+out "0"
+halt
+answer1:
+out "1"
+halt

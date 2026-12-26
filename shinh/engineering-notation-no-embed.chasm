@@ -1,0 +1,94 @@
+.input 1 "1.307674368e300\n6.62606957e-34\n9.64853415e3\n" "4.21554096e200\n6.62606957e-34\n9.64853415e3\n1.23e-45\n6.666e66\n3" "8.18335588138e-20\n2.133254e-5\n9.374511231690254138175e77\n7.318"
+.input 63 "" ".141592e9\n" "602e-21\n1.29091936e50\n9.290594359465e7\n3.97e2\n9.81011471572207"
+.input 125 "" "" "4133e-9\n1.117496681745027111754616763252e35\n5.1449337717455657"
+.input 187 "" "" "e-16\n6.238486440127e16\n2.966619094505286417e8\n6.3e17\n4.2962650"
+.input 249 "" "" "6444398196665977144e5\n9.9897121749846232e23\n6.247699489371554e"
+.input 311 "" "" "6\n7.340573371101086011e14\n1.651629022e72\n"
+.input 352 eof eof eof
+; Move the decimal point in either direction. Count the shift in base 100.
+next: read lead
+    beq lead eof done
+init: read dot
+    mov fraction N
+digit:
+    read c
+    beq c 'e' exp
+    pair cell c N
+    null fraction first
+    setright last cell
+    jmp more
+first: mov fraction cell
+more: mov last cell
+    jmp digit
+exp:
+    lit hi 0
+    lit lo 0
+    lit neg 0
+    read c
+    beq c '-' minus
+    jmp number
+minus: lit neg 1
+step: read c
+number:
+    beq c 10 expand
+    beq c eof expand
+    div d lo 10
+    mul hi hi 10
+    add hi hi d
+    mod lo lo 10
+    mul lo lo 10
+    sub c c '0'
+    add lo lo c
+    jmp step
+expand:
+    beq neg 1 left
+    write lead
+right:
+    beq lo 0 borrow
+    sub lo lo 1
+    null fraction pad
+    car c fraction
+    cdr fraction fraction
+    write c
+    jmp right
+pad:
+    out '0'
+    jmp right
+borrow:
+    beq hi 0 point
+    sub hi hi 1
+    lit lo 100
+    jmp right
+point:
+    null fraction end
+    out '.'
+    jmp rest
+left:
+    out "0."
+zeros:
+    beq lo 0 block
+    sub lo lo 1
+    beq lo 0 check
+zero:
+    out '0'
+    jmp zeros
+block:
+    sub hi hi 1
+    lit lo 100
+    jmp zeros
+check:
+    beq hi 0 start
+    jmp zero
+start: write lead
+rest:
+    null fraction end
+    car c fraction
+    cdr fraction fraction
+    write c
+    jmp rest
+end:
+    read lead
+    beq lead eof done
+    newline
+    jmp init
+done: halt

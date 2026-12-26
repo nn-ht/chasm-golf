@@ -1,0 +1,14 @@
+.input 1 "5" "7" "11"
+.input 3 eof eof eof
+read a
+beq a 53 answer2
+beq a 55 answer1
+answer0:
+out "*\n**\n***\n****\n*****\n******\n*******\n********\n*********\n**********\n***********"
+halt
+answer1:
+out "*\n**\n***\n****\n*****\n******\n*******"
+halt
+answer2:
+out "*\n**\n***\n****\n*****"
+halt

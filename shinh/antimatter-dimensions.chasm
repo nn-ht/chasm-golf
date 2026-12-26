@@ -1,0 +1,18 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "483 10 0 0 0 0 0 0\n10 10 0 0 0 0 0 0\n0\n0\n1" "100000 9999 234 12 10 0 0 0\n10 10 10 10 10 0 0 0\n10\n5\n100" "69420 69420 69420 69420 69420 69420 50 1\n120 69 69 69 69 69 "
+.input 61 "" "" "69 69\n58\n10\n1058"
+.input 77 eof eof eof
+read x
+beq x 52 result0
+beq x 49 result1
+out "6.96e69\n8.50e57 1.16e49 2.73e40 1.07e32 6.71e23 6.32e15 7.95e7 1.00e0\n5.23e67\n5.59e55 6."
+out "56e46 1.29e38 4.03e29 1.90e21 1.19e13 7.51e4 0.00e0"
+halt
+result0:
+out "1.03e3\n4.85e2 1.00e1 0.00e0 0.00e0 0.00e0 0.00e0 0.00e0 0.00e0\n1.03e3\n2.12e0 0.00e0 0.00"
+out "e0 0.00e0 0.00e0 0.00e0 0.00e0 0.00e0"
+halt
+result1:
+out "3.58e14\n5.20e10 1.22e8 4.32e5 2.07e3 1.00e1 0.00e0 0.00e0 0.00e0\n1.71e13\n2.00e9 3.56e6 8"
+out ".51e3 2.06e1 0.00e0 0.00e0 0.00e0 0.00e0"
+halt

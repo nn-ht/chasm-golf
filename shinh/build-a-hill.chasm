@@ -1,0 +1,14 @@
+.input 1 49 50 51
+.input 2 eof eof eof
+read a
+beq a 49 answer2
+beq a 50 answer1
+answer0:
+out "/-=-\\\n| 0 |\n\\-=-/"
+halt
+answer1:
+out "/--\\\n\\--/"
+halt
+answer2:
+out "0"
+halt

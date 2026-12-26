@@ -1,0 +1,7 @@
+read tmp eof eof
+lit ch 1
+again:
+    write ch
+    add ch ch 1
+    blt ch 128 again
+    halt

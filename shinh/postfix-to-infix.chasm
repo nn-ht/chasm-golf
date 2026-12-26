@@ -1,0 +1,32 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "abc+-\nabc++\nab+c*\nab*c+\n" "mk/fr/q/o*i/x/c/hun-vg*b/+w-e-lz*-/-sa*-/tj*+\nmk*ld/vw*zi/h+" "kr/vgop*d*q/lzn*+hy/w*-j-x+ia*+c*s+*m//b/*u/e-f-/\nug*i*d*b/h"
+.input 61 "" "/s/x*//\ncq*t/nv/e/f*m*h/s/a-/p*xg*ybz*ojd*l//*/r/+w*+\ndx/m/b" "*zel*c-*w+q*av/-/f*\nan/e/dyb/p*ks/w/mvj/i//t*/**qg/-*c/r*\nal"
+.input 121 "" "*q*n*u/r/wy/ok+zc/p*+f/-ea/-/\ngh*kf*v/zt*l*yx*s/o*imq/aw*uc*" "fb*r*h*n*q/so/vc*t*--*x*d+i/j//\nimyq*o*g/w/r/k-/un*+bxf/lae/"
+.input 181 "" "d**+/*p/j*-*/r-\nmn*w*oua/q*d+f+/ph*r*-ci*+*k/b+s+\njxh/za*p*f" "-j/**+/t*d*ch*-\nktx/ej/a*d/r*m*i-n*f*qhvc*lo+*-*g*-/us*p*+/\n"
+.input 241 "" "*t*ou/q**wi*r*c*b//*e//d-\nyj*u/kwng*d*vo/q/*rhs/f/z*-*tm*+*/" "ftvj/cy*glmzi*qd*x***o/-/n-p-b-/e/**k+uw*+ha*-/\nin*p*v/j/x*u"
+.input 301 "" "e//\nwn/vqa/f/j/xt*b*yl/p/k*d-u+e/*m/g*+/or*i/c//s-*h/z-\njzc*" "b*qrht/a/lcef/++k-/z//-*yo/+ds/-/g-m-\ndzf/r/pl*emiw/h*k*xc/g"
+.input 361 "" "p*i*ox/hg*t/ae/b/ny-*--*l*k*s+v+d*w*/\nyuv*hb*e*i/j*/f**k*g*\n" "+/*-o+n-/*j/*b/\nbp/tva/y*ej*m/sz/r-hn-+-/u*i/*d+*\nad/v*l*ey/"
+.input 421 "" "uo*ry/e*ps*h/b*j-*d*lf/+*i-\n" "x/qz/s-*p/j//\nba/vwg*i/q*j/lc-*dym/f*/o+p+s*-//x/r-\n"
+.input 473 eof eof eof
+read x
+beq x 97 result0
+beq x 109 result1
+out "k/r/(v*g/(o*p*d/q*((l+z*n-h/y*w-j+x+i*a)*c+s)/m)/b/u-e-f)\nu*g*i*d/b*h/((z*(e*l-c)+w)*q-a"
+out "/v)*f\na/n/e*(d*y/b*p*k/s/w/(m/(v/j/i)*t)-q/g)/c*r\na/((l*(f*b*r*h*n/q-(s/o-v*c*t))*x+d)/i"
+out "/j)\ni/(m/(y*q*o/g/w/r-k)+u*n+b*x/f*(l-a/e)/j)*t*d-c*h\nk/(t/x/((e/j*a/d*r*m-i)*n*f-q*(h-v"
+out "*c*(l+o))*g)+u*s*p)\nf/(t*v/j*c*y/(g/(l-m*z*i*q*d*x/o)-n-p-b)/e+k+u*w-h*a)\ni*n*p/v/j*x/(u"
+out "*b*(q-r/(h/t/a/(l+c+e/f-k)/z))+y/o-d/s)-g-m\nd*z/f/r*p*l/(e-m*i/w*h*k/(x/c+g)+o-n)/j/b\nb/"
+out "p*(t*v/a*y/(e*j/m-(s/z-r+h-n))*u/i+d)\na/d*v*l/(e/y/x*(q/z-s)/p/j)\nb/a/(v/(w*g/i*q/j*(l-c"
+out ")-(d/(y/m*f)+o+p)*s))/x-r"
+halt
+result0:
+out "a-(b+c)\na+b+c\n(a+b)*c\na*b+c"
+halt
+result1:
+out "m/k/(f/r/q*o/i/x/c-h/(u-n+v*g/b-w-e-l*z)-s*a)+t*j\nm*k/(l/d/(v*w/(z/i+h)/s*x))\nc*q/t/(n/v"
+out "/e*f*m/h/s-a)*p+(x*g+y/(b*z*o/(j*d/l))/r)*w\nd/x/m*b*q*n/u/r/(w/y-(o+k+z/c*p)/f-e/a)\ng*h/"
+out "(k*f/v*(z*t*l-y*x/s*o*i/(m/q+a*w*u*c*d)/p*j))-r\nm*n*w*(o/(u/a*q+d+f)-p*h*r+c*i)/k+b+s\nj/"
+out "(x/h*z*a*p*f*t*o/u*q/(w*i*r*c/b)/e)-d\ny*j/u/(k/(w*(n*g*d*v/o/q*(r-h/s/f*z)+t*m))/e)\nw/n*"
+out "(v/(q/a/f/j+x*t*b*(y/l/p*k-d+u)/e/m*g)/(o*r/i/c)-s)/h-z\nj/((z*c*p*i*(o/x-(h*g/t-a/e/b*(n"
+out "-y)))*l*k+s+v)*d*w)\ny*u*v/(h*b*e/i*j)*f*k*g\nu*o*(r/y*e*(p*s/h*b-j)*d+l/f)-i"
+halt

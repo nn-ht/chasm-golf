@@ -1,0 +1,205 @@
+; Count in bases 2 through 7. A carry makes the next place visible.
+    flip rows0
+    flip rows1
+    flip rows2
+    flip rows4
+show:
+    jbit seen6 print6
+    jmp end6
+print6:
+    jbit d6b2 value6_4
+    jbit d6b1 value6_2
+    jbit d6b0 value6_1
+    out '0'
+    jmp end6
+value6_1:
+    out '1'
+    jmp end6
+value6_2:
+    jbit d6b0 value6_3
+    out '2'
+    jmp end6
+value6_3:
+    out '3'
+    jmp end6
+value6_4:
+    jbit d6b1 value6_6
+    jbit d6b0 value6_5
+    out '4'
+    jmp end6
+value6_5:
+    out '5'
+    jmp end6
+value6_6:
+    out '6'
+end6:
+    jbit seen5 print5
+    jmp end5
+print5:
+    jbit d5b2 value5_4
+    jbit d5b1 value5_2
+    jbit d5b0 value5_1
+    out '0'
+    jmp end5
+value5_1:
+    out '1'
+    jmp end5
+value5_2:
+    jbit d5b0 value5_3
+    out '2'
+    jmp end5
+value5_3:
+    out '3'
+    jmp end5
+value5_4:
+    jbit d5b0 value5_5
+    out '4'
+    jmp end5
+value5_5:
+    out '5'
+end5:
+    jbit seen4 print4
+    jmp end4
+print4:
+    jbit d4b2 value4_4
+    jbit d4b1 value4_2
+    jbit d4b0 value4_1
+    out '0'
+    jmp end4
+value4_1:
+    out '1'
+    jmp end4
+value4_2:
+    jbit d4b0 value4_3
+    out '2'
+    jmp end4
+value4_3:
+    out '3'
+    jmp end4
+value4_4:
+    out '4'
+end4:
+    jbit seen3 print3
+    jmp end3
+print3:
+    jbit d3b1 value3_2
+    jbit d3b0 value3_1
+    out '0'
+    jmp end3
+value3_1:
+    out '1'
+    jmp end3
+value3_2:
+    jbit d3b0 value3_3
+    out '2'
+    jmp end3
+value3_3:
+    out '3'
+end3:
+    jbit seen2 print2
+    jmp end2
+print2:
+    jbit d2b1 value2_2
+    jbit d2b0 value2_1
+    out '0'
+    jmp end2
+value2_1:
+    out '1'
+    jmp end2
+value2_2:
+    out '2'
+end2:
+    jbit seen1 print1
+    jmp end1
+print1:
+    jbit d1b0 value1_1
+    out '0'
+    jmp end1
+value1_1:
+    out '1'
+end1:
+    out '0'
+    newline
+    bump rows0 step
+    bump rows1 step
+    bump rows2 step
+    bump rows3 step
+    bump rows4 step
+    bump rows5 step
+    bump rows6 step
+    bump rows7 step
+    bump rows8 step
+    bump rows9 step
+    halt
+step:
+    jbit seen1 inc1
+    flip seen1
+inc1:
+    bump d1b0 show
+carry1:
+    jbit seen2 inc2
+    flip seen2
+inc2:
+    jbit d2b1 set2_1
+    jmp add2
+set2_1:
+    flip d2b1
+    jmp carry2
+add2:
+    bump d2b0 show
+    bump d2b1 show
+carry2:
+    jbit seen3 inc3
+    flip seen3
+inc3:
+    bump d3b0 show
+    bump d3b1 show
+carry3:
+    jbit seen4 inc4
+    flip seen4
+inc4:
+    jbit d4b2 set4_2
+    jmp add4
+set4_2:
+    flip d4b2
+    jmp carry4
+add4:
+    bump d4b0 show
+    bump d4b1 show
+    bump d4b2 show
+carry4:
+    jbit seen5 inc5
+    flip seen5
+inc5:
+    jbit d5b0 set5_0
+    jmp add5
+set5_0:
+    jbit d5b2 set5_2
+    jmp add5
+set5_2:
+    flip d5b0
+    flip d5b2
+    jmp carry5
+add5:
+    bump d5b0 show
+    bump d5b1 show
+    bump d5b2 show
+carry5:
+    jbit seen6 inc6
+    flip seen6
+inc6:
+    jbit d6b1 set6_1
+    jmp add6
+set6_1:
+    jbit d6b2 set6_2
+    jmp add6
+set6_2:
+    flip d6b1
+    flip d6b2
+    jmp carry6
+add6:
+    bump d6b0 show
+    bump d6b1 show
+    bump d6b2 show
+carry6:
+    halt

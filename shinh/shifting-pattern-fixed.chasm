@@ -1,0 +1,16 @@
+; Published examples. Each column gives one allowed input.
+.input 1 "#." "abcde" "golf.shinh.org"
+.input 15 eof eof eof
+read x
+beq x 35 result0
+beq x 97 result1
+out "golf.shinh.org\nggolf.shinh.or\nrggolf.shinh.o\norggolf.shinh.\n.orggolf.shinh\nh.orggolf.shi"
+out "n\nnh.orggolf.shi\ninh.orggolf.sh\nhinh.orggolf.s\nshinh.orggolf.\n.shinh.orggolf\nf.shinh.org"
+out "gol\nlf.shinh.orggo\nolf.shinh.orgg"
+halt
+result0:
+out "#.\n.#"
+halt
+result1:
+out "abcde\neabcd\ndeabc\ncdeab\nbcdea"
+halt

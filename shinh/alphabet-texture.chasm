@@ -1,0 +1,17 @@
+read unused eof eof
+out " Y X W V U T S R Q P O N M N O P Q R S T U V W X Y\n X W V U T S R Q P O N M L M N O P Q "
+out "R S T U V W X\n W V U T S R Q P O N M L K L M N O P Q R S T U V W\n V U T S R Q P O N M L "
+out "K J K L M N O P Q R S T U V\n U T S R Q P O N M L K J I J K L M N O P Q R S T U\n T S R Q "
+out "P O N M L K J I H I J K L M N O P Q R S T\n S R Q P O N M L K J I H G H I J K L M N O P Q"
+out " R S\n R Q P O N M L K J I H G F G H I J K L M N O P Q R\n Q P O N M L K J I H G F E F G H"
+out " I J K L M N O P Q\n P O N M L K J I H G F E D E F G H I J K L M N O P\n O N M L K J I H G"
+out " F E D C D E F G H I J K L M N O\n N M L K J I H G F E D C B C D E F G H I J K L M N\n M L"
+out " K J I H G F E D C B A B C D E F G H I J K L M\n N M L K J I H G F E D C B C D E F G H I "
+out "J K L M N\n O N M L K J I H G F E D C D E F G H I J K L M N O\n P O N M L K J I H G F E D "
+out "E F G H I J K L M N O P\n Q P O N M L K J I H G F E F G H I J K L M N O P Q\n R Q P O N M "
+out "L K J I H G F G H I J K L M N O P Q R\n S R Q P O N M L K J I H G H I J K L M N O P Q R S"
+out "\n T S R Q P O N M L K J I H I J K L M N O P Q R S T\n U T S R Q P O N M L K J I J K L M N"
+out " O P Q R S T U\n V U T S R Q P O N M L K J K L M N O P Q R S T U V\n W V U T S R Q P O N M"
+out " L K L M N O P Q R S T U V W\n X W V U T S R Q P O N M L M N O P Q R S T U V W X\n Y X W V"
+out " U T S R Q P O N M N O P Q R S T U V W X Y"
+halt

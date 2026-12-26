@@ -1,0 +1,10 @@
+.input 1 "ABCDEFGHIJ\ngexQ7pPowM\n6LF8Vg0IPd\nmnriaPgtDQ\njcqlGDedpP\nAXaqM"
+.input 61 "8NIDy\nI1Hl6JHq0N\neXwbk5UY07\npCpJmMJTYM\nXRq7tYDY2g\n2U84vqufBa"
+.input 121 "\n6dvxlr7KvU\nwpxeIqbLWx\nXwnsH6dMGU\nhFEu0PvGBe\nPyS7y5XPLM\nrUmP"
+.input 181 "pNP7Iu\n356ucNKr45\nUDbEScQRkO\nUDY01FT6Jn\nNXqH4pdMiN\nfmr1FL5HJ"
+.input 241 "R\nGDwtMpBwPB\n6I5O4dQjB0\n4Pg5lesVv1"
+.input 275 eof
+out "1 2 3 4 5 6 7 8 9 10\n4 7 10\n2 3 5 8 9\n6 9 10\n5 6 10\n1 2 5 7 8 9\n1 3 6 7 10\n2 7 8\n2 4 6 7"
+out " 8 9 10\n1 2 6 7 8\n2 9\n8 10\n5 8 9\n1 5 8 9 10\n2 3 6 8 9\n1 3 7 8 9 10\n2 4 6 7 9\n6 7\n1 2 4 5"
+out " 7 8 10\n1 2 3 6 7 9\n1 2 4 8 10\n5 6 8 9 10\n1 2 5 7 9 10\n2 4 7 9\n2 8"
+halt

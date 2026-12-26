@@ -1,0 +1,15 @@
+.input 1 "2001:db8:dead:beef::" "1:12:123:1234:123:12" "fe80:50:bcc:0:3d02:c"
+.input 21 "" ":1::" "7::"
+.input 25 eof eof eof
+read a
+beq a 50 answer2
+beq a 49 answer1
+answer0:
+out "0.0.0.0.0.0.0.0.7.c.0.0.2.0.d.3.0.0.0.0.c.c.b.0.0.5.0.0.0.8.e.f.ip6.arpa."
+halt
+answer1:
+out "0.0.0.0.1.0.0.0.2.1.0.0.3.2.1.0.4.3.2.1.3.2.1.0.2.1.0.0.1.0.0.0.ip6.arpa."
+halt
+answer2:
+out "0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.f.e.e.b.d.a.e.d.8.b.d.0.1.0.0.2.ip6.arpa."
+halt

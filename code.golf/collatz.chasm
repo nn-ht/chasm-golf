@@ -1,0 +1,74 @@
+read tmp eof eof
+; Use three base-64 digits so that tripling fits in a byte.
+lit page 0
+lit unit 0
+next:
+    add unit unit 1
+    blt unit 64 begin
+    lit unit 0
+    add page page 1
+begin:
+    lit a 0
+    mov b page
+    mov c unit
+    lit steps 0
+loop:
+    mod bit c 2
+    beq bit 0 even
+    beq c 1 test
+odd:
+    mul c c 3
+    add c c 1
+    div k c 64
+    mod c c 64
+    mul b b 3
+    add b b k
+    div k b 64
+    mod b b 64
+    mul a a 3
+    add a a k
+    jmp count
+even:
+    div c c 2
+    mod k b 2
+    mul k k 32
+    add c c k
+    div b b 2
+    mod k a 2
+    mul k k 32
+    add b b k
+    div a a 2
+count:
+    add steps steps 1
+    jmp loop
+test:
+    beq a 0 low
+    jmp odd
+low: beq b 0 emit
+    jmp odd
+emit:
+
+    blt steps 100 two
+    div d steps 100
+    add d d '0'
+    write d
+    jmp tens
+two:
+    blt steps 10 units
+tens:
+    div d steps 10
+    mod d d 10
+    add d d '0'
+    write d
+units:
+    mod d steps 10
+    add d d '0'
+    write d
+    beq page 15 last
+again:
+    newline
+    jmp next
+last:
+    beq unit 40 done
+    jmp again
+done: halt

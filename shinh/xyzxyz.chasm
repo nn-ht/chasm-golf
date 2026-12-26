@@ -1,0 +1,84 @@
+; With m = yz and q = x*m the product is 1001*q + 100*x*x.
+; Store each six-digit result as three base-100 digits and insert
+; it in order. q advances by x on each pass through the inner loop.
+.input 1 eof
+lit x 2
+pair root N N
+outer:
+    lit m 10
+    lit hi 0
+    mul lo x 10
+    mul square x x
+inner:
+    add t square hi
+    div carry t 10
+    mod ones t 10
+    add h lo carry
+    div ab h 10
+    mul v hi 10
+    add ab ab v
+    blt ab 10 advance
+    mod cd h 10
+    mul cd cd 10
+    add cd cd ones
+    mov prev root
+find:
+    cdr node prev
+    null node insert
+    car digits node
+    car v digits
+    blt ab v insert
+    blt v ab pass
+    cdr digits digits
+    car v digits
+    blt cd v insert
+    blt v cd pass
+    cdr v digits
+    blt lo v insert
+    beq v lo advance
+pass:
+    mov prev node
+    jmp find
+insert:
+    pair digits cd lo
+    pair digits ab digits
+    pair node digits node
+    setright prev node
+advance:
+    add m m 1
+    beq m 100 next
+    add lo lo x
+    blt lo 100 inner
+    sub lo lo 100
+    add hi hi 1
+    jmp inner
+next:
+    add x x 1
+    blt x 10 outer
+    cdr node root
+show:
+    car digits node
+    lit count 3
+part:
+    beq count 1 last
+    car v digits
+    cdr digits digits
+    jmp print
+last:
+    mov v digits
+print:
+    div t v 10
+    mod v v 10
+    add t t '0'
+    add v v '0'
+    write t
+    write v
+    sub count count 1
+    beq count 0 end
+    jmp part
+end:
+    cdr node node
+    null node done
+    newline
+    jmp show
+done: halt

@@ -1,0 +1,18 @@
+.input 1 65 65 84
+.input 2 "NARCHY GOLF\n" "BCDEFGHIJKLMNOPQRSTUVWXYZ\n" "WINKLE TWINKLE LITTLE STAR HOW I WONDER WHAT YOU ARE\n"
+.input 55 eof eof eof
+read last
+row:
+    lit c 'A'
+letter:
+    blt last c next
+    write c
+    add c c 1
+    jmp letter
+next:
+    read last
+    beq last 10 end
+    beq last eof end
+    newline
+    jmp row
+end: halt

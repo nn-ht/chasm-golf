@@ -1,0 +1,23 @@
+.input 1 "fare\npaar\nnags\nsics\nbown\nstow\nofay\ncars\npere\npram\nvile\nbabe\n" "conker\nsithen\ninlake\ntabued\ndanaid\nchahar\nbikies\nfossil\nketu" "blowlamp\nscabetic\nawearied\nflamberg\ncopopsia\nmortared\nseaboo"
+.input 61 "food\nengr\namus\nspur\nrote\ncund\nadit\ntony\n" "ba\ndrupel\nmelons\nskimpy\nscrear\nshabby\ncl" "ts\nprovokee\nquentise\nmoldmade\nanybodyd\na"
+.input 101 "" "eans\nwanner\nwhoosy\ntsadis\nskelet\ntweedy\nluteal\ndisarm\nkthibh" "capulco\nanodynic\nmisrhyme\nshoddily\npremiums\ntigrinya\nmicrobe"
+.input 161 "" "\nterass\nsalmon\n" "s\nfolacins\nmilitary\nreavouch\nforewent\nnextdoor\nhallmote\nport"
+.input 221 "" "" "esse\nmisoxene\nracemose\nunchurch\nsigniori\nprecited\n"
+.input 271 eof eof eof
+read a
+beq a 102 answer2
+beq a 99 answer1
+answer0:
+out "blowlamp\nslowltmp\nswowrtmp\nswowrtrp\nswpwrtrp\nswrwrtrp\nswrwrtts\nswrwrtts\nswrwttts\nswrwttt"
+out "s\nswywttys\nswywutys\nswywytys\nswywyyys\nswywyyyy\nswywyyyy\ntwywyyyy\ntwywyyyy\ntwywyyyy\ntwywy"
+out "yyy\ntwywyyyy\ntwywyyyy\ntwywyyyy\ntwywyyyy\ntwywyyyy\ntwywyyyy\ntwywyyyy\nuwywyyyy\nuwywyyyy\nuwy"
+out "wyyyy"
+halt
+answer1:
+out "conker\nsotker\nsotkkr\ntotukr\ntotukr\ntotukr\ntotuks\ntotuks\ntotuks\ntruuks\ntruuns\ntruupy\ntruu"
+out "py\ntruupy\ntruupy\nwruupy\nwruusy\nwsuusy\nwsuusy\nwwuusy\nwwuusy\nwwuusy\nwwuusy\nwwuusy\nwwuusy"
+halt
+answer2:
+out "fare\nparr\npars\nsirs\nsows\nstww\nstwy\nstwy\nstwy\nstwy\nvtwy\nvtwy\nvtwy\nvtwy\nvtwy\nvtwy\nvtwy\nvuw"
+out "y\nvuwy\nvuwy"
+halt

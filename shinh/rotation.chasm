@@ -1,0 +1,18 @@
+.input 1 "123\n456\n789\n" "abc\nh0d\ngfe\n" "Ana\nG3r\nyhc\n"
+.input 13 "" "abc\nh1d\ngfe\nabc\nh2d\ngfe\nabc\nh3d\ngfe\nabc\nh4d\ngfe\nabc\nh5d\ngfe\n" "olf\nc1A\nran\nhyG\nn4o\nAfl\narc\nl1h\noGy\nfAn\ny5a\nhcr\nGol\nr9f\nanA\n"
+.input 73 "" "abc\nh6d\ngfe\nabc\nh7d\ngfe\nabc\nh8d\ngfe\nabc\nh9d\ngfe\n" "chy\nA2G\nflo\nnar\no6c\nGyh\nlfA\nh5n\ncra\nyGo\na3l\nnAf\nrch\nf5y\nloG\n"
+.input 133 eof eof eof
+read a
+beq a 49 answer2
+beq a 97 answer1
+answer0:
+out "hyG\nc0A\nran\ncol\nr0f\nanA\nlfA\no0n\nGyh\nlar\no0c\nGyh\narc\nn0h\nAfy\nrGo\na0l\nnAf\nfAc\nl0h\noGy\nrch\n"
+out "a0y\nnoG\nnar\nA0c\nflh\nAna\nf0y\nloG\nyGo\nh0l\ncrf"
+halt
+answer1:
+out "abc\nh0d\ngfe\nhab\ng0c\nfed\ngha\nf0b\nedc\nfgh\ne0a\ndcb\nefg\nd0h\ncba\ndef\nc0g\nbah\ncde\nb0f\nahg\nbcd\n"
+out "a0e\nhgf\nabc\nh0d\ngfe\nhab\ng0c\nfed"
+halt
+answer2:
+out "698\n307\n214"
+halt

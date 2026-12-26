@@ -1,0 +1,117 @@
+; Trace each ring clockwise. The second hexagon of a side joins
+; adjacent even rings through the odd ring between them.
+read tmp eof eof
+lit bar '_'
+lit up '/'
+lit down 92
+lit blank ' '
+lit row 0
+line:
+    mov cells N
+    lit i 36
+pad:
+    pair cells blank cells
+    sub i i 1
+    beq i 0 start
+    jmp pad
+start:
+    lit r 0
+ring:
+    lit x 18
+    mul y r 2
+    sub y 16 y
+    lit side 0
+    mod odd r 2
+edge:
+    lit j 0
+step:
+    beq r 1 draw
+    beq j 1 bridge
+    beq odd 1 move
+    jmp draw
+bridge:
+    beq odd 0 move
+draw:
+    sub t row y
+    blt t 3 hit
+    jmp move
+hit:
+    mov p cells
+    lit i 1
+seek:
+    beq i x mark
+    cdr p p
+    add i i 1
+    jmp seek
+mark:
+    beq t 0 top
+    beq t 1 middle
+    setleft p down
+    cdr p p
+    setleft p bar
+    cdr p p
+    setleft p up
+    jmp move
+middle:
+    setleft p up
+    cdr p p
+    cdr p p
+    setleft p down
+    jmp move
+top:
+    cdr p p
+    setleft p bar
+move:
+    beq r 0 next
+    beq side 1 south
+    beq side 4 north
+    beq side 0 east
+    beq side 5 east
+    sub x x 2
+    jmp diagonal
+east:
+    add x x 2
+diagonal:
+    blt side 3 lower
+    sub y y 1
+    jmp advance
+lower:
+    add y y 1
+    jmp advance
+north:
+    sub y y 2
+    jmp advance
+south:
+    add y y 2
+advance:
+    add j j 1
+    blt j r step
+    add side side 1
+    blt side 6 edge
+next:
+    add r r 1
+    blt r 9 ring
+    lit spaces 0
+emit:
+    car ch cells
+    cdr cells cells
+    beq ch blank space
+flush:
+    beq spaces 0 visible
+    write blank
+    sub spaces spaces 1
+    jmp flush
+visible:
+    write ch
+    jmp more
+space:
+    add spaces spaces 1
+more:
+    null cells end
+    jmp emit
+end:
+    beq row 34 done
+    newline
+    add row row 1
+    jmp line
+done:

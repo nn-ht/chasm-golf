@@ -1,0 +1,54 @@
+.input 1 "easy cherry candy.jpg\nmint lolly.bmp\nnew apple candy.avif\npi" "wonderful mango refreshment.jpg\nwonderful mango lolly.png\npe" "new mint drink.jpg\nfinal apple lolly.jpg\ncherry candy.webp\nn"
+.input 61 "neapple chocolate.png\npineapple lolly.bmp\neasy cherry smooth" "ar drink.jpg\nnew mint candy.jpg\ngrape candy.avif\nwonderful a" "ew apple candy.webp\npear lolly.webp\ngreat pineapple drink.bm"
+.input 121 "ie.png\ngreat mint refreshment.jpg\nmango lolly.bmp\npineapple " "pple smoothie.jpg\ncherry drink.bmp\nmango refreshment.webp\nma" "p\nwonderful mint chocolate.jpg\nnew pear drink.webp\nmint choc"
+.input 181 "refreshment.avif\nwonderful cherry refreshment.bmp\npear refre" "ngo chocolate.webp\npineapple drink.avif\neasy apple smoothie." "olate.avif\nmint smoothie.bmp\ngreat apple chocolate.webp\ngrea"
+.input 241 "shment.jpg\nfinal cherry chocolate.webp\ngreat pear candy.bmp\n" "bmp\npineapple refreshment.avif\ncherry smoothie.avif\ngreat ch" "t mango smoothie.webp\nfinal mint refreshment.png\ncherry loll"
+.input 301 "wonderful mango lolly.jpg\nmango candy.png\nnew mint smoothie." "erry refreshment.webp\nwonderful apple candy.jpg\nnew mango ch" "y.png\nmango drink.bmp\napple smoothie.bmp\nwonderful pineapple"
+.input 361 "png\nwonderful grape drink.bmp\nwonderful cherry drink.webp\npe" "ocolate.webp\nwonderful apple lolly.bmp\neasy pineapple refres" " smoothie.bmp\neasy pear refreshment.jpg\napple drink.bmp\nfina"
+.input 421 "ar chocolate.webp\nfinal mint refreshment.bmp\nmango refreshme" "hment.jpg\nwonderful mint chocolate.png\nmango smoothie.png\nfi" "l apple drink.bmp\ncherry smoothie.webp\npineapple chocolate.a"
+.input 481 "nt.bmp\npear refreshment.avif\nnew pineapple refreshment.png\np" "nal mango smoothie.webp\nnew mint candy.png\neasy mint candy.j" "vif\nnew apple chocolate.bmp\nnew grape smoothie.webp\nmint smo"
+.input 541 "ineapple chocolate.webp\nfinal mint candy.png\nmango lolly.avi" "pg\npear drink.webp\ngreat mango drink.png\nnew mint chocolate." "othie.png\nmango candy.bmp\ncherry lolly.jpg\neasy mint chocola"
+.input 601 "f\neasy cherry chocolate.avif\nmint lolly.jpg\ngrape smoothie.a" "jpg\nnew grape refreshment.webp\ngreat pear lolly.bmp\nnew cher" "te.jpg\nmango refreshment.bmp\ngrape lolly.webp\neasy cherry sm"
+.input 661 "vif\nwonderful cherry drink.png\nnew mango refreshment.png\ngra" "ry candy.png\nwonderful pineapple chocolate.webp\napple smooth" "oothie.bmp\neasy apple refreshment.avif\ncherry candy.avif\nnew"
+.input 721 "pe candy.jpg\nwonderful cherry chocolate.bmp\ngreat pear choco" "ie.jpg\nfinal mango drink.webp\nwonderful apple drink.png\nwond" " apple drink.webp\napple candy.avif\ngreat pineapple smoothie."
+.input 781 "late.jpg\nwonderful apple smoothie.webp\nwonderful pear drink." "erful mango smoothie.png\nwonderful cherry refreshment.png\nne" "avif\nfinal mango drink.bmp\neasy mango refreshment.webp\nfinal"
+.input 841 "webp\nfinal mango candy.avif\neasy mint candy.avif\ngreat mint " "w apple refreshment.webp\npear drink.bmp\npear drink.avif\ncher" " apple candy.jpg\ncherry refreshment.jpg\npineapple lolly.bmp\n"
+.input 901 "lolly.bmp\ngreat cherry chocolate.bmp\neasy mango candy.webp\nn" "ry lolly.jpg\nfinal pineapple refreshment.jpg\nfinal pear smoo" "grape drink.avif\ngreat cherry chocolate.bmp\ngrape candy.jpg\n"
+.input 961 "ew apple smoothie.png\ngrape chocolate.png\ngreat grape chocol" "thie.jpg\nnew grape lolly.bmp\nwonderful pineapple drink.webp\n" "wonderful mango lolly.jpg\nnew mango chocolate.jpg\nwonderful "
+.input 1021 "ate.jpg\nmango smoothie.bmp\nwonderful grape lolly.png\napple c" "cherry lolly.bmp\nnew pineapple chocolate.png\nfinal mango cho" "pineapple refreshment.jpg\ngreat apple candy.avif\nnew pineapp"
+.input 1081 "hocolate.avif\nnew mint smoothie.avi" "colate.png\npineapple drink.png\neasy" "le candy.png\nfinal mango lolly.bmp\n"
+.input 1116 "f\nfinal mango smoothie.png\nwonderful pear chocolate.jpg\n" " pear lolly.jpg\neasy mango drink.avif\ngrape chocolate.png\n" ""
+.input 1174 eof eof eof
+read a
+beq a 101 answer2
+beq a 119 answer1
+answer0:
+out "NEWMIN~1.JPG\nFINALA~1.JPG\nCHERRY~1.WEB\nNEWAPP~1.WEB\nPEARLO~1.WEB\nGREATP~1.BMP\nWONDER~1.J"
+out "PG\nNEWPEA~1.WEB\nMINTCH~1.AVI\nMINTSM~1.BMP\nGREATA~1.WEB\nGREATM~1.WEB\nFINALM~1.PNG\nCHERRY~"
+out "1.PNG\nMANGOD~1.BMP\nAPPLES~1.BMP\nWONDER~1.BMP\nEASYPE~1.JPG\nAPPLED~1.BMP\nFINALA~1.BMP\nCHER"
+out "RY~2.WEB\nPINEAP~1.AVI\nNEWAPP~1.BMP\nNEWGRA~1.WEB\nMINTSM~1.PNG\nMANGOC~1.BMP\nCHERRY~1.JPG\nE"
+out "ASYMI~1.JPG\nMANGOR~1.BMP\nGRAPEL~1.WEB\nEASYCH~1.BMP\nEASYAP~1.AVI\nCHERRY~1.AVI\nNEWAPP~2.WE"
+out "B\nAPPLEC~1.AVI\nGREATP~1.AVI\nFINALM~1.BMP\nEASYMA~1.WEB\nFINALA~2.JPG\nCHERRY~2.JPG\nPINEAP~1"
+out ".BMP\nGRAPED~1.AVI\nGREATC~1.BMP\nGRAPEC~1.JPG\nWONDER~2.JPG\nNEWMAN~1.JPG\nWONDER~3.JPG\nGREAT"
+out "A~1.AVI\nNEWPIN~1.PNG\nFINALM~2.BMP"
+halt
+answer1:
+out "WONDER~1.JPG\nWONDER~1.PNG\nPEARDR~1.JPG\nNEWMIN~1.JPG\nGRAPEC~1.AVI\nWONDER~2.JPG\nCHERRY~1.B"
+out "MP\nMANGOR~1.WEB\nMANGOC~1.WEB\nPINEAP~1.AVI\nEASYAP~1.BMP\nPINEAP~2.AVI\nCHERRY~1.AVI\nGREATC~"
+out "1.WEB\nWONDER~3.JPG\nNEWMAN~1.WEB\nWONDER~1.BMP\nEASYPI~1.JPG\nWONDER~2.PNG\nMANGOS~1.PNG\nFINA"
+out "LM~1.WEB\nNEWMIN~1.PNG\nEASYMI~1.JPG\nPEARDR~1.WEB\nGREATM~1.PNG\nNEWMIN~2.JPG\nNEWGRA~1.WEB\nG"
+out "REATP~1.BMP\nNEWCHE~1.PNG\nWONDER~1.WEB\nAPPLES~1.JPG\nFINALM~2.WEB\nWONDER~3.PNG\nWONDER~4.PN"
+out "G\nWONDER~5.PNG\nNEWAPP~1.WEB\nPEARDR~1.BMP\nPEARDR~1.AVI\nCHERRY~1.JPG\nFINALP~1.JPG\nFINALP~2"
+out ".JPG\nNEWGRA~1.BMP\nWONDER~2.WEB\nCHERRY~2.BMP\nNEWPIN~1.PNG\nFINALM~1.PNG\nPINEAP~1.PNG\nEASYP"
+out "E~1.JPG\nEASYMA~1.AVI\nGRAPEC~1.PNG"
+halt
+answer2:
+out "EASYCH~1.JPG\nMINTLO~1.BMP\nNEWAPP~1.AVI\nPINEAP~1.PNG\nPINEAP~1.BMP\nEASYCH~1.PNG\nGREATM~1.J"
+out "PG\nMANGOL~1.BMP\nPINEAP~1.AVI\nWONDER~1.BMP\nPEARRE~1.JPG\nFINALC~1.WEB\nGREATP~1.BMP\nWONDER~"
+out "1.JPG\nMANGOC~1.PNG\nNEWMIN~1.PNG\nWONDER~2.BMP\nWONDER~1.WEB\nPEARCH~1.WEB\nFINALM~1.BMP\nMANG"
+out "OR~1.BMP\nPEARRE~1.AVI\nNEWPIN~1.PNG\nPINEAP~1.WEB\nFINALM~1.PNG\nMANGOL~1.AVI\nEASYCH~1.AVI\nM"
+out "INTLO~1.JPG\nGRAPES~1.AVI\nWONDER~1.PNG\nNEWMAN~1.PNG\nGRAPEC~1.JPG\nWONDER~3.BMP\nGREATP~1.JP"
+out "G\nWONDER~2.WEB\nWONDER~3.WEB\nFINALM~1.AVI\nEASYMI~1.AVI\nGREATM~1.BMP\nGREATC~1.BMP\nEASYMA~1"
+out ".WEB\nNEWAPP~1.PNG\nGRAPEC~1.PNG\nGREATG~1.JPG\nMANGOS~1.BMP\nWONDER~2.PNG\nAPPLEC~1.AVI\nNEWMI"
+out "N~1.AVI\nFINALM~2.PNG\nWONDER~2.JPG"
+halt

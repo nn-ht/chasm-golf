@@ -1,0 +1,29 @@
+.input 1 "vnz ivnzm baivnzmc\nlu osxl kosxlu\nlk xnkrs\nbr rwbox nnrwboxj" "zgw xzgwlj gxzgwljge uygxzgwljgef jiuygxzgwljgefrn nrjiuygxz" "tf igimg\nss issc eisscz kfeiawcze gkfeissczex ygkfeissczexj\n"
+.input 61 "\njik lajikc\nopg zjxpk\nkou akouk\nolez iolezm ilolezwl\nxmc gkx" "gwljgefrnx\nzdv hzdvww bhzdvwwf yubhzdvwwfr uyubhzdvwwfrf gtu" "tst gtsth zqgtsthk\nzag whzagv edhzagko fedhzagkooe sfedhzagk"
+.input 121 "mcee vgkxmceewx\ngn lorc" "yubhzdvwwfrfxh\ncdxx qcd" "ooeu\nopjj ropjjps zurop"
+.input 144 "" "xxxm mcqcdxxxmf vbukqcdxxxmchf\ngg mggoo umggoog rsmggoowxv p" "jjpsx fzuropjjpsxd dsfzuiopjjiqxdl\nzzz wzzzkn mxwzzzkna\nwt z"
+.input 204 "" "rumggoogxvcs\nqi cdqio ecdqiob nmecdqioba jnmecdqiobave\nab la" "isk\ncav zcavgg czcavgga ygczcavggamv umygczcavggamvy\noa moaz"
+.input 264 "" "bm ulabmy equlabmyl nnequlabmpla qnnequlabmylamu\ntzaq etzaqm" "g iqmoazgba nwiqmoazgbad\njskc gggtiafa\nbfc dbfcw\nxll jxllpn "
+.input 324 "" "s qezrmhmsbr zqetzaqmsbru bzqetzaqmsbrub\nycq zlycqle ggzlycq" "yljxllpnd tayljxllpndk\nsti ovstiu mderstint\noso aosoaa wraos"
+.input 384 "" "lei yggzlycqleihh lffggzlycqleivgv exlfyggzlycqleihhvlp\nhr j" "oaapf xiwraosoaapfv yqxiwraosoaapfvtg bdyqxiwraosoaapfvtgb\nm"
+.input 444 "" "nhrwl xijnhrwlv vxijnhrwlvn\nyke uyked truwzadfh ytruykedfhti" "zvl hrlbavq nhrlbavqe dnhrlbavqeje\nirbp akirbpzc aakirbpzcn "
+.input 504 "" " lytruykedfhtit\ngcna agcnaz aowgcnawzs taowgcnawzsoj\nim zimv" "traakhvvnzcniw\nhvf yshvff tlyshvffwg itlyshvffwgt aitlyshvff"
+.input 564 "" "z izimvzx fzizimvzxb tfzizimvzxbni\nwxib bqthanhi isbqthanhiq" "wgty qaitlyshvffwgtyzl\nbsh sbshr ugbshrl\nwba yewbaip ladwbax"
+.input 624 "" " ojisbqthanhiqj\ngkt acgkti daacgktipf exdaacgktipfup\nrrh sqr" "ix lladwbaxixei glladwbaxixeil\nooui xgoouilm toxgoouilmn lyt"
+.input 684 "" "rhu bmsqrrhug gsbmsqrrhugq dngsbmsqrrhugqq xdngsbmwhrrhbgqqd" "oxggcoglmnjn\nljq xmbfc ixljqclj kvixljqcljp dkvixljqcljpja i"
+.input 744 "" "" "dkvixljqcljpjat\nzamb jhzambn ajhzambnmj uajhzambnmjxo ouajhz"
+.input 804 "" "" "ambnmjxoz\nghy lghyju\nkhi odjotvj yhodjotvjve\nrvt trvto uugrv"
+.input 864 "" "" "teb suugrvteba essuugrvtebamk pessuugrvtebamkib"
+.input 911 eof eof eof
+read a
+beq a 118 answer2
+beq a 122 answer1
+answer0:
+out "NO\nNO\nYES\nNO\nNO\nYES\nNO\nYES\nYES\nNO\nYES\nYES\nNO\nYES\nNO\nNO\nYES\nNO\nNO\nNO\nNO\nYES\nYES\nNO\nNO"
+halt
+answer1:
+out "YES\nYES\nNO\nNO\nYES\nNO\nNO\nNO\nYES\nNO\nNO\nYES\nNO\nYES\nNO"
+halt
+answer2:
+out "YES\nNO\nNO\nNO\nYES\nNO\nYES\nNO\nYES\nNO"
+halt

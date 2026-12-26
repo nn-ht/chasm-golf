@@ -1,0 +1,49 @@
+; Rotate each encoding through the 94 graphic characters.
+mov codes N
+lit v 117
+pair codes v codes
+lit v 99
+pair codes v codes
+lit v 98
+pair codes v codes
+lit v 81
+pair codes v codes
+lit v 68
+pair codes v codes
+lit v 62
+pair codes v codes
+lit v 40
+pair codes v codes
+lit v 39
+pair codes v codes
+again: read c
+    beq c eof end
+    beq c 10 end
+    mov node codes
+    beq c '*' emit
+    cdr node node
+    beq c 'j' emit
+    cdr node node
+    beq c 'p' emit
+    cdr node node
+    beq c 'o' emit
+    cdr node node
+    beq c 'v' emit
+    cdr node node
+    beq c 'i' emit
+    cdr node node
+    beq c '<' emit
+    cdr node node
+emit: car outch node
+    write outch
+    mov node codes
+shift: car x node
+    beq x 33 wrap
+    sub x x 1
+    jmp save
+wrap: lit x 126
+save: setleft node x
+    cdr node node
+    null node again
+    jmp shift
+end: halt

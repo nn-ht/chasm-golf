@@ -1,0 +1,54 @@
+.input 1 "Rock Rock\nRock Paper\nRock Scissors\nPaper Rock\nPaper Paper\nPa" "Rock Rock\nPaper Scissors\nPaper Paper\nScissors Paper\nPaper Sc" "Paper Rock\nPaper Scissors\nPaper Paper\nPaper Scissors\nScissor"
+.input 61 "per Scissors\nScissors Rock\nScissors Paper\nScissors Scissors\n" "issors\nScissors Paper\nRock Paper\nRock Paper\nPaper Scissors\nR" "s Scissors\nRock Scissors\nPaper Paper\nScissors Rock\nRock Pape"
+.input 121 "" "ock Scissors\nRock Scissors\nPaper Rock\nRock Rock\nScissors Sci" "r\nRock Scissors\nScissors Paper\nRock Paper\nScissors Scissors\n"
+.input 181 "" "ssors\nRock Rock\nPaper Paper\nRock Rock\nPaper Paper\nPaper Rock" "Rock Scissors\nPaper Rock\nRock Paper\nRock Scissors\nPaper Scis"
+.input 241 "" "\nRock Scissors\nScissors Paper\nScissors Scissors\nRock Rock\nRo" "sors\nPaper Rock\nScissors Scissors\nScissors Scissors\nRock Sci"
+.input 301 "" "ck Paper\nScissors Rock\nPaper Scissors\nScissors Rock\nScissors" "ssors\nScissors Scissors\nScissors Paper\nRock Paper\nScissors S"
+.input 361 "" " Rock\nScissors Rock\nScissors Scissors\nScissors Paper\nScissor" "cissors\nRock Rock\nPaper Rock\nPaper Scissors\nPaper Scissors\nR"
+.input 421 "" "s Paper\nRock Scissors\nPaper Paper\nRock Scissors\nScissors Roc" "ock Paper\nScissors Paper\nPaper Rock\nPaper Rock\nScissors Scis"
+.input 481 "" "k\nScissors Rock\nScissors Rock\nScissors Scissors\nPaper Paper\n" "sors\nScissors Scissors\nScissors Scissors\nScissors Rock\nPaper"
+.input 541 "" "Scissors Scissors\nPaper Paper\nPaper Rock\nScissors Scissors\nR" " Scissors\nPaper Rock\nPaper Rock\nScissors Paper\nRock Paper\nSc"
+.input 601 "" "ock Rock\nPaper Paper\nRock Paper\nRock Scissors\nScissors Rock\n" "issors Scissors\nRock Scissors\nPaper Paper\nScissors Paper\nPap"
+.input 661 "" "Rock Rock\nScissors Rock\nRock Scissors\nScissors Rock\nRock Pap" "er Paper\nScissors Rock\nPaper Paper\nScissors Scissors\nPaper S"
+.input 721 "" "er\nRock Paper\nRock Scissors\nPaper Rock\nRock Paper\nPaper Scis" "cissors\nPaper Rock\nRock Scissors\nRock Rock\nScissors Rock\nPap"
+.input 781 "" "sors\nPaper Scissors\nScissors Rock\nPaper Scissors\nScissors Pa" "er Scissors\nPaper Scissors\nScissors Rock\nPaper Scissors\nPape"
+.input 841 "" "per\nRock Scissors\nPaper Paper\nPaper Scissors\nPaper Scissors\n" "r Paper\nPaper Scissors\nScissors Paper\nPaper Paper\nRock Rock\n"
+.input 901 "" "Rock Rock\nRock Paper\nPaper Paper\nPaper Rock\nRock Scissors\nSc" "Rock Rock\nPaper Paper\nScissors Rock\nRock Paper\nScissors Rock"
+.input 961 "" "issors Scissors\nRock Paper\nPaper Rock\nScissors Scissors\nRock" "\nPaper Scissors\nScissors Scissors\nScissors Paper\nPaper Rock\n"
+.input 1021 "" " Rock\nRock Paper\nScissors Rock\nPaper Scissors\nRock Paper\nSci" "Rock Rock\nRock Scissors\nScissors Rock\nScissors Paper\nPaper S"
+.input 1081 "" "ssors Scissors\nRock Scissors\nPaper Rock\nPaper Paper\nRock Sci" "cissors\nPaper Paper\nPaper Paper\nRock Scissors\nRock Rock\nRock"
+.input 1141 "" "ssors\nPaper Rock\nPaper Paper\nScissors Rock\nPaper Rock\nPaper " " Paper\nRock Scissors\nScissors Scissors\nRock Scissors\nRock Pa"
+.input 1201 "" "Paper\nRock Rock\nPaper Paper\nRock Scissors\nPaper Rock\nPaper P" "per\nPaper Scissors\nScissors Paper\nScissors Paper\nScissors Ro"
+.input 1261 "" "aper\nScissors Scissors\nPaper Rock\nRock Rock\nRock Rock\n" "ck\nRock Rock\nRock Rock\nPaper Scissors\nPaper Paper\nRock Sciss"
+.input 1321 "" "" "ors\nRock Scissors\nRock Paper\nRock Scissors\n"
+.input 1364 eof eof eof
+read a
+read b 10
+beq a 82 case82
+jmp answer0
+case82:
+beq b 82 answer1
+jmp answer2
+answer0:
+out "Paper\nScissors\nPaper\nScissors\nScissors\nRock\nPaper\nRock\nPaper\nRock\nScissors\nPaper\nScissor"
+out "s\nRock\nPaper\nPaper\nRock\nScissors\nPaper\nScissors\nScissors\nRock\nScissors\nScissors\nPaper\nSc"
+out "issors\nRock\nPaper\nScissors\nScissors\nPaper\nScissors\nPaper\nPaper\nScissors\nScissors\nScissor"
+out "s\nRock\nScissors\nPaper\nPaper\nScissors\nPaper\nScissors\nRock\nPaper\nScissors\nPaper\nRock\nPaper"
+out "\nScissors\nScissors\nPaper\nRock\nRock\nRock\nScissors\nScissors\nRock\nScissors\nPaper\nScissors\nS"
+out "cissors\nPaper\nRock\nRock\nPaper\nRock\nPaper\nRock\nScissors\nScissors\nScissors\nPaper\nRock\nRock"
+out "\nRock\nScissors\nScissors\nPaper\nPaper\nRock\nRock\nPaper\nRock\nScissors\nRock\nPaper\nScissors\nSc"
+out "issors\nScissors\nRock\nRock\nRock\nScissors\nPaper\nRock\nRock\nPaper\nRock"
+halt
+answer1:
+out "Rock\nPaper\nRock\nPaper\nPaper\nScissors\nRock\nScissors\nScissors"
+halt
+answer2:
+out "Rock\nScissors\nPaper\nScissors\nScissors\nScissors\nPaper\nPaper\nScissors\nRock\nRock\nPaper\nRock"
+out "\nScissors\nRock\nPaper\nRock\nPaper\nPaper\nRock\nScissors\nScissors\nRock\nPaper\nRock\nScissors\nRo"
+out "ck\nRock\nRock\nScissors\nScissors\nScissors\nRock\nPaper\nRock\nRock\nRock\nRock\nScissors\nPaper\nSc"
+out "issors\nPaper\nPaper\nScissors\nRock\nPaper\nPaper\nRock\nRock\nRock\nRock\nRock\nRock\nPaper\nPaper\nR"
+out "ock\nPaper\nPaper\nScissors\nScissors\nRock\nScissors\nScissors\nRock\nPaper\nScissors\nScissors\nRo"
+out "ck\nPaper\nPaper\nPaper\nRock\nScissors\nPaper\nPaper\nScissors\nRock\nPaper\nRock\nScissors\nPaper\nS"
+out "cissors\nRock\nPaper\nPaper\nRock\nPaper\nPaper\nRock\nPaper\nPaper\nRock\nPaper\nRock\nPaper\nPaper\nS"
+out "cissors\nPaper\nRock\nRock"
+halt

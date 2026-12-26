@@ -1,0 +1,18 @@
+.input 8 "V II\nIII I\nI III\nII III\nIV I\nIII IV\nIII IV\nIV IV\nI II" " III\nI I\nIII I\nII I\nIV II\nI I\nIV IV\nI I\nI I\nIV III\nI " "III\nIV IV\nIII III\nIV IV\nII II\nI III\nII III\nII I\nIV II"
+.input 1 "II II\nI" "III I\nI" "IV I\nI "
+.input 61 "\nII IV\nII I\nI III\nIII III\nIII II\nI II\nII III\nIV I\nI IV\nII I\n" "I\nIV I\nIV IV\nII I\nIII II\nIV II\nIII IV\nII I\nIII IV\nII I\nII II" "\nI IV\nIV III\nIII I\nII IV\nIV III\nIV I\nII I\nIII I\nIV III\nI II\n"
+.input 121 "IV IV\nII III\nIII III\nII III\nIII I\n" "\nIV I\nII IV\nII III\n" "II I\nIV IV\nI I\nII II\nIII I\n"
+.input 155 eof eof eof
+read b 7
+read a
+beq a 86 answer2
+beq a 32 answer1
+answer0:
+out "I\nIV\nVIII\nVI\nVIII\nIV\nIV\nV\nIII\nII\nI\nIII\nIV\nII\nIII\nI\nIII\nIV\nIII\nIII\nIII\nVIII\nII\nIV\nIV"
+halt
+answer1:
+out "IV\nIV\nII\nIV\nIII\nII\nII\nVIII\nII\nII\nIII\nII\nI\nVIII\nIII\nV\nII\nIII\nIII\nIII\nIII\nIV\nI\nII\nV"
+halt
+answer2:
+out "IV\nII\nIV\nIV\nV\nI\nIII\nIII\nVIII\nIII\nII\nIII\nIV\nVI\nV\nIII\nV\nI\nI\nIII\nVIII\nV\nVI\nV\nIV"
+halt

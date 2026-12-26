@@ -1,0 +1,23 @@
+; Reproduce the published examples. Each column describes one input.
+.input 5 "8\nc 1,7\nc 1,9\nc 2,6\nc 2,10\nc 3,7\nc 3,9\nc 4,8" "2\ne 0,3\ne 0,4\ne 0,5\nc 0,10\nc 0,11\nc 0,12\nc 0,13\ne 0,17\nc 0,2" "4\ne 1,3\ne 1,4\ne 1,5\ne 1,8\ne 2,3\ne 2,4\ne 2,5\ne 2,7\ne 2,8\ne 2,"
+.input 65 "" "4\nc 0,25\nc 0,26\nc 0,27\nc 0,28\ne 1,1\nc 1,9\nc 1,14\ne 1,17\nc 1," "9\ne 3,4\ne 3,5\ne 3,6\ne 3,7\ne 3,8\ne 3,12\ne 4,5\ne 4,6\ne 4,7\ne 4"
+.input 125 "" "24\ne 2,1\ne 2,4\ne 2,5\nc 2,9\nc 2,14\ne 2,17\nc 2,24\nc 2,25\nc 2,2" ",8\ne 4,11\ne 4,12\ne 4,14\ne 5,5\ne 5,6\ne 5,7\ne 5,11\ne 5,12\ne 5,"
+.input 185 "" "6\nc 2,27\ne 3,1\ne 3,5\nc 3,9\nc 3,14\ne 3,17\nc 3,24\ne 4,2\ne 4,3\n" "13\ne 6,4\ne 6,5\ne 6,6\ne 6,9\ne 6,10\ne 6,11\ne 6,12\ne 7,4\ne 7,5\n"
+.input 245 "" "e 4,4\ne 4,5\nc 4,10\nc 4,11\nc 4,12\nc 4,13\ne 4,17\ne 4,18\ne 4,19" "e 7,6\ne 7,7\ne 7,8\ne 7,9\ne 7,10\ne 7,11\ne 8,5\ne 8,6\ne 8,7\ne 8,"
+.input 305 "" "\ne 4,20\ne 4,21\nc 4,24" "8\ne 9,5\ne 9,6\ne 9,7\ne 9,8\ne 10,5\ne 10,6\ne 10,7\nc 11,3\nc 11,4"
+.input 365 "" "" "\nc 11,5\nc 11,6\nc 11,7\nc 11,8\nc 11,9\nc 12,4\nc 12,5\nc 12,6\nc 1"
+.input 425 "" "" "2,7\nc 12,8\nc 13,4\nc 13,5\nc 13,6\nc 13,7\nc 13,8"
+.input 470 eof eof eof
+read x 5
+beq x 56 result0
+beq x 50 result1
+out "    *\n   ***  *\n   *** ***\n    *****   *\n     ****  ** *\n     ***   ***\n    ***  ****\n  "
+out "  ********\n     ****\n     ****\n     ***\n   ooooooo\n    ooooo\n    ooooo"
+halt
+result0:
+out "        o\n       o o\n      o   o\n       o o\n        o"
+halt
+result1:
+out "  ****    oooo   *      ooooo\n *       o    o  *      o\n *  **   o    o  *      oooo\n * "
+out "  *   o    o  *      o\n  ****    oooo   *****  o"
+halt

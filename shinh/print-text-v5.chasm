@@ -1,0 +1,13 @@
+read x eof eof
+out "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus interdum justo et eli"
+out "t tempor, a ullamcorper eros consectetur. Proin posuere posuere tincidunt. Nam consectet"
+out "ur augue enim, non porta est placerat ut. Suspendisse sed pretium diam. Vestibulum digni"
+out "ssim vehicula lacus at viverra. Proin laoreet nibh est, sit amet malesuada nisl feugiat "
+out "vel. Duis tempor pellentesque ligula, sit amet tincidunt nibh commodo eget. Mauris aliqu"
+out "et arcu at gravida rhoncus. Suspendisse varius, lorem molestie euismod volutpat, erat tu"
+out "rpis faucibus purus, non tempus neque sapien nec quam. Curabitur risus tellus, placerat "
+out "bibendum gravida a, dictum vitae risus. Maecenas dapibus, tortor in eleifend vulputate, "
+out "est massa mollis sapien, nec gravida urna urna non mauris. Morbi tempus varius neque, et"
+out " facilisis magna sagittis eget. Curabitur a nunc quis orci condimentum luctus eget at el"
+out "it. Quisque venenatis sagittis tincidunt."
+halt

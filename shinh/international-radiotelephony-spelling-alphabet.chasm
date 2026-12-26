@@ -1,0 +1,48 @@
+.input 1 "abcdefghijklmnopqrstuvwxyz\n" "This is a golf server. You " "Alpha Bravo Charlie Delta E"
+.input 28 "" "can enjoy short coding here in several languages (106 langua" "cho Foxtrot Golf Hotel India Juliet Kilo Lima Mike November "
+.input 88 "" "ges). The purpose of this server is not serious competition." "Oscar Papa Quebec Romeo Sierra Tango Uniform Victor Whiskey "
+.input 148 "" " Joke problems are welcomed and you can speak freely about p" "X-ray Yankee Zulu\n"
+.input 208 "" "roblems and can release spoilers. For serious competition wi" ""
+.input 268 "" "th ranking, enter Code Golf.\n" ""
+.input 297 eof eof eof
+read a
+beq a 97 answer2
+beq a 84 answer1
+answer0:
+out "Alpha Lima Papa Hotel Alpha   Bravo Romeo Alpha Victor Oscar   Charlie Hotel Alpha Romeo"
+out " Lima India Echo   Delta Echo Lima Tango Alpha   Echo Charlie Hotel Oscar   Foxtrot Osca"
+out "r X-ray Tango Romeo Oscar Tango   Golf Oscar Lima Foxtrot   Hotel Oscar Tango Echo Lima "
+out "  India November Delta India Alpha   Juliet Uniform Lima India Echo Tango   Kilo India L"
+out "ima Oscar   Lima India Mike Alpha   Mike India Kilo Echo   November Oscar Victor Echo Mi"
+out "ke Bravo Echo Romeo   Oscar Sierra Charlie Alpha Romeo   Papa Alpha Papa Alpha   Quebec "
+out "Uniform Echo Bravo Echo Charlie   Romeo Oscar Mike Echo Oscar   Sierra India Echo Romeo "
+out "Romeo Alpha   Tango Alpha November Golf Oscar   Uniform November India Foxtrot Oscar Rom"
+out "eo Mike   Victor India Charlie Tango Oscar Romeo   Whiskey Hotel India Sierra Kilo Echo "
+out "Yankee   X-ray - Romeo Alpha Yankee   Yankee Alpha November Kilo Echo Echo   Zulu Unifor"
+out "m Lima Uniform"
+halt
+answer1:
+out "Tango Hotel India Sierra   India Sierra   Alpha   Golf Oscar Lima Foxtrot   Sierra Echo "
+out "Romeo Victor Echo Romeo .   Yankee Oscar Uniform   Charlie Alpha November   Echo Novembe"
+out "r Juliet Oscar Yankee   Sierra Hotel Oscar Romeo Tango   Charlie Oscar Delta India Novem"
+out "ber Golf   Hotel Echo Romeo Echo   India November   Sierra Echo Victor Echo Romeo Alpha "
+out "Lima   Lima Alpha November Golf Uniform Alpha Golf Echo Sierra   ( 1 0 6   Lima Alpha No"
+out "vember Golf Uniform Alpha Golf Echo Sierra ) .   Tango Hotel Echo   Papa Uniform Romeo P"
+out "apa Oscar Sierra Echo   Oscar Foxtrot   Tango Hotel India Sierra   Sierra Echo Romeo Vic"
+out "tor Echo Romeo   India Sierra   November Oscar Tango   Sierra Echo Romeo India Oscar Uni"
+out "form Sierra   Charlie Oscar Mike Papa Echo Tango India Tango India Oscar November .   Ju"
+out "liet Oscar Kilo Echo   Papa Romeo Oscar Bravo Lima Echo Mike Sierra   Alpha Romeo Echo  "
+out " Whiskey Echo Lima Charlie Oscar Mike Echo Delta   Alpha November Delta   Yankee Oscar U"
+out "niform   Charlie Alpha November   Sierra Papa Echo Alpha Kilo   Foxtrot Romeo Echo Echo "
+out "Lima Yankee   Alpha Bravo Oscar Uniform Tango   Papa Romeo Oscar Bravo Lima Echo Mike Si"
+out "erra   Alpha November Delta   Charlie Alpha November   Romeo Echo Lima Echo Alpha Sierra"
+out " Echo   Sierra Papa Oscar India Lima Echo Romeo Sierra .   Foxtrot Oscar Romeo   Sierra "
+out "Echo Romeo India Oscar Uniform Sierra   Charlie Oscar Mike Papa Echo Tango India Tango I"
+out "ndia Oscar November   Whiskey India Tango Hotel   Romeo Alpha November Kilo India Novemb"
+out "er Golf ,   Echo November Tango Echo Romeo   Charlie Oscar Delta Echo   Golf Oscar Lima "
+out "Foxtrot ."
+halt
+answer2:
+out "Alpha Bravo Charlie Delta Echo Foxtrot Golf Hotel India Juliet Kilo Lima Mike November O"
+out "scar Papa Quebec Romeo Sierra Tango Uniform Victor Whiskey X-ray Yankee Zulu"
+halt

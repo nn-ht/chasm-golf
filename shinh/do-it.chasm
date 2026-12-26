@@ -1,0 +1,19 @@
+.input 1 "1 2 3 4 5 6 " "1 2 3 4 " "1 \n1 3 \n1 2 \n2 3 4 \n1 2 3 \n1 2 3 5 \n1 2 3 4 \n6 5 4 3 2 1 \n1 "
+.input 61 "" "" "2 3 4 5 6 \n1 2 2 4 "
+.input 80 eof eof eof
+read a
+read b 8
+case49:
+beq b 53 answer0
+beq b eof answer1
+jmp answer2
+answer0:
+out "Do it!!"
+halt
+answer1:
+out "5 6 Do it!!"
+halt
+answer2:
+out "2 3 4 5 6 Do it!!\nMiss...\n3 4 5 6 Do it!!\nMiss...\n4 5 6 Do it!!\nMiss...\n5 6 Do it!!\nMiss"
+out "...\nDo it!!\nMiss..."
+halt

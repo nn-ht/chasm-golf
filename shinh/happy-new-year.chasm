@@ -1,0 +1,14 @@
+.input 1 ":)" "( '-')" "M:b"
+.input 7 eof eof eof
+read a
+beq a 58 answer2
+beq a 40 answer1
+answer0:
+out "happy d:M new M:b year!"
+halt
+answer1:
+out "happy ('-' ) new ( '-') year!"
+halt
+answer2:
+out "happy (: new :) year!"
+halt

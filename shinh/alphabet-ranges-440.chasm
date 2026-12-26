@@ -1,0 +1,31 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "ghijklmnopBCJVWXYZ\naqrstuvwxyzABCDEFGHINPQRXYZ\nabglmnopqrstu" "fgijtABCDEFGHIJMNOX\nabcdejpqrstuvwxyzABCDIJMN\nabefghijklmnop" "hijklmnouvxBMNOPQSTUVWXYZ\nabcdefgstvwxyzACDEFGHINOPQRS\nhijkl"
+.input 61 "vwxzABCDHIJKPZ\nabcdijknopqrstuvwxyzABCDEFGHIJKLMNOPQRS\nlquvM" "qrstuvwxzHVWXY\ndefghijklmnoqvwxyzABCDEFGHIJKLMNOPQRSVWXZ\ncde" "mnopqrsxyzABCGHIJKLNOPWX\ncdefghijklmxyzHIJKLMNOPQRUWX\nefghil"
+.input 121 "NPRSTUVWXYZ\nacefghijklmnopqyzABCDKLPQRSTUV\nbchvDFGHIJKLMNOPQ" "fghijzABCDEFNOPQRSTWXYZ\nabcijnrBCDEFGHIJLMNOPQRSTUV\nnopqrstu" "mnopEFGIJKLMNOPQRSTXYZ\nabdefghijklmnopqvHLMNOPQTUVWX\ncstwxyz"
+.input 181 "RSTVWXYZ\nabelmvwxyzABCDEFIS\nklmnopqrsDESTUVW\ndefghijklmnopqr" "vEFGMNOPQRXYZ\ndefmnpqrstuvwxyDEOPQRSTUVWXY\nmnoptuvwLMNOPQRST" "ABCDEFLPQRTXY\nmnopqrsxyzABDEFIJKLMNOQRST\nbcklmopqrstuvyzABCD"
+.input 241 "stuvwxyzABCDEFGHIJKLMNOPQWXY\nbcdefghijklmnopqrstuvwxyzABCDEF" "U\npqrwxCDFGHIOPQYZ\nabxyzABCEFGHIJKLOTUVWXYZ\nadefhijklmnpqrvw" "EFGHIJTUV\nabghijklmntuvwABCDEFGHKLMNZ\nabcdefghijtuvEFGHKLMNO"
+.input 301 "GHISTU\nbcdefghijnovwxyzABCDEGHIJKLMNOPQRSTU\nabcdefghijklmnop" "xyzABCTUZ\naghijklmrsuvwEFGHIJKLQRSTUV\nvwyDEFGHIJKLMNOPQRSTUV" "PQRSTVWXYZ\nabcdijklmuvwxyzABCDEFGHRSVWXYZ\nabcdeyzABCDEFGHIVW"
+.input 361 "qrzAIJKLMNOWXYZ\nbcijklopqrsvwxyzABCDMNOPQRSTUVWXYZ\nabcdefghi" "WYZ\nanuvyzAEFGHIJQUVWXYZ\nabdlmnopqruvTU\ntNOPQRSTUVWX\nabcdefg" "YZ\nabcdefklmnopqWXY\nadehijklmnopqrstuvwxyHIJKLMNOP\nabcdefghi"
+.input 421 "jklmnopqrstuvwxyzJKPQRST\nbcdeflmqrsBCDEFLMNOP\nmnoxIJKLMNOPQX" "hijklmnDERSTUVWXYZ\nabcdefghijklmnstuvyzGHIJKLMQRSXYZ\nabcdefl" "nopqrstuvzABCDEFVWXYZ\nabcdefghijkltuvwxyzCDHVWXYZ\nacghijklmo"
+.input 481 "Y\nghjklmnozABCDEFGHIJKLOPSTU\ntuzABCDEFKLMNPQSTUVWXY\ncdhijklm" "mnopqrvwIJKNOPQRSTUVWXYZ" "pquvwxzABCDN\nfghijklmnopqrstuvBCDEHIJNZ\nabcdefghijkNOPQRSTUV"
+.input 541 "nopqrsQRS" "" "WXYZ"
+.input 550 eof eof eof
+read x
+beq x 103 result0
+beq x 102 result1
+out "h-ouvxBM-QS-Z\na-gstv-zAC-IN-S\nh-sx-zA-CG-LN-PWX\nc-mx-zH-RUWX\ne-il-pE-GI-TX-Z\nabd-qvHL-QT"
+out "-X\ncstw-zA-FLP-RTXY\nm-sx-zABD-FI-OQ-T\nbck-mo-vyzA-JT-V\nabg-nt-wA-HK-NZ\na-jt-vE-HK-TV-Z\na"
+out "-di-mu-zA-HRSV-Z\na-eyzA-IVWYZ\na-fk-qW-Y\nadeh-yH-P\na-in-vzA-FV-Z\na-lt-zCDHV-Z\nacg-mo-qu-x"
+out "zA-DN\nf-vB-EH-JNZ\na-kN-Z"
+halt
+result0:
+out "g-pBCJV-Z\naq-zA-INP-RX-Z\nabgl-xzA-DH-KPZ\na-di-kn-zA-S\nlquvMNPR-Z\nace-qyzA-DKLP-V\nbchvDF-"
+out "TV-Z\nabelmv-zA-FIS\nk-sDES-W\nd-zA-QW-Y\nb-zA-IS-U\nb-jnov-zA-EG-U\na-rzAI-OW-Z\nbci-lo-sv-zA-"
+out "DM-Z\na-zJKP-T\nb-flmq-sB-FL-P\nm-oxI-QXY\nghj-ozA-LOPS-U\ntuzA-FK-NPQS-Y\ncdh-sQ-S"
+halt
+result1:
+out "fgijtA-JM-OX\na-ejp-zA-DIJMN\nabe-xzHV-Y\nd-oqv-zA-SV-XZ\nc-jzA-FN-TW-Z\na-cijnrB-JL-V\nn-vE-G"
+out "M-RX-Z\nd-fmnp-yDEO-Y\nm-pt-wL-U\np-rwxCDF-IO-QYZ\nabx-zA-CE-LOT-Z\nad-fh-np-rv-zA-CTUZ\nag-mr"
+out "su-wE-LQ-V\nvwyD-WYZ\nanuvyzAE-JQU-Z\nabdl-ruvTU\ntN-X\na-nDER-Z\na-ns-vyzG-MQ-SX-Z\na-fl-rvwI-"
+out "KN-Z"
+halt

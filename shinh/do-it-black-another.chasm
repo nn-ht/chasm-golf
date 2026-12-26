@@ -1,0 +1,19 @@
+.input 1 "-_-_-_-\n" " ___   \n" "_______\n"
+.input 9 "" " _  -_ \n _   _ \n _   _ \n ___-  \n       \n  ___  \n-     -\n-   " "-------\n__-____\n--_----\n_-_-___\n-_-_---\n-_ _-__\n_- -_--\n_   "
+.input 69 "" "  -\n -___- \n       \n  ---  \n   _   \n   _   \n  ___  \n       \n" "_-_\n-   -_-\n     _-\n     -_\n      _\n      -\n       \n_      \n"
+.input 129 "" " _____ \n   -   \n   -   \n   -   \n" "-_     \n-_-    \n-_-_   \n-_-_-  \n-_-_-_ \n-_-_-_-\n       \n-   "
+.input 189 "" "" "   \n-      \n-      \n"
+.input 209 eof eof eof
+read a
+beq a 45 answer2
+beq a 32 answer1
+answer0:
+out "7\n14\n15\n21\n27\n28\n30\n35\n40\n42\n44\n48\n52\n54\n55\n58\n61\n62\n63\n64\n65\n66\n67\n68\n69\n70\n71\n73\n74\n76"
+out "\n78\n81\n83\n86\n89\n93\n96\n97\n98\n99"
+halt
+answer1:
+out "3\n4\n6\n8\n10\n11\n14\n17\n19\n21\n23\n26\n29\n30\n31\n34\n39\n40\n41\n42"
+halt
+answer2:
+out "4\n7"
+halt

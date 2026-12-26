@@ -1,0 +1,4 @@
+read unused eof eof
+out "By submitting a solution to this challenge, I acknowledge that I am a bad person for try"
+out "ing to climb up the rankings in this way."
+halt

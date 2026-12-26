@@ -1,0 +1,39 @@
+.input 1 "0123456789abcd" "kitten\nsitting" "In approximate"
+.input 15 "efghijklmnopqrstuvwxyz\n0123456789abcdefghijklmnopqrstuvwxyz" "" " string matching, the objective is to find matches for short"
+.input 75 "" "" " strings, for instance, strings from a dictionary, in many l"
+.input 135 "" "" "onger texts, in situations where a small number of differenc"
+.input 195 "" "" "es is to be expected. Here, one of the strings is typically "
+.input 255 "" "" "short, while the other is arbitrarily long. This has a wide "
+.input 315 "" "" "range of applications, for instance, spell checkers, correct"
+.input 375 "" "" "ion systems for optical character recognition, and software "
+.input 435 "" "" "to assist natural language translation based on translation "
+.input 495 "" "" "memory.The Levenshtein distance can also be computed between"
+.input 555 "" "" " two longer strings, but the cost to compute it, which is ro"
+.input 615 "" "" "ughly proportional to the product of the two string lengths,"
+.input 675 "" "" " makes this impractical.\nIn:papproximate:pstring:pmatching,:"
+.input 735 "" "" "pthe:pobjective:pis:pto:pfind:pmatches:pfor:pshort:pstrings,"
+.input 795 "" "" ":pfor:pinstance,:pstrings:pfrom:pa:pdictionary,:pin:pmany:pl"
+.input 855 "" "" "onger:ptexts,:pin:psituations:pwhere:pa:psmall:pnumber:pof:p"
+.input 915 "" "" "differences:pis:pto:pbe:pexpected.:pHere,:pone:pof:pthe:pstr"
+.input 975 "" "" "ings:pis:ptypically:pshort,:pwhile:pthe:pother:pis:parbitrar"
+.input 1035 "" "" "ily:plong.:pThis:phas:pa:pwide:prange:pof:papplications,:pfo"
+.input 1095 "" "" "r:pinstance,:pspell:pcheckers,:pcorrection:psystems:pfor:pop"
+.input 1155 "" "" "tical:pcharacter:precognition,:pand:psoftware:pto:passist:pn"
+.input 1215 "" "" "atural:planguage:ptranslation:pbased:pon:ptranslation:pmemor"
+.input 1275 "" "" "y.The:pLevenshtein:pdistance:pcan:palso:pbe:pcomputed:pbetwe"
+.input 1335 "" "" "en:ptwo:plonger:pstrings,:pbut:pthe:pcost:pto:pcompute:pit,:"
+.input 1395 "" "" "pwhich:pis:proughly:pproportional:pto:pthe:pproduct:pof:pthe"
+.input 1455 "" "" ":ptwo:pstring:plengths,:pmakes:pthis:pimpractical."
+.input 1505 eof eof eof
+read a
+beq a 48 answer2
+beq a 107 answer1
+answer0:
+out "214"
+halt
+answer1:
+out "3"
+halt
+answer2:
+out "0"
+halt

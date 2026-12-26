@@ -1,0 +1,3 @@
+read unused eof eof
+out "3\n15\n2\n96\n98\n19\n30\n77\n8"
+halt

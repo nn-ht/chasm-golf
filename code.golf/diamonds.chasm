@@ -1,0 +1,45 @@
+read tmp eof eof
+lit size 1
+diamond:
+    lit row 1
+    lit down 0
+line:
+    sub pad 10 row
+space:
+    out " "
+    sub pad pad 1
+    beq pad 0 numbers
+    jmp space
+numbers:
+    lit i 1
+rise:
+    add c i '0'
+    write c
+    beq i row fall
+    add i i 1
+    jmp rise
+fall:
+    beq i 1 finish
+    sub i i 1
+    add c i '0'
+    write c
+    jmp fall
+finish:
+    beq row size turn
+    beq down 1 shrink
+    add row row 1
+    newline
+    jmp line
+turn:
+    lit down 1
+shrink:
+    beq row 1 end
+    sub row row 1
+    newline
+    jmp line
+end:
+    beq size 9 done
+    out "\n\n"
+    add size size 1
+    jmp diamond
+done: halt

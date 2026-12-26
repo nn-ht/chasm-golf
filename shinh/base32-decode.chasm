@@ -1,0 +1,37 @@
+.input 1 "INXWIZJAM5XWYZRANFZSAZTVNYXA====\nK5SSA2DBOZSSAZDPNZSSAYTBONS" "HRZWG4TJOB2D4===\nMNXW443UEBZGSY3LHUUHE33MNQUT2PT3\nEAQCA3TFOZ" "JBXXOICJEBRWC3LFEB2XAIDXNF2GQIDUNBUXGIDOMFWWKOQ=\nJEQGCQ2DNFC"
+.input 61 "TMNBAMFWHEZLBMR4S4===\nKNXSA5DINFZSA4DSN5RGYZLNFY======\nK5XXK" "SXELTHN5XG4YJIM5UXMZJJHM======\nEAQCA4TFOR2XE3RAE54W65JHHU6T2" "GK3SUMFWGY6JAMZXXK3TEEB2GQYLU\nKNKFAURAMFXGIICTKRIFE43UMVXGK4"
+.input 121 "3DEEBUXIIDCMUQGCIDHN5XWIIDJMRSWCIDJMYQHOZJAMRX" "VKQHM======\nPU======\nHQXXGY3SNFYHI===\nHY======" "TTEB3WK4TF\nMNZGS3LFOJZTWIDUNBXXKZ3IOQQGC4ZANFT"
+.input 167 "Q====\nOV2WK3TDN5SGKLBAOV2WIZLDN5SGKLBAPB4GK3TDN5SGKLBAMV2GGP" "" "CASJAO5SXEZI=\nN5BGY2KHIF2EKRBSEBTGSZ3IOQQGCZ3BNFXHG5BAKRUEK3"
+.input 227 "Y=\nIFWHG3ZAO5UGC5BANFTCAVKUIYWTCPZAJETXMZJAOBZG65TJMRSWIIDJM" "" "JO"
+.input 287 "RSWC4ZO" "" ""
+.input 294 eof eof eof
+read x
+begin: lit acc 0
+    lit room 8
+scan: beq x eof done
+    beq x 10 line
+    beq x '=' next
+    blt x 'A' digit
+    sub val x 'A'
+    jmp bits
+digit: sub val x 24
+bits: lit p 16
+bit: div t val p
+    mod val val p
+    mul acc acc 2
+    add acc acc t
+    sub room room 1
+    beq room 0 emit
+    jmp advance
+emit: write acc
+    lit acc 0
+    lit room 8
+advance: div p p 2
+    beq p 0 next
+    jmp bit
+next: read x
+    jmp scan
+line: newline
+    read x
+    jmp begin
+done: halt

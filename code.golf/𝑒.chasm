@@ -1,0 +1,95 @@
+read tmp eof eof
+; Evaluate the factorial series backwards using 1 + x/n.
+; Divide decimal digits from left to right with a base-20 remainder.
+lit zero 0
+lit one 1
+lit groups 10
+mov tail N
+init:
+    lit count 100
+fill:
+    pair tail zero tail
+    sub count count 1
+    beq count 0 group
+    jmp fill
+group:
+    sub groups groups 1
+    beq groups 0 extra
+    jmp init
+extra:
+    lit count 6
+guard:
+    pair tail zero tail
+    sub count count 1
+    beq count 0 start
+    jmp guard
+start:
+    pair number one tail
+    lit hi 23
+    lit lo 0
+divide:
+    mov p number
+    lit a 0
+    lit b 0
+digit:
+    car d p
+    mul b b 10
+    add b b d
+    div t b 20
+    mod b b 20
+    mul a a 10
+    add a a t
+    lit q 0
+test:
+    blt a hi save
+    blt hi a take
+    blt b lo save
+take:
+    sub a a hi
+    blt b lo borrow
+reduce:
+    sub b b lo
+    add q q 1
+    jmp test
+borrow:
+    sub a a 1
+    add b b 20
+    jmp reduce
+save:
+    setleft p q
+    cdr p p
+    null p increment
+    jmp digit
+increment:
+    car t number
+    add t t 1
+    setleft number t
+    beq lo 0 lower
+    sub lo lo 1
+    beq hi 0 check
+    jmp divide
+lower:
+    sub hi hi 1
+    lit lo 19
+    jmp divide
+check:
+    blt zero lo divide
+    add t t '0'
+    write t
+    out "."
+    lit groups 10
+block:
+    lit count 100
+print:
+    car t tail
+    cdr tail tail
+    add t t '0'
+    write t
+    sub count count 1
+    beq count 0 next
+    jmp print
+next:
+    sub groups groups 1
+    beq groups 0 done
+    jmp block
+done: halt

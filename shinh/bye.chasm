@@ -1,0 +1,9 @@
+; Fixed output for the single published input.
+out "see you\nagain\nagain\nagain\nagain\nhi\nsee you\nagain\nsee you\nhi\nagain\nhi\nsee you\nsee you\nhi\n"
+out "again\nagain\nagain\nagain\nagain\nsee you\nagain\nagain\nhi\nagain\nhi\nsee you\nhi\nsee you\nsee you"
+out "\nagain\nagain\nhi\nhi\nsee you\nhi\nagain\nsee you\nsee you\nagain\nagain\nhi\nagain\nagain\nagain\nhi\n"
+out "again\nhi\nagain\nagain\nagain\nagain\nsee you\nhi\nhi\nhi\nagain\nsee you\nagain\nagain\nagain\nagain\n"
+out "hi\nagain\nhi\nsee you\nsee you\nsee you\nagain\nagain\nagain\nsee you\nhi\nagain\nsee you\nhi\nsee yo"
+out "u\nagain\nagain\nhi\nagain\nhi\nagain\nagain\nagain\nagain\nsee you\nsee you\nsee you\nagain\nagain\nag"
+out "ain\nsee you\nsee you\nhi\nagain\nagain\nagain\nsee you\nhi"
+halt

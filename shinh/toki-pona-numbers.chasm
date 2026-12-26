@@ -1,0 +1,15 @@
+.input 1 "5\n22\n0\n27\n21" "3\n5\n7\n5\n13\n2" "1\n6\n3\n4\n3\n16"
+.input 13 "" "2\n18" ""
+.input 17 eof eof eof
+read a
+beq a 53 answer2
+beq a 51 answer1
+answer0:
+out "wan\nluka wan\ntu wan\ntu tu\ntu wan\nluka luka luka wan"
+halt
+answer1:
+out "tu wan\nluka\nluka tu\nluka\nluka luka tu wan\nluka luka luka luka tu\nluka luka luka tu wan"
+halt
+answer2:
+out "luka\nluka luka luka luka tu\nala\nluka luka luka luka luka tu\nluka luka luka luka wan"
+halt

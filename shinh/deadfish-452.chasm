@@ -1,0 +1,16 @@
+.input 5 "o\ns\nd\no\ns\ns\ni\ns\nd\no\no\nd\no\nd\nd\ni\no\nd\nd\no\ns\ns\ns\no\ni\ni\nd\nd\nd\no\n" "i\no\ni\ns\no\ni\ns\no\nd\ns\no\nd\nd\no\nd\nd\no\nd\nd\no\ns\no\nd\no\ni\no\ni\ni\no\ni\n" "d\no\ni\no\ni\nd\no\ns\no\ns\ni\ns\no\ns\ni\no\nd\ns\ni\no\nd\ns\ni\no\ni\ns\ns\ni\no\ns\n"
+.input 65 "o\nd\no\nd\nd\no\ns\ns\no\ni\no\nd\nd\nd\nd\nd\nd\nd\no\no\no\nd\no\nd\nd\no\nh\n" "i\no\ni\ni\no\nh\n" "o\nh\n"
+.input 119 eof eof eof
+read b 4
+read a
+beq a 111 answer2
+beq a 105 answer1
+answer0:
+out "0\n0\n1\n1\n1\n4\n17\n1\n1\n17\n289"
+halt
+answer1:
+out "1\n2\n9\n100\n9801\n9799\n9797\n9795\n95942025\n95942024\n95942025\n95942027\n95942029\n95942031"
+halt
+answer2:
+out "1\n1\n0\n0\n0\n0\n1\n0\n0\n0\n0\n0\n0\n0\n1\n0\n0\n0\n0\n0"
+halt

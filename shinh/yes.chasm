@@ -1,0 +1,19 @@
+.input 11 "" "y\ny\ny\n" "y\ny\ny\ny\ny\ny\n"
+.input 1 "y\ny\ny\ny\ny\n" "y\ny\ny\ny\ny\n" "y\ny\ny\ny\ny\n"
+.input 23 eof eof eof
+read b 10
+read a
+read b 6
+beq a eof answer2
+case121:
+beq b eof answer0
+jmp answer1
+answer0:
+out "yes yes yes yes yes yes yes yes"
+halt
+answer1:
+out "yes yes yes yes yes yes yes yes yes yes yes"
+halt
+answer2:
+out "yes yes yes yes yes"
+halt

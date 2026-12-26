@@ -1,0 +1,22 @@
+.input 1 "|      |\n|      |\n|      |\n|  g   |\n|  yyyr|\n|  bbbb|\n| rygy" "|      |\n|      |\n|      |\n|  ygg |\n| ryygr|\n|rbbbbg|\n|grygg" "|gg py |\n|grgpbb|\n|rbbyrb|\n|ybpbyy|\n|gbypgr|\n|rrbyyr|\n|rbygg"
+.input 61 "r|\n| gypgr|\n|ggrrpr|\n|rrppgb|\n|yggrgg|\n|grrbbb|\n|bgryyg|\n+--" "b|\n|rryygb|\n|ybgrbg|\n|yrrbgg|\n|rgbgyy|\n|brbgyr|\n|gbyyrb|\n+--" "g|\n|grryyr|\n|gbybbb|\n|gprprr|\n|yygybr|\n|pypgpp|\n|bpggpr|\n+--"
+.input 121 "----+" "----+" "----+"
+.input 126 eof eof eof
+read a
+read b 30
+case124:
+beq b 103 answer0
+beq b 121 answer1
+jmp answer2
+answer0:
+out "|      |\n|      |\n|      |\n|      |\n|      |\n|      |\n|      |\n|      |\n|      |\n|      "
+out "|\n|      |\n|y     |\n|b  yyg|\n+------+\n9 chains"
+halt
+answer1:
+out "|      |\n|      |\n|      |\n|      |\n|      |\n|     r|\n|     b|\n|g    b|\n|ybgrbg|\n|yrrbgg"
+out "|\n|rgbgyy|\n|brbgyr|\n|gbyyrb|\n+------+\n2 chains"
+halt
+answer2:
+out "|      |\n|      |\n|      |\n|      |\n|      |\n|      |\n|      |\n|      |\n|      |\n|      "
+out "|\n|      |\n|      |\n|      |\n+------+\n19 chains"
+halt

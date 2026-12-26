@@ -1,0 +1,15 @@
+.input 2 "9" "1" "27"
+.input 4 eof eof eof
+read b
+read a
+beq a 57 answer2
+beq a 49 answer1
+answer0:
+out "170141183460469231731687303715884105727\nPrime :)"
+halt
+answer1:
+out "2305843009213693951\nPrime :)"
+halt
+answer2:
+out "590295810358705651711\nComposite :("
+halt

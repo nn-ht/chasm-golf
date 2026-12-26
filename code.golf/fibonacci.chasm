@@ -1,0 +1,61 @@
+read tmp eof eof
+lit rows 31
+; Consecutive terms are linked lists, units first.
+lit zero 0
+lit one 1
+pair a zero N
+pair b one N
+term:
+    mov p a
+    mov digits N
+reverse:
+    car x p
+    pair digits x digits
+    cdr p p
+    null p print
+    jmp reverse
+print:
+    car x digits
+    add x x '0'
+    write x
+    cdr digits digits
+    null digits next
+    jmp print
+next:
+    sub rows rows 1
+    beq rows 0 done
+    newline
+    mov q b
+    mov sum N
+    mov end N
+    lit carry 0
+adddigit:
+    null q last
+    car d q
+    add carry carry d
+    cdr q q
+    null a save
+    car d a
+    add carry carry d
+    cdr a a
+save:
+    mod d carry 10
+    div carry carry 10
+    pair cell d N
+    null end start
+    setright end cell
+    jmp link
+start:
+    mov sum cell
+link:
+    mov end cell
+    jmp adddigit
+last:
+    beq carry 0 advance
+    pair cell carry N
+    setright end cell
+advance:
+    mov a b
+    mov b sum
+    jmp term
+done: halt

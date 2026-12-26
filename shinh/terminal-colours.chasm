@@ -1,0 +1,54 @@
+; Published examples. Each column gives one allowed input.
+.input 8 "wwwwwwwwwwwwwwwwww\nwxxxxxxxwwwwwwwxxxxxxxxxw\nwxxxxxxxxxxxxxx" "xxxxxx\n     xxxwggwxxx\n    xxwwwggwwwxx\n   xxgwwggggwwgxx\n  " "  x\n        xbx\n    xxxxbbbxx\n   xbbbbcccccx\n    xbbcccccccx"
+.input 68 "xxrrrrrxxw\nwxxwwwxxwwwwwwwxxxxxxxxxw\nwxwwxwwxxxxxxxxxwwwwwww" " xwggggggggggwx\n  xxwwggwwwwggwwxx\n  xwwwgwwwwwwgwwwx\n  xwww" "\n   xxxccccwwcwcx\n  xbbbcccwwxcxwx\n   xbccccwwxcxwx\n   xxccb"
+.input 128 "xw\nwxwxxxwxwwwwwwwxwrrwrrwxw\nwxwwxwwxwxxwxxwxwrrwrrwxw\nwxxww" "gwwwwwwgwwwx\n  xwwggwwwwwwggwwx\n  xgggggwwwwgggggx\n  xggxxxx" "bwwxcxwcx\n  xbbcbbbwwxcxwbx\n   xbccxbcwwcwccx\n   xxcbcxxxxwx"
+.input 188 "wxxwwwwwwwxwwwwwwwxw\nwxxxxxxxxxxxxxxxxxxxxxxxw\nwxxxxxxxwwwww" "xxxxxxggx\n  xxxxwwxwwxwwxxxx\n   xxwwwxwwxwwwxx\n    xwwwwwwww" "xx\n x xcbbbcccccccx\nxcxxcbbbccwwwwxx\nxcbbcbbccwwwwwwx\n xcccc"
+.input 248 "wwxxxxxxxxxw\nwwwwwwwwwwwwwwwwwwwwwwwww" "wwx\n    xxwwwwwwwwxx\n     xxxxxxxxxx" "ccbbwwwwwxx\n  xccccbbbbwwwbbbx\n   xxxxxxxxxxxxxx"
+.input 296 eof eof eof
+read x 8
+beq x 119 result0
+beq x 120 result1
+out "                  \x1b[40m  \x1b[49m\n                \x1b[40m  \x1b[44m  \x1b[40m  \x1b[49m\n        \x1b[40m "
+out "       \x1b[44m      \x1b[40m    \x1b[49m\n      \x1b[40m  \x1b[44m        \x1b[46m          \x1b[40m  \x1b[49m\n "
+out "       \x1b[40m  \x1b[44m    \x1b[46m              \x1b[40m  \x1b[49m\n      \x1b[40m      \x1b[46m        \x1b[4"
+out "7m    \x1b[46m  \x1b[47m  \x1b[46m  \x1b[40m  \x1b[49m\n    \x1b[40m  \x1b[44m      \x1b[46m      \x1b[47m    \x1b[40m "
+out " \x1b[46m  \x1b[40m  \x1b[47m  \x1b[40m  \x1b[49m\n      \x1b[40m  \x1b[44m  \x1b[46m        \x1b[47m    \x1b[40m  \x1b[46"
+out "m  \x1b[40m  \x1b[47m  \x1b[40m  \x1b[49m\n      \x1b[40m    \x1b[46m    \x1b[44m    \x1b[47m    \x1b[40m  \x1b[46m  \x1b["
+out "40m  \x1b[47m  \x1b[46m  \x1b[40m  \x1b[49m\n    \x1b[40m  \x1b[44m    \x1b[46m  \x1b[44m      \x1b[47m    \x1b[40m  \x1b["
+out "46m  \x1b[40m  \x1b[47m  \x1b[44m  \x1b[40m  \x1b[49m\n      \x1b[40m  \x1b[44m  \x1b[46m    \x1b[40m  \x1b[44m  \x1b[46m "
+out " \x1b[47m    \x1b[46m  \x1b[47m  \x1b[46m    \x1b[40m  \x1b[49m\n      \x1b[40m    \x1b[46m  \x1b[44m  \x1b[46m  \x1b[40m "
+out "       \x1b[47m  \x1b[40m      \x1b[49m\n  \x1b[40m  \x1b[49m  \x1b[40m  \x1b[46m  \x1b[44m      \x1b[46m           "
+out "   \x1b[40m  \x1b[49m\n\x1b[40m  \x1b[46m  \x1b[40m    \x1b[46m  \x1b[44m      \x1b[46m    \x1b[47m        \x1b[40m    "
+out "\x1b[49m\n\x1b[40m  \x1b[46m  \x1b[44m    \x1b[46m  \x1b[44m    \x1b[46m    \x1b[47m            \x1b[40m  \x1b[49m\n  \x1b["
+out "40m  \x1b[46m            \x1b[44m    \x1b[47m          \x1b[40m    \x1b[49m\n    \x1b[40m  \x1b[46m        \x1b[4"
+out "4m        \x1b[47m      \x1b[44m      \x1b[40m  \x1b[49m\n      \x1b[40m                            \x1b[49"
+out "m"
+halt
+result0:
+out "\x1b[47m                                                  \x1b[49m\n\x1b[47m  \x1b[40m              \x1b"
+out "[47m              \x1b[40m                  \x1b[47m  \x1b[49m\n\x1b[47m  \x1b[40m                      "
+out "          \x1b[41m          \x1b[40m    \x1b[47m  \x1b[49m\n\x1b[47m  \x1b[40m    \x1b[47m      \x1b[40m    \x1b[47m"
+out "              \x1b[40m                  \x1b[47m  \x1b[49m\n\x1b[47m  \x1b[40m  \x1b[47m    \x1b[40m  \x1b[47m   "
+out " \x1b[40m                  \x1b[47m              \x1b[40m  \x1b[47m  \x1b[49m\n\x1b[47m  \x1b[40m  \x1b[47m  \x1b[40"
+out "m      \x1b[47m  \x1b[40m  \x1b[47m              \x1b[40m  \x1b[47m  \x1b[41m    \x1b[47m  \x1b[41m    \x1b[47m  \x1b["
+out "40m  \x1b[47m  \x1b[49m\n\x1b[47m  \x1b[40m  \x1b[47m    \x1b[40m  \x1b[47m    \x1b[40m  \x1b[47m  \x1b[40m    \x1b[47m  \x1b"
+out "[40m    \x1b[47m  \x1b[40m  \x1b[47m  \x1b[41m    \x1b[47m  \x1b[41m    \x1b[47m  \x1b[40m  \x1b[47m  \x1b[49m\n\x1b[47m  "
+out "\x1b[40m    \x1b[47m      \x1b[40m    \x1b[47m              \x1b[40m  \x1b[47m              \x1b[40m  \x1b[47m  "
+out "\x1b[49m\n\x1b[47m  \x1b[40m                                              \x1b[47m  \x1b[49m\n\x1b[47m  \x1b[40"
+out "m              \x1b[47m              \x1b[40m                  \x1b[47m  \x1b[49m\n\x1b[47m             "
+out "                                     \x1b[49m"
+halt
+result1:
+out "              \x1b[40m            \x1b[49m\n          \x1b[40m      \x1b[47m  \x1b[42m    \x1b[47m  \x1b[40m  "
+out "    \x1b[49m\n        \x1b[40m    \x1b[47m      \x1b[42m    \x1b[47m      \x1b[40m    \x1b[49m\n      \x1b[40m    "
+out "\x1b[42m  \x1b[47m    \x1b[42m        \x1b[47m    \x1b[42m  \x1b[40m    \x1b[49m\n      \x1b[40m  \x1b[47m  \x1b[42m   "
+out "                 \x1b[47m  \x1b[40m  \x1b[49m\n    \x1b[40m    \x1b[47m    \x1b[42m    \x1b[47m        \x1b[42m  "
+out "  \x1b[47m    \x1b[40m    \x1b[49m\n    \x1b[40m  \x1b[47m      \x1b[42m  \x1b[47m            \x1b[42m  \x1b[47m    "
+out "  \x1b[40m  \x1b[49m\n    \x1b[40m  \x1b[47m      \x1b[42m  \x1b[47m            \x1b[42m  \x1b[47m      \x1b[40m  \x1b["
+out "49m\n    \x1b[40m  \x1b[47m    \x1b[42m    \x1b[47m            \x1b[42m    \x1b[47m    \x1b[40m  \x1b[49m\n    \x1b[4"
+out "0m  \x1b[42m          \x1b[47m        \x1b[42m          \x1b[40m  \x1b[49m\n    \x1b[40m  \x1b[42m    \x1b[40m   "
+out "                 \x1b[42m    \x1b[40m  \x1b[49m\n    \x1b[40m        \x1b[47m    \x1b[40m  \x1b[47m    \x1b[40m  "
+out "\x1b[47m    \x1b[40m        \x1b[49m\n      \x1b[40m    \x1b[47m      \x1b[40m  \x1b[47m    \x1b[40m  \x1b[47m      "
+out "\x1b[40m    \x1b[49m\n        \x1b[40m  \x1b[47m                    \x1b[40m  \x1b[49m\n        \x1b[40m    \x1b[4"
+out "7m                \x1b[40m    \x1b[49m\n          \x1b[40m                    \x1b[49m"
+halt

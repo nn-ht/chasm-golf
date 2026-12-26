@@ -1,0 +1,57 @@
+read tmp eof eof
+; Count the residue modulo seven separately from the decimal places.
+lit h 0
+lit l 1
+lit seven 1
+row:
+    lit number 1
+    mod r l 2
+    beq r 1 three
+    out "Foo"
+    lit number 0
+three:
+    add r h l
+    mod r r 3
+    beq r 0 fizz
+    jmp five
+fizz:
+    out "Fizz"
+    lit number 0
+five:
+    mod r l 5
+    beq r 0 buzz
+    jmp test
+buzz:
+    out "Buzz"
+    lit number 0
+test:
+    beq seven 0 bar
+    beq number 0 next
+    beq h 0 short
+    add d h '0'
+    write d
+    jmp tens
+short:
+    blt l 10 units
+tens:
+    div d l 10
+    add d d '0'
+    write d
+units:
+    mod d l 10
+    add d d '0'
+    write d
+    jmp next
+bar:
+    out "Bar"
+next:
+    beq h 10 done
+    newline
+    add seven seven 1
+    mod seven seven 7
+    add l l 1
+    blt l 100 row
+    add h h 1
+    lit l 0
+    jmp row
+done: halt

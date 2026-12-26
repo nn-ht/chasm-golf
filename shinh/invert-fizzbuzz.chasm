@@ -1,0 +1,26 @@
+.input 5 "\nBuzz\nFizz Buzz\nBuzz Fizz\nFizz Buzz Fizz\nBuzz Fizz Buzz\n" " Buzz Fizz FizzBuzz Fizz Buzz Fizz Fizz Buzz Fizz FizzBu"
+.input 1 "Fizz" "Fizz"
+.input 61 "Fizz Fizz\nFizz Fizz Buzz" "zz Fizz Buzz Fizz Fizz Buzz Fizz FizzBuzz Fizz Buzz Fizz Fiz"
+.input 121 "" "z Buzz Fizz FizzBuzz Fizz Buzz Fizz Fizz Buzz Fizz\nFizz\nFizz"
+.input 181 "" " Buzz Fizz Fizz Buzz Fizz\nFizz Buzz Fizz Fizz Buzz Fizz Fizz"
+.input 241 "" "Buzz Fizz Buzz Fizz Fizz Buzz Fizz FizzBuzz Fizz Buzz Fizz F"
+.input 301 "" "izz Buzz Fizz FizzBuzz\nFizzBuzz Buzz\nFizz Fizz Buzz\nBuzz Fiz"
+.input 361 "" "z\nFizz Buzz Fizz Fizz Buzz Fizz FizzBuzz Fizz Buzz Fizz Fizz"
+.input 421 "" " Buzz Fizz FizzBuzz Fizz Buzz Fizz Fizz Buzz Fizz FizzBuzz F"
+.input 481 "" "izz Buzz Fizz Fizz Buzz Fizz FizzBuzz Fizz Buzz Fizz Fizz Bu"
+.input 541 "" "zz Fizz FizzBuzz Fizz Buzz Fizz Fizz Buzz Fizz FizzBuzz Fizz"
+.input 601 "" " Buzz Fizz\nFizz FizzBuzz Fizz Buzz Fizz Fizz Buzz Fizz FizzB"
+.input 661 "" "uzz Fizz Buzz Fizz Fizz Buzz Fizz FizzBuzz Fizz Buzz Fizz Fi"
+.input 721 "" "zz Buzz Fizz FizzBuzz Fizz Buzz Fizz Fizz Buzz Fizz FizzBuzz"
+.input 781 "" " Fizz Buzz Fizz Fizz Buzz Fizz FizzBuzz Fizz Buzz"
+read b 4
+read a
+beq a 10 answer1
+answer0:
+out "9 72\n3 3\n3 12\n3 45\n\n6 10\n5 6\n3 96\n12 102\n\n\n12 15\n5 5\n3 93\n15 177\n3 27\n5 33\n9 115\n9 48\n9 "
+out "87\n15 18\n9 30\n\n9 180\n6 9\n15 15\n9 135\n12 18\n12 96\n10 15\n3 55\n\n10 85\n\n\n\n\n\n3 33\n9 150\n\n\n\n\n9"
+out " 120\n\n\n\n12 42\n3 6\n\n9 10\n\n\n12 72\n\n15 30\n5 9\n\n9 55\n10 65\n6 12\n15 66\n\n\n\n15 45\n12 162\n15 20"
+halt
+answer1:
+out "3 3\n5 5\n9 10\n5 6\n3 6\n\n6 9\n6 10"
+halt

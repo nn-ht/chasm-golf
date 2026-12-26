@@ -1,0 +1,65 @@
+.input 1 eof
+; Build the permutation from left to right, rejecting fixed points.
+lit first 1
+lit a '1'
+try0:
+    beq a '1' inc0
+lit b '1'
+try1:
+    beq b '2' inc1
+    jeq b a inc1
+lit c '1'
+try2:
+    beq c '3' inc2
+    jeq c a inc2
+    jeq c b inc2
+lit d '1'
+try3:
+    beq d '4' inc3
+    jeq d a inc3
+    jeq d b inc3
+    jeq d c inc3
+lit e '1'
+try4:
+    beq e '5' inc4
+    jeq e a inc4
+    jeq e b inc4
+    jeq e c inc4
+    jeq e d inc4
+lit f '1'
+try5:
+    beq f '6' inc5
+    jeq f a inc5
+    jeq f b inc5
+    jeq f c inc5
+    jeq f d inc5
+    jeq f e inc5
+    beq first 1 print
+    newline
+print:
+    lit first 0
+    write a
+    write b
+    write c
+    write d
+    write e
+    write f
+inc5:
+    add f f 1
+    blt f '7' try5
+inc4:
+    add e e 1
+    blt e '7' try4
+inc3:
+    add d d 1
+    blt d '7' try3
+inc2:
+    add c c 1
+    blt c '7' try2
+inc1:
+    add b b 1
+    blt b '7' try1
+inc0:
+    add a a 1
+    blt a '7' try0
+    halt

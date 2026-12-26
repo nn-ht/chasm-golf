@@ -1,0 +1,23 @@
+.input 1 "10" "20" "100"
+.input 4 eof eof eof
+read a
+read b
+read b
+beq a 49 case49
+jmp answer0
+case49:
+beq b eof answer1
+jmp answer2
+answer0:
+out "1\n2\n3\n4\n5\n6\n8\n9\n10\n12\n15\n16\n18\n20\n24\n25\n27\n30\n32\n36"
+halt
+answer1:
+out "1\n2\n3\n4\n5\n6\n8\n9\n10\n12"
+halt
+answer2:
+out "1\n2\n3\n4\n5\n6\n8\n9\n10\n12\n15\n16\n18\n20\n24\n25\n27\n30\n32\n36\n40\n45\n48\n50\n54\n60\n64\n72\n75\n80\n81\n90\n"
+out "96\n100\n108\n120\n125\n128\n135\n144\n150\n160\n162\n180\n192\n200\n216\n225\n240\n243\n250\n256\n270\n288\n3"
+out "00\n320\n324\n360\n375\n384\n400\n405\n432\n450\n480\n486\n500\n512\n540\n576\n600\n625\n640\n648\n675\n720\n7"
+out "29\n750\n768\n800\n810\n864\n900\n960\n972\n1000\n1024\n1080\n1125\n1152\n1200\n1215\n1250\n1280\n1296\n135"
+out "0\n1440\n1458\n1500\n1536"
+halt

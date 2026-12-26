@@ -1,0 +1,3 @@
+read x eof eof
+out "function gc() {\n    [native code]\n}"
+halt

@@ -1,0 +1,42 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "Rebellious subjects, enemies to peace,\nProfaners of this nei" "Alas! poor Yorick. I knew him, Horatio; a fellow of infinite" "Cowards die many times before their deaths;\nThe valiant neve"
+.input 61 "ghbour-stained steel,\nWill they not hear? What, ho! you men," " jest, of most excellent fancy; he hath borne me on his back" "r taste of death but once.\nOf all the wonders that I yet hav"
+.input 121 " you beasts,\nThat quench the fire of your pernicious rage\nWi" " a thousand times; and now, how abhorred in my imagination i" "e heard,\nIt seems to me most strange that men should fear;\nS"
+.input 181 "th purple fountains issuing from your veins!\n" "t is!\n" "eeing that death, a necessary end,\nWill come when it will co"
+.input 241 "" "" "me.\n"
+.input 245 eof eof eof
+read x
+beq x 82 result0
+beq x 65 result1
+out "Cowards\n    eid\n    many\n   semit\n   before\n    rieht\n    deaths;\n        ehT\n        va"
+out "liant\n          reven\n          taste\n             fo\n             death\n               "
+out "tub\n               once.\n                  fO\n                  all\n                  eh"
+out "t\n                  wonders\n                     taht\n                     I\n           "
+out "        tey\n                   have\n                 ,draeh\n                 It\n        "
+out "      smees\n              to\n              em\n              most\n           egnarts\n    "
+out "       that\n            nem\n            should\n             ;raef\n             Seeing\n  "
+out "             taht\n               death,\n                    a\n                    necess"
+out "ary\n                         ,dne\n                         Will\n                        "
+out " emoc\n                         when\n                           ti\n                      "
+out "     will\n                          .emoc"
+halt
+result0:
+out "Rebellious\n ,stcejbus\n enemies\n      ot\n      peace,\n   srenaforP\n   of\n siht\n neighbour"
+out "-stained\n            ,leets\n            Will\n            yeht\n            not\n          "
+out "?raeh\n          What,\n            !oh\n            you\n           ,nem\n           you\n   "
+out "    ,stsaeb\n       That\n     hcneuq\n     the\n    erif\n    of\n  ruoy\n  pernicious\n       "
+out " egar\n        With\n      elprup\n      fountains\n        gniussi\n        from\n        ruo"
+out "y\n        veins!"
+halt
+result1:
+out "Alas!\n roop\n Yorick.\n       I\n       knew\n       ,mih\n       Horatio;\n              a\n  "
+out "            fellow\n                  fo\n                  infinite\n                     "
+out ",tsej\n                     of\n                   tsom\n                   excellent\n     "
+out "                 ;ycnaf\n                      he\n                    htah\n              "
+out "      borne\n                       em\n                       on\n                      si"
+out "h\n                      back\n                         a\n                         thousan"
+out "d\n                           ;semit\n                           and\n                     "
+out "     ,won\n                          how\n                     derrohba\n                  "
+out "   in\n                     ym\n                     imagination\n                         "
+out "     ti\n                              is!"
+halt

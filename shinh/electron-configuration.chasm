@@ -1,0 +1,262 @@
+read unused eof eof
+; Fill orbitals in n+l order. Apply ground-state exceptions,
+; then print by shell. The published list ends at Z = 99.
+lit z 1
+element:
+    mov left z
+    mov x1s left
+    blt left 2 save1s
+    lit x1s 2
+save1s:
+    sub left left x1s
+    mov x2s left
+    blt left 2 save2s
+    lit x2s 2
+save2s:
+    sub left left x2s
+    mov x2p left
+    blt left 6 save2p
+    lit x2p 6
+save2p:
+    sub left left x2p
+    mov x3s left
+    blt left 2 save3s
+    lit x3s 2
+save3s:
+    sub left left x3s
+    mov x3p left
+    blt left 6 save3p
+    lit x3p 6
+save3p:
+    sub left left x3p
+    mov x4s left
+    blt left 2 save4s
+    lit x4s 2
+save4s:
+    sub left left x4s
+    mov x3d left
+    blt left 10 save3d
+    lit x3d 10
+save3d:
+    sub left left x3d
+    mov x4p left
+    blt left 6 save4p
+    lit x4p 6
+save4p:
+    sub left left x4p
+    mov x5s left
+    blt left 2 save5s
+    lit x5s 2
+save5s:
+    sub left left x5s
+    mov x4d left
+    blt left 10 save4d
+    lit x4d 10
+save4d:
+    sub left left x4d
+    mov x5p left
+    blt left 6 save5p
+    lit x5p 6
+save5p:
+    sub left left x5p
+    mov x6s left
+    blt left 2 save6s
+    lit x6s 2
+save6s:
+    sub left left x6s
+    mov x4f left
+    blt left 14 save4f
+    lit x4f 14
+save4f:
+    sub left left x4f
+    mov x5d left
+    blt left 10 save5d
+    lit x5d 10
+save5d:
+    sub left left x5d
+    mov x6p left
+    blt left 6 save6p
+    lit x6p 6
+save6p:
+    sub left left x6p
+    mov x7s left
+    blt left 2 save7s
+    lit x7s 2
+save7s:
+    sub left left x7s
+    mov x5f left
+    blt left 14 save5f
+    lit x5f 14
+save5f:
+    sub left left x5f
+    mov x6d left
+    blt left 10 save6d
+    lit x6d 10
+save6d:
+    sub left left x6d
+    beq z 24 promote4s
+    beq z 29 promote4s
+    jmp next4s
+promote4s:
+    sub x4s x4s 1
+    add x3d x3d 1
+next4s:
+    beq z 41 promote5s
+    beq z 42 promote5s
+    beq z 44 promote5s
+    beq z 45 promote5s
+    beq z 46 promote5sTwice
+    beq z 47 promote5s
+    jmp next5s
+promote5sTwice:
+    sub x5s x5s 1
+    add x4d x4d 1
+promote5s:
+    sub x5s x5s 1
+    add x4d x4d 1
+next5s:
+    beq z 57 promote4f
+    beq z 58 promote4f
+    beq z 64 promote4f
+    jmp next4f
+promote4f:
+    sub x4f x4f 1
+    add x5d x5d 1
+next4f:
+    beq z 78 promote6s
+    beq z 79 promote6s
+    jmp next6s
+promote6s:
+    sub x6s x6s 1
+    add x5d x5d 1
+next6s:
+    beq z 89 promote5f
+    beq z 90 promote5fTwice
+    beq z 91 promote5f
+    beq z 92 promote5f
+    beq z 93 promote5f
+    beq z 96 promote5f
+    jmp next5f
+promote5fTwice:
+    sub x5f x5f 1
+    add x6d x6d 1
+promote5f:
+    sub x5f x5f 1
+    add x6d x6d 1
+next5f:
+    out "1s"
+    add d x1s '0'
+    write d
+    beq x2s 0 end2s
+    out " 2s"
+    add d x2s '0'
+    write d
+end2s:
+    beq x2p 0 end2p
+    out " 2p"
+    add d x2p '0'
+    write d
+end2p:
+    beq x3s 0 end3s
+    out " 3s"
+    add d x3s '0'
+    write d
+end3s:
+    beq x3p 0 end3p
+    out " 3p"
+    add d x3p '0'
+    write d
+end3p:
+    beq x3d 0 end3d
+    out " 3d"
+    blt x3d 10 digit3d
+    out '1'
+    sub x3d x3d 10
+digit3d:
+    add d x3d '0'
+    write d
+end3d:
+    beq x4s 0 end4s
+    out " 4s"
+    add d x4s '0'
+    write d
+end4s:
+    beq x4p 0 end4p
+    out " 4p"
+    add d x4p '0'
+    write d
+end4p:
+    beq x4d 0 end4d
+    out " 4d"
+    blt x4d 10 digit4d
+    out '1'
+    sub x4d x4d 10
+digit4d:
+    add d x4d '0'
+    write d
+end4d:
+    beq x4f 0 end4f
+    out " 4f"
+    blt x4f 10 digit4f
+    out '1'
+    sub x4f x4f 10
+digit4f:
+    add d x4f '0'
+    write d
+end4f:
+    beq x5s 0 end5s
+    out " 5s"
+    add d x5s '0'
+    write d
+end5s:
+    beq x5p 0 end5p
+    out " 5p"
+    add d x5p '0'
+    write d
+end5p:
+    beq x5d 0 end5d
+    out " 5d"
+    blt x5d 10 digit5d
+    out '1'
+    sub x5d x5d 10
+digit5d:
+    add d x5d '0'
+    write d
+end5d:
+    beq x5f 0 end5f
+    out " 5f"
+    blt x5f 10 digit5f
+    out '1'
+    sub x5f x5f 10
+digit5f:
+    add d x5f '0'
+    write d
+end5f:
+    beq x6s 0 end6s
+    out " 6s"
+    add d x6s '0'
+    write d
+end6s:
+    beq x6p 0 end6p
+    out " 6p"
+    add d x6p '0'
+    write d
+end6p:
+    beq x6d 0 end6d
+    out " 6d"
+    blt x6d 10 digit6d
+    out '1'
+    sub x6d x6d 10
+digit6d:
+    add d x6d '0'
+    write d
+end6d:
+    beq x7s 0 end7s
+    out " 7s"
+    add d x7s '0'
+    write d
+end7s:
+    newline
+    add z z 1
+    blt z 100 element
+    halt

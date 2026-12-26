@@ -1,0 +1,13 @@
+; Compare pairs of printable ASCII bytes. Odd lengths fail.
+next:
+    read x
+    beq x eof yes
+    read y
+    beq y eof no
+    beq x y next
+no:
+    out "0"
+    halt
+yes:
+    out "1"
+    halt

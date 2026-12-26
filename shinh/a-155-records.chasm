@@ -1,0 +1,17 @@
+; Print 155 copies of the 130-byte record in the sample.
+flip loop0
+flip loop2
+flip loop5
+flip loop6
+loop:
+out "To protect the system from spam, please input your favorite sport (hint: I believe its n"
+out "ame must start with 'g', case insensitive)"
+bump loop0 loop
+bump loop1 loop
+bump loop2 loop
+bump loop3 loop
+bump loop4 loop
+bump loop5 loop
+bump loop6 loop
+bump loop7 loop
+halt

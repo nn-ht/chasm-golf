@@ -1,0 +1,198 @@
+; For n > 0 the derangement count is the nearest integer to n!/e.
+; The samples use binary64 factorials times the rounded alternating
+; series sum (-1)^k/k!, which stabilizes at 3313563428353949 / 2^53.
+; Use low bits first and round both operations to 53 significant bits.
+out '1'
+lit zero 0
+lit one 1
+lit n 0
+mov fact N
+mov work N
+mov product N
+lit groups 34
+group:
+    lit k 8
+bit:
+    pair fact zero fact
+    pair work zero work
+    pair product zero product
+    sub k k 1
+    beq k 0 finish
+    jmp bit
+finish:
+    sub groups groups 1
+    beq groups 0 start
+    jmp group
+start:
+    setleft fact one
+next:
+    newline
+    add n n 1
+    mov a fact
+    mov b work
+    mov p product
+    lit len 0
+    lit carry 0
+factorial:
+    car d a
+    mul d d n
+    add d d carry
+    div carry d 2
+    mod d d 2
+    setleft a d
+    setleft b d
+    setleft p zero
+    add len len 1
+    beq d 0 advance
+    mov width len
+advance:
+    cdr a a
+    cdr b b
+    cdr p p
+    null a scale
+    jmp factorial
+scale:
+    lit result 0
+    mov vec work
+    blt width 54 constant
+    sub cut width 53
+    jmp round
+
+; Multiply the rounded factorial by the series numerator.
+constant:
+    lit c 157
+    push c
+    lit c 119
+    push c
+    lit c 22
+    push c
+    lit c 27
+    push c
+    lit c 171
+    push c
+    lit c 197
+    push c
+    lit c 11
+    push c
+octet:
+    pop c
+    lit mask 128
+column:
+    div selected c mask
+    mod selected selected 2
+    mov p product
+    mov b work
+    lit len 0
+    lit carry 0
+multiply:
+    car d p
+    mul d d 2
+    add d d carry
+    car x b
+    mul x x selected
+    add d d x
+    div carry d 2
+    mod d d 2
+    setleft p d
+    add len len 1
+    beq d 0 skip
+    mov width len
+skip:
+    cdr p p
+    cdr b b
+    null p shift
+    jmp multiply
+shift:
+    div mask mask 2
+    beq mask 0 more
+    jmp column
+more:
+    null K convert
+    jmp octet
+convert:
+    lit result 1
+    mov vec product
+    ; A width above 255 wraps. The cut is always in 1..214.
+    sub cut width 53
+    blt n 18 small
+    jmp round
+small:
+    lit cut 53
+round:
+    mov p vec
+    lit sticky 0
+discard:
+    car guard p
+    setleft p zero
+    cdr p p
+    sub cut cut 1
+    beq cut 0 tie
+    add sticky sticky guard
+    jmp discard
+tie:
+    beq guard 0 rounded
+    car d p
+    add sticky sticky d
+    beq sticky 0 rounded
+propagate:
+    car d p
+    setleft p one
+    beq d 0 rounded
+    setleft p zero
+    cdr p p
+    jmp propagate
+rounded:
+    beq result 0 constant
+    mov p product
+    lit k 53
+fraction:
+    cdr p p
+    sub k k 1
+    beq k 0 reverse
+    jmp fraction
+reverse:
+    car d p
+    push d
+    cdr p p
+    null p decimal
+    jmp reverse
+decimal:
+    pair digits zero N
+double:
+    pop carry
+    mov p digits
+loop:
+    car d p
+    mul d d 2
+    add d d carry
+    div carry d 10
+    mod d d 10
+    setleft p d
+    cdr tail p
+    null tail last
+    mov p tail
+    jmp loop
+last:
+    beq carry 0 check
+    pair tail carry N
+    setright p tail
+check:
+    null K scan
+    jmp double
+scan:
+    car d digits
+    add d d '0'
+    push d
+    cdr digits digits
+    null digits display
+    jmp scan
+display:
+    pop d
+    write d
+    null K end
+    jmp display
+end:
+    beq n 50 done
+    jmp next
+done:
+    halt

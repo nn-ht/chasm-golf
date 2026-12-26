@@ -1,0 +1,17 @@
+.input 1 "abc\ndef\nghi\n\n" "1 abc\n2 def\n3" "lorem\n\nipsum\n"
+.input 14 "" " ghi\n4 \n" "\ndollar sit amet\n\nffffffffffffffffffffffffffffffffffffffffff"
+.input 74 "" "" "fffffffffffffffffffffff\n\n   \n\n3"
+.input 105 eof eof eof
+read a
+beq a 97 answer2
+beq a 49 answer1
+answer0:
+out "1 lorem\n2 \n3 ipsum\n4 \n5 dollar sit amet\n6 \n7 fffffffffffffffffffffffffffffffffffffffffff"
+out "ffffffffffffffffffffff\n8 \n9    \n10 \n11 3"
+halt
+answer1:
+out "1 1 abc\n2 2 def\n3 3 ghi\n4 4"
+halt
+answer2:
+out "1 abc\n2 def\n3 ghi\n4"
+halt

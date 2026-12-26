@@ -1,0 +1,72 @@
+.input 1 "10\n" "54\n" "117\n"
+.input 5 eof eof eof
+; Solve n = first + ... + last, preferring the tallest stack.
+lit n 0
+readN:
+    read c
+    blt c '0' solve
+    mul n n 10
+    sub c c '0'
+    add n n c
+    jmp readN
+solve:
+    lit first 0
+try:
+    add first first 1
+    mov last first
+    mov sum first
+grow:
+    beq sum n draw
+    blt n sum try
+    add last last 1
+    add sum sum last
+    jmp grow
+draw:
+    mov row first
+begin:
+    sub pad last row
+    mul pad pad 3
+    mov spaces pad
+    mov rest row
+    out " "
+indent:
+    beq spaces 0 log
+    sub spaces spaces 1
+    out " "
+    jmp indent
+log:
+    out "/\xC2\xAF\xC2\xAF\\"
+    sub rest rest 1
+    beq rest 0 side
+    beq row first gap
+    out "__"
+    jmp log
+gap:
+    out "  "
+    jmp log
+side:
+    newline
+    mov rest row
+space:
+    beq pad 0 body
+    sub pad pad 1
+    out " "
+    jmp space
+body:
+    out "(    )"
+    sub rest rest 1
+    beq rest 0 next
+    jmp body
+next:
+    newline
+    add row row 1
+    blt row last begin
+    beq row last begin
+    out " "
+base:
+    out "\\__/"
+    sub last last 1
+    beq last 0 done
+    out "  "
+    jmp base
+done: halt

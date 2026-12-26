@@ -1,0 +1,8 @@
+.input 1 "abc\xc3\xb5def\nabcdef\nabc1092\nabc+def\n+,,>,$\noinausod\nint main(voi"
+.input 61 "d){return 0;}\n$_.=<>\nDetermine which of the lines of input c"
+.input 121 "ontain binary\n, which are alphanumeric only,\nand which are s"
+.input 181 "ymbolic only\n\xc3\xbe\xc3\xbf\xc4\x88th\n<<<<>>>>\n&\nGOOO123"
+.input 221 eof
+out "(bin)\n(alnum)\n(alnum)\nnormal\n(sym)\n(alnum)\nnormal\n(sym)\n(alnum)\nnormal\n(alnum)\n(bin)\n(sy"
+out "m)\n(sym)\n(alnum)"
+halt

@@ -1,0 +1,10 @@
+.input 1 "p hello\nb bye\ni italics\nspan html\ndiv div\nb bold\np bold\na go"
+.input 61 "ogle\ndiv query\nspan input\np butter\nb butter\ndiv emergency\ndi"
+.input 121 "v useless\nb something\ni else\ni span\nspan reverse\nspan one\np "
+.input 181 "two\nb three\ni four"
+.input 199 eof
+out "<p>hello</p>\n<b>bye</b>\n<i>italics</i>\n<span>html</span>\n<div>div</div>\n<b>bold</b>\n<p>b"
+out "old</p>\n<a>google</a>\n<div>query</div>\n<span>input</span>\n<p>butter</p>\n<b>butter</b>\n<d"
+out "iv>emergency</div>\n<div>useless</div>\n<b>something</b>\n<i>else</i>\n<i>span</i>\n<span>rev"
+out "erse</span>\n<span>one</span>\n<p>two</p>\n<b>three</b>\n<i>four</i>"
+halt

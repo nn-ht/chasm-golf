@@ -1,0 +1,117 @@
+read tmp eof eof
+; Count representations as sums of two distinct earlier terms.
+; Index the counts in pages of 100. Two representations suffice
+; to disqualify an integer.
+mov pages N
+lit groups 114
+lit zero 0
+page:
+    mov row N
+    lit left 100
+init:
+    pair row zero row
+    sub left left 1
+    beq left 0 close
+    jmp init
+close:
+    pair pages row pages
+    sub groups groups 1
+    beq groups 0 start
+    jmp page
+start:
+    out "1"
+    lit first 0
+    lit hi 0
+    lit lo 1
+    pair value hi lo
+    pair past value N
+    lit lo 2
+    lit terms 249
+lit group 1
+
+emit:
+    beq first 0 separator
+    lit first 0
+    jmp format
+separator:
+    out " "
+format:
+    beq hi 0 short
+    blt hi 10 hundreds
+    div d hi 10
+    add d d '0'
+    write d
+hundreds:
+    mod d hi 10
+    add d d '0'
+    write d
+    jmp tens
+short:
+    blt lo 10 units
+tens:
+    div d lo 10
+    add d d '0'
+    write d
+units:
+    mod d lo 10
+    add d d '0'
+    write d
+
+next:
+    sub terms terms 1
+    beq terms 0 end
+continue:
+    mov p past
+    pair value hi lo
+    pair past value past
+sum:
+    null p search
+    car v p
+    cdr p p
+    car a v
+    cdr b v
+    add a a hi
+    add b b lo
+    blt b 100 lookup
+    sub b b 100
+    add a a 1
+    jmp lookup
+search:
+    add lo lo 1
+    blt lo 100 candidate
+    lit lo 0
+    add hi hi 1
+candidate:
+    mov a hi
+    mov b lo
+    mov v N
+lookup:
+    mov q pages
+find:
+    beq a 0 enter
+    cdr q q
+    sub a a 1
+    jmp find
+enter:
+    car q q
+cell:
+    beq b 0 read
+    cdr q q
+    sub b b 1
+    jmp cell
+read:
+    car x q
+    null v test
+    beq x 2 sum
+    add x x 1
+    setleft q x
+    jmp sum
+test:
+    beq x 1 emit
+    jmp search
+end:
+    beq group 0 done
+    lit terms 250
+    lit group 0
+    jmp continue
+done: halt

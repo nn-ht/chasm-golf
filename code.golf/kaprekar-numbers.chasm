@@ -1,0 +1,251 @@
+; For a split after d low digits, n(n-1) is a multiple of 10^d-1.
+; Try factor pairs A,B and the two complementary solutions.
+read tmp eof eof
+mov list N
+lit d 0
+lit z 0
+lit one 1
+lit limit 0
+lit units 10
+mov zeros N
+width:
+    add d d 1
+    pair zeros z zeros
+    mov fresh zeros
+reset:
+    setleft fresh z
+    cdr fresh fresh
+    null fresh cleared
+    jmp reset
+cleared:
+    pair number one zeros
+    lit ah 0
+    lit al 1
+    jmp found
+
+; Try odd factors up to the square root rounded up to a power of ten.
+next:
+    add al al 2
+    blt al 100 check
+    sub al al 100
+    add ah ah 1
+check:
+    blt ah limit divide
+    blt al units divide
+    beq d 8 print
+    mod t d 2
+    beq t 1 width
+    mul limit limit 10
+    div t units 10
+    add limit limit t
+    mod units units 10
+    jmp width
+
+; Divide the string of nines by A, then reduce the quotient B
+; modulo A. Each step uses two base-100 digits for the remainder.
+divide:
+    lit pass 0
+restart:
+    mov rem zeros
+    lit rh 0
+    lit rl 0
+long:
+    lit digit 9
+    beq pass 0 prepare
+    car digit rem
+prepare:
+    lit q 0
+    lit h 0
+    lit l 0
+    lit j 10
+scale:
+    add h h rh
+    add l l rl
+    sub j j 1
+    beq j 0 last
+    jmp carry
+last: add l l digit
+carry:
+    blt l 100 reduce
+    sub l l 100
+    add h h 1
+reduce:
+    blt h ah done
+    blt ah h subtract
+    blt l al done
+subtract:
+    sub h h ah
+    blt l al borrow
+    jmp low
+borrow:
+    add l l 100
+    sub h h 1
+low:
+    sub l l al
+    add q q 1
+    jmp reduce
+done:
+    beq j 0 save
+    jmp scale
+save:
+    mov rh h
+    mov rl l
+    beq pass 1 step
+    setleft rem q
+step:
+    cdr rem rem
+    null rem test
+    jmp long
+test:
+    beq pass 1 reverse
+    add t rh rl
+    beq t 0 again
+    jmp next
+again:
+    lit pass 1
+    jmp restart
+reverse:
+    mov b N
+    mov number N
+    mov p zeros
+flip:
+    car q p
+    pair b q b
+    pair number z number
+    cdr p p
+    null p start
+    jmp flip
+
+; Add B until the running sum 1 + kB is divisible by A.
+; A return to residue 1 means that this factor pair fails.
+start:
+    setleft number one
+    lit h 0
+    lit l 1
+add:
+    add h h rh
+    add l l rl
+    blt l 100 compare
+    sub l l 100
+    add h h 1
+compare:
+    blt h ah numberAdd
+    blt ah h take
+    blt l al numberAdd
+take:
+    sub h h ah
+    blt l al adjust
+    jmp minus
+adjust:
+    add l l 100
+    sub h h 1
+minus: sub l l al
+numberAdd:
+    mov p number
+    mov r b
+    lit c 0
+sum:
+    car x p
+    car y r
+    add x x y
+    add x x c
+    div c x 10
+    mod x x 10
+    setleft p x
+    cdr p p
+    cdr r r
+    null p stop
+    jmp sum
+stop:
+    beq h 0 small
+    jmp add
+small:
+    beq l 1 next
+    beq l 0 found
+    jmp add
+
+; Insert n and 10^d - n, dropping duplicates.
+found:
+    lit other 0
+collect:
+    mov p number
+    mov v N
+    mov i d
+    lit c 0
+digit:
+    car x p
+    beq other 0 keep
+    sub x 10 x
+    sub x x c
+    lit c 1
+    blt x 10 keep
+    lit c 0
+    lit x 0
+keep:
+    pair v x v
+    cdr p p
+    sub i i 1
+    beq i 0 pad
+    jmp digit
+pad:
+    mov i d
+fill:
+    beq i 8 search
+    pair v z v
+    add i i 1
+    jmp fill
+search:
+    mov prev N
+    mov node list
+seek:
+    null node insert
+    car p node
+    mov r v
+order:
+    car x p
+    car y r
+    blt y x insert
+    blt x y advance
+    cdr p p
+    cdr r r
+    null r repeat
+    jmp order
+advance:
+    mov prev node
+    cdr node node
+    jmp seek
+insert:
+    pair entry v node
+    null prev front
+    setright prev entry
+    jmp repeat
+front: mov list entry
+repeat:
+    beq other 1 next
+    lit other 1
+    jmp collect
+
+print:
+    lit count 68
+line:
+    car p list
+    cdr list list
+skip:
+    car x p
+    cdr p p
+    beq x 0 skip
+    jmp out
+put:
+    car x p
+    cdr p p
+out:
+    add x x '0'
+    write x
+    null p end
+    jmp put
+end:
+    sub count count 1
+    beq count 0 finish
+    newline
+    jmp line
+finish: halt

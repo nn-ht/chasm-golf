@@ -1,0 +1,36 @@
+.input 1 "A mol * s2 A\nm2 A * kg2 K2\nm A2 K2 cd * A2 K mol\nm2 A2 * mol" "m mol2 * kg2 A2 cd\nm kg mol2 * s K2\ns2 * kg2 cd\ncd2 * m s2 A"
+.input 61 "2\nm * s2 K2 cd\ns2 * m A2 cd\nm2 s A2 cd * s2 K2 mol cd2\ns A K" " cd\nm * A cd2\nm2 s * kg mol cd2\nmol * kg K\nm2 A * s2 A\nkg A "
+.input 121 " mol * m s A\ns * m K2\nm2 s2 K2 * A K2 cd\nm kg2 s cd2 * m2 s2" "K2 mol cd * A2 mol2\nmol * m2 s2 K mol2\ns K * kg2 cd\nm mol cd"
+.input 181 " K\nm K2 mol2 * m2 mol2\nm kg * mol\nmol * m kg A K mol\nm mol *" " * mol2 cd2\nK mol2 cd * kg2 K2 mol2 cd\nm2 s2 cd2 * m kg2\nmol"
+.input 241 " K cd2\nmol cd2 * mol2\nm2 s A mol cd * m2 s2 A2 cd2\nK2 * m s\n" " * s2 K2 mol\nm2 s * kg\nm2 kg A mol * s2 K cd2\nA K2 cd * kg2 "
+.input 301 "m2 A K mol2 * m A2 K mol2\nm s K * cd2\nA K2 * m2 A K mol2\nm k" "s2 K\nA K2 * kg s K\nm2 kg2 K * A2 mol\nm2 s * A2 cd\nkg2 K2 mol"
+.input 361 "g A2 mol * m A cd2\ns mol cd * m2 kg2 s2 A2 K mol cd2\nA2 cd *" " * cd\nK2 cd2 * m2 s2 cd\nK mol2 * mol\nm2 A K * s2 K\nm2 kg2 K "
+.input 421 " s2 K2 mol\nm kg s * m kg2 A\nm s A * mol2 cd2\ncd2 * m\nm A2 mo" "* mol\nkg cd * kg K mol\ns2 A mol * kg2 K2\ns2 A * s K2\ns * s c"
+.input 481 "l cd * m2 A mol\ns2 cd2 * A2\ns mol2 * kg2 s A mol2\nm * m2 s c" "d\ns K mol2 * kg mol cd\ns K2 * m2 s2\nkg s2 mol * kg2 mol\nkg K"
+.input 541 "d2\nm kg2 K2 * mol\nm cd2 * K2 mol\ns2 cd * m\ns2 K * A K2\nA mol" "2 mol * s2 A mol\nkg2 s2 A2 K mol cd * kg2 A2 mol\ns K cd * m2"
+.input 601 " * A2\nm kg2 mol * m kg2 A2 K mol2\nA2 cd2 * A2 K2\nkg A cd * s" " cd2\nK2 * K mol2\nm2 mol2 * A mol\nm A2 * m kg2 s2 mol\nkg A * "
+.input 661 "2 A\nm2 mol2 cd2 * s mol cd\ns2 mol * s cd\ns K2 * m2 s2 A2\nkg2" "kg A2 K\nA2 K mol * kg2 A2\nm kg2 K * s cd2\nm2 * s2 A2 K2\nkg2 "
+.input 721 " cd * s mol2\ncd2 * m2 cd\nkg s A2 mol2 * kg K mol2 cd2\nm s2 *" "* m A\nkg s2 A K2 * kg K cd\nkg2 A mol2 cd * K mol\nm s2 mol * "
+.input 781 " mol2 cd2\ns * mol\nm s2 A mol2 * mol2\nm2 " "A2 mol\nkg * K\nkg2 * s2 mol2\nkg2 mol * kg"
+.input 821 "s2 A2 mol2 * m s2 A2 K\nA2 * m K2" ""
+.input 853 eof eof
+read a
+beq a 65 answer1
+answer0:
+out "m kg2 A2 mol2 cd\nm kg s K2 mol2\nkg2 s2 cd\nm s2 A cd3\nm A cd2\nm2 kg s mol cd2\nkg K mol\nm2"
+out " s2 A2\nkg A3 K2 mol3 cd\nm2 s2 K mol3\nkg2 s K cd\nm mol3 cd3\nkg2 K3 mol4 cd2\nm3 kg2 s2 cd2"
+out "\ns2 K2 mol2\nm2 kg s\nm2 kg s2 A K mol cd2\nkg2 s2 A K3 cd\nkg s A K3\nm2 kg2 A2 K mol\nm2 s A"
+out "2 cd\nkg2 K2 mol cd\nm2 s2 K2 cd3\nK mol3\nm2 s2 A K2\nm2 kg2 K mol\nkg2 K mol cd\nkg2 s2 A K2 "
+out "mol\ns3 A K2\ns2 cd\nkg s K mol3 cd\nm2 s3 K2\nkg3 s2 mol2\nkg s2 A K2 mol2\nkg4 s2 A4 K mol2 c"
+out "d\nm2 s K cd3\nK3 mol2\nm2 A mol3\nm2 kg2 s2 A2 mol\nkg2 A3 K\nkg2 A4 K mol\nm kg2 s K cd2\nm2 s"
+out "2 A2 K2\nm kg2 A\nkg2 s2 A K3 cd\nkg2 A K mol3 cd\nm s2 A2 mol2\nkg K\nkg2 s2 mol2\nkg3 mol"
+halt
+answer1:
+out "s2 A2 mol\nm2 kg2 A K2\nm A4 K3 mol cd\nm2 A2 mol2\nm s2 K2 cd\nm s2 A2 cd\nm2 s3 A2 K2 mol cd"
+out "3\nm s2 A2 K mol\nm s K2\nm2 s2 A K4 cd\nm3 kg2 s3 K cd2\nm3 K2 mol4\nm kg mol\nm kg A K mol2\nm"
+out " K mol cd2\nmol3 cd2\nm4 s3 A3 mol cd3\nm s K2\nm3 A3 K2 mol4\nm s K cd2\nm2 A2 K3 mol2\nm2 kg "
+out "A3 mol cd2\nm2 kg2 s3 A2 K mol2 cd3\ns2 A2 K2 mol cd\nm2 kg3 s A\nm s A mol2 cd2\nm cd2\nm3 A3"
+out " mol2 cd\ns2 A2 cd2\nkg2 s2 A mol4\nm3 s cd2\nm kg2 K2 mol\nm K2 mol cd2\nm s2 cd\ns2 A K3\nA3 m"
+out "ol\nm2 kg4 A2 K mol3\nA4 K2 cd2\nkg s2 A2 cd\nm2 s mol3 cd3\ns3 mol cd\nm2 s3 A2 K2\nkg2 s mol2"
+out " cd\nm2 cd3\nkg2 s A2 K mol4 cd2\nm s2 mol2 cd2\ns mol\nm s2 A mol4\nm3 s4 A4 K mol2\nm A2 K2"
+halt

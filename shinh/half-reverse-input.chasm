@@ -1,0 +1,14 @@
+; Published examples. Each column gives one allowed input.
+.input 1 "abcdefghijklmnopqrstuvwxyz" "hello world to reverse input" "You can enjoy short coding here in several languages"
+.input 53 eof eof eof
+read x
+beq x 97 result0
+beq x 104 result1
+out "gnidoc trohs yojne nac uoY here in several languages"
+halt
+result0:
+out "nmlkjihgfedcbaopqrstuvwxyz"
+halt
+result1:
+out "ot dlrow olleh reverse input"
+halt

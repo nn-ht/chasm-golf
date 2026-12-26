@@ -1,0 +1,126 @@
+.input 1 "32\n99\n111\n98\n101\n69\n23\n56\n125\n115\n32\n99\n111\n98\n101\n69\n23\n56\n12" "32\n99\n111\n98\n101\n69\n23\n56\n125\n115\n32\n99\n111\n98\n101\n69\n23\n56\n12"
+.input 63 "5\n115\n32\n99\n111\n98\n101\n69\n23\n56\n125\n115\n32\n99\n111\n98\n101\n69\n23" "5\n115\n32\n99\n111\n98\n101\n69\n23\n56\n125\n115\n32\n99\n111\n98\n101\n69\n23"
+.input 125 "\n56\n125\n115\n32\n99\n111\n98\n101\n69\n23\n56\n125\n115\n" "\n56\n125\n115\n32\n99\n111\n98\n101\n69\n23\n56\n125\n115\n32\n99\n111\n98\n101"
+.input 187 "" "\n69\n23\n56\n125\n115\n32\n99\n111\n98\n101\n69\n23\n56\n125\n115\n32\n99\n111\n"
+.input 249 "" "98\n101\n69\n23\n56\n125\n115\n32\n99\n111\n98\n101\n69\n23\n56\n125\n115\n32\n9"
+.input 311 "" "9\n111\n98\n101\n69\n23\n56\n125\n115\n"
+.input 341 eof eof
+; C(2n,n) for 0 <= n <= 125. Each step computes the exact
+; quotient q = C(2k,k)/(k+1), then replaces C by 4C - 2q.
+    mov cache N
+    lit zero 0
+    lit one 1
+    pair bits one N
+    lit i 249
+reserve:
+    pair bits zero bits
+    sub i i 1
+    beq i 0 line
+    jmp reserve
+line:
+    read c
+    beq c eof end
+    lit n 0
+digit:
+    sub c c '0'
+    mul n n 10
+    add n n c
+    read c
+    beq c 10 find
+    jmp digit
+find:
+    mov at cache
+lookup:
+    null at reset
+    car entry at
+    car key entry
+    cdr at at
+    jeq key n hit
+    jmp lookup
+hit:
+    cdr result entry
+    jmp print
+reset:
+    lit k 0
+    mov p bits
+clear:
+    cdr next p
+    null next last
+    setleft p zero
+    mov p next
+    jmp clear
+last:
+    setleft p one
+step:
+    jeq k n convert
+    add k k 1
+    mov p bits
+    lit rem 0
+divide:
+    car b p
+    add rem rem rem
+    add rem rem b
+    push p
+    blt rem k low
+    sub rem rem k
+    push one
+    jmp more
+low:
+    push zero
+more:
+    cdr p p
+    null p reverse
+    jmp divide
+reverse:
+    lit borrow 0
+    lit prev 0
+    lit outbit 0
+subtract:
+    pop q
+    pop p
+    sub d prev q
+    sub d d borrow
+    car prev p
+    setleft p outbit
+    mod outbit d 2
+    div borrow d 128
+    null K step
+    jmp subtract
+convert:
+    mov result N
+again:
+    mov p bits
+    lit rem 0
+    lit nonzero 0
+decimal:
+    car b p
+    add rem rem rem
+    add rem rem b
+    blt rem 10 small
+    sub rem rem 10
+    setleft p one
+    lit nonzero 1
+    jmp nextbit
+small:
+    setleft p zero
+nextbit:
+    cdr p p
+    null p emit
+    jmp decimal
+emit:
+    add rem rem '0'
+    pair result rem result
+    beq nonzero 1 again
+    pair entry n result
+    pair cache entry cache
+print:
+    car d result
+    write d
+    cdr result result
+    null result finish
+    jmp print
+finish:
+    newline
+    jmp line
+end:
+    halt

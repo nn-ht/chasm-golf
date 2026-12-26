@@ -1,0 +1,5 @@
+; anarchy golf "General Number Field Sieve": stdin is 21, output 3*7
+; (assembled with: chasm -golf -t mb -o gnfs GNFS.chasm)
+read tmp eof eof
+out "3*7"
+halt

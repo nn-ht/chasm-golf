@@ -1,0 +1,25 @@
+.input 1 "12345\nabcde\n" "#include <iostream>\n\nint main(int argc, char* argv[]){\n\n    " "X     X Y     Y ZZZZZZZ\n X   X   Y   Y       Z\n  X X     Y Y"
+.input 61 "" "std::cout << \"Test Program\" << std::endl;\n    return 0;\n}\n" "       Z\n   X       Y       Z\n  X X      Y      Z\n X   X    "
+.input 121 "" "" " Y     Z\nX     X    Y    ZZZZZZZ"
+.input 153 eof eof eof
+read x
+line: beq x eof done
+    mov stack N
+copy: beq x 10 reverse
+    write x
+    pair stack x stack
+    read x
+    beq x eof reverse
+    jmp copy
+reverse: null stack end
+    cdr stack stack
+loop: null stack end
+    car a stack
+    write a
+    cdr stack stack
+    jmp loop
+end: read x
+    beq x eof done
+    newline
+    jmp line
+done: halt

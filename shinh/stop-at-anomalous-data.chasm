@@ -1,0 +1,17 @@
+.input 3 "2\n3\n4\n5\n100\n6\n7\n8\n9\n0\n" "9\n6\n3\n7\n2\n2\n3\n4\n1\n6\n2\n2\n5\n100\n3\n0\n6\n7\n7\n1\n" "100\n5\n3\n0\n7\n2\n"
+.input 1 "1\n" "1\n" "8\n"
+.input 45 eof eof eof
+read b
+read b
+read a
+beq a 50 answer2
+beq a 57 answer1
+answer0:
+out "8"
+halt
+answer1:
+out "1\n9\n6\n3\n7\n2\n2\n3\n4\n1\n6\n2\n2\n5"
+halt
+answer2:
+out "1\n2\n3\n4\n5"
+halt

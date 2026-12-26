@@ -1,0 +1,4 @@
+read unused eof eof
+out "\tO-\tO+\tA-\tA+\tB-\tB+\tAB-\tAB+\nO-\tX\t\t\t\t\t\t\t\nO+\tX\tX\t\t\t\t\t\t\nA-\tX\t\tX\t\t\t\t\t\nA+\tX\tX\tX\tX\t\t\t\t\nB-\tX\t\t\t\t"
+out "X\t\t\t\nB+\tX\tX\t\t\tX\tX\t\t\nAB-\tX\t\tX\t\tX\t\tX\t\nAB+\tX\tX\tX\tX\tX\tX\tX\tX"
+halt

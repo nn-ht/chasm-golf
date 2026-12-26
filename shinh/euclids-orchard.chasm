@@ -1,0 +1,42 @@
+.input 1 "10" "20" "100"
+.input 4 eof eof eof
+; Two grid coordinates are visible together exactly when coprime.
+lit size 0
+inputSize:
+    read c
+    beq c eof begin
+    beq c 10 begin
+    mul size size 10
+    sub c c '0'
+    add size size c
+    jmp inputSize
+begin:
+    lit y 1
+row:
+    lit x 1
+tree:
+    mov a x
+    mov b y
+euclid:
+    mod r a b
+    mov a b
+    mov b r
+    beq b 0 view
+    jmp euclid
+view:
+    beq a 1 visible
+    out ' '
+    jmp advance
+visible:
+    out 't'
+advance:
+    jeq x size edge
+    add x x 1
+    jmp tree
+edge:
+    newline
+    jeq y size done
+    add y y 1
+    jmp row
+done:
+    halt

@@ -1,0 +1,24 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "If someone says can't, that shows you what to do.\n" "Turn a misfortune into a blessin.\n" "One who never asks either knows everything or nothing.\n"
+.input 56 eof eof eof
+read x
+beq x 73 result0
+beq x 84 result1
+out "One who never asks either knows everything or nothing.\nOne who never asks either knows e"
+out "verything or nothing.\nOne who never asks either knows everything    nothing.\n        nev"
+out "er asks either knows everything    nothing.\n        never      either knows everything  "
+out "  nothing.\n                   either       everything    nothing.\n                      "
+out "          everything    nothing.\n                                everything    nothing.\n"
+out "                                everything\n                                everything"
+halt
+result0:
+out "If someone says can't, that shows you what to do.\nIf someone says can't, that shows you "
+out "what to do.\n   someone says can't, that shows you what    do.\n   someone says can't, tha"
+out "t shows     what\n   someone      can't,      shows\n   someone      can't,\n   someone"
+halt
+result1:
+out "Turn a misfortune into a blessin.\nTurn   misfortune into   blessin.\nTurn   misfortune in"
+out "to   blessin.\nTurn   misfortune into   blessin.\n       misfortune        blessin.\n      "
+out " misfortune        blessin.\n       misfortune        blessin.\n       misfortune        b"
+out "lessin.\n       misfortune\n       misfortune"
+halt

@@ -1,0 +1,74 @@
+.input 1 eof
+; Multiply by each three-digit factor in place. The two
+; preceding digits supply the tens and hundreds contributions.
+lit zero 0
+lit one 1
+pair digits one N
+lit h 0
+lit t 0
+lit u 2
+multiply:
+    lit carry 0
+    lit a 0
+    lit b 0
+    mov p digits
+step:
+    car d p
+    mul x d u
+    mul y a t
+    add x x y
+    div q x 10
+    mod x x 10
+    mul y b h
+    add x x y
+    add x x carry
+    div carry x 10
+    add carry carry q
+    mod x x 10
+    setleft p x
+    mov b a
+    mov a d
+    mov tail p
+    cdr p p
+    null p extend
+    jmp step
+extend:
+    beq carry 0 tens
+    jmp append
+tens:
+    mul x a t
+    mul y a h
+    add x x y
+    mul y b h
+    add x x y
+    beq x 0 next
+append:
+    pair p zero N
+    setright tail p
+    jmp step
+next:
+    add u u 1
+    blt u 10 multiply
+    lit u 0
+    add t t 1
+    blt t 10 multiply
+    lit t 0
+    add h h 1
+    blt h 10 multiply
+    mov stack N
+reverse:
+    car d digits
+    pair stack d stack
+    cdr digits digits
+    null digits print
+    jmp reverse
+print:
+    car d stack
+    add d d '0'
+    write d
+    cdr stack stack
+    null stack thousand
+    jmp print
+thousand:
+    out "000"
+    halt

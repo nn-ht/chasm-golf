@@ -1,0 +1,18 @@
+.input 3 "aSS):aSS" "::::):(:((^:()~((:)*~^)a~*^!!()~^))~*()~^^)~(^a(*~^)*a~*()~^" ")(::**)(::**)^^S"
+.input 63 "" "!()~^)a~**^!!^S" ""
+.input 78 eof eof eof
+read b
+read b
+read a
+beq a 97 answer2
+beq a 58 answer1
+answer0:
+out "xxxxxxxxxxxxxxxxxxxxxxxxxxx"
+halt
+answer1:
+out "::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::"
+out "::::::::::::::::::::::::::::::::"
+halt
+answer2:
+out "(:aSS):aSS"
+halt

@@ -1,0 +1,2 @@
+loop: out "\x00"
+jmp loop

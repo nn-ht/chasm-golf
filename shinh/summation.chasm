@@ -1,0 +1,110 @@
+.input 1 "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n0" "-1\n10\n100\n1000\n10000\n92680\n92681\n0" "77460\n23488\n21769\n57967\n51959\n23148\n15019\n84495\n44873\n13958\n70"
+.input 63 "" "" "470\n50787\n1820\n54759\n17230\n10396\n58153\n18671\n50972\n46955\n0"
+.input 121 eof eof eof
+; Compute n(n + 1)/2 in decimal. Keep the two digit orders of n.
+next: read c
+    beq c eof done
+    beq c '0' done
+init: beq c '-' negative
+    mov low N
+    mov high N
+digit:
+    sub d c '0'
+    pair low d low
+    pair cell d N
+    null high first
+    setright tail cell
+    jmp more
+first: mov high cell
+more:
+    mov tail cell
+    read c
+    beq c eof product
+    beq c 10 product
+    jmp digit
+
+; Multiply by n+1 one digit at a time, adding one in the last column.
+product:
+    lit zero 0
+    mov r N
+column:
+    car m high
+    cdr high high
+    null high increment
+    jmp shift
+increment: add m m 1
+shift:
+    pair r zero r
+    mov p r
+    mov q low
+    lit carry 0
+accumulate:
+    null p extend
+    car a p
+    null q addin
+    car b q
+    cdr q q
+    mul b b m
+    add a a b
+addin:
+    add a a carry
+    div carry a 10
+    mod a a 10
+    setleft p a
+    mov prev p
+    cdr p p
+    jmp accumulate
+extend:
+    null q end
+    pair p zero N
+    setright prev p
+    jmp accumulate
+end:
+    beq carry 0 check
+    pair p carry N
+    setright prev p
+check:
+    null high divide
+    jmp column
+
+; Reverse the product for long division.
+divide:
+    mov digits N
+reverse:
+    car a r
+    pair digits a digits
+    cdr r r
+    null r split
+    jmp reverse
+split:
+    lit carry 0
+    lit shown 0
+half:
+    car a digits
+    cdr digits digits
+    add a a carry
+    mod carry a 2
+    mul carry carry 10
+    div a a 2
+    beq shown 1 show
+    beq a 0 skip
+show:
+    lit shown 1
+    add a a '0'
+    write a
+skip:
+    null digits finish
+    jmp half
+negative:
+    read c
+    beq c eof nil
+    beq c 10 nil
+    jmp negative
+nil: out '0'
+finish:
+    read c
+    beq c eof done
+    beq c '0' done
+    newline
+    jmp init
+done: halt

@@ -1,0 +1,60 @@
+.input 1 "0\n1\n2\n3\n4\n5" "6.5\n9.5\n5\n10\n3.5\n4.5\n3\n4\n2.5\n8.5" "1.5\n5.5\n2\n8\n3\n0.5\n9\n7.5\n8.5\n5"
+.input 33 eof eof eof
+; Read n = 2J + 1 directly, including half-integers.
+start:
+    lit n 0
+    read x
+    beq x eof done
+digits:
+    mul n n 10
+    sub x x '0'
+    add n n x
+    read x
+    beq x '.' half
+    beq x eof integer
+    blt x '0' integer
+    jmp digits
+half:
+    read x 2
+    add n n n
+    add n n 2
+    jmp matrix
+integer:
+    add n n n
+    add n n 1
+matrix:
+    lit i 1
+row:
+    sub z n i
+    mul v z i
+    lit j 0
+column:
+    beq i j nonzero
+    out '0'
+    jmp next
+nonzero:
+    blt v 100 below
+    out '1'
+    sub v v 100
+    jmp tens
+below:
+    blt v 10 units
+tens:
+    div d v 10
+    add d d '0'
+    write d
+units:
+    mod d v 10
+    add d d '0'
+    write d
+next:
+    add j j 1
+    beq j n end
+    out " "
+    jmp column
+end:
+    newline
+    beq i n start
+    add i i 1
+    jmp row
+done: halt

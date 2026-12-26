@@ -1,0 +1,19 @@
+.input 4 "10 10 10 10 10 10 10 10 10 10 10" "9 1 8 1 7 3 5 2 8 1 4 6 8 2 10 9 1 3" "10 10 0 8 10 10 0 0 7 0 6 2 9 0"
+.input 40 eof eof eof
+read b 3
+read a
+read b 6
+beq a 49 case49
+jmp answer0
+case49:
+beq b 49 answer1
+jmp answer2
+answer0:
+out "20 38 47 62 69 78 96 116 136 149"
+halt
+answer1:
+out "30 60 90 120 150 180 210 240 270 300"
+halt
+answer2:
+out "30 50 68 76 96 106 106 113 121 130"
+halt

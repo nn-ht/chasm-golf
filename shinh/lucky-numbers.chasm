@@ -1,0 +1,103 @@
+.input 1 "15" "100" "500"
+.input 4 eof eof eof
+; Read a decimal limit up to 500 into two base-100 digits.
+read c
+lit top 0
+lit low 0
+parse:
+    beq c eof begin
+    beq c 10 begin
+    sub c c '0'
+    div top low 10
+    mod low low 10
+    mul low low 10
+    add low low c
+    read c
+    jmp parse
+begin:
+    lit hi 4
+lit lo 99
+mov list N
+make:
+    pair v hi lo
+    pair list v list
+    beq lo 1 page
+    sub lo lo 2
+    jmp make
+page:
+    beq hi 0 start
+    sub hi hi 1
+    lit lo 99
+    jmp make
+start:
+    cdr current list
+step:
+    car v current
+    car a v
+    cdr b v
+    blt a 3 sieve
+    lit first 1
+    jmp output
+sieve:
+    mov p list
+    lit i 0
+    lit j 1
+visit:
+    cdr q p
+    null q advance
+    add j j 1
+    beq j 100 carry
+test:
+    beq j b compare
+keep:
+    mov p q
+    jmp visit
+carry:
+    lit j 0
+    add i i 1
+    jmp test
+compare:
+    beq i a drop
+    jmp keep
+drop:
+    cdr q q
+    setright p q
+    lit i 0
+    lit j 0
+    jmp visit
+advance:
+    cdr current current
+    jmp step
+output:
+    car v list
+    cdr list list
+    car hi v
+    cdr lo v
+    blt top hi done
+    blt hi top emit
+    blt low lo done
+emit:
+    beq first 0 separator
+    lit first 0
+    jmp format
+separator:
+    newline
+format:
+    beq hi 0 short
+    add d hi '0'
+    write d
+    jmp tens
+short:
+    blt lo 10 units
+tens:
+    div d lo 10
+    add d d '0'
+    write d
+units:
+    mod d lo 10
+    add d d '0'
+    write d
+
+    null list done
+    jmp output
+done: halt

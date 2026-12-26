@@ -1,0 +1,101 @@
+; The remainder is 0 through 4. Four uses subtractive notation.
+show:
+    jbit C4 subtractC
+    jbit C5 halfC
+    jmp unitsC
+halfC:
+    out 'D'
+unitsC:
+    jbit C2 twoC
+    jmp oneC
+twoC:
+    out "CC"
+oneC:
+    jbit C1 singleC
+    jmp endC
+singleC:
+    out 'C'
+    jmp endC
+subtractC:
+    out 'C'
+    jbit C5 nineC
+    out 'D'
+    jmp endC
+nineC:
+    out 'M'
+endC:
+    jbit X4 subtractX
+    jbit X5 halfX
+    jmp unitsX
+halfX:
+    out 'L'
+unitsX:
+    jbit X2 twoX
+    jmp oneX
+twoX:
+    out "XX"
+oneX:
+    jbit X1 singleX
+    jmp endX
+singleX:
+    out 'X'
+    jmp endX
+subtractX:
+    out 'X'
+    jbit X5 nineX
+    out 'L'
+    jmp endX
+nineX:
+    out 'C'
+endX:
+    jbit I4 subtractI
+    jbit I5 halfI
+    jmp unitsI
+halfI:
+    out 'V'
+unitsI:
+    jbit I2 twoI
+    jmp oneI
+twoI:
+    out "II"
+oneI:
+    jbit I1 singleI
+    jmp endI
+singleI:
+    out 'I'
+    jmp endI
+subtractI:
+    out 'I'
+    jbit I5 nineI
+    out 'V'
+    jmp endI
+nineI:
+    out 'X'
+endI:
+    newline
+    jbit I4 carryI
+    bump I1 show
+    bump I2 show
+    flip I4
+    jmp show
+carryI:
+    flip I4
+    bump I5 show
+    jbit X4 carryX
+    bump X1 show
+    bump X2 show
+    flip X4
+    jmp show
+carryX:
+    flip X4
+    bump X5 show
+    jbit C4 carryC
+    bump C1 show
+    bump C2 show
+    flip C4
+    jmp show
+carryC:
+    flip C4
+    bump C5 show
+    out 'M'
+    halt

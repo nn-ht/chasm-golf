@@ -1,0 +1,44 @@
+.input 1 "what is the meaning of life?\nhello\nAnd What Would That Be, G" " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[" "!! \"ABACADABRA, ALA_KAZAM a bead of beds has found no zebras"
+.input 61 "ood Sir?\n...it's a word, of course!\nOh, you most preposterou" "\\]^_`abcdefghijklmnopqrstuvwxyz{|}~\n~}|{zyxwvutsrqponmlkjihg" "\"\nNolan, do you believe in magic?\npublic static int main () "
+.input 121 "s man~" "fedcba" "{}\n(IN"
+.input 127 "" "`_^]\\[ZYXWVUTSRQPONMLKJIHGFEDCBA@?>=<;:9876543210/.-,+*)('&%" "T []) void(3) { print(4) }\nLF,1!:2(7)\n                      "
+.input 187 "" "$#\" !\n!#$ \"'%(&)-,+*.1/20347568=:9;<BA?@>FGDCEHJKLIMOQPNRVTU" "                                                    ~\naba bc"
+.input 247 "" "SWXY[Z`^]\\_ecadbgfhjiknmolprqtsxyvuw{}~z|\nZ?p%~1j,N xh9K<Wg(" "b cdc ded efe\nLorem ipsum dolor sit amet, consectetur adipis"
+.input 307 "" "`i$y:lJ*GSV5P/\"q8w;OtuFc#Dbz}CL+U0Q34X![r)R@Ik|>A-&T_.ds]voM" "cing elit."
+.input 367 "" "=267^Y'{\\EmenHBaf\n&23\",*#$)%(.+ /0'!-1;6=:GD75C<>FE8@A94B?NL" ""
+.input 427 "" "JYIOMXRZH[TUPQVSKWieo_hjfdl]k\\^g`ambcnwu|pvsy{qx}~rtz\n]7h)#|" ""
+.input 487 "" "t+*%{DT_f1`zon\"<:SrC02(ybi?L34wF&9ZPjE-}s;Oc'VI>m@qG/Xvkx\\eY" ""
+.input 547 "" "Apu Ugl,a.6=KQH![RB85^$NWMJ~d\n&)-{:eOD8Mr_c^\"|@9!x/lI0#hqoQ1" ""
+.input 607 "" "~Bf3\\VWH;j(vu4N.[LFCm+Yynta,A>*U=pG]Jb'E2$TZ5KSk`i7RPw}sg?z<" ""
+.input 667 "" " %6dX\neDmvLW@oqGH\\lhB9I$uk&i^]C:w6s)nj(<#zUNK MxJS,2/tb=;Xdc" ""
+.input 727 "" "|>3R+QFZ7-%rY!gaT[~'f5A\"0?yPpV`14.}O{*_8E\n\"! $#%(&'*+),-.0/1" ""
+.input 787 "" "3247569:8=;<@>?CABEDFGIHKJLONMQPRUTSVXW[YZ]^\\_a`cbdefghjimkl" ""
+.input 847 "" "pnosrqutvxyw|z{}~\n&,($.-'0 %2/!1*+\"#)3=GA<@;F?6E95>:4C7D8BIW" ""
+.input 907 "" "URJVHYXO[PQKZNLTSMdabmfogkl_i^j\\enh]c`|y}rpqwvt{uszx~" ""
+.input 960 eof eof eof
+read a
+beq a 119 answer2
+beq a 32 answer1
+answer0:
+out "!!!\"ABBCCDDDRRRRRRR_______aabeeeeoooooossssssssuuuuuuuzzzzzzz\nNoooooooooyyyyyyyyyyyyyyyy"
+out "yyyyy\npuuuuuuuuuuuuuuuuuuuuuuuuu{}\n(INTT[]]]vvvvvvvv{{{{{{{{{{{}\nLLLLLLLLLL\n            "
+out "                                                              ~\nabbbbccccddddeeeeff\nLorr"
+out "rrrrsuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu"
+halt
+answer1:
+out " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvw"
+out "xyz{|}~\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+out "~~~~~~~~~~~~~~~\n!#$$$''(()----.1122347778=====BBBBBFGGGGHJKLLMOQQQRVVVVWXY[[`````eeeeegg"
+out "hjjknnooprrttxyyyy{}~~~\nZZpp~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+out "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n&2333333333333333333;;==GGGGGGGGGGGGGGGGNNNYYYYYYZZ[[[[["
+out "[[[[iiooooooooooooooooooww||||||||}~~~~\n]]hhh||||||||||||||||||||||||||||||||||||||||}}}"
+out "}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}~~\n&)-{{{{{{{{{{{{|||||||||||||||~~~~~~~~~~"
+out "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\neemvvvvvvvvvvvvvvvvvvvvvvvwwwwww"
+out "wwwzzzzzzzzzzzzzzzzzzz||||||||||||||||||~~~~~~~~~~~~~~~~~~~~~~~\n\"\"\"$$%(((*++,-.001334777"
+out "9::===@@@CCCEEFGIIKKLOOOQQRUUUVXX[[[]^^_aaccdefghjjmmmpppsssuuvxyy|||}~\n&,,,...000222222"
+out "2223=GGGGGGGGGGGGGGGGGGGIWWWWWWYYY[[[[[[[[[[dddmmooooooooooooooo||}}}}}}}}}}}}~"
+halt
+answer2:
+out "wwwwwwwwwwwwwwwwwwwwwwwwwwww\nhhllo\nAnnnnnnttttuuuuuuuuuuuuuuuuuuuuuu\n...ittttttwwwwwwwww"
+out "wwwwwww\nOhhhyyyyyyyyyyyyyyyyyyyyyyyyy~"
+halt

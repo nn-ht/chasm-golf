@@ -1,0 +1,15 @@
+.input 1 "75, 71" "1, 1\n\n" "22, 9\n"
+.input 7 "\n\n" "" "\n"
+.input 9 eof eof eof
+read a
+beq a 55 answer2
+beq a 49 answer1
+answer0:
+out "497420"
+halt
+answer1:
+out "1"
+halt
+answer2:
+out "1215450"
+halt

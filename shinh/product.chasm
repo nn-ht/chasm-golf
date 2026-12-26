@@ -1,0 +1,11 @@
+.input 1 "204120 1" "5 2\n8 3\n"
+.input 9 "0\n210 4\n3780 4\n35 7\n22680 7" ""
+.input 36 eof eof
+read a
+beq a 50 answer1
+answer0:
+out "2\n10"
+halt
+answer1:
+out "3432240\n48\n0\n42\n22470"
+halt

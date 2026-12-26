@@ -1,0 +1,22 @@
+.input 1 "#######\n# R   #\n#  R R#\n#     #\n#  RR #\n#RR  R#\n#######" "#########\n# RD R  #\n#D RR RD#\n# D     #\n#R RD D #\n#  DR   #\n" "###########\n#R  DUU  D#\n#  UR  RR #\n#U  DU   U#\n# R  R U D#\n"
+.input 61 "" "# R  DRD#\n#    R D#\n#########" "#D DR  U  #\n#    UD  U#\n# RU RRD  #\n#D U  DU R#\n#D  R  U D#\n"
+.input 121 "" "" "###########"
+.input 132 eof eof eof
+read a
+read b 9
+case35:
+beq b 32 answer0
+beq b 10 answer1
+jmp answer2
+answer0:
+out "#######\n#     #R\n#     #RR\n#     #\n#     #RR\n#     #RRR\n#######"
+halt
+answer1:
+out "#########\n#       #RR\n#       #RRR\n#       #\n#       #RR\n#       #R\n#       #RR\n#       "
+out "#R\n#########\n DDDDDDD\n   D   D\n       D"
+halt
+answer2:
+out "       U\n   U U U\n   U U U U\n U U UUU U\n###########\n#         #R\n#         #RRR\n#       "
+out "  #\n#         #RR\n#         #R\n#         #\n#         #RRR\n#         #R\n#         #R\n####"
+out "#######\n D DD DD D\n D  D D  D\n D       D"
+halt

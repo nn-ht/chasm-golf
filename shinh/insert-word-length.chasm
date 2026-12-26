@@ -1,0 +1,15 @@
+.input 1 "How much " "__BEGIN__" "LCS(X, Y)"
+.input 10 "is the fish?" "" ""
+.input 22 eof eof eof
+read a
+beq a 72 answer2
+beq a 95 answer1
+answer0:
+out "3_LCS(1_X, 1_Y)"
+halt
+answer1:
+out "9___BEGIN__"
+halt
+answer2:
+out "3_How 4_much 2_is 3_the 4_fish?"
+halt

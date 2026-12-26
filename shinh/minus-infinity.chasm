@@ -1,0 +1,4 @@
+; Published examples. Each column gives one allowed input.
+.input 1 eof
+out "-\xe2\x88\x9e"
+halt

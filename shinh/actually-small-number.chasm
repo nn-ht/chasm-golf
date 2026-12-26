@@ -1,0 +1,45 @@
+; Long division of 10 by 997. Keep the remainder in base 100.
+read unused eof eof
+out "0."
+lit hi 0
+lit lo 10
+lit rows 99
+row:
+    lit count 100
+    beq rows 0 last
+    jmp scale
+last: lit count 99
+scale:
+    mul hi hi 10
+    div t lo 10
+    add hi hi t
+    mod lo lo 10
+    mul lo lo 10
+    lit d '0'
+digit:
+    blt hi 9 emit
+    blt hi 10 units
+    jmp sub
+units:
+    blt lo 97 emit
+sub:
+    sub hi hi 9
+    blt lo 97 borrow
+    sub lo lo 97
+    jmp next
+borrow:
+    sub hi hi 1
+    add lo lo 3
+next:
+    add d d 1
+    jmp digit
+emit:
+    write d
+    sub count count 1
+    beq count 0 done
+    jmp scale
+done:
+    beq rows 0 end
+    sub rows rows 1
+    jmp row
+end: halt

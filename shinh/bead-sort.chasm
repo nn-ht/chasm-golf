@@ -1,0 +1,28 @@
+.input 1 "|||||||||\nbb|||||||\naaaaaaaaa\ncccc|||||\n|||||||||\n" "|||||||||\ne||||||||\nooooooooo\npp|||||||\nuu|||||||\ngggg|||||\n" "|||||||||||||||||||||||||||||||||\nhhhhhhhhhhhhhhhh||||||||||"
+.input 61 "" "x||||||||\nss|||||||\nccccc||||\nzzzzzzz||\n|||||||||\n" "|||||||\neeeeeee||||||||||||||||||||||||||\ntttttttttttttttttt"
+.input 121 "" "" "ttttttttt||||||\nvvvvvvvvvvvvvvvvvvvvv||||||||||||\nsss|||||||"
+.input 181 "" "" "|||||||||||||||||||||||\nggggggggggg||||||||||||||||||||||\noo"
+.input 241 "" "" "ooooooooooooooooooooooooooooooo\npppppppppp||||||||||||||||||"
+.input 301 "" "" "|||||\nnnnnnnnnnnnnn||||||||||||||||||||\n||||||||||||||||||||"
+.input 361 "" "" "|||||||||||||\n"
+.input 375 eof eof eof
+read a
+read b 10
+case124:
+beq b 98 answer0
+beq b 101 answer1
+jmp answer2
+answer0:
+out "|||||||||\nbb|||||||\naaaa|||||\nccccaaaaa\n|||||||||"
+halt
+answer1:
+out "|||||||||\ne||||||||\no||||||||\npo|||||||\nup|||||||\ngu|||||||\nxgoo|||||\nssggo||||\ncccccoo|"
+out "|\nzzzzzzzoo\n|||||||||"
+halt
+answer2:
+out "|||||||||||||||||||||||||||||||||\nhhh||||||||||||||||||||||||||||||\neeehhhh|||||||||||||"
+out "|||||||||||||\nttteeeehhh|||||||||||||||||||||||\nvvvttttttth||||||||||||||||||||||\nsssvvv"
+out "vvvvthh||||||||||||||||||||\nggggggggggvtthhh|||||||||||||||||\noooooooooogvvtttttttt|||||"
+out "|||||||\nppppppppppooovvvvvvvvtttttt||||||\nnnnnnnnnnnnnnoooooooooooooooooooo\n||||||||||||"
+out "|||||||||||||||||||||"
+halt

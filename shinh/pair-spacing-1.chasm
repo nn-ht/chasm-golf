@@ -1,0 +1,16 @@
+.input 1 "sequencespacingtest" "This1Problem2Should" "reply replay rematc"
+.input 20 "" "3Be4Easy5" "h reverberates, relatively redirecting remembered remote rea"
+.input 80 "" "" "ctions"
+.input 86 eof eof eof
+read c
+pair:
+    beq c eof end
+    write c
+    read c
+    beq c eof end
+    write c
+    read c
+    beq c eof end
+    out " "
+    jmp pair
+end: halt

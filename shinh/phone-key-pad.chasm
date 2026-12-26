@@ -1,0 +1,112 @@
+.input 1 "1+\n2ABCabc\n3DEFdef\n4GHIghi\n5JKLjkl\n6MNmn\n7PRSprs\n8TUVtuv\n9WX" "A+\nAWK\nAda\nBASIC\nBash\nBefunge\nBrainfuck\nC\nC#\nC++\nCOBOL\nCommo" "swznl4QxnUll9qZlKo3JXHchkrqSWl7FwxhtOMbQOXSpXUjyCBC*0hpyEpbY"
+.input 61 "Ywxy\n*-\n0OQZoqz\n#" "n\nCurry\nD\nD-compile-time\nErlang\nForth\nFortran\nHaskell\nIo\nJ\nJ" "r#eQJDzN0D\n*VWq4SJfpWjGQiFL4WCrvmcROiePjsflIJ16XoOFC7oz1huqf"
+.input 121 "" "ava\nJavaScript\nLISP\nLua\nMind\nMinus\nOCaml\nObjC\nPHP\nPascal\nPer" "FkJwJuGjzCrLkVDrzhlyX\ndEmhl#+*#8gzWkVo8wHCY5PENfbfSoZe2z8qJm"
+.input 181 "" "l\nPerl6\nPostscript\nProlog\nPython\nRuby\nScheme\nSmalltalk\nTcl\nU" "1zMvwIHgPLTCNT6TwVxGTDwLOjc7Ick3\ngYPCbNjK-hMAD#*xQHxoe7wcKMF"
+.input 241 "" "nlambda\nWhitespace\ngas\nm4\nsed\nxgawk" "Q04N5r5SwfY4jNQW-1ck2#wRFH67xLpy5O6r7OgL2fb\nsPAh3yYKLykDpqzU"
+.input 301 "" "" "E8ulUV0vsZ299c98B-7fT0yyTd1dZlqiS+2tuQ6INdUw5+myxWW55P\nbiHzI"
+.input 361 "" "" "Y6L+9-*ISNEJpjLHcO-YqYS*LTCa#SZE0cH62HlIgl9QOIoukNO1NsRWb7XK"
+.input 421 "" "" "D+cO-\n98fChlUDo2otuUpgezRETgguKDcNy87dUtgndL0hKckH#YkArFnCkw"
+.input 481 "" "" "a#MxPjk0qy3gXIIW\ndcSt-UsZMwDDzzezRf3CmBJcL9*ZW7FK4i9COFxROiI"
+.input 541 "" "" "e3LOR+eax-Q+aKQM41tdM6W8XFK\nmpT-Lg9eVH7GApbEKix5s1gnxDbuLOms"
+.input 601 "" "" "wI7Fy2VNQTRV3CwW8*KRJrRq9ow2FdFMNxsPK3\nypcU5y6cPlv+cbGce4j4o"
+.input 661 "" "" "C7C8is4jfYMf8pD1SCuSfYR-+f4x-OxId#pOij23CIRlnH-kX\n6kT0T8xiGh"
+.input 721 "" "" "1s7K6wnZmJg1l-+Sa0JOKhpBUjxY+UEwl2*1w4COsSjQdNBHM3FYLb0qA37l"
+.input 781 "" "" "\nWs5hkjA8pM7qmZB*eW78*Ni6lptFibvOGHC8IhBr-O94Qpg*+RjuT0SEFU5"
+.input 841 "" "" "jSUP0NgR3zp\nntRq#zH70xaYU4i7j3ehpMmki1YYA-Nx42-8+2714Psy9BkL"
+.input 901 "" "" "1kL#EH5t3uYqT1k-W8*OAM\nWq1udpmdSWf7NVWzlcV6nZ#Kq-yj0vVoAVAjv"
+.input 961 "" "" "AWWNruYzJz9dbMl4LpoIv0VT8C4bVkSka\nyRofuMGpL7rwaJ3b1WHpADfDX5"
+.input 1021 "" "" "vH0aiujNgDftA0Ch4s6934T3x0F0lIXi4NJd0QesNtz+\n*WmW9HCSSB#o-hi"
+.input 1081 "" "" "518RLrDB7eDJU7Mhi2XaUxeH3BxiF+hWqk92Mi-gcjlzMnW0m4CG1wc\n6t2H"
+.input 1141 "" "" "2m03jlRdp2n6uLhxRN3V1VPE5gAnyJXtJvTGZqCS79gB1D35UKcD814vVx23"
+.input 1201 "" "" "IbjjRh\nTZtnM780qPVajAdjg4nj1izQH+i*JuXi4UYbSF8KYCZhqma6skpi*"
+.input 1261 "" "" "36SQjxOQqEn*WlnCD\nvifBbgzgfC+gj1CgX6r0tKr6gfnH3qjD76vdxZzC*M"
+.input 1321 "" "" "C*KC*+B-DfTZZav#imS2lh3CKOio\nWQIolG688ZJVORRlpG6L1Pa9g*seILT"
+.input 1381 "" "" "nP6W1gmQCG9vmGtPYFhOgG4IMl#o1VUzUH*KenI\nD95tS2vGLecFMcMe6#EZ"
+.input 1441 "" "" "RV-oFJIXxyOcxJ57LaZar5sI7QnyBq8Q0fd90ZfQDIoXGRbqPu\nN0*vvCJ5j"
+.input 1501 "" "" "Gx6He9U350AaoQCEXngEXx187BfJn45eKaQJS#ttIUJTaRKFjw+P4Pe9UyFf"
+.input 1561 "" "" "7\n-KS0mTPy-Fn5M*BpRmF4s6NFlXTH1GKDkA9uhZvvSR9ctOGFHOlCChSJv4"
+.input 1621 "" "" "-AASEK1EmCS*\nd8Y#DzzIR3pEXB+TYDnIjoFS5vt8flzlR-8uboruBdG7szP"
+.input 1681 "" "" "jJ0jWod03Ot7NZPQBvGd3#l\nrdddCLN#OqOLMsUhf1FKqkpjN2le#wibttYk"
+.input 1741 "" "" "V46#11IBdN5B7yQxQg*I2PIRNOFYypKdx4\nEbCtgwBbJMJTSbIbjvCDtv3We"
+.input 1801 "" "" "ucBl5mdKHMAmmq0E5ZQPhZOB+xxLThg8HjXtGJ+0F9qIC\n9yH9EQzpa1s9V0"
+.input 1861 "" "" "lv0FXF9t9WLxpWevQz4EHNe55PRWPuwc9Lbc+0yInYRHl4hPLceU5FkJ\n7h+"
+.input 1921 "" "" "952+T#s97is3IftXI2rvnT7QxGU5ODRS8Ca5NWLmO9Jwjqkl*oC-BO8#Vhae"
+.input 1981 "" "" "5VMOflN\n+Cou+kQQt9rLKCLewCTzR7qy#+qfzmTr1VuAjLm4JvQR5HFvyxYA"
+.input 2041 "" "" "9eDRgms2JPR3ZPcleX\nIV+v0Qbx8vqj2-PH1d2Z3a1sA+3e7k#DTXVm6Kiyf"
+.input 2101 "" "" "1JLKmzJbQ4EXdxaSjVdcCTG7yMEg#\nV+oalEdmlYeFFsV2EmfHw5oZ8ZZ6XI"
+.input 2161 "" "" "#vtDkKgaE60qse5zwQ0N85qlICyvZMD9-31XHqY*\nglcmuz5yobd0mbip0T2"
+.input 2221 "" "" "Xd7OJbH21hdy7oCzb693vUOLp8iGJdvP01#q*IUHCiv4b9#ETJ7\nvPqs3vJm"
+.input 2281 "" "" "YuaMBz3n1guQsl4q*MfwZDBskCAs22Vk4Qt#xs2mkUSalr2RhjVFLe4Pem7e"
+.input 2341 "" "" "t5\nRUPu+#j2ET5JLIAYHNzCIHuDFsXJ-XDVT+0F-aZRrQ#3#3tIrOi#mhl0u"
+.input 2401 "" "" "l#D9VKFrpT5-R\nqf6MLc2Irb4HpaDzS#w*MdHhJUeFLp7AoD6yuK1KzhM*fv"
+.input 2461 "" "" "5qs3QlNW5r#2XMZT3w*pLuO-\nfBKFd30san#esaPl4qByeYf9gpr+UDmJ5Al"
+.input 2521 "" "" "r*05L3ZPF86JXqilyAIMLNcAlFLyrJ+Urqr\ntmDOTd8lxdZF-5xORBNdMBn1"
+.input 2581 "" "" "kfBVA*TrTL7vCn+tAq*lAKuYpCkpT4f4oVSH7UrqVwBfPn\npFiwHTDRjO0Tt"
+.input 2641 "" "" "sg6nfJ05A+NrMloKtXwKbuYpXgT9lOosprxEIfrdWxkz99*LzK2lkOK6*\nAC"
+.input 2701 "" "" "r-KlX*Ua1+j+eU4t8cVzK0N7J-Iz6QoQZot2Rv2FkHOVJaAtc9ntQIcgQl+g"
+.input 2761 "" "" "j#kgXUNn\nXawc#uZRQhoZzMdfQSxlhkZ+7DqcXYCaMJ0aduoqlFBA-MOdr3+"
+.input 2821 "" "" "Fzy2Tx+QyaKlgBOGo96"
+.input 2840 eof eof eof
+
+; Fold uppercase letters. Keep unmatched digits, # and line feeds.
+next: read ch
+    beq ch eof done
+    blt ch 'A' sign
+    blt ch 'a' lower
+    jmp map
+sign: beq ch '+' key1
+    beq ch '-' star
+    jmp emit
+star: lit ch '*'
+    jmp emit
+lower: add ch ch 32
+map:
+    beq ch 'o' key0
+    beq ch 'q' key0
+    beq ch 'z' key0
+    beq ch 'a' key2
+    beq ch 'b' key2
+    beq ch 'c' key2
+    beq ch 'd' key3
+    beq ch 'e' key3
+    beq ch 'f' key3
+    beq ch 'g' key4
+    beq ch 'h' key4
+    beq ch 'i' key4
+    beq ch 'j' key5
+    beq ch 'k' key5
+    beq ch 'l' key5
+    beq ch 'm' key6
+    beq ch 'n' key6
+    beq ch 'p' key7
+    beq ch 'r' key7
+    beq ch 's' key7
+    beq ch 't' key8
+    beq ch 'u' key8
+    beq ch 'v' key8
+    beq ch 'w' key9
+    beq ch 'x' key9
+    beq ch 'y' key9
+    jmp emit
+key0: lit ch '0'
+    jmp emit
+key1: lit ch '1'
+    jmp emit
+key2: lit ch '2'
+    jmp emit
+key3: lit ch '3'
+    jmp emit
+key4: lit ch '4'
+    jmp emit
+key5: lit ch '5'
+    jmp emit
+key6: lit ch '6'
+    jmp emit
+key7: lit ch '7'
+    jmp emit
+key8: lit ch '8'
+    jmp emit
+key9: lit ch '9'
+emit: write ch
+    jmp next
+done: halt

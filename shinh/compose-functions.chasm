@@ -1,0 +1,26 @@
+.input 1 "a(x) = x + 2\nb(x) = x * 2\na(b(3))\nb(a(3))\n" "a(x) = x * 4\nb(x) = x - 6\nc(x) = x + 7\nd(x) = x + 3\ne(x) = x" "a(x) = x * 3\nb(x) = x + 1\na(a(a(a(a(a(a(b(b(b(b(b(b(1)))))))"
+.input 61 "" " - 7\nf(x) = x * 1\ng(x) = x * 8\nh(x) = x + 5\ni(x) = x * 5\nj(x" "))))))\na(b(a(b(a(b(a(b(a(b(a(b(a(b(2))))))))))))))"
+.input 121 "" ") = x + 2\nk(x) = x - 3\nl(x) = x - 1\nm(x) = x - 9\nn(x) = x - " ""
+.input 181 "" "7\no(x) = x + 4\np(x) = x + 2\nq(x) = x + 4\nr(x) = x - 5\ns(x) =" ""
+.input 241 "" " x * 4\nt(x) = x + 6\nu(x) = x - 2\nv(x) = x + 9\nw(x) = x * 3\nc" ""
+.input 301 "" "(n(9))\na(t(q(m(5))))\nl(j(a(v(5))))\nm(e(4))\nm(k(3))\nj(k(i(7))" ""
+.input 361 "" ")\nh(d(7))\nt(r(4))\nr(m(a(w(5))))\nn(q(6))\nj(d(2))\nt(f(k(2)))\nl" ""
+.input 421 "" "(m(d(g(7))))\nw(p(i(n(3))))\nv(w(h(e(4))))\ne(b(c(r(4))))\nu(p(e" ""
+.input 481 "" "(n(7))))\no(a(b(h(3))))\nm(i(e(u(1))))\nu(q(e(t(2))))\nt(m(q(o(2" ""
+.input 541 "" "))))\nj(m(r(5)))\nu(w(f(a(1))))" ""
+.input 570 eof eof eof
+read a
+read b 11
+case97:
+beq b 50 answer0
+beq b 52 answer1
+jmp answer2
+answer0:
+out "8\n10"
+halt
+answer1:
+out "9\n24\n57\n-12\n-9\n34\n15\n5\n46\n3\n7\n5\n49\n-54\n15\n-7\n-7\n12\n-49\n3\n7\n-7\n10"
+halt
+answer2:
+out "15309\n7653"
+halt

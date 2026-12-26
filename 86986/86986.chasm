@@ -1,0 +1,19 @@
+read tmp eof eof
+lit row 0
+line:
+    mov letter row
+    lit left 26
+emit:
+    add ch letter 'A'
+    write ch
+    add letter letter 1
+    mod letter letter 26
+    sub left left 1
+    beq left 0 next
+    jmp emit
+next:
+    add row row 1
+    beq row 26 done
+    newline
+    jmp line
+done: halt

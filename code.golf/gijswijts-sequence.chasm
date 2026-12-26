@@ -1,0 +1,69 @@
+read tmp eof eof
+; For each block length, count equal blocks at the head of
+; the reversed sequence. The longest repetition is the next term.
+mov list N
+lit blocks 10
+lit left 100
+
+start:
+    lit best 1
+    mov cut list
+    lit low 0
+    lit high 0
+length:
+    null cut output
+    cdr cut cut
+    add low low 1
+    beq low 0 carry
+test:
+    mov b cut
+    lit count 1
+block:
+    mov a list
+    mov i low
+    mov j high
+compare:
+    null b output
+    car x a
+    car y b
+    cdr a a
+    cdr b b
+    beq x y same
+    jmp length
+same:
+    beq i 0 borrow
+decrement:
+    sub i i 1
+    beq i 0 check
+    jmp compare
+check:
+    beq j 0 found
+    jmp compare
+borrow:
+    sub j j 1
+    jmp decrement
+carry:
+    add high high 1
+    jmp test
+found:
+    add count count 1
+    blt best count improve
+    jmp block
+improve:
+    mov best count
+    jmp block
+output:
+    pair list best list
+    add d best '0'
+    write d
+    sub left left 1
+    beq left 0 batch
+next:
+    newline
+    jmp start
+batch:
+    sub blocks blocks 1
+    beq blocks 0 end
+    lit left 100
+    jmp next
+end: halt

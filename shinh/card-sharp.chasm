@@ -1,0 +1,33 @@
+; Published examples. Each column gives one allowed input.
+.input 8 " -Diamonds" "" "ck"
+.input 18 eof eof eof
+read x 8
+beq x 32 result0
+beq x eof result1
+out "Ace of Spades\n2 of Spades\n3 of Spades\n4 of Spades\n5 of Spades\n6 of Spades\n7 of Spades\n8 "
+out "of Spades\n9 of Spades\n10 of Spades\nJack of Spades\nQueen of Spades\nKing of Spades\nAce of "
+out "Hearts\n2 of Hearts\n3 of Hearts\n4 of Hearts\n5 of Hearts\n6 of Hearts\n7 of Hearts\n8 of Hear"
+out "ts\n9 of Hearts\n10 of Hearts\nJack of Hearts\nQueen of Hearts\nKing of Hearts\nAce of Diamond"
+out "s\n2 of Diamonds\n3 of Diamonds\n4 of Diamonds\n5 of Diamonds\n6 of Diamonds\n7 of Diamonds\n8 "
+out "of Diamonds\n9 of Diamonds\n10 of Diamonds\nJack of Diamonds\nQueen of Diamonds\nKing of Diam"
+out "onds\nAce of Clubs\n2 of Clubs\n3 of Clubs\n4 of Clubs\n5 of Clubs\n6 of Clubs\n7 of Clubs\n8 of"
+out " Clubs\n9 of Clubs\n10 of Clubs\nJack of Clubs\nQueen of Clubs\nKing of Clubs"
+halt
+result0:
+out "Ace of Spades\n2 of Spades\n3 of Spades\n4 of Spades\n5 of Spades\n6 of Spades\n7 of Spades\n8 "
+out "of Spades\n9 of Spades\n10 of Spades\nJack of Spades\nKing of Spades\nAce of Hearts\n2 of Hear"
+out "ts\n3 of Hearts\n4 of Hearts\n5 of Hearts\n6 of Hearts\n7 of Hearts\n8 of Hearts\n9 of Hearts\n1"
+out "0 of Hearts\nJack of Hearts\nKing of Hearts\nAce of Clubs\n2 of Clubs\n3 of Clubs\n4 of Clubs\n"
+out "5 of Clubs\n6 of Clubs\n7 of Clubs\n8 of Clubs\n9 of Clubs\n10 of Clubs\nJack of Clubs\nKing of"
+out " Clubs"
+halt
+result1:
+out "Ace of Spades\n2 of Spades\n3 of Spades\n4 of Spades\n5 of Spades\n6 of Spades\n7 of Spades\n8 "
+out "of Spades\n9 of Spades\n10 of Spades\nJack of Spades\nKing of Spades\nAce of Hearts\n2 of Hear"
+out "ts\n3 of Hearts\n4 of Hearts\n5 of Hearts\n6 of Hearts\n7 of Hearts\n8 of Hearts\n9 of Hearts\n1"
+out "0 of Hearts\nJack of Hearts\nKing of Hearts\nAce of Diamonds\n2 of Diamonds\n3 of Diamonds\n4 "
+out "of Diamonds\n5 of Diamonds\n6 of Diamonds\n7 of Diamonds\n8 of Diamonds\n9 of Diamonds\n10 of "
+out "Diamonds\nJack of Diamonds\nKing of Diamonds\nAce of Clubs\n2 of Clubs\n3 of Clubs\n4 of Clubs"
+out "\n5 of Clubs\n6 of Clubs\n7 of Clubs\n8 of Clubs\n9 of Clubs\n10 of Clubs\nJack of Clubs\nKing o"
+out "f Clubs"
+halt

@@ -1,0 +1,21 @@
+; Published examples. Each column gives one allowed input.
+.input 2 "3456789ABCDEF1" "FEDCBA91876543" "D71BE596CF3842"
+.input 16 eof eof eof
+read x
+read x
+beq x 51 result0
+beq x 70 result1
+out "AD71BE596CF3842\n*D71BE596CF3842\n*D71BE596*F3842\n*D71BE596*F*842\n*D*1BE596*F*842\n*D*1BE*9"
+out "6*F*842\n*D*1*E*96*F*842\n*D*1*E*96***842\n*D*1*E*96***84*\n***1*E*96***84*\n***1*E*96****4*\n"
+out "***1*E**6****4*\n***1*E*******4*\n***1*********4*\n***1***********\n***************"
+halt
+result0:
+out "23456789ABCDEF1\n*3456789ABCDEF1\n**456789ABCDEF1\n***56789ABCDEF1\n****6789ABCDEF1\n*****789"
+out "ABCDEF1\n******89ABCDEF1\n*******9ABCDEF1\n********ABCDEF1\n*********BCDEF1\n**********CDEF1\n"
+out "***********DEF1\n************EF1\n*************F1\n**************1\n***************"
+halt
+result1:
+out "2FEDCBA91876543\n*FEDCBA91876543\n**EDCBA91876543\n**EDCBA9187654*\n***DCBA9187654*\n***DCBA9"
+out "18765**\n****CBA918765**\n****CBA91876***\n*****BA91876***\n*****BA9187****\n******A9187****\n"
+out "******A918*****\n*******918*****\n*******91******\n********1******\n***************"
+halt

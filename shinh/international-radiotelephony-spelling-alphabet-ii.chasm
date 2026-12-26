@@ -1,0 +1,45 @@
+.input 7 "Bravo Charlie Delta Echo Foxtrot Golf Hotel India Juliet Kil" "Hotel India Sierra   India Sierra   Alpha   Golf Oscar Lima " "Lima Papa Hotel Alpha   Bravo Romeo Alpha Victor Oscar   Cha"
+.input 67 "o Lima Mike November Oscar Papa Quebec Romeo Sierra Tango Un" "Foxtrot   Sierra Echo Romeo Victor Echo Romeo .   Yankee Osc" "rlie Hotel Alpha Romeo Lima India Echo   Delta Echo Lima Tan"
+.input 127 "iform Victor Whiskey X-ray Yankee Zulu\n" "ar Uniform   Charlie Alpha November   Echo November Juliet O" "go Alpha   Echo Charlie Hotel Oscar   Foxtrot Oscar X-ray Ta"
+.input 187 "" "scar Yankee   Sierra Hotel Oscar Romeo Tango   Charlie Oscar" "ngo Romeo Oscar Tango   Golf Oscar Lima Foxtrot   Hotel Osca"
+.input 247 "" " Delta India November Golf   Hotel Echo Romeo Echo   India N" "r Tango Echo Lima   India November Delta India Alpha   Julie"
+.input 307 "" "ovember   Sierra Echo Victor Echo Romeo Alpha Lima   Lima Al" "t Uniform Lima India Echo Tango   Kilo India Lima Oscar   Li"
+.input 367 "" "pha November Golf Uniform Alpha Golf Echo Sierra   ( 1 0 6  " "ma India Mike Alpha   Mike India Kilo Echo   November Oscar "
+.input 427 "" " Lima Alpha November Golf Uniform Alpha Golf Echo Sierra ) ." "Victor Echo Mike Bravo Echo Romeo   Oscar Sierra Charlie Alp"
+.input 487 "" "   Tango Hotel Echo   Papa Uniform Romeo Papa Oscar Sierra E" "ha Romeo   Papa Alpha Papa Alpha   Quebec Uniform Echo Bravo"
+.input 547 "" "cho   Oscar Foxtrot   Tango Hotel India Sierra   Sierra Echo" " Echo Charlie   Romeo Oscar Mike Echo Oscar   Sierra India E"
+.input 607 "" " Romeo Victor Echo Romeo   India Sierra   November Oscar Tan" "cho Romeo Romeo Alpha   Tango Alpha November Golf Oscar   Un"
+.input 667 "" "go   Sierra Echo Romeo India Oscar Uniform Sierra   Charlie " "iform November India Foxtrot Oscar Romeo Mike   Victor India"
+.input 727 "" "Oscar Mike Papa Echo Tango India Tango India Oscar November " " Charlie Tango Oscar Romeo   Whiskey Hotel India Sierra Kilo"
+.input 787 "" ".   Juliet Oscar Kilo Echo   Papa Romeo Oscar Bravo Lima Ech" " Echo Yankee   X-ray - Romeo Alpha Yankee   Yankee Alpha Nov"
+.input 847 "" "o Mike Sierra   Alpha Romeo Echo   Whiskey Echo Lima Charlie" "ember Kilo Echo Echo   Zulu Uniform Lima Uniform\n"
+.input 907 "" " Oscar Mike Echo Delta   Alpha November Delta   Yankee Oscar" ""
+.input 967 "" " Uniform   Charlie Alpha November   Sierra Papa Echo Alpha K" ""
+.input 1027 "" "ilo   Foxtrot Romeo Echo Echo Lima Yankee   Alpha Bravo Osca" ""
+.input 1087 "" "r Uniform Tango   Papa Romeo Oscar Bravo Lima Echo Mike Sier" ""
+.input 1147 "" "ra   Alpha November Delta   Charlie Alpha November   Romeo E" ""
+.input 1207 "" "cho Lima Echo Alpha Sierra Echo   Sierra Papa Oscar India Li" ""
+.input 1267 "" "ma Echo Romeo Sierra .   Foxtrot Oscar Romeo   Sierra Echo R" ""
+.input 1327 "" "omeo India Oscar Uniform Sierra   Charlie Oscar Mike Papa Ec" ""
+.input 1387 "" "ho Tango India Tango India Oscar November   Whiskey India Ta" ""
+.input 1447 "" "ngo Hotel   Romeo Alpha November Kilo India November Golf , " ""
+.input 1507 "" "  Echo November Tango Echo Romeo   Charlie Oscar Delta Echo " ""
+.input 1567 "" "  Golf Oscar Lima Foxtrot .\n" ""
+.input 1595 eof eof eof
+read b 6
+read a
+beq a 66 answer2
+beq a 72 answer1
+answer0:
+out "ALPHA BRAVO CHARLIE DELTA ECHO FOXTROT GOLF HOTEL INDIA JULIET KILO LIMA MIKE NOVEMBER O"
+out "SCAR PAPA QUEBEC ROMEO SIERRA TANGO UNIFORM VICTOR WHISKEY X-RAY YANKEE ZULU"
+halt
+answer1:
+out "THIS IS A GOLF SERVER. YOU CAN ENJOY SHORT CODING HERE IN SEVERAL LANGUAGES (106 LANGUAG"
+out "ES). THE PURPOSE OF THIS SERVER IS NOT SERIOUS COMPETITION. JOKE PROBLEMS ARE WELCOMED A"
+out "ND YOU CAN SPEAK FREELY ABOUT PROBLEMS AND CAN RELEASE SPOILERS. FOR SERIOUS COMPETITION"
+out " WITH RANKING, ENTER CODE GOLF."
+halt
+answer2:
+out "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+halt

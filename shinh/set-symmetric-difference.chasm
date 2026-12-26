@@ -1,0 +1,21 @@
+.input 1 "ja sp gpp ds tgr v x a zgy\nzgy ue tqx iog w ugq v sp ds tgr " "m kgp w hqa o ozt r mbl t ex lx e b j c onj na fy x cg ic u " "r wxh v gma d jtm s my k yn avp mmo ti o ce ns kyv j nrh lu "
+.input 61 "e" "ut vgt vk n v mfo a pdd ixf rk bg cb cog yb\nbg yw lx h ws c " "p wev vvc b qm grf e rqg dg px xn ecm qri ma ty a m xtz t gi"
+.input 121 "" "nli ayw lr zl ixf onj q cg nae mp v mfo cog ozt f x a ta o p" "t oka igg f quo iud aq fnt nq\np y yab i yjy e zg pe xn nrh a"
+.input 181 "" "dd qn yb cb kgp s" "vp vvc gac qri cwh nq oka yn mmo byd yi jtm ns f ug gyo unz "
+.input 241 "" "" "pj coc xpi bm dg u aq quo t eev s h vz dw ot loc wt qcw fnt "
+.input 301 "" "" "xin zb bpk k px wev lvc kyv grf nrt ij"
+.input 339 eof eof eof
+read a
+beq a 106 answer2
+beq a 109 answer1
+answer0:
+out "a b bm bpk byd ce coc cwh d dw ecm eev gac git gma gyo h i igg ij iud j loc lu lvc m ma "
+out "my nrt o ot pe pj qcw qm r rqg ti ty u ug unz v vz wt wxh xin xpi xtz y yab yi yjy zb zg"
+halt
+answer1:
+out "ayw b e ex f fy h hqa ic j lr m mbl mp n na nae nli q qn r rk s t ta u ut vgt vk w ws yw"
+out " zl"
+halt
+answer2:
+out "a e gpp iog ja tqx ue ugq w x"
+halt

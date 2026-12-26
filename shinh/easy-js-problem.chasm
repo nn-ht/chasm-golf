@@ -1,0 +1,3 @@
+read unused eof eof
+out "before 81920, after 81920, break"
+halt

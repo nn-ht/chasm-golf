@@ -1,0 +1,15 @@
+.input 1 "42\n56" "23985" "65536"
+.input 6 "" "6\n943857" "\n32768"
+.input 14 eof eof eof
+read a
+beq a 52 answer2
+beq a 50 answer1
+answer0:
+out "32768"
+halt
+answer1:
+out "3"
+halt
+answer2:
+out "14"
+halt

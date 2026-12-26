@@ -1,0 +1,13 @@
+.input 2 51 55
+read b
+read a
+beq a 51 answer1
+answer0:
+out "1\n1\n1\n0\n0\n1\n1\n0\n1\n1\n0\n1\n1\n1\n1\n1\n0\n0\n1\n0\n0\n1\n1\n1\n0\n1\n0\n0\n1\n1\n0\n1\n0\n1\n1\n1\n0\n1\n1\n1\n1\n0\n0\n1\n"
+out "0\n1\n0\n1\n1\n0\n1\n0\n0\n1\n1\n0\n0\n0\n1\n1\n0\n0\n0\n0\n1\n0\n0\n1\n0\n1\n1\n1\n1\n1\n1\n1\n1\n0\n0\n1\n0\n1\n1\n1\n0\n0\n0\n1\n"
+out "0\n1\n1\n0\n1\n0\n1\n1\n0\n1\n1\n1\n1\n0\n0\n1\n1\n1\n0\n0\n1\n1\n1\n0\n1\n0\n0\n1\n1\n1\n1\n0\n0\n1\n0\n1\n1\n1\n0\n0\n0\n0\n1\n1\n"
+out "1\n1\n0\n1\n1\n1\n1\n1\n0\n1\n0\n0\n1\n1\n0\n1\n1\n0\n1\n1\n0\n1\n0\n0\n0\n0\n0\n0\n0\n1\n0\n1\n1\n0\n0\n1\n1\n1\n1\n1"
+halt
+answer1:
+out "1\n1\n1\n1\n1\n1\n0\n0\n0\n0\n0\n0"
+halt

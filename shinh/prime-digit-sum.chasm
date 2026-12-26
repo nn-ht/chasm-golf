@@ -1,0 +1,11 @@
+.input 1 "23194" "54" "641376"
+.input 7 eof eof eof
+read a
+beq a 50 answer1
+beq a 53 answer0
+answer0:
+out "0"
+halt
+answer1:
+out "1"
+halt

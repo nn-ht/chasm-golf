@@ -1,0 +1,985 @@
+.input 1 "Hello, World!" "This\nmust\nwork\nwith\nsingle\nlines!" "PD8{k%nWw(dk+l=,R*]6LsPVQ2w+/W7Cfm&%]KPU\nS:F:&Ve=}])?=R_5c+*/j"
+.input 63 "" "" "xYI9nxgi&]Ym_KD&8zg\n1ynpY08CRc8sfahT%*]=1Fa$4]jtccI#ZF-tJ_!(\n<"
+.input 125 "" "" "jSXs72bi&E+S-QZ?ey3cOL}f4kr$#oVWIF1xnU$\nfAZ_[:xc+X6nKv<gocuZ8a"
+.input 187 "" "" "atMS=q(fFrnO<3i1mt\n5Nu(BoN;Dd:>x==x:7)v#bm/L&u?Z}phTfc%q?1O\niI"
+.input 249 "" "" "d;pCF2YNq]ZhZI7=4,=MrJ*X$?tb1F3T%]aLpg\n00OTLFs11AwBu=dFKNYPQcI"
+.input 311 "" "" "r16T)am2,rF-HcW_}\nm@nPgaHZ4z&8B**?SploX-d/HSvbWBU\\!3yqm2qr\n$/e"
+.input 373 "" "" "ta?:wfmvaimo2&}i8(c$WP9$M-vN6/uO_[h5<\nv\\)@1LL(Bck::*MCfMGKd-ZD"
+.input 435 "" "" "cMXn2(*;Wt8,}F#G\n!Y_I%-W-,=OnQTSbZ[xR4vTarLAPTMCJGTY*(min\n8@67"
+.input 497 "" "" "[%{IBwJdm!dwIIVbP%0i/WND.(TmUYlgH/CK\n}l\\9NPtfN;)Cmqe0{gl+UjtKI"
+.input 559 "" "" "=]??2l7sP+1EI@1\n(yfN()9N?=Py=Em@{g6xMR5=6)u\\zDOi(/9,4RqB\n8jz0?"
+.input 621 "" "" "Y3N2OaPt%L2il]Au?paG:c?,GDVc*cdaSY=\n57O9S5DkN(z%B?/ap,5{9!8LYM"
+.input 683 "" "" "W*[HSdDt6QN!Ub\n:mm]zZy473!dUu}Aof1(1rx%uqM?w/+8s/l;jW,D\n{O0aIt"
+.input 745 "" "" "PwU:%oK,x6pG?!lNm9{/lLaEA)[H9v20].\nt(Ll%(HsnM(]tKY34yFhg#rx=V9"
+.input 807 "" "" "3_J-mB)xl.:Fs\nJVM_uP/IbsW/8W\\}WqhN,?TEV:XUOAiq93ex(FVF\n(;1V,wV"
+.input 869 "" "" "i2T-1XsIpUCR,>t*sfv)gzVt%@,Bf5\\{c\n>OY3Sz@1CN9Lfw]GaXr)H*pdkdbm"
+.input 931 "" "" "%8-C3QiV:muV\ns;p}HN3zvty&sDU4,aDa,wjFEskID2Gr6)_U2=gO\nCk#Cdk<t"
+.input 993 "" "" "31hQt:m{qN@/?%{j:?Xs4sfS3&X;hbV&\nKxp:+y+leb_NUIzOiN9%{??oxK/&*"
+.input 1055 "" "" "BN*v>g&R$mJ\n]\\<<S*pJfF\\w-n]@HiK$mmUI/T>AKZ:NV%*5kDLs\nPX_Tr8(d{"
+.input 1117 "" "" "5dvu#lem/XBUZwJ,$.K}W)Fd]!r)}>.\nf6vKi8jOmn-3d<PJIWiZANUGL4R#5R"
+.input 1179 "" "" "1I=$v3(Pm6\nqAZ3W{&TeohVmgS]*l{VMH4/5$zhsB{cp)]8}@rp\npR6I&6(3}b"
+.input 1241 "" "" ".\\:89RuZL#1=*he7=cj.L5an},Yx_V\nZ7\\EV?gV7L;k5eja[@l/)a,b/BOE,uQ"
+.input 1303 "" "" "}SFzozCx>\n<[Trc-gV5pE-UAgR7?w.P0<QPIu[q;%A#ba?,61V\n8ZPeK<Gt;V_"
+.input 1365 "" "" "MkZOPM[bTUL<CgXV+,2@){X}piRSG\n_47!c!;-]:c=Bx0t_j/9t-_;*@h45@42"
+.input 1427 "" "" "Va<fE3>A\n/rvkYa=nY4&i!=H8:I9z@2M]5+h15#XTN9(Oc[8o\nj0D}cFSTrg2d"
+.input 1489 "" "" ")k9-8vz:ez7DmI[Y}(v]/1$x)at0\nfe>O:g6Y,T!J\\iKjy\\)i+7qrlqCE}kthS"
+.input 1551 "" "" "?SuYeH-\nr;][l4h(1ttkdI0$CmT_JYB{NMMPi?Hxh+np{LD-\nj&NOasMj]yAJ%"
+.input 1613 "" "" "m9O>t*x{7r]HS7<4vFlvHdh:NzA\n5(WL1.u.7o\\9oh$L[ST]sMAXi&pQ(>$[W\\"
+.input 1675 "" "" "@(k;!W\n=vgv:;JH7#BhJueKR{[j>xjV08+a2Pt9Q$Oaia;l\ntu+S5%8;U%=?0!"
+.input 1737 "" "" "-u[uIrjie%gU-\\Jmo}Qc4B%Chd\nwPyfI9Uv,dnX&8Onr@Qg#-3BX+B]<@)1,ai"
+.input 1799 "" "" "0>?(P\n}Bmz@0dRmz>#.oOGEUxwcA7ptE&c-zNU6,HS<+Ys\n3EM8(JL/nn&-]Kh"
+.input 1861 "" "" "2wA{m(n<PS.[$WX,V5bQTQ>Q8\nN*htB,a/jvX/J(_<@O9gYd4Z=NZZ,MbJAzR2"
+.input 1923 "" "" "KKHa\ne@eEe<!+g@i]Qku<Nvs}a5hmRz/An.Ps),!%BI<(\nbA?*Hm*)n=O5T=DD"
+.input 1985 "" "" "J*z!n[YVS\\jq!UB7c4@6H/iz\notzALYul;b1Kt$T)68sB$q:z}tSF>vEp*l-aR"
+.input 2047 "" "" "z[\\"
+.input 2050 eof eof eof
+; RFC 1321, one MD5 block per input line (0 to 55 bytes).
+; The 64 sine constants are stored least significant byte first.
+read c
+mov table N
+lit t 235
+pair table t table
+lit t 134
+pair table t table
+lit t 211
+pair table t table
+lit t 145
+pair table t table
+lit t 42
+pair table t table
+lit t 215
+pair table t table
+lit t 210
+pair table t table
+lit t 187
+pair table t table
+lit t 189
+pair table t table
+lit t 58
+pair table t table
+lit t 242
+pair table t table
+lit t 53
+pair table t table
+lit t 247
+pair table t table
+lit t 83
+pair table t table
+lit t 126
+pair table t table
+lit t 130
+pair table t table
+lit t 78
+pair table t table
+lit t 8
+pair table t table
+lit t 17
+pair table t table
+lit t 161
+pair table t table
+lit t 163
+pair table t table
+lit t 1
+pair table t table
+lit t 67
+pair table t table
+lit t 20
+pair table t table
+lit t 254
+pair table t table
+lit t 44
+pair table t table
+lit t 230
+pair table t table
+lit t 224
+pair table t table
+lit t 111
+pair table t table
+lit t 168
+pair table t table
+lit t 126
+pair table t table
+lit t 79
+pair table t table
+lit t 133
+pair table t table
+lit t 132
+pair table t table
+lit t 93
+pair table t table
+lit t 209
+pair table t table
+lit t 255
+pair table t table
+lit t 239
+pair table t table
+lit t 244
+pair table t table
+lit t 125
+pair table t table
+lit t 143
+pair table t table
+lit t 12
+pair table t table
+lit t 204
+pair table t table
+lit t 146
+pair table t table
+lit t 101
+pair table t table
+lit t 91
+pair table t table
+lit t 89
+pair table t table
+lit t 195
+pair table t table
+lit t 252
+pair table t table
+lit t 147
+pair table t table
+lit t 160
+pair table t table
+lit t 57
+pair table t table
+lit t 171
+pair table t table
+lit t 148
+pair table t table
+lit t 35
+pair table t table
+lit t 167
+pair table t table
+lit t 67
+pair table t table
+lit t 42
+pair table t table
+lit t 255
+pair table t table
+lit t 151
+pair table t table
+lit t 244
+pair table t table
+lit t 41
+pair table t table
+lit t 34
+pair table t table
+lit t 68
+pair table t table
+lit t 196
+pair table t table
+lit t 172
+pair table t table
+lit t 86
+pair table t table
+lit t 101
+pair table t table
+lit t 31
+pair table t table
+lit t 162
+pair table t table
+lit t 124
+pair table t table
+lit t 248
+pair table t table
+lit t 230
+pair table t table
+lit t 219
+pair table t table
+lit t 153
+pair table t table
+lit t 229
+pair table t table
+lit t 217
+pair table t table
+lit t 212
+pair table t table
+lit t 208
+pair table t table
+lit t 57
+pair table t table
+lit t 4
+pair table t table
+lit t 136
+pair table t table
+lit t 29
+pair table t table
+lit t 5
+pair table t table
+lit t 212
+pair table t table
+lit t 239
+pair table t table
+lit t 48
+pair table t table
+lit t 133
+pair table t table
+lit t 234
+pair table t table
+lit t 161
+pair table t table
+lit t 39
+pair table t table
+lit t 250
+pair table t table
+lit t 40
+pair table t table
+lit t 155
+pair table t table
+lit t 126
+pair table t table
+lit t 198
+pair table t table
+lit t 190
+pair table t table
+lit t 191
+pair table t table
+lit t 188
+pair table t table
+lit t 112
+pair table t table
+lit t 246
+pair table t table
+lit t 187
+pair table t table
+lit t 75
+pair table t table
+lit t 96
+pair table t table
+lit t 75
+pair table t table
+lit t 222
+pair table t table
+lit t 207
+pair table t table
+lit t 169
+pair table t table
+lit t 164
+pair table t table
+lit t 190
+pair table t table
+lit t 234
+pair table t table
+lit t 68
+pair table t table
+lit t 253
+pair table t table
+lit t 229
+pair table t table
+lit t 56
+pair table t table
+lit t 12
+pair table t table
+lit t 109
+pair table t table
+lit t 157
+pair table t table
+lit t 97
+pair table t table
+lit t 34
+pair table t table
+lit t 135
+pair table t table
+lit t 113
+pair table t table
+lit t 246
+pair table t table
+lit t 129
+pair table t table
+lit t 255
+pair table t table
+lit t 250
+pair table t table
+lit t 57
+pair table t table
+lit t 66
+pair table t table
+lit t 141
+pair table t table
+lit t 42
+pair table t table
+lit t 76
+pair table t table
+lit t 138
+pair table t table
+lit t 103
+pair table t table
+lit t 111
+pair table t table
+lit t 2
+pair table t table
+lit t 217
+pair table t table
+lit t 252
+pair table t table
+lit t 239
+pair table t table
+lit t 163
+pair table t table
+lit t 248
+pair table t table
+lit t 169
+pair table t table
+lit t 227
+pair table t table
+lit t 233
+pair table t table
+lit t 5
+pair table t table
+lit t 69
+pair table t table
+lit t 90
+pair table t table
+lit t 20
+pair table t table
+lit t 237
+pair table t table
+lit t 244
+pair table t table
+lit t 213
+pair table t table
+lit t 13
+pair table t table
+lit t 135
+pair table t table
+lit t 195
+pair table t table
+lit t 55
+pair table t table
+lit t 7
+pair table t table
+lit t 214
+pair table t table
+lit t 33
+pair table t table
+lit t 225
+pair table t table
+lit t 205
+pair table t table
+lit t 230
+pair table t table
+lit t 231
+pair table t table
+lit t 211
+pair table t table
+lit t 251
+pair table t table
+lit t 200
+pair table t table
+lit t 216
+pair table t table
+lit t 161
+pair table t table
+lit t 230
+pair table t table
+lit t 129
+pair table t table
+lit t 2
+pair table t table
+lit t 68
+pair table t table
+lit t 20
+pair table t table
+lit t 83
+pair table t table
+lit t 214
+pair table t table
+lit t 47
+pair table t table
+lit t 16
+pair table t table
+lit t 93
+pair table t table
+lit t 233
+pair table t table
+lit t 182
+pair table t table
+lit t 199
+pair table t table
+lit t 170
+pair table t table
+lit t 38
+pair table t table
+lit t 94
+pair table t table
+lit t 90
+pair table t table
+lit t 81
+pair table t table
+lit t 192
+pair table t table
+lit t 64
+pair table t table
+lit t 179
+pair table t table
+lit t 64
+pair table t table
+lit t 246
+pair table t table
+lit t 30
+pair table t table
+lit t 37
+pair table t table
+lit t 98
+pair table t table
+lit t 73
+pair table t table
+lit t 180
+pair table t table
+lit t 8
+pair table t table
+lit t 33
+pair table t table
+lit t 166
+pair table t table
+lit t 121
+pair table t table
+lit t 67
+pair table t table
+lit t 142
+pair table t table
+lit t 253
+pair table t table
+lit t 152
+pair table t table
+lit t 113
+pair table t table
+lit t 147
+pair table t table
+lit t 107
+pair table t table
+lit t 144
+pair table t table
+lit t 17
+pair table t table
+lit t 34
+pair table t table
+lit t 137
+pair table t table
+lit t 92
+pair table t table
+lit t 215
+pair table t table
+lit t 190
+pair table t table
+lit t 255
+pair table t table
+lit t 255
+pair table t table
+lit t 91
+pair table t table
+lit t 177
+pair table t table
+lit t 139
+pair table t table
+lit t 68
+pair table t table
+lit t 247
+pair table t table
+lit t 175
+pair table t table
+lit t 105
+pair table t table
+lit t 128
+pair table t table
+lit t 152
+pair table t table
+lit t 216
+pair table t table
+lit t 253
+pair table t table
+lit t 70
+pair table t table
+lit t 149
+pair table t table
+lit t 1
+pair table t table
+lit t 168
+pair table t table
+lit t 48
+pair table t table
+lit t 70
+pair table t table
+lit t 19
+pair table t table
+lit t 71
+pair table t table
+lit t 135
+pair table t table
+lit t 198
+pair table t table
+lit t 42
+pair table t table
+lit t 245
+pair table t table
+lit t 124
+pair table t table
+lit t 15
+pair table t table
+lit t 175
+pair table t table
+lit t 193
+pair table t table
+lit t 189
+pair table t table
+lit t 206
+pair table t table
+lit t 238
+pair table t table
+lit t 36
+pair table t table
+lit t 32
+pair table t table
+lit t 112
+pair table t table
+lit t 219
+pair table t table
+lit t 232
+pair table t table
+lit t 199
+pair table t table
+lit t 183
+pair table t table
+lit t 86
+pair table t table
+lit t 215
+pair table t table
+lit t 106
+pair table t table
+lit t 164
+pair table t table
+lit t 120
+pair table t table
+line:
+    beq c eof end
+    mov block N
+    lit len 0
+collect:
+    beq c 10 pad
+    beq c eof pad
+    pair block c block
+    add len len 1
+    read c
+    jmp collect
+pad:
+    lit t 128
+    pair block t block
+    add j len 1
+    lit t 0
+zeros:
+    beq j 56 length
+    pair block t block
+    add j j 1
+    jmp zeros
+length:
+    mul t len 8
+    pair block t block
+    div t len 32
+    pair block t block
+    lit t 0
+    lit j 6
+tail:
+    pair block t block
+    sub j j 1
+    beq j 0 init
+    jmp tail
+init:
+    lit a0 1
+    lit a1 35
+    lit a2 69
+    lit a3 103
+    lit b0 137
+    lit b1 171
+    lit b2 205
+    lit b3 239
+    lit c0 254
+    lit c1 220
+    lit c2 186
+    lit c3 152
+    lit d0 118
+    lit d1 84
+    lit d2 50
+    lit d3 16
+    mov constants table
+    lit i 0
+round:
+    blt i 16 first
+    blt i 32 second
+    blt i 48 third
+    mod j i 16
+    mul j j 7
+    jmp index
+first: mov j i
+    jmp index
+second:
+    mul j i 5
+    add j j 1
+    jmp index
+third:
+    mul j i 3
+    add j j 5
+index:
+    mod j j 16
+    mul j j 4
+    sub j 60 j
+    mov p block
+seek:
+    beq j 0 reverse
+    cdr p p
+    sub j j 1
+    jmp seek
+reverse:
+    lit j 4
+    mov word N
+copy:
+    car t p
+    cdr p p
+    pair word t word
+    sub j j 1
+    beq j 0 combine
+    jmp copy
+combine:
+    lit carry 0
+    lit j 4
+column:
+    mov x b0
+    mov y c0
+    mov z d0
+    lit f 0
+    lit mask 1
+bit:
+    mod u x 2
+    mod v y 2
+    mod w z 2
+    blt i 16 choose
+    blt i 32 select
+    blt i 48 parity
+    beq u 1 invert
+    beq w 1 join
+invert:
+    sub v 1 v
+    jmp join
+choose:
+    beq u 1 join
+    mov v w
+    jmp join
+select:
+    beq w 0 join
+    mov v u
+    jmp join
+parity:
+    add v v u
+    add v v w
+    mod v v 2
+join:
+    mul v v mask
+    add f f v
+    div x x 2
+    div y y 2
+    div z z 2
+    mul mask mask 2
+    beq mask 0 sum
+    jmp bit
+sum:
+    car m word
+    cdr word word
+    car k constants
+    cdr constants constants
+    mov x carry
+    lit carry 0
+    add x x a0
+    blt x a0 carrya0
+    jmp addeda0
+carrya0: add carry carry 1
+addeda0:
+    add x x f
+    blt x f carryf
+    jmp addedf
+carryf: add carry carry 1
+addedf:
+    add x x m
+    blt x m carrym
+    jmp addedm
+carrym: add carry carry 1
+addedm:
+    add x x k
+    blt x k carryk
+    jmp addedk
+carryk: add carry carry 1
+addedk:
+    mov a0 a1
+    mov a1 a2
+    mov a2 a3
+    mov a3 x
+    mov t b0
+    mov b0 b1
+    mov b1 b2
+    mov b2 b3
+    mov b3 t
+    mov t c0
+    mov c0 c1
+    mov c1 c2
+    mov c2 c3
+    mov c3 t
+    mov t d0
+    mov d0 d1
+    mov d1 d2
+    mov d2 d3
+    mov d3 t
+    sub j j 1
+    beq j 0 shift
+    jmp column
+shift:
+    mod j i 4
+    blt i 16 rot0
+    blt i 32 rot1
+    blt i 48 rot2
+    jmp rot3
+rot0:
+    lit amount 7
+    beq j 0 rotate
+    lit amount 12
+    beq j 1 rotate
+    lit amount 17
+    beq j 2 rotate
+    lit amount 22
+    jmp rotate
+rot1:
+    lit amount 5
+    beq j 0 rotate
+    lit amount 9
+    beq j 1 rotate
+    lit amount 14
+    beq j 2 rotate
+    lit amount 20
+    jmp rotate
+rot2:
+    lit amount 4
+    beq j 0 rotate
+    lit amount 11
+    beq j 1 rotate
+    lit amount 16
+    beq j 2 rotate
+    lit amount 23
+    jmp rotate
+rot3:
+    lit amount 6
+    beq j 0 rotate
+    lit amount 10
+    beq j 1 rotate
+    lit amount 15
+    beq j 2 rotate
+    lit amount 21
+    jmp rotate
+rotate:
+    div carry a3 128
+    div t a0 128
+    add a0 a0 a0
+    add a0 a0 carry
+    mov carry t
+    div t a1 128
+    add a1 a1 a1
+    add a1 a1 carry
+    mov carry t
+    div t a2 128
+    add a2 a2 a2
+    add a2 a2 carry
+    mov carry t
+    div t a3 128
+    add a3 a3 a3
+    add a3 a3 carry
+    mov carry t
+    sub amount amount 1
+    beq amount 0 update
+    jmp rotate
+update:
+    lit carry 0
+    lit j 4
+feed:
+    add x a0 b0
+    blt x b0 overflow
+    add x x carry
+    beq carry 0 save
+    beq x 0 high
+    jmp low
+overflow:
+    add x x carry
+high:
+    lit carry 1
+    jmp save
+low: lit carry 0
+save:
+    mov t d0
+    mov u c0
+    mov v b0
+    mov a0 a1
+    mov a1 a2
+    mov a2 a3
+    mov a3 t
+    mov b0 b1
+    mov b1 b2
+    mov b2 b3
+    mov b3 x
+    mov c0 c1
+    mov c1 c2
+    mov c2 c3
+    mov c3 v
+    mov d0 d1
+    mov d1 d2
+    mov d2 d3
+    mov d3 u
+    sub j j 1
+    beq j 0 step
+    jmp feed
+step:
+    add i i 1
+    beq i 64 digest
+    jmp round
+digest:
+    mov rev N
+    lit carry 0
+    lit carry 0
+    add t carry 1
+    add x a0 t
+    lit carry 0
+    blt x a0 up0
+    jmp store0
+up0: lit carry 1
+store0: pair rev x rev
+    add t carry 35
+    add x a1 t
+    lit carry 0
+    blt x a1 up1
+    jmp store1
+up1: lit carry 1
+store1: pair rev x rev
+    add t carry 69
+    add x a2 t
+    lit carry 0
+    blt x a2 up2
+    jmp store2
+up2: lit carry 1
+store2: pair rev x rev
+    add t carry 103
+    add x a3 t
+    lit carry 0
+    blt x a3 up3
+    jmp store3
+up3: lit carry 1
+store3: pair rev x rev
+    lit carry 0
+    add t carry 137
+    add x b0 t
+    lit carry 0
+    blt x b0 up4
+    jmp store4
+up4: lit carry 1
+store4: pair rev x rev
+    add t carry 171
+    add x b1 t
+    lit carry 0
+    blt x b1 up5
+    jmp store5
+up5: lit carry 1
+store5: pair rev x rev
+    add t carry 205
+    add x b2 t
+    lit carry 0
+    blt x b2 up6
+    jmp store6
+up6: lit carry 1
+store6: pair rev x rev
+    add t carry 239
+    add x b3 t
+    lit carry 0
+    blt x b3 up7
+    jmp store7
+up7: lit carry 1
+store7: pair rev x rev
+    lit carry 0
+    add t carry 254
+    add x c0 t
+    lit carry 0
+    blt x c0 up8
+    jmp store8
+up8: lit carry 1
+store8: pair rev x rev
+    add t carry 220
+    add x c1 t
+    lit carry 0
+    blt x c1 up9
+    jmp store9
+up9: lit carry 1
+store9: pair rev x rev
+    add t carry 186
+    add x c2 t
+    lit carry 0
+    blt x c2 up10
+    jmp store10
+up10: lit carry 1
+store10: pair rev x rev
+    add t carry 152
+    add x c3 t
+    lit carry 0
+    blt x c3 up11
+    jmp store11
+up11: lit carry 1
+store11: pair rev x rev
+    lit carry 0
+    add t carry 118
+    add x d0 t
+    lit carry 0
+    blt x d0 up12
+    jmp store12
+up12: lit carry 1
+store12: pair rev x rev
+    add t carry 84
+    add x d1 t
+    lit carry 0
+    blt x d1 up13
+    jmp store13
+up13: lit carry 1
+store13: pair rev x rev
+    add t carry 50
+    add x d2 t
+    lit carry 0
+    blt x d2 up14
+    jmp store14
+up14: lit carry 1
+store14: pair rev x rev
+    add t carry 16
+    add x d3 t
+    lit carry 0
+    blt x d3 up15
+    jmp store15
+up15: lit carry 1
+store15: pair rev x rev
+    mov p N
+order:
+    null rev show
+    car t rev
+    pair p t p
+    cdr rev rev
+    jmp order
+show:
+    null p finish
+    car x p
+    cdr p p
+    div y x 16
+    mod z x 16
+    blt y 10 digit
+    add y y 39
+digit:
+    add y y '0'
+    write y
+    blt z 10 last
+    add z z 39
+last:
+    add z z '0'
+    write z
+    jmp show
+finish:
+    beq c eof end
+    newline
+    read c
+    jmp line
+end: halt

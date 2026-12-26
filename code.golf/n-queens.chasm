@@ -1,0 +1,58 @@
+read tmp eof eof
+; The head of board is the most recently filled column.
+lit n 4
+lit first 1
+size:
+    mov board N
+    lit placed 0
+push:
+    lit row 0
+try:
+    add row row 1
+    blt n row back
+    mov scan board
+    lit distance 1
+check:
+    null scan accept
+    car other scan
+    beq row other try
+    add x other distance
+    beq row x try
+    sub x other distance
+    beq row x try
+    cdr scan scan
+    add distance distance 1
+    jmp check
+accept:
+    pair board row board
+    add placed placed 1
+    blt placed n push
+    beq first 1 show
+    newline
+show:
+    lit first 0
+    mov scan board
+    mov answer N
+reverse:
+    car x scan
+    pair answer x answer
+    cdr scan scan
+    null scan print
+    jmp reverse
+print:
+    car x answer
+    add x x '0'
+    write x
+    cdr answer answer
+    null answer back
+    jmp print
+back:
+    null board next
+    car row board
+    cdr board board
+    sub placed placed 1
+    jmp try
+next:
+    add n n 1
+    blt n 9 size
+    halt

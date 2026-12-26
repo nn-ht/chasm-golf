@@ -1,0 +1,33 @@
+.input 1 "0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n"
+.input 63 "24\n25\n26\n27\n28\n29\n30\n31\n32\n33\n34\n35\n36\n37\n38\n39\n40\n41\n42\n43\n44"
+.input 125 "\n45\n46\n47\n48\n49\n50\n51\n52\n53\n54\n55\n56\n57\n58\n59\n60\n61"
+.input 176 eof
+read c
+line:
+    beq c eof done
+    lit v 0
+digit:
+    sub c c '0'
+    mul v v 10
+    add v v c
+    read c
+    beq c eof emit
+    beq c 10 emit
+    jmp digit
+emit:
+    blt v 10 number
+    blt v 36 upper
+    add v v 61
+    jmp show
+upper:
+    add v v 55
+    jmp show
+number:
+    add v v '0'
+show:
+    write v
+    beq c eof done
+    newline
+    read c
+    jmp line
+done: halt

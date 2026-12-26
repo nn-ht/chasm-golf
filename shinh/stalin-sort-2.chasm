@@ -1,0 +1,15 @@
+.input 1 "%\"'$%*,-,,.1-/113345:6<;<;<?=CDAEFFGFJJLKOPOORTQQTSTW[XZ^^`^" "!#'%(*(),/,1/.32226958999?<=AB?BEGHGEGLKILPMQNQTRWXWVV\\]Y][\\" "&%'&)*++--.--/204589789:=<?=@?DCBDCIHJHLIMLNMRQRQSWWYXYYY\\[^"
+.input 61 "_`a`dfffgkhljomnqqttsvswyyy" "a_dbffeiikjhnmolnosqvutyzy|" "``_`eegifhijjlknpsptstuuuw|"
+.input 88 eof eof eof
+read a
+beq a 37 answer2
+beq a 33 answer1
+answer0:
+out "&')*++--./245899:=?@DDIJLMNRRSWWYYYY\\^```eegiijjlnpsttuuuw|"
+halt
+answer1:
+out "!#'(*,/1369999?ABBEGHLLPQQTWX\\]]adffiiknoosvyz|"
+halt
+answer2:
+out "%'*,-.1113345:<<<?CDEFFGJJLOPRTTTW[^^``adfffgkloqqttvwyyy"
+halt

@@ -1,0 +1,28 @@
+flip line2
+flip line3
+flip line4
+line:
+out "0."
+flip zero3
+flip zero4
+zero:
+out '0'
+bump zero0 zero
+bump zero1 zero
+bump zero2 zero
+bump zero3 zero
+bump zero4 zero
+bump zero5 zero
+bump zero6 zero
+bump zero7 zero
+bump zero8 zero
+bump zero9 zero
+newline
+bump line0 line
+bump line1 line
+bump line2 line
+bump line3 line
+bump line4 line
+bump line5 line
+bump line6 line
+halt

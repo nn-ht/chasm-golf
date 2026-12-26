@@ -1,0 +1,17 @@
+.input 1 "Do you like waffles?" "Do you like pancakes?" "Do you like French toast?"
+.input 26 eof eof eof
+read a
+read b 12
+case68:
+beq b 119 answer0
+beq b 112 answer1
+jmp answer2
+answer0:
+out "Yeah we like waffles!"
+halt
+answer1:
+out "Yeah we like pancakes!"
+halt
+answer2:
+out "Yeah we like French toast!\nDo do do do, can't wait to get a mouthful!"
+halt

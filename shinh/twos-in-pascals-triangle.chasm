@@ -1,0 +1,183 @@
+; v2(C(n,k+1)) = v2(C(n,k)) + ctz(n-k) - ctz(k+1).
+; The two counters exchange roles in the margins.
+flip x0
+flip x1
+flip x2
+flip x3
+flip x4
+flip x5
+flip y0
+flip y1
+flip y2
+flip y3
+flip y4
+flip y5
+jmp left
+right:
+bump y0 space
+bump y1 space
+bump y2 space
+bump y3 space
+bump y4 space
+bump y5 space
+jmp eol
+space: out ' '
+bump x0 right
+bump x1 right
+bump x2 right
+bump x3 right
+bump x4 right
+bump x5 right
+jmp eol
+eol: newline
+bump x0 borrow0
+jmp margin
+borrow0:
+bump x1 borrow1
+jmp margin
+borrow1:
+bump x2 borrow2
+jmp margin
+borrow2:
+bump x3 borrow3
+jmp margin
+borrow3:
+bump x4 borrow4
+jmp margin
+borrow4:
+bump x5 borrow5
+jmp margin
+borrow5:
+halt
+margin:
+bump x0 zero0
+flip y0
+zero0: flip x0
+bump x1 zero1
+flip y1
+zero1: flip x1
+bump x2 zero2
+flip y2
+zero2: flip x2
+bump x3 zero3
+flip y3
+zero3: flip x3
+bump x4 zero4
+flip y4
+zero4: flip x4
+bump x5 zero5
+flip y5
+zero5: flip x5
+jmp margin2
+left: out ' '
+dec:
+bump y0 dec0
+jmp margin2
+dec0:
+bump y1 dec1
+jmp margin2
+dec1:
+bump y2 dec2
+jmp margin2
+dec2:
+bump y3 dec3
+jmp margin2
+dec3:
+bump y4 dec4
+jmp margin2
+dec4:
+bump y5 dec5
+jmp margin2
+dec5:
+halt
+margin2:
+jbit y0 left
+jbit y1 left
+jbit y2 left
+jbit y3 left
+jbit y4 left
+jbit y5 left
+show: jbit v2 hi
+jbit v1 mid
+jbit v0 one
+out '.'
+jmp next
+one: out '1'
+jmp next
+mid: jbit v0 three
+out '2'
+jmp next
+three: out '3'
+jmp next
+hi: jbit v0 five
+out '4'
+jmp next
+five: out '5'
+next:
+bump x0 gap
+bump v0 up0
+bump v1 up0
+flip v2
+up0:
+bump x1 gap
+bump v0 up1
+bump v1 up1
+flip v2
+up1:
+bump x2 gap
+bump v0 up2
+bump v1 up2
+flip v2
+up2:
+bump x3 gap
+bump v0 up3
+bump v1 up3
+flip v2
+up3:
+bump x4 gap
+bump v0 up4
+bump v1 up4
+flip v2
+up4:
+bump x5 gap
+flip v0
+flip v2
+jmp right
+gap: out ' '
+bump y0 show
+bump v0 low0
+jmp down0
+low0: bump v1 high0
+jmp down0
+high0: flip v2
+down0:
+bump y1 show
+bump v0 low1
+jmp down1
+low1: bump v1 high1
+jmp down1
+high1: flip v2
+down1:
+bump y2 show
+bump v0 low2
+jmp down2
+low2: bump v1 high2
+jmp down2
+high2: flip v2
+down2:
+bump y3 show
+bump v0 low3
+jmp down3
+low3: bump v1 high3
+jmp down3
+high3: flip v2
+down3:
+bump y4 show
+bump v0 low4
+jmp down4
+low4: bump v1 high4
+jmp down4
+high4: flip v2
+down4:
+bump y5 show
+halt

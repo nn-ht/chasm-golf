@@ -1,0 +1,27 @@
+.input 1 "I am not guilty of the allegations.\nI am guilty of the alleg" "Our company is skilled in many other things that are never r" "Assassination, but with care, for I must seem i' the right, "
+.input 61 "ations." "eported" "or all "
+.input 68 "" " by the biased media.\nOur company killed mother teresa." "is lost: I must assume the throne if I am to set right the w"
+.input 128 "" "" "orld. Claudius must not anticipate me, for a scheme anticipa"
+.input 188 "" "" "ted fails, as a dumb-show thoughtlessly performed before a p"
+.input 248 "" "" "lay spoils the surprise and impact of the scene. Tell Marcel"
+.input 308 "" "" "lus, and our other friends that ask, that the ghost was some"
+.input 368 "" "" " foul shape-shifting imp. Say it did another form from my lo"
+.input 428 "" "" "ve craft, and so assume: a form so horrible it did deprive m"
+.input 488 "" "" "y reason of all sovereignty. Then will I put an antic dispos"
+.input 548 "" "" "ition on, and so persuade the King that I am mad.\nlovecraft:"
+.input 608 "" "" " a form so horrible it did deprive my reason of all sovereig"
+.input 668 "" "" "nty. I am mad."
+.input 682 eof eof eof
+read a
+beq a 73 answer2
+beq a 79 answer1
+answer0:
+out "love...craft...: a form so horrible it did deprive my reason of all sovereignty....I am "
+out "mad."
+halt
+answer1:
+out "Our company...killed...m...other t...er...e...s...a."
+halt
+answer2:
+out "I am...guilty of the allegations."
+halt

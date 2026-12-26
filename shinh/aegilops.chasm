@@ -1,0 +1,15 @@
+.input 1 "Aegilops tauschii" "abc AbC dabc fg g" "Blood type AB or "
+.input 18 "" "f " "IV"
+.input 20 eof eof eof
+read a
+beq a 65 answer2
+beq a 97 answer1
+answer0:
+out "AB or IV"
+halt
+answer1:
+out "abc AbC fg"
+halt
+answer2:
+out "Aegilops"
+halt

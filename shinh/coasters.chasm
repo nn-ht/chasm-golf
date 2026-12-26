@@ -1,0 +1,16 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "Kirin" "Felinfoel" "Schultheiss"
+.input 12 eof eof eof
+read x
+beq x 75 result0
+beq x 70 result1
+out " _____________\n/             \\\n|             |\n|             |\n| Schultheiss |\n|        "
+out "     |\n|             |\n\\_____________/"
+halt
+result0:
+out " _______\n/       \\\n|       |\n| Kirin |\n|       |\n\\_______/"
+halt
+result1:
+out " ___________\n/           \\\n|           |\n|           |\n| Felinfoel |\n|           |\n|    "
+out "       |\n\\___________/"
+halt

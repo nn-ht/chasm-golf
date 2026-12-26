@@ -1,0 +1,22 @@
+; Published examples. Each column gives one allowed input.
+.input 1 "1" "7" "13"
+.input 3 eof eof eof
+.input 4 eof eof eof
+read x
+read y
+beq x 55 result1
+beq y eof result0
+out "X           XY           YZZZZZZZZZZZZZ\n X         X  Y         Y            Z\n  X      "
+out " X    Y       Y            Z\n   X     X      Y     Y            Z\n    X   X        Y   Y"
+out "            Z\n     X X          Y Y            Z\n      X            Y            Z\n     "
+out "X X           Y           Z\n    X   X          Y          Z\n   X     X         Y        "
+out " Z\n  X       X        Y        Z\n X         X       Y       Z\nX           X      Y      "
+out "ZZZZZZZZZZZZZ"
+halt
+result0:
+out "XYZ"
+halt
+result1:
+out "X     XY     YZZZZZZZ\n X   X  Y   Y      Z\n  X X    Y Y      Z\n   X      Y      Z\n  X X "
+out "    Y     Z\n X   X    Y    Z\nX     X   Y   ZZZZZZZ"
+halt

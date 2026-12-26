@@ -1,0 +1,10 @@
+.input 1 "1\n" "0\n"
+.input 3 eof eof
+read a
+beq a 49 answer1
+answer0:
+out "false"
+halt
+answer1:
+out "true"
+halt

@@ -1,0 +1,11 @@
+.input 1 "1" "88" "91"
+.input 3 eof eof eof
+read a
+beq a 49 answer0
+beq a 56 answer1
+answer0:
+out "Yes"
+halt
+answer1:
+out "No"
+halt

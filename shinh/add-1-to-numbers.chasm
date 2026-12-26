@@ -1,0 +1,63 @@
+.input 1 "The kanji that make up Japan's name mean \"sun origin\", and i" "Constructed from 1887-1889 as the entrance to the 1889 World" "Ludwig van Beethoven (baptised 17 December 1770 - 26 March 1"
+.input 61 "t is often called\nthe \"Land of the Rising Sun\". Japan is a s" "'s Fair, it was\ninitially criticised by some of France's lea" "827) was a German\ncomposer and pianist. A crucial figure in "
+.input 121 "tratovolcanic archipelago consisting\nof about 6,852 islands." "ding artists and intellectuals for\nits design, but it has be" "the transition between the Classical\nand Romantic eras in cl"
+.input 181 " The four largest are Honshu, Hokkaido, Kyushu, and\nShikoku," "come a global cultural icon of France and one of the\nmost re" "assical music, he remains one of the most recognised\nand inf"
+.input 241 " which make up about ninety-seven percent of Japan's land ar" "cognisable structures in the world. The Eiffel Tower is the " "luential of all composers. His best-known compositions inclu"
+.input 301 "ea and\noften are referred to as home islands. The country is" "most-visited\npaid monument in the world; 6.91 million people" "de 9\nsymphonies; 5 piano concertos; 1 violin concerto; 32 pi"
+.input 361 " divided into 47\nprefectures in eight regions, with Hokkaido" " ascended it in 2015.\n\nThe tower is 324 metres (1,063 ft) ta" "ano sonatas; 16 string\nquartets; a mass, the Missa solemnis;"
+.input 421 " being the northernmost prefecture\nand Okinawa being the sou" "ll, about the same height as an 81-storey\nbuilding, and the " " and an opera, Fidelio. His career as a\ncomposer is conventi"
+.input 481 "thernmost one. The population of 127 million is the\nworld's " "tallest structure in Paris. Its base is square, measuring 12" "onally divided into early, middle, and late periods; the\n\"ea"
+.input 541 "tenth largest, of which 98.5% are ethnic Japanese. 90.7% of " "5\nmetres (410 ft) on each side. During its construction, the" "rly\" period is typically seen to last until 1802, the \"middl"
+.input 601 "people\nlive in cities, while 9.3% live in the countryside. A" " Eiffel Tower\nsurpassed the Washington Monument to become th" "e\" period from\n1802 to 1812, and the \"late\" period from 1812"
+.input 661 "bout 13.8 million people\nlive in Tokyo, the capital of Japan" "e tallest man-made structure in\nthe world, a title it held f" " to his death in 1827.\n\nBeethoven was born in Bonn, then the"
+.input 721 ". The Greater Tokyo Area is the most\npopulous metropolitan a" "or 41 years until the Chrysler Building in New York\nCity was" " capital of the Electorate of Cologne and\npart of the Holy R"
+.input 781 "rea in the world with over 38 million people.\n" " finished in 1930. Due to the addition of a broadcasting aer" "oman Empire. He displayed his musical talents at an early ag"
+.input 841 "" "ial at the\ntop of the tower in 1957, it is now taller than t" "e\nand was taught by his father Johann van Beethoven and comp"
+.input 901 "" "he Chrysler Building by 5.2\nmetres (17 ft). Excluding transm" "oser and conductor\nChristian Gottlob Neefe. At the age of 21"
+.input 961 "" "itters, the Eiffel Tower is the second tallest\nfree-standing" " he moved to Vienna, where he began\nstudying composition wit"
+.input 1021 "" " structure in France after the Millau Viaduct.\n" "h Joseph Haydn and gained a reputation as a virtuoso\npianist"
+.input 1081 "" "" ". He lived in Vienna until his death. By his late 20s his he"
+.input 1141 "" "" "aring began\nto deteriorate and by the last decade of his lif"
+.input 1201 "" "" "e he was almost completely\ndeaf. In 1811 he gave up conducti"
+.input 1261 "" "" "ng and performing in public but continued to\ncompose; many o"
+.input 1321 "" "" "f his most admired works come from these last 15 years of hi"
+.input 1381 "" "" "s\nlife, commonly known as his \"late\" period.\n"
+.input 1426 eof eof eof
+read x
+scan: beq x eof done
+    beq x 10 line
+    blt x '0' copy
+    blt x 58 number
+copy: write x
+    read x
+    jmp scan
+line: read x
+    beq x eof done
+    newline
+    jmp scan
+number: mov digits N
+digit: pair digits x digits
+    read x
+    beq x eof add
+    blt x '0' add
+    blt x 58 digit
+add: mov result N
+    lit carry 1
+step: null digits top
+    car d digits
+    cdr digits digits
+    add d d carry
+    beq d 58 wrap
+    lit carry 0
+    jmp store
+wrap: lit d '0'
+store: pair result d result
+    jmp step
+top: beq carry 0 emit
+    out "1"
+emit: null result scan
+    car d result
+    cdr result result
+    write d
+    jmp emit
+done: halt

@@ -1,0 +1,38 @@
+.input 1 "0123456789" "zyxwvutsrqponmlkjihgfedcba" "Hello, world!"
+.input 27 eof eof eof
+
+; Grow the suffix from the right and print its nonempty prefixes.
+collect:
+    read c
+    beq c eof begin
+    push c
+    jmp collect
+begin:
+    mov first N
+    lit size 0
+suffix:
+    null K done
+    pop c
+    pair first c first
+    add size size 1
+    lit length 0
+prefix:
+    add length length 1
+    mov i length
+    mov p first
+show:
+    car c p
+    write c
+    cdr p p
+    sub i i 1
+    beq i 0 next
+    jmp show
+next:
+    blt length size more
+    null K done
+    newline
+    jmp suffix
+more:
+    newline
+    jmp prefix
+done: halt

@@ -1,0 +1,52 @@
+.input 1 "6\n2\n3\n1\n5\n4\n3" "7\n10\n2\n15\n3\n4" "13\n3\n29\n29\n4\n"
+.input 14 "" "\n16\n29" "2\n5\n25\n26\n29\n32\n64\n24\n32"
+.input 38 eof eof eof
+count: read x
+    beq x 10 begin
+    jmp count
+begin: mov total N
+next: mov digits N
+readnum: read x
+    beq x eof sum
+    beq x 10 sum
+    sub d x '0'
+    pair digits d digits
+    jmp readnum
+sum: mov p total
+    mov trail N
+    lit carry 0
+step: null digits check
+    car d digits
+    cdr digits digits
+    add carry carry d
+    jmp place
+check: beq carry 0 end
+place: null p extend
+    car d p
+    add carry carry d
+    jmp put
+extend: pair p carry N
+    null trail first
+    setright trail p
+    jmp put
+first: mov total p
+put: mod d carry 10
+    div carry carry 10
+    setleft p d
+    mov trail p
+    cdr p p
+    jmp step
+end: beq x 10 next
+    mov digits N
+reverse: null total emit
+    car d total
+    cdr total total
+    pair digits d digits
+    jmp reverse
+emit: null digits done
+    car d digits
+    cdr digits digits
+    add d d '0'
+    write d
+    jmp emit
+done: halt

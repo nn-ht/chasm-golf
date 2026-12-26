@@ -1,0 +1,15 @@
+.input 1 "Hello world.\n  \"   earth." "This is slightly more com"
+.input 26 "" "plex.\n   \"    another example.\nCoding is addicting.\nCoffee  "
+.input 86 "" "  \"\nMultiple notation attempt.\n   \"     wordings   \"\nDoublin"
+.input 146 "" "g   \"\n  \"      reformat.\n  \"      usage."
+.input 186 eof eof
+read a
+beq a 72 answer1
+answer0:
+out "This is slightly more complex.\nThis is another example.\nCoding is addicting.\nCoffee is a"
+out "ddicting.\nMultiple notation attempt.\nMultiple wordings attempt.\nDoubling wordings attemp"
+out "t.\nDoubling reformat.\nDoubling usage."
+halt
+answer1:
+out "Hello world.\nHello earth."
+halt

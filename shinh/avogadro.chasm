@@ -1,0 +1,3 @@
+read unused eof eof
+out "602214076000000000000000"
+halt

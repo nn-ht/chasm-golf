@@ -1,0 +1,8 @@
+read unused eof eof
+out "1\n11\n13\nFoo\nFoo\n17\n19\nFoo\nFoo\n23\nFoo\nFoo\n29\n31\nFoo\nFoo\n37\nFoo\nFoo\n41\n43\nFoo\nFoo\n47\n49\nFo"
+out "o\n53\nFoo\nFoo\n59\n61\nFoo\nFoo\n67\nFoo\n7\n71\n73\nFoo\nFoo\n77\n79\nFoo\nFoo\n83\nFoo\nFoo\n89\n91\nFoo\nFoo"
+out "\n97\nFoo\n5\nFoo\nFoo\n25\n35\nFoo\nFoo\n55\n65\nFoo\nFoo\n85\n95\nFoo\nFizz\nFooFizz\nFizz\nFooFizz\nFooFiz"
+out "z\nFizz\nFooFizz\nFizz\nFizz\nFooFizz\nFizz\nFooFizz\nFooFizz\nFizz\nFooFizz\nFizz\nFizz\nFooFizz\nFiz"
+out "z\nFooFizz\nFooFizz\nFizz\nFooFizz\nFizz\nFizz\nFooFizz\nFizz\nFizz\nFooFizz\nFizz\nFooFizz\nFizz\nFoo"
+out "Fizz"
+halt

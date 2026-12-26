@@ -1,0 +1,51 @@
+.input 1 "Dear Cecil:\n\nCecil, just what the heck does the Latin phrase" "Achilles had overtaken the Tortoise, and had seated himself " "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Na"
+.input 61 " that starts lorem ipsum mean? I have seen this used as \"fil" "comfortably on its back.\n\"So you've got to the end of our ra" "m molestie augue. Curabitur varius pellentesque lorem. Curab"
+.input 121 "ler text\" for years and have always wondered what it meant. " "ce-course?\" said the Tortoise. \"Even though it does consist " "itur aliquam, libero in placerat lobortis, leo dolor sollici"
+.input 181 "Today I had finally had enough, so I cranked up my favorite " "of an infinite series of distances? I thought some wiseacre " "tudin mauris, dignissim molestie nisi neque ac felis. Sed ju"
+.input 241 "search engine and fed it this phrase. You can imagine what I" "or other had proved that the thing couldn't be done?\"\n\"It ca" "sto nisi, ultricies eget, ullamcorper ut, pretium et, est. D"
+.input 301 " got back--thousands of Web pages in various stages of const" "n be done,\" said Achilles. \"It has been done! Solvitur ambul" "onec aliquam nulla vitae enim. Morbi interdum luctus diam. P"
+.input 361 "ruction. And so I turn to you. --Joe Nicholas, via the Inter" "ando. You see the distances were constantly diminishing; and" "roin id magna quis sem luctus vehicula. Praesent quam enim, "
+.input 421 "net" " so --\"\n\"But if they had been constantly increasing?\" the To" "varius quis, sodales eu, facilisis sed, quam. Fusce semper i"
+.input 481 "" "rtoise interrupted \"How then?\"\n\"Then I shouldn't be here,\" A" "aculis tellus. Cras id ante eu enim fringilla condimentum. N"
+.input 541 "" "chilles modestly replied; \"and you would have got several ti" "ullam ultrices. Morbi dapibus, mauris sit amet imperdiet ali"
+.input 601 "" "mes round the world, by this time!\"\n\"You flatter me -- flatt" "quam, dui urna tempor diam, non sagittis nulla ligula a null"
+.input 661 "" "en, I mean\" said the Tortoise; \"for you are a heavy weight, " "a. Nam purus libero, mattis quis, scelerisque ac, sagittis n"
+.input 721 "" "and no mistake! Well now, would you like to hear of a race-c" "on, mauris. Nullam elit. Etiam adipiscing aliquam elit. In e"
+.input 781 "" "ourse, that most people fancy they can get to the end of in " "u risus. Pellentesque eu nibh.\n\nCras libero. Nam volutpat tr"
+.input 841 "" "two or three steps, while it really consists of an infinite " "istique nisi. Proin ac lorem at turpis bibendum faucibus. In"
+.input 901 "" "number of distances, each one longer than the previous one?\"" "teger adipiscing. Class aptent taciti sociosqu ad litora tor"
+.input 961 "" "\n\"Very much indeed!\" said the Grecian warrior, as he drew fr" "quent per conubia nostra, per inceptos hymenaeos. Donec id e"
+.input 1021 "" "om his helmet (few Grecian warriors possessed pockets in tho" "st. Nunc nec nulla. Vivamus gravida odio id mi. Quisque male"
+.input 1081 "" "se days) an enormous note-book and a pencil. \"Proceed! And s" "suada iaculis ante. Proin venenatis. Sed arcu. Nulla accumsa"
+.input 1141 "" "peak slowly, please! Shorthand isn't invented yet!\"" "n, leo non convallis nonummy, turpis libero tincidunt leo, a"
+.input 1201 "" "" "c sollicitudin dolor est in nunc. Pellentesque luctus, lorem"
+.input 1261 "" "" " in pharetra fermentum, quam sem tempor leo, eget ullamcorpe"
+.input 1321 "" "" "r quam risus in elit. Cras ante.\n\nSed lobortis nisi a dolor."
+.input 1381 "" "" " Suspendisse posuere. Morbi ut libero. Lorem ipsum dolor sit"
+.input 1441 "" "" " amet, consectetuer adipiscing elit. Proin vel nulla. Pellen"
+.input 1501 "" "" "tesque habitant morbi tristique senectus et netus et malesua"
+.input 1561 "" "" "da fames ac turpis egestas. In pharetra lectus id mauris. Se"
+.input 1621 "" "" "d eu nisi quis lectus varius tristique. Vestibulum pretium. "
+.input 1681 "" "" "Curabitur quis mauris. Curabitur pede nisl, pulvinar ac, bib"
+.input 1741 "" "" "endum eget, adipiscing quis, erat. Nunc sollicitudin ultrici"
+.input 1801 "" "" "es sapien. Proin ac tellus eget quam malesuada ultrices. Sed"
+.input 1861 "" "" " nec erat. Pellentesque pretium. Aenean hendrerit, lorem sed"
+.input 1921 "" "" " sodales tristique, erat augue volutpat lacus, eget commodo "
+.input 1981 "" "" "purus enim ut dolor. Cum sociis natoque penatibus et magnis "
+.input 2041 "" "" "dis parturient montes, nascetur ridiculus mus."
+.input 2087 eof eof eof
+next: read x
+    beq x eof done
+    blt x 'A' emit
+    blt x 'N' ahead
+    blt x 91 back
+    blt x 'a' emit
+    blt x 'n' ahead
+    blt x 123 back
+    jmp emit
+    ahead: add x x 13
+    jmp emit
+    back: sub x x 13
+    emit: write x
+    jmp next
+done: halt

@@ -1,0 +1,17 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "abc\ndef\nghi" "5759882245\n0598727159\n5439095500\n9117070309\n2963480602" "..............\n.......O......\n.......OO.....\n...OOOOOOO....\n"
+.input 61 "" "" "...OOOOOOOO...\n...OOOOOOO....\n.......OO.....\n.......O......\n"
+.input 121 "" "" ".............."
+.input 135 eof eof eof
+read x
+beq x 97 result0
+beq x 53 result1
+out ".........\n.........\n.........\n....O....\n...OOO...\n..OOOOO..\n.OOOOOOO.\n...OOO...\n...OOO.."
+out ".\n...OOO...\n...OOO...\n.........\n.........\n........."
+halt
+result0:
+out "cfi\nbeh\nadg"
+halt
+result1:
+out "59092\n45000\n21536\n27500\n82978\n87004\n98973\n59316\n75419\n50592"
+halt

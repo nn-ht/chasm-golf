@@ -1,0 +1,16 @@
+; Published examples. Each column gives one allowed input.
+.input 2 "\n" "" "\n\n"
+.input 4 eof eof eof
+read x
+read x
+read y
+beq x eof result1
+beq y eof result0
+out "2"
+halt
+result0:
+out "1"
+halt
+result1:
+out "0"
+halt

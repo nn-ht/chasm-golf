@@ -1,0 +1,26 @@
+.input 1 "hoge" "Is t" "Nooo"
+.input 5 "" "his a pen?" "o!! This is an apple!!!!"
+.input 29 eof eof eof
+read a
+beq a 104 answer2
+beq a 73 answer1
+answer0:
+out "!!\n!!!!\n!!!!!!\n!!!!!!!!\ne!!!!!!!!e\nle!!!!!!!!el\nple!!!!!!!!elp\npple!!!!!!!!elpp\napple!!!"
+out "!!!!!elppa\n apple!!!!!!!!elppa \nn apple!!!!!!!!elppa n\nan apple!!!!!!!!elppa na\n an appl"
+out "e!!!!!!!!elppa na \ns an apple!!!!!!!!elppa na s\nis an apple!!!!!!!!elppa na si\n is an ap"
+out "ple!!!!!!!!elppa na si \ns is an apple!!!!!!!!elppa na si s\nis is an apple!!!!!!!!elppa n"
+out "a si si\nhis is an apple!!!!!!!!elppa na si sih\nThis is an apple!!!!!!!!elppa na si sihT\n"
+out " This is an apple!!!!!!!!elppa na si sihT \n! This is an apple!!!!!!!!elppa na si sihT !\n"
+out "!! This is an apple!!!!!!!!elppa na si sihT !!\no!! This is an apple!!!!!!!!elppa na si s"
+out "ihT !!o\noo!! This is an apple!!!!!!!!elppa na si sihT !!oo\nooo!! This is an apple!!!!!!!"
+out "!elppa na si sihT !!ooo\noooo!! This is an apple!!!!!!!!elppa na si sihT !!oooo\nNoooo!! T"
+out "his is an apple!!!!!!!!elppa na si sihT !!ooooN"
+halt
+answer1:
+out "??\nn??n\nen??ne\npen??nep\n pen??nep \na pen??nep a\n a pen??nep a \ns a pen??nep a s\nis a pen"
+out "??nep a si\nhis a pen??nep a sih\nthis a pen??nep a siht\n this a pen??nep a siht \ns this a"
+out " pen??nep a siht s\nIs this a pen??nep a siht sI"
+halt
+answer2:
+out "ee\ngeeg\nogeego\nhogeegoh"
+halt

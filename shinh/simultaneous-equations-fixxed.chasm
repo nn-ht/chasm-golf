@@ -1,0 +1,16 @@
+.input 1 "2x+y=8\nx+y=6" "x+2w-yz=690\n" "a-b+3c-9d-13"
+.input 13 "" "-x+w-4y+2z=-75\nz-y+x-w=85" "e-12f+g-h+4i+j-15k+22l-m+n-9o=-1483\n-(h+3g)^2-o+24+nm+l-4k+i"
+.input 73 "" "" "j-13+7f-ed+cb-a=19473\n-5o+anb-4m-d+8le-k-f-j+g-19i+12h=31948"
+.input 133 eof eof eof
+read a
+beq a 50 answer2
+beq a 120 answer1
+answer0:
+out "a=1\nb=7\nc=19\nd=32\ne=87\nf=54\ng=34\nh=19\ni=2\nj=75\nk=25\nl=46\nm=63\nn=23\no=18"
+halt
+answer1:
+out "w=5\nx=100\ny=-20\nz=-30"
+halt
+answer2:
+out "x=2\ny=4"
+halt

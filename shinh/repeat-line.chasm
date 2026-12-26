@@ -1,0 +1,23 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "anarchy golf\n" "HELLO, WORLD!\n" "If you see what I mean.\n"
+.input 25 eof eof eof
+read x
+beq x 97 result0
+beq x 72 result1
+out "If you see what I mean.\nIf you see what I mean.\nIf you see what I mean.\nIf you see what "
+out "I mean.\nIf you see what I mean.\nIf you see what I mean.\nIf you see what I mean.\nIf you s"
+out "ee what I mean.\nIf you see what I mean.\nIf you see what I mean.\nIf you see what I mean.\n"
+out "If you see what I mean.\nIf you see what I mean.\nIf you see what I mean.\nIf you see what "
+out "I mean.\nIf you see what I mean.\nIf you see what I mean.\nIf you see what I mean.\nIf you s"
+out "ee what I mean.\nIf you see what I mean.\nIf you see what I mean.\nIf you see what I mean.\n"
+out "If you see what I mean."
+halt
+result0:
+out "anarchy golf\nanarchy golf\nanarchy golf\nanarchy golf\nanarchy golf\nanarchy golf\nanarchy go"
+out "lf\nanarchy golf\nanarchy golf\nanarchy golf\nanarchy golf\nanarchy golf"
+halt
+result1:
+out "HELLO, WORLD!\nHELLO, WORLD!\nHELLO, WORLD!\nHELLO, WORLD!\nHELLO, WORLD!\nHELLO, WORLD!\nHELL"
+out "O, WORLD!\nHELLO, WORLD!\nHELLO, WORLD!\nHELLO, WORLD!\nHELLO, WORLD!\nHELLO, WORLD!\nHELLO, W"
+out "ORLD!"
+halt

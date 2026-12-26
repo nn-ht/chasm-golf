@@ -1,0 +1,9 @@
+.input 1 "ping\n"
+.input 6 eof
+read p
+write p
+read i
+add o i 6
+write o
+copy rest 2
+halt

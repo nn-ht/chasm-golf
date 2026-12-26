@@ -1,0 +1,16 @@
+; Published examples. Each column gives one allowed input.
+.input 1 eof
+out "1\n2\naho\n4\n5\naho\n7\n8\naho\n10\n11\naho\naho\n14\naho\n16\n17\naho\n19\n20\naho\n22\naho\naho\n25\n26\naho\n28"
+out "\n29\naho\naho\naho\naho\naho\naho\naho\naho\naho\naho\n40\n41\naho\naho\n44\naho\n46\n47\naho\n49\n50\naho\n52\n"
+out "aho\naho\n55\n56\naho\n58\n59\naho\n61\n62\naho\n64\n65\naho\n67\n68\naho\n70\n71\naho\naho\n74\naho\n76\n77\naho"
+out "\n79\n80\naho\n82\naho\naho\n85\n86\naho\n88\n89\naho\n91\n92\naho\n94\n95\naho\n97\n98\naho\n100\n101\naho\naho\n"
+out "104\naho\n106\n107\naho\n109\n110\naho\n112\naho\naho\n115\n116\naho\n118\n119\naho\n121\n122\naho\n124\n125\n"
+out "aho\n127\n128\naho\naho\naho\naho\naho\naho\naho\naho\naho\naho\naho\n140\naho\n142\naho\naho\n145\n146\naho\n"
+out "148\n149\naho\n151\n152\naho\n154\n155\naho\n157\n158\naho\n160\n161\naho\naho\n164\naho\n166\n167\naho\n169\n"
+out "170\naho\n172\naho\naho\n175\n176\naho\n178\n179\naho\n181\n182\naho\n184\n185\naho\n187\n188\naho\n190\n191\n"
+out "aho\naho\n194\naho\n196\n197\naho\n199\n200\naho\n202\naho\naho\n205\n206\naho\n208\n209\naho\n211\n212\naho\n"
+out "214\n215\naho\n217\n218\naho\n220\n221\naho\naho\n224\naho\n226\n227\naho\n229\naho\naho\naho\naho\naho\naho\n"
+out "aho\naho\naho\naho\naho\n241\n242\naho\n244\n245\naho\n247\n248\naho\n250\n251\naho\naho\n254\naho\n256\n257\n"
+out "aho\n259\n260\naho\n262\naho\naho\n265\n266\naho\n268\n269\naho\n271\n272\naho\n274\n275\naho\n277\n278\naho\n"
+out "280\n281\naho\naho\n284\naho\n286\n287\naho\n289\n290\naho\n292\naho\naho\n295\n296\naho\n298\n299\naho"
+halt

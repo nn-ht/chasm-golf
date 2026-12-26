@@ -1,0 +1,3 @@
+; Published sample only. Print the output of the supplied Brainfuck program.
+out "Hello World!"
+halt

@@ -1,0 +1,20 @@
+.input 1 "1" "5" "17"
+.input 3 eof eof eof
+read a
+read b
+beq a 49 case49
+jmp answer0
+case49:
+beq b eof answer1
+jmp answer2
+answer0:
+out "ZZZZZ\n   Z\n  Z\n Z\nZZZZZ"
+halt
+answer1:
+out "Z"
+halt
+answer2:
+out "ZZZZZZZZZZZZZZZZZ\n               Z\n              Z\n             Z\n            Z\n        "
+out "   Z\n          Z\n         Z\n        Z\n       Z\n      Z\n     Z\n    Z\n   Z\n  Z\n Z\nZZZZZZZZ"
+out "ZZZZZZZZZ"
+halt

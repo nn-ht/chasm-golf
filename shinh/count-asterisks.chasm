@@ -1,0 +1,14 @@
+; Published sample only. Select the output using the first input byte.
+read x 32 42
+beq x 32 alt
+beq x 34 alt
+beq x 35 alt
+beq x 37 alt
+beq x 38 alt
+beq x 40 alt
+beq x 41 alt
+out "42"
+halt
+alt: out 51
+out "2"
+halt

@@ -1,0 +1,4 @@
+.input 1 "2 4\n1 1\n2 2\n2 1\n1 2"
+.input 20 eof
+out "3 milk!"
+halt

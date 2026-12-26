@@ -1,0 +1,12 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "1 | 0\n0 | _\n0 | 0\n0 & 1\n1 | _\n1 & _\n0 | 0\n_ | 1\n_ | 1\n0 & 1\n" "0 & 1\n1 & _\n1 & _\n1 & _\n0 | _\n0 | 0\n1 | _\n1 | _\n1 | 1\n1 | 0\n"
+.input 61 "0 | _\n1 & 0\n0 & _\n0 | 0\n1 | _\n0 & 0\n1 | _\n0 & 0\n0 & _\n_ | 1\n" "_ | _\n0 | 1\n0 & 0\n_ & _\n_ | 0\n1 & _\n1 & 0\n0 & 1\n_ | 1\n1 & 0\n"
+.input 121 "1 | 0\n1 & 1\n_ | _\n_ & 0\n1 | 1\n" "1 & _\n0 | 0\n0 & _\n0 | 1\n1 | 0\n"
+.input 151 eof eof
+read x
+beq x 49 result0
+out "0\n_\n_\n_\n_\n0\n1\n1\n1\n1\n_\n1\n0\n_\n_\n_\n0\n0\n1\n0\n_\n0\n0\n1\n1"
+halt
+result0:
+out "1\n_\n0\n0\n1\n_\n0\n1\n1\n0\n_\n0\n0\n0\n1\n0\n1\n0\n0\n1\n1\n1\n_\n0\n1"
+halt

@@ -1,0 +1,53 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "e=7\nv=7\n?=e\ne=8\n4=v\np=3\n1=e\nx=1\n9=a\nx=?\n8=a\na=4\n2=v\nm=2\n?=v\n" "4=w\n2=k\np=8\n?=p\n6=w\n6=s\ns=2\n9=k\ns=4\n?=s\ng=2\n8=s\n?=w\ne=9\na=8\n" "=====\n2=d\n?=d\n9=u\n7=m\n1=y\n2=m\n6=z\ng=8\n9=m\nb=2\nm=3\nu=8\n7=z\n9="
+.input 61 "v=6\n7=i\nc=4\nb=2\nm=?" "g=3\ne=2\n?=p\nj=5\np=4\nw=1\ne=4\ng=9\n1=g\nq=3\n1=m\nm=?\nc=7\n?=p\nd=7\n" "n\n4=d\n1=q\n3=e\n3=n\n2=x\n5=k\nt=7\n2=v\nx=5\nr=2\ne=5\n1=e\nk=?\ne=6\n5="
+.input 121 "" "2=y\nm=?\n7=u\nu=?\nd=7\n?=j\nt=3\nm=9\n?=s\nt=8\ns=?\n1=u\n?=g\n?=d\n9=h\n" "t\n?=z\n2=w\nk=9\np=4\n4=f\nh=3\n8=i\nm=?\n3=u\nj=6\ni=8\n8=s\nc=4\n5=a\nb="
+.input 181 "" "x=8\n1=w\n3=n\ne=6\n4=d\nc=4\n2=c\nr=8\nh=?\ni=1\nb=1\nk=8\n4=f\n4=z\n7=j\n" "2\nu=?\ns=2\n2=i\ni=7\nz=?\n1=k\nm=2\nd=4\ne=6\n7=w\ng=7\nd=8\nm=1\nw=?\nz="
+.input 241 "" "f=?\n?=h\ny=?\n1=v\nn=4\ns=4\nu=8\nh=5\nk=5\np=9\n1=f\nq=8\nm=9\nb=3\n?=q\n" "6\np=7\n2=j\nz=?\n8=d\ng=7\nz=4\nm=?\n4=j\np=?\n8=w\n?=u\na=?\nj=1\n9=v\n?="
+.input 301 "" "f=?\ne=3\n?=r\n8=v\nr=1\n2=x\nf=2\n1=f\nq=?\n4=g\n3=s\n3=g\nm=6\nf=9\ne=6\n" "x\n1=a\n?=z\nr=9\n?=f\nz=9\nw=?\n?=v\n7=q\ni=?\ni=?\n?=r\n2=m\nc=5\n3=g\n?="
+.input 361 "" "v=8\n9=u\nn=?\n2=u\n3=z\n1=r\n2=z\nf=4\na=8\np=7\nz=2\nw=1\nf=9\n?=i\ny=4\n" "c\n1=w\nx=8\n?=v\n4=z\n3=h\nr=6\n6=y\nz=?\nr=3\nm=3\ny=?\n2=f\n?=b\nb=?\n?="
+.input 421 "" "r=6\n8=u\n6=j\n5=t\n5=g\n3=q\n3=v\nb=7\nb=7\ny=7\n?=q\n?=f\nj=4\ne=1\nr=4\n" "v\nn=1\nt=4\na=7\n9=r\n?=i\n6=v\nb=5\nb=4\n8=k\n8=h\nt=6\ns=1\n8=j\n6=f\nm="
+.input 481 "" "t=8\n3=u\nd=9\nn=3\n8=x\n7=h\nb=3\n9=e\n9=q\nn=4\n6=t\n?=c\n8=u\n5=u\n8=h\n" "3\nc=2\np=8\n?=m\n4=q\n7=v\ng=8\n3=k\ns=8\n7=w\nt=5\nz=1\n2=b\n8=q\n?=g\na="
+.input 541 "" "8=n\na=6\n9=t\n6=d\nv=4\n5=k\nk=?\nz=2\ne=8\n?=x\nq=5\nt=5\nn=?\n2=a\np=?\n" "8\n1=b\n?=m\n9=t\n9=c\nm=5\nm=1\n2=m\n2=p\n?=c\n8=s\ni=6\nm=2\n5=p\n6=q\nx="
+.input 601 "" "f=6\nx=?\ns=3\n?=g\nq=?\nd=4\n9=c\ng=6\ng=?\n2=q\n5=j\n8=s\np=4\nc=4\n6=q\n" "2\nu=5\nj=9\n3=v\ny=5\n2=k\n5=e\n1=q\nj=1\nv=1\nh=7\np=6\n6=n\n7=c\n8=w\ne="
+.input 661 "" "g=8\nf=9\ng=7\n6=c\n1=c\nw=2\nx=2\nq=?\n3=h\nd=8\n1=r\nn=9\nx=7\n9=t\n1=y\n" "2\ne=6\nv=2\nn=3\nv=4\n?=c\n4=p\nv=7\n3=q\nu=?\n1=q\n?=t\n6=j\nq=3\np=?\nt="
+.input 721 "" "5=w\nf=8\ni=?\n9=q\nj=3\ny=5\np=3\nk=4\nu=6\n?=m\n?=b\nn=8\n?=s\nc=?\n?=t\n" "?\ny=2\n6=j\nx=7\ne=7\nb=?\n8=a\nv=9\nn=4\n2=i\ni=6\n8=q\n6=i\n?=h\n3=t\n8="
+.input 781 "" "3=h\n8=u\n2=h\nv=6\nm=?" "h\nz=?\nq=1\ny=?\n4=f\n6=t\nt=?\nj=1\nu=2\n3=w\n1=g\n7=u\nx=4\n?=x\nd=9\n?="
+.input 841 "" "" "g\n?=y\nf=9\n9=z\n?=i\nx=6\n8=v\nz=5\ns=4\n3=v\nx=2\n7=c\ny=?\n9=q\n?=f\nm="
+.input 901 "" "" "?\n5=p\n9=d\nm=1\ne=7\nh=4\n9=p\nn=8\n?=d\nq=4\n8=y\nq=2\n1=v\n?=m\ns=?\nd="
+.input 961 "" "" "9\n5=u\n1=h\nu=?\n7=k\ny=1\nr=4\ns=5\nm=8\nj=?\nz=2\nt=8\nt=1\np=?\n?=a\nx="
+.input 1021 "" "" "9\nu=6\n9=s\n3=h\ns=6\nx=2\n?=r\nx=8\np=8\n?=z\ng=4\n2=h\nr=?\n3=h\nq=4\n7="
+.input 1081 "" "" "j\n?=c\n5=n\n5=d\n6=x\n7=f\n7=p\nj=9\na=5\ns=5\nr=5\ny=6\n4=v\n?=s\nh=?\n8="
+.input 1141 "" "" "r\ng=7\n?=v\ne=6\nu=?\nd=?\nz=8\nx=6\ns=?\n3=v\nx=5\n8=k\n3=x\nc=9\ne=1\nt="
+.input 1201 "" "" "1\n7=b\n5=t\n?=g\nw=4\nk=?\n6=y\nv=2\n?=e\ni=9\nc=?\nz=6\n8=d\ns=?\nt=2\n?="
+.input 1261 "" "" "b\n6=a\n3=a\nd=3\na=1\n9=y\n2=j\ny=8\n6=q\n?=f\n?=h\ne=?\nc=?\n2=p\n1=e\n1="
+.input 1321 "" "" "u\n?=h\n4=f\ni=?\nj=4\n8=b\n1=w\n3=i\ni=?\nt=1\ne=7\n?=b\nu=?\nb=2\nr=3\n?="
+.input 1381 "" "" "s\n7=r\nx=8\nd=3\n8=r\n?=y\n3=y\n4=t\n?=p\n7=c\nz=1\n9=r\ng=1\n?=c\nk=4\n5="
+.input 1441 "" "" "k\n6=j\n3=h\n1=j\n?=u\n9=a\nq=?\n3=x\n3=h\nr=2\n?=v\n4=x\ng=8\ne=2\n7=c\nu="
+.input 1501 "" "" "8\nj=5\nz=5\nj=7\n7=q\n8=w\nv=?\n7=r\n2=i\nz=7\n7=u\n4=f\n8=r\nh=1\n8=s\n4="
+.input 1561 "" "" "c\nh=6\n7=p\n7=p\nm=1\n?=c\nm=?\n7=b\nu=2\n6=b\nx=2\nw=5\n2=a\nz=2\n9=m\n6="
+.input 1621 "" "" "d\nq=8\na=4\nt=5\nq=6\n?=m\n1=z\nz=?\ne=7\nq=?\nx=2\n2=v\nq=?\nq=7\ng=4\n?="
+.input 1681 "" "" "t\n?=n\nt=7\n5=f\nm=2\n8=b\n9=y\ny=2\n3=y\nd=3\n1=y\n5=y\n3=y\n9=k\ny=5\n8="
+.input 1741 "" "" "s\n3=f\nm=?\nx=7\na=9\nc=8\nj=6\n7=z\ns=6\nb=8\n5=h\n8=b\ny=7\nx=3\ni=?\nb="
+.input 1801 "" "" "?\nx=5\n8=n\nn=2\np=6\n9=w\nf=2\n7=f\nt=6\n?=g\nr=3\ng=9\n3=a\ny=3\ny=?\nz="
+.input 1861 "" "" "6\n?=x\nw=3\ni=2\n3=s\n?=q\np=1\n3=i\n5=k\n7=p\n8=x\nb=1\n6=q\na=4\n6=q\nr="
+.input 1921 "" "" "6\n?=j\n7=b\n3=v\nq=4\nn=2\nq=9\ng=2\nq=?\n2=g\nw=4\n?=h\n7=x\nf=2\n?=e\nh="
+.input 1981 "" "" "?\n?=f\n?=g\n7=b\n9=t\ne=9\n?=i"
+.input 2006 eof eof eof
+read x
+beq x 101 result0
+beq x 52 result1
+out "2=d\nk=5\n7=z\nm=3\nu=3\nz=7\nw=7\nz=6\nm=1\np=7\n3=u\na=5\n5=x\n4=z\n4=f\nw=8\n9=v\ni=7\ni=7\n9=r\n5=c\n9=v\n"
+out "z=4\ny=6\n2=b\nb=2\n9=v\n7=i\n3=m\n8=g\n3=m\n9=c\n7=c\nu=5\n9=t\np=4\nt=9\nb=1\n7=h\nz=1\ny=2\nt=6\n4=x\n1=g\n"
+out "2=y\n6=i\ny=2\n9=f\nm=2\n9=d\n1=m\ns=4\nu=5\nj=1\np=9\n8=a\n4=r\n2=z\nr=4\n7=c\n5=s\nh=3\n4=v\nu=6\nd=5\ns=5\n"
+out "7=g\nk=8\n1=e\nc=9\ns=5\n7=b\n7=f\n3=h\ne=1\nc=9\n3=h\ni=9\ni=3\n8=b\nu=1\n5=s\n8=y\n2=p\n7=c\n1=u\nq=6\n2=v\n"
+out "v=2\n4=c\nm=1\n9=m\nz=1\nq=6\nq=6\n5=t\n5=n\nm=2\ni=2\nb=8\n4=g\ny=3\n5=x\n7=q\n6=j\nq=9\n5=h\n7=e\nh=5\n2=f\n"
+out "2=g\n3=i"
+halt
+result0:
+out "7=e\nx=1\n2=v\nm=2"
+halt
+result1:
+out "8=p\n4=s\n6=w\n8=p\nm=1\n4=p\nm=1\nu=7\n5=j\n8=s\ns=8\n1=g\n7=d\nh=9\nf=4\n9=h\ny=2\n8=q\nf=1\n8=r\nq=8\nn=4\n"
+out "1=i\n3=q\n9=f\n2=c\nk=5\n8=x\nn=8\np=7\nx=8\n5=g\nq=5\ng=6\nq=6\ni=1\n6=m\n3=b\n8=s\nc=1\n9=t\nm=6"
+halt

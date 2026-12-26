@@ -1,0 +1,22 @@
+.input 3 "000011,00000011" "101001,00000110" "001111,00001011"
+.input 1 "00" "00" "00"
+.input 18 eof eof eof
+read b
+read b
+read a
+read b
+read b
+beq a 48 case48
+jmp answer0
+case48:
+beq b 48 answer1
+jmp answer2
+answer0:
+out "11110110"
+halt
+answer1:
+out "00001001"
+halt
+answer2:
+out "10100101"
+halt

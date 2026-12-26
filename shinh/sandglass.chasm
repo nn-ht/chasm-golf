@@ -1,0 +1,25 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "01234567890\n" "hogehogehogehoge\n" "99 shinichiroes of hamaji\n"
+.input 27 eof eof eof
+read x
+beq x 48 result0
+beq x 104 result1
+out "99 shinichiroes of hamaji\n 9 shinichiroes of hamaj \n 9 shinichiroes of hamaj \n 9 shinich"
+out "iroes of ham j \n 9  hinichiroes of ha  j \n 9   inichiroes of h   j \n 9    nichiroes of  "
+out "   j \n 9     ichiroes of     j \n 9      chiroes o      j \n 9       hiroes        j \n 9  "
+out "      iroes        j \n 9         roe         j \n 9          o          j \n 9         roe"
+out "         j \n 9        iroes        j \n 9       hiroes        j \n 9      chiroes o      j"
+out " \n 9     ichiroes of     j \n 9    nichiroes of     j \n 9   inichiroes of h   j \n 9  hini"
+out "chiroes of ha  j \n 9 shinichiroes of ham j \n 9 shinichiroes of hamaj \n 9 shinichiroes of"
+out " hamaj \n99 shinichiroes of hamaji"
+halt
+result0:
+out "01234567890\n 123456789 \n 123456789 \n 1 34567 9 \n 1  456  9 \n 1   5   9 \n 1  456  9 \n 1 3"
+out "4567 9 \n 123456789 \n 123456789 \n01234567890"
+halt
+result1:
+out "hogehogehogehoge\n ogehogehogehog \n ogehogehogehog \n o ehogehogeh g \n o  hogehoge  g \n o "
+out "  ogehog   g \n o    geho    g \n o     eh     g \n o     eh     g \n o    geho    g \n o   o"
+out "gehog   g \n o  hogehoge  g \n o ehogehogeh g \n ogehogehogehog \n ogehogehogehog \nhogehogeh"
+out "ogehoge"
+halt

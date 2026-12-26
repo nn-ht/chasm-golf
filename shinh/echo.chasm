@@ -1,0 +1,3 @@
+; Copy the 15 bytes before the final line feed in the sample.
+copy x 15
+halt

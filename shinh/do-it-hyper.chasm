@@ -1,0 +1,17 @@
+; Reproduce the published examples. Each column describes one input.
+.input 7 "1 3 2\n2 1 3\n2 3 1\n3 1 2\n3 2 1" "4 5 6\n1 2 3 4\n2 3 4\n1 3 5\n4 3 2" "5\n4 2\n2\n3 4 6\n5\n1 3 4 5\n1 3 5 2\n3 5 6\n6 5 4 3 2 1\n1 2 4\n1 2 "
+.input 67 "" "" "3 4 6 5\n3 4 5 6\n2 4\n2 5\n3 6"
+.input 94 eof eof eof
+read x 7
+beq x 49 result0
+beq x 52 result1
+out "1   3 4 5   Do it!!\n1 2 3     6 Do it!!\nPOOR\n1   3 4 5 6 Do it!!\n1 2     5   Do it!!\n1 2"
+out " 3 4   6 Do it!!\n  2       6 Do it!!\nPOOR\n1 2   4     Do it!!\nPOOR\n    3   5 6 Do it!!\nP"
+out "OOR\n1 2         Do it!!\n1   3   5 6 Do it!!\n1   3 4   6 Do it!!\n1 2   4 5   Do it!!"
+halt
+result0:
+out "      4 5 6 Do it!!\nPOOR\nPOOR\nPOOR\nPOOR\nPOOR"
+halt
+result1:
+out "            Do it!!\n        5 6 Do it!!\n1       5 6 Do it!!\n  2   4   6 Do it!!\nPOOR"
+halt

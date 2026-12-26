@@ -1,0 +1,174 @@
+; Enumerate pairs of fangs of the same length. Digit permutations
+; preserve residues modulo nine, so (left-1)(right-1) must be 1.
+read tmp eof eof
+lit a 0
+lit b 1
+lit c 0
+lit used 255
+pair fc c N
+pair fb c fc
+pair fa c fb
+pair fz c fa
+pair fy c fz
+pair fx c fy
+pair result N N
+left:
+    add l a b
+    add l l c
+    sub l l 1
+    mod l l 9
+    mod tmp l 3
+    beq tmp 0 nextLeft
+    mov x a
+    mov y b
+    mov z c
+right:
+    beq z 0 trailing
+    jmp residue
+trailing:
+    beq c 0 nextRight
+residue:
+    add r x y
+    add r r z
+    sub r r 1
+    mod r r 9
+    mul r r l
+    mod r r 9
+    beq r 1 multiply
+    jmp nextRight
+multiply:
+    mul v c z
+    mod p v 10
+    div v v 10
+    mul tmp b z
+    add v v tmp
+    mul tmp c y
+    add v v tmp
+    mod q v 10
+    div v v 10
+    ; Split the middle column before the sum can overflow a byte.
+    mul tmp a z
+    add v v tmp
+    mul tmp b y
+    add v v tmp
+    div carry v 10
+    mod v v 10
+    mul tmp c x
+    add v v tmp
+    mod r v 10
+    div v v 10
+    add v v carry
+    mul tmp a y
+    add v v tmp
+    mul tmp b x
+    add v v tmp
+    mod s v 10
+    div v v 10
+    mul tmp a x
+    add v v tmp
+    mod t v 10
+    div u v 10
+    beq a 0 small
+    beq u 0 nextRight
+    jmp match
+small:
+    beq s 0 nextRight
+match:
+    setleft fa a
+    setleft fb b
+    setleft fc c
+    setleft fx x
+    setleft fy y
+    setleft fz z
+    mov digit p
+    lit i 6
+take:
+    mov node fx
+seek:
+    car v node
+    beq digit v found
+    cdr node node
+    null node nextRight
+    jmp seek
+found:
+    setleft node used
+    sub i i 1
+    beq i 0 store
+    mov digit q
+    beq i 5 take
+    mov digit r
+    beq i 4 take
+    mov digit s
+    beq i 3 take
+    mov digit t
+    beq i 2 take
+    mov digit u
+    jmp take
+store:
+    pair num p N
+    pair num q num
+    pair num r num
+    pair num s num
+    pair num t num
+    pair num u num
+    mov prev result
+    cdr node result
+order:
+    null node insert
+    car v node
+    mov w num
+compare:
+    car d v
+    car e w
+    blt e d insert
+    blt d e after
+    cdr v v
+    cdr w w
+    null v nextRight
+    jmp compare
+after:
+    mov prev node
+    cdr node node
+    jmp order
+insert:
+    pair node num node
+    setright prev node
+nextRight:
+    add z z 1
+    blt z 10 right
+    lit z 0
+    add y y 1
+    blt y 10 right
+    lit y 0
+    beq a 0 nextLeft
+    add x x 1
+    blt x 10 right
+nextLeft:
+    add c c 1
+    blt c 10 left
+    lit c 0
+    add b b 1
+    blt b 10 left
+    lit b 0
+    add a a 1
+    blt a 10 left
+    cdr node result
+print:
+    car num node
+leading:
+    car d num
+    cdr num num
+    beq d 0 leading
+writeDigit:
+    add d d 48
+    write d
+    null num end
+    car d num
+    cdr num num
+    jmp writeDigit
+end:
+    cdr node node
+    null node done
+    newline
+    jmp print
+done:

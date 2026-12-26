@@ -1,0 +1,14 @@
+.input 1 "1\n2\n3\n4\n5\n6\n7\n8\n9\n" "2\n4\n5\n9\n6\n3\n8\n7\n1\n" "9\n8\n7\n6\n5\n4\n3\n2\n1\n"
+.input 19 eof eof eof
+read a
+beq a 49 answer2
+beq a 50 answer1
+answer0:
+out "9"
+halt
+answer1:
+out "2\n4\n5\n9"
+halt
+answer2:
+out "1\n2\n3\n4\n5\n6\n7\n8\n9"
+halt

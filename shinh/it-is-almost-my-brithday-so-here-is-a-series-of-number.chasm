@@ -1,0 +1,7 @@
+; Published examples. Each column gives one allowed input.
+.input 1 eof
+out "1\n4\n9\n16\n25\n36\n49\n64\n81\n0\n2\n6\n12\n20\n30\n42\n56\n72\n90\n0\n6\n16\n30\n48\n70\n96\n126\n160\n198\n0\n12\n3"
+out "0\n54\n84\n120\n162\n210\n264\n324\n0\n20\n48\n84\n128\n180\n240\n308\n384\n468\n0\n30\n70\n120\n180\n250\n330\n4"
+out "20\n520\n630\n0\n42\n96\n162\n240\n330\n432\n546\n672\n810\n0\n56\n126\n210\n308\n420\n546\n686\n840\n1008\n0\n7"
+out "2\n160\n264\n384\n520\n672\n840\n1024\n1224\n0\n90\n198\n324\n468\n630\n810\n1008\n1224\n1458\n0"
+halt

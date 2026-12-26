@@ -1,0 +1,9 @@
+.input 1 "My favorite" "cat program" "ABCDEFGHIHJ"
+.input 12 " sport starts with a 'g', case insensitive." "" "KLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!@#$%^&*"
+.input 72 "" "" "()`~-_=+[]{};:'\"\\|,.<>/?"
+.input 96 eof eof eof
+next: read x
+    beq x eof done
+    write x
+    jmp next
+done: halt

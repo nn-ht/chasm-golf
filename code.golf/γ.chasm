@@ -1,0 +1,329 @@
+; Brent and McMillan's Bessel quotient at 2n = 1250.
+; Work backwards from k = 2200. T holds the tail for I0,
+; U the harmonic-weighted tail. Use 560 integer places.
+read tmp eof eof
+lit zero 0
+lit one 1
+lit groups 8
+lit count 221
+mov digits N
+mov back N
+allocate:
+    pair data zero zero
+    pair slot data zero
+    pair digits slot digits
+    pair link slot N
+    null back first
+    setright last link
+    jmp linked
+first:
+    mov back link
+linked:
+    mov last link
+    sub count count 1
+    beq count 0 group
+    jmp allocate
+group:
+    sub groups groups 1
+    beq groups 0 start
+    beq groups 3 unit
+    lit count 200
+    jmp allocate
+unit:
+    mov unit digits
+    mov units last
+    car data slot
+    setleft data one
+    lit count 159
+    jmp allocate
+start:
+    lit hi 22
+    lit lo 0
+loop:
+    lit phase 0
+quotient:
+    mov p digits
+    mov dst digits
+    lit offset 4
+    lit rem 0
+    lit a 0
+    lit b 0
+; First form T/k. The next four passes multiply each of T and
+; U + T/k twice by n/k. Multiplying by 625 is division by 16
+; with a four-place shift. The last phase also serves the log.
+divide:
+    car slot p
+    car data slot
+    beq phase 2 second
+    beq phase 4 second
+    car d data
+    jmp shift
+second:
+    cdr d data
+shift:
+    div t b 10
+    mod b b 10
+    mul a a 10
+    add a a t
+    mul b b 10
+    add b b d
+    lit q 0
+compare:
+    blt a hi save
+    blt hi a reduce
+    blt b lo save
+reduce:
+    sub a a hi
+    sub b b lo
+    add q q 1
+    blt b 100 compare
+    add b b 100
+    sub a a 1
+    jmp compare
+save:
+    beq phase 0 temporary
+    beq phase 5 temporary
+    mul rem rem 10
+    add rem rem q
+    div q rem 16
+    mod rem rem 16
+    beq offset 0 store
+    sub offset offset 1
+    jmp next
+store:
+    car slot dst
+    car data slot
+    cdr dst dst
+    beq phase 2 writeU
+    beq phase 4 writeU
+    setleft data q
+    jmp next
+writeU:
+    setright data q
+    jmp next
+temporary:
+    setright slot q
+next:
+    cdr p p
+    null p finish
+    jmp divide
+finish:
+    beq phase 5 subtractLog
+    beq phase 0 harmonic
+    null dst donePass
+
+    car slot dst
+    car data slot
+    cdr dst dst
+    beq phase 2 endU
+    beq phase 4 endU
+    setleft data zero
+    jmp finish
+endU:
+    setright data zero
+    jmp finish
+harmonic:
+    mov p back
+    lit carry 0
+add:
+    car slot p
+    car data slot
+    cdr d data
+    cdr q slot
+    add d d carry
+    add d d q
+    div carry d 10
+    mod d d 10
+    setright data d
+    cdr p p
+    null p donePass
+    jmp add
+donePass:
+    add phase phase 1
+    blt phase 5 quotient
+    mov p units
+increment:
+    car slot p
+    car data slot
+    car d data
+    add d d 1
+    blt d 10 put
+    setleft data zero
+    cdr p p
+    jmp increment
+put:
+    setleft data d
+    sub lo lo 1
+    blt lo 100 test
+    lit lo 99
+    sub hi hi 1
+test:
+    beq hi 0 short
+    jmp loop
+short:
+    beq lo 0 ratio
+    jmp loop
+
+; Extract U/T by long division, storing digits for subtraction.
+ratio:
+    mov places unit
+    mov result N
+    mov reverse N
+digit:
+    lit f 0
+trial:
+    mov p back
+    lit carry 0
+subtract:
+    car slot p
+    car data slot
+    car d data
+    cdr y data
+    add y y 10
+    sub y y d
+    sub y y carry
+    lit carry 1
+    blt y 10 keep
+    lit carry 0
+    sub y y 10
+keep:
+    setright data y
+    cdr p p
+    null p check
+    jmp subtract
+check:
+    beq carry 1 restore
+    add f f 1
+    jmp trial
+restore:
+    mov p back
+    lit carry 0
+    lit prev 0
+undo:
+    car slot p
+    car data slot
+    car d data
+    cdr y data
+    add y y d
+    add y y carry
+    div carry y 10
+    mod y y 10
+    setright data prev
+    mov prev y
+    cdr p p
+    null p record
+    jmp undo
+record:
+    pair data zero f
+    pair slot data zero
+    pair reverse slot reverse
+    pair link slot N
+    null result begin
+    setright last link
+    jmp append
+begin:
+    mov result link
+append:
+    mov last link
+    cdr places places
+    null places log
+    jmp digit
+
+; ln(625) = 16 atanh(1/3) + 8 atanh(1/9).
+log:
+    lit phase 5
+    lit base 3
+    lit scale 16
+series:
+    mov digits result
+    car slot digits
+    car data slot
+    setleft data scale
+    lit hi 0
+    lit lo 1
+    lit times 1
+power:
+    mov p digits
+    lit carry 0
+small:
+    car slot p
+    car data slot
+    car d data
+    mul carry carry 10
+    add carry carry d
+    div q carry base
+    mod carry carry base
+    setleft data q
+    cdr p p
+    null p repeat
+    jmp small
+repeat:
+    sub times times 1
+    beq times 0 skip
+    jmp power
+skip:
+    car slot digits
+    car data slot
+    car d data
+    blt zero d quotient
+    cdr digits digits
+    null digits complete
+    jmp skip
+subtractLog:
+    mov p reverse
+    lit carry 0
+minus:
+    car slot p
+    car data slot
+    cdr d data
+    cdr q slot
+    add d d 10
+    sub d d q
+    sub d d carry
+    lit carry 1
+    blt d 10 keepLog
+    sub d d 10
+    lit carry 0
+keepLog:
+    setright data d
+    setright slot zero
+    cdr p p
+    null p advance
+    jmp minus
+advance:
+    add lo lo 2
+    blt lo 100 odd
+    sub lo lo 100
+    add hi hi 1
+odd:
+    lit times 2
+    jmp power
+complete:
+    beq base 9 print
+    lit base 9
+    lit scale 8
+    jmp series
+print:
+    lit groups 5
+    lit count 201
+emit:
+    car slot result
+    car data slot
+    cdr d data
+    add d d '0'
+    write d
+    cdr result result
+    beq count 201 point
+more:
+    sub count count 1
+    beq count 0 block
+    jmp emit
+point:
+    out '.'
+    jmp more
+block:
+    sub groups groups 1
+    beq groups 0 done
+    lit count 200
+    jmp emit
+done: halt

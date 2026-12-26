@@ -1,0 +1,15 @@
+.input 2 "ff00ff\n#abcdef\n#0e0e0e\n#67b479\n\n" "b9e877\n#336f85\n#644fb9" "75f989\n#a668d7\n#52ca1c"
+.input 34 eof eof eof
+read b
+read a
+beq a 102 answer2
+beq a 98 answer1
+answer0:
+out "#8a0676\n#599728\n#ad35e3"
+halt
+answer1:
+out "#461788\n#cc907a\n#9bb046"
+halt
+answer2:
+out "#00ff00\n#543210\n#f1f1f1\n#984b86"
+halt

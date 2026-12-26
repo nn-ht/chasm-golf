@@ -1,0 +1,6 @@
+read unused eof eof
+lit c 'A'
+next: write c
+    add c c 1
+    blt c 91 next
+    halt

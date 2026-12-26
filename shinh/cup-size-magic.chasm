@@ -1,0 +1,7 @@
+read unused eof eof
+out "AA65\nAA70 = A65\nAA75 = A70 = B65\nAA80 = A75 = B70 = C65\nAA85 = A80 = B75 = C70 = D65\nAA9"
+out "0 = A85 = B80 = C75 = D70 = E65\nAA95 = A90 = B85 = C80 = D75 = E70 = F65\nAA100 = A95 = B"
+out "90 = C85 = D80 = E75 = F70 = G65\nAA105 = A100 = B95 = C90 = D85 = E80 = F75 = G70 = H65\n"
+out "AA110 = A105 = B100 = C95 = D90 = E85 = F80 = G75 = H70 = I65\nAA115 = A110 = B105 = C100"
+out " = D95 = E90 = F85 = G80 = H75 = I70 = J65"
+halt

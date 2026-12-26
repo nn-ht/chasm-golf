@@ -1,0 +1,3 @@
+read unused eof eof
+out "[object Object]"
+halt

@@ -1,0 +1,19 @@
+.input 3 " [b {c d? e? f?\n({([{[g??????\n(hi [jk? [lm? no?\n[{pqr (st? u" "[ + $ - % ? { = / * & ? ?\n* + / \" ( , . ? { ? [ ; : ?\n(? [? " "bcd [efgh {ijkl\n(mnop [qrst {uvwx\n{[(\n? ? ? ? ?\n ? ? ? ?"
+.input 63 "vw??" "{? (? [? {?\n((([[[((([[[((([[[((([[[\n????????????{{{????????" ""
+.input 123 "" "???????" ""
+.input 130 eof eof eof
+read b
+read b
+read a
+beq a 32 answer2
+beq a 91 answer1
+answer0:
+out "(abcd [efgh {ijkl\n(mnop [qrst {uvwx\n{[(\n) ] } } ]\n ) } ] )"
+halt
+answer1:
+out "( [ + $ - % ] { = / * & } )\n* + / \" ( , . ) { } [ ; : ]\n() [] {} () [] {}\n((([[[((([[[(("
+out "([[[((([[[\n]]])))]]]))){{{}}}]]])))]]])))"
+halt
+answer2:
+out "(a [b {c d} e] f)\n({([{[g]}])})\n(hi [jk] [lm] no)\n[{pqr (st) uvw}]"
+halt

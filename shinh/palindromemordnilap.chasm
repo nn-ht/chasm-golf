@@ -1,0 +1,7 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "a\nb\nc\nd\ne\nf\ng\nh\ni\nj\nk\nl\nm\nn\no\np\nq\nr\ns\nt\nd\ni\na\nj\nd\no\ne\na\np\nq\n"
+.input 61 "d\ng\nw\n3\ng\nz\nc\ng\nw\na\nq\ng\n2\nb\nn\nh\ns\nf\np\ne\ng\na\nu\nv\nw\nx\ny\nz"
+.input 116 eof
+out "a\nb\nc\nd\ne\nf\ng\nh\ni\nj\nk\nl\nm\nn\no\np\nq\nr\ns\nt\nd\ni\na\nj\nd\no\ne\na\np\nq\nd\ng\nw\n3\ng\nz\nc\ng\nw\na\nq\ng\n2\nb\n"
+out "n\nh\ns\nf\np\ne\ng\na\nu\nv\nw\nx\ny\nz"
+halt

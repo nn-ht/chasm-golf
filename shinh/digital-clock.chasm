@@ -1,0 +1,18 @@
+.input 1 "9:58" "17:4" "23:0"
+.input 5 eof 53 54
+.input 6 eof eof eof
+read a
+beq a 57 answer2
+beq a 49 answer1
+answer0:
+out "### ###     ### ###\n  #   #  #  # # #  \n### ###     # # ###\n#     #  #  # # # #\n### ### "
+out "    ### ###"
+halt
+answer1:
+out "  # ###     # # ###\n  #   #  #  # # #  \n  #   #     ### ###\n  #   #  #    #   #\n  #   # "
+out "      # ###"
+halt
+answer2:
+out "### ###     ### ###\n# # # #  #  #   # #\n# # ###     ### ###\n# #   #  #    # # #\n### ### "
+out "    ### ###"
+halt

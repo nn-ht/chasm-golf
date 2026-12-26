@@ -1,0 +1,19 @@
+.input 1 "1\nabc" "1\n123" "3\n123"
+.input 6 "de\npqrsf\noxytg\nnwvuh\nmlkji" "\n123\n123\n\n2\n123\n123\n123\n\n3\n123\n123\n123\n\n10\n123\n123\n123\n\n0\n12" "4567\nnopqrs8\nm#$%^t9\nl@_+&u0\nk!)(*va\nj~zyxwb\nihgfedc\n\n4\n1234"
+.input 66 "" "3\n123\n123" "56789\nVWXYZabc0\nUtuvwxydA\nTs()_+zeB\nSr*\"?|~fC\nRq&:}{!gD\nQp^%"
+.input 126 "" "" "$#@hE\nPonmlkjiF\nONMLKJIHG"
+.input 151 eof eof eof
+read b 5
+read a
+beq a 100 answer2
+beq a 10 answer1
+answer0:
+out ")_+1234\nklmnop5\nj~!@#q6\niz*($r7\nhy&^%s8\ngxwvut9\nfedcba0\n\n}:\"?12345\nRSTUVWXY6\nQpqrstuZ7\nP"
+out "o%^&*va8\nOn$|{(wb9\nNm#+_)xc0\nMl@!~zydA\nLkjihgfeB\nKJIHGFEDC"
+halt
+answer1:
+out "212\n113\n233\n\n121\n212\n333\n\n112\n321\n332\n\n212\n113\n233\n\n123\n123\n123"
+halt
+answer2:
+out "yabcd\nopqre\nnwxsf\nmvutg\nlkjih"
+halt

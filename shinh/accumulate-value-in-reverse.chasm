@@ -1,0 +1,19 @@
+; Reproduce the published examples. Each column describes one input.
+.input 4 "\n3\n4\n5\n" "5\n20\n7\n10\n1\n8\n2\n7\n8\n9\n13\n22\n17\n25\n8\n16\n12\n21\n1\n21\n6\n7\n2\n16\n" "4\n23\n0\n1\n24\n13\n2\n17\n17\n3\n7\n24\n23\n18\n21\n0\n18\n3\n7\n21\n5\n8\n18\n10"
+.input 64 "" "" "\n24\n1\n24\n23\n10\n20\n3\n14\n5\n8\n1\n22\n17\n21\n17\n23\n25\n3\n1\n3\n6\n13\n21"
+.input 124 "" "" "\n15\n2\n"
+.input 130 eof eof eof
+read x 4
+beq x 10 result0
+beq x 53 result1
+out "2\n17\n38\n51\n57\n60\n61\n64\n89\n112\n129\n150\n167\n189\n190\n198\n203\n217\n220\n240\n250\n273\n297\n298\n32"
+out "2\n332\n350\n358\n363\n384\n391\n394\n412\n412\n433\n451\n474\n498\n505\n508\n525\n542\n544\n557\n581\n582\n58"
+out "2\n605\n629\n635"
+halt
+result0:
+out "5\n9\n12\n14\n15"
+halt
+result1:
+out "16\n18\n25\n31\n52\n53\n74\n86\n102\n110\n135\n152\n174\n187\n196\n204\n211\n213\n221\n222\n232\n239\n259\n264\n"
+out "280"
+halt

@@ -1,0 +1,7 @@
+read unused eof eof
+out "1K: 0.5mi\n2K: 0.9mi\n3K: 1.4mi\n4K: 1.8mi\n5K: 2.3mi\n6K: 2.7mi\n7K: 3.2mi\n8K: 3.7mi\n9K: 4.1m"
+out "i\n10K: 4.6mi\n11K: 5.0mi\n12K: 5.5mi\n13K: 6.0mi\n14K: 6.4mi\n15K: 6.9mi\n16K: 7.3mi\n17K: 7.8m"
+out "i\n18K: 8.2mi\n19K: 8.7mi\n20K: 9.2mi\n21K: 9.6mi\n22K: 10.1mi\n23K: 10.5mi\n24K: 11.0mi\n25K: 1"
+out "1.4mi\n26K: 11.9mi\n27K: 12.4mi\n28K: 12.8mi\n29K: 13.3mi\n30K: 13.7mi\n31K: 14.2mi\n32K: 14.6m"
+out "i\n33K: 15.1mi\n34K: 15.6mi\n35K: 16.0mi"
+halt

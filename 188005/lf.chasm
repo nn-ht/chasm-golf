@@ -1,0 +1,3 @@
+; Place LF before, between and after the two four-byte halves. See notes.md.
+out "\n\n\n"
+halt

@@ -1,0 +1,146 @@
+; Count paths in base three. Carry the current letter down the path.
+; Copy it in the parent column, expanding the two other columns in order.
+.input 1 'a' 'b' 'c'
+read root
+beq root 'a' row
+beq root 'b' seedB
+flip initialC
+jmp row
+seedB: flip initialB
+row:
+jbit initialC seedC
+jbit initialB beginB
+jmp depth0
+seedC: flip c
+jmp depth0
+beginB: flip b
+depth0: flip level0
+jbit mid0 first
+jbit right0 second
+jmp letter
+depth1: flip level1
+jbit mid1 middle1
+jbit right1 last1
+jbit mid0 first
+jbit right0 first
+jmp letter
+middle1: jbit mid0 letter
+jbit right0 second
+jmp first
+last1: jbit right0 letter
+jmp second
+depth2: flip level2
+jbit mid2 middle2
+jbit right2 last2
+jbit mid1 first
+jbit right1 first
+jmp letter
+middle2: jbit mid1 letter
+jbit right1 second
+jmp first
+last2: jbit right1 letter
+jmp second
+depth3: flip level3
+jbit mid3 middle3
+jbit right3 last3
+jbit mid2 first
+jbit right2 first
+jmp letter
+middle3: jbit mid2 letter
+jbit right2 second
+jmp first
+last3: jbit right2 letter
+jmp second
+depth4: flip level4
+jbit mid4 middle4
+jbit right4 last4
+jbit mid3 first
+jbit right3 first
+jmp letter
+middle4: jbit mid3 letter
+jbit right3 second
+jmp first
+last4: jbit right3 letter
+jmp second
+first: jbit b bToD
+jbit c cToD
+jbit d dToA
+flip b
+jmp letter
+second: jbit b bToD
+jbit c cToA
+jbit d dToC
+flip c
+jmp letter
+bToD: flip b
+flip d
+jmp letter
+cToD: flip c
+flip d
+jmp letter
+dToA: flip d
+jmp letter
+cToA: flip c
+jmp letter
+dToC: flip d
+flip c
+letter: jbit b putB
+jbit c putC
+jbit d putD
+out 'a'
+jmp next
+putB: out 'b'
+jmp next
+putC: out 'c'
+jmp next
+putD: out 'd'
+next:
+bump level0 later0
+jmp depth1
+later0: flip level0
+bump level1 later1
+jmp depth2
+later1: flip level1
+bump level2 later2
+jmp depth3
+later2: flip level2
+bump level3 later3
+jmp depth4
+later3: flip level3
+flip level4
+newline
+jbit b clearB
+jbit c clearC
+jbit d clearD
+jmp inc4
+clearB: flip b
+jmp inc4
+clearC: flip c
+jmp inc4
+clearD: flip d
+inc4: jbit right4 wrap4
+bump mid4 row
+flip right4
+jmp row
+wrap4: flip right4
+inc3: jbit right3 wrap3
+bump mid3 row
+flip right3
+jmp row
+wrap3: flip right3
+inc2: jbit right2 wrap2
+bump mid2 row
+flip right2
+jmp row
+wrap2: flip right2
+inc1: jbit right1 wrap1
+bump mid1 row
+flip right1
+jmp row
+wrap1: flip right1
+inc0: jbit right0 wrap0
+bump mid0 row
+flip right0
+jmp row
+wrap0: flip right0
+halt

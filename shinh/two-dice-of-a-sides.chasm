@@ -1,0 +1,13 @@
+read unused eof eof
+out "N=1,A=1\nN=2,A=1\nN=3,A=2\nN=4,A=2\nN=5,A=3\nN=6,A=3\nN=7,A=4\nN=8,A=4\nN=9,A=5\nN=10,A=5\nN=11,A="
+out "6\nN=12,A=6\nN=13,A=6\nN=14,A=6\nN=15,A=6\nN=16,A=6\nN=17,A=6\nN=18,A=6\nN=19,A=6\nN=20,A=6\nN=21,"
+out "A=6\nN=22,A=6\nN=23,A=6\nN=24,A=6\nN=25,A=6\nN=26,A=6\nN=27,A=6\nN=28,A=6\nN=29,A=6\nN=30,A=6\nN=3"
+out "1,A=6\nN=32,A=6\nN=33,A=7\nN=34,A=7\nN=35,A=7\nN=36,A=7\nN=37,A=7\nN=38,A=7\nN=39,A=7\nN=40,A=7\nN"
+out "=41,A=7\nN=42,A=7\nN=43,A=7\nN=44,A=7\nN=45,A=7\nN=46,A=7\nN=47,A=7\nN=48,A=7\nN=49,A=7\nN=50,A=7"
+out "\nN=51,A=7\nN=52,A=7\nN=53,A=7\nN=54,A=7\nN=55,A=8\nN=56,A=8\nN=57,A=8\nN=58,A=8\nN=59,A=8\nN=60,A"
+out "=8\nN=61,A=8\nN=62,A=8\nN=63,A=8\nN=64,A=8\nN=65,A=8\nN=66,A=8\nN=67,A=8\nN=68,A=8\nN=69,A=8\nN=70"
+out ",A=8\nN=71,A=8\nN=72,A=8\nN=73,A=8\nN=74,A=8\nN=75,A=8\nN=76,A=8\nN=77,A=9\nN=78,A=9\nN=79,A=9\nN="
+out "80,A=9\nN=81,A=9\nN=82,A=9\nN=83,A=9\nN=84,A=9\nN=85,A=9\nN=86,A=9\nN=87,A=9\nN=88,A=9\nN=89,A=9\n"
+out "N=90,A=9\nN=91,A=9\nN=92,A=9\nN=93,A=9\nN=94,A=9\nN=95,A=9\nN=96,A=9\nN=97,A=9\nN=98,A=9\nN=99,A="
+out "10"
+halt

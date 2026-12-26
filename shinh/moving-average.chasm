@@ -1,0 +1,145 @@
+.input 1 "Score: 73.5\nScore: 68.7\nScore: 54.2\nScore: 57.5\nScore: 72.1\nSc"
+.input 63 "ore: 80.0\nScore: 79.9\nScore: 73.3\nScore: 71.6\nScore: 71.7\nScor"
+.input 125 "e: 68.6\nScore: 66.3\nScore: 62.9\nScore: 61.4\nScore: 63.8\nScore:"
+.input 187 " 64.4\nScore: 71.5\nScore: 65.0\nScore: 62.2\nScore: 60.1\nScore: 5"
+.input 249 "7.7\nScore: 56.9\nScore: 54.6\nScore: 58.0\nScore: 50.1\nScore: 53."
+.input 311 "2\nScore: 64.3\nScore: 92.2\nScore: 91.6\nScore: 88.8\nScore: 42.7\n"
+.input 373 "Score: 15.4\nScore: 26.6\nScore: 31.9\nScore: 45.2\nScore: 69.0\nSc"
+.input 435 "ore: 83.1\nScore: 94.5\nScore:  4.7\nScore: 36.7\nScore: 45.3\nScor"
+.input 497 "e: 75.8\nScore: 32.9\nScore: 51.1\nScore: 64.6\nScore: 57.4\nScore:"
+.input 559 " 57.1\nScore: 43.3\nScore: 49.6\nScore: 73.5\nScore: 30.1\nScore: 2"
+.input 621 "6.5\nScore: 34.1\nScore: 83.7\nScore: 63.4\nScore: 26.0\nScore: 93."
+.input 683 "7\nScore: 86.1\nScore: 42.6\nScore: 90.2\nScore: 48.0\nScore:  7.0\n"
+.input 745 "Score: 78.0\nScore: 12.2\nScore: 67.2\nScore: 26.6\nScore: 75.4\nSc"
+.input 807 "ore: 62.6\nScore: 18.1\nScore: 12.3\nScore: 25.9\nScore: 28.4\nScor"
+.input 869 "e: 23.9\nScore: 20.9\nScore: 85.9\nScore: 85.9\nScore: 23.2\nScore:"
+.input 931 " 68.8\nScore: 97.2\nScore: 26.4\nScore: 97.5\nScore: 65.7\nScore:  "
+.input 993 "7.9\nScore: 51.2\nScore: 38.5\nScore: 24.0\nScore:  5.0\nScore: 68."
+.input 1055 "0\nScore: 76.8\nScore: 92.0\nScore: 56.8\nScore: 54.5\nScore: 32.2\n"
+.input 1117 "Score: 49.4\nScore: 91.4\nScore: 88.2\nScore: 11.3\nScore: 82.1\nSc"
+.input 1179 "ore: 84.1\nScore: 22.1\nScore: 66.7\nScore: 71.1\nScore: 82.4\nScor"
+.input 1241 "e:  8.1\nScore: 58.3\nScore: 67.5\nScore: 25.2\nScore: 37.6\nScore:"
+.input 1303 " 92.8\nScore: 99.5\nScore: 89.7\nScore: 21.2\nScore: 29.0\nScore: 2"
+.input 1365 "2.2\nScore: 62.5\nScore: 53.2\nScore: 35.1\nScore: 29.4\nScore: 65."
+.input 1427 "0\nScore: 59.7\nScore: 88.7\nScore: 36.1\nScore: 16.2\nScore: 23.3\n"
+.input 1489 "Score:  2.1\nScore: 75.3\nScore: 58.2\nScore: 37.3\nScore: 53.1\nSc"
+.input 1551 "ore: 87.3\nScore: 68.8\nScore: 95.6\nScore: 80.8\nScore: 93.0\nScor"
+.input 1613 "e: 50.6\nScore: 41.9\nScore: 99.6\nScore: 96.7\nScore: 86.7\nScore:"
+.input 1675 " 64.3\nScore: 90.5\nScore: 65.6\nScore: 79.6\nScore: 94.9\nScore: 7"
+.input 1737 "2.3\nScore: 43.0\nScore: 18.8\nScore: 92.2\nScore: 74.9\nScore: 25."
+.input 1799 "1\nScore: 64.5\nScore:  8.9\nScore: 17.5\nScore: 16.3\nScore: 63.0\n"
+.input 1861 "Score: 58.0\nScore: 36.8\nScore: 70.2\nScore: 78.7\nScore: 29.1\nSc"
+.input 1923 "ore: 74.4\nScore:  9.4\nScore:  3.5\nScore: 32.3\nScore: 71.6\nScor"
+.input 1985 "e: 32.3\nScore: 94.1\nScore:  8.3\nScore: 88.5\nScore: 95.0\nScore:"
+.input 2047 " 17.4\nScore: 84.9\nScore: 21.4\nScore:  0.3\nScore: 68.9\nScore: 9"
+.input 2109 "3.3\nScore: 61.6\nScore: 30.8\nScore:  5.2\nScore: 88.7\nScore: 95."
+.input 2171 "3\nScore: 23.2\nScore: 69.4\nScore: 52.6\nScore: 71.5\nScore:  0.9\n"
+.input 2233 "Score: 70.9\nScore:  6.2\nScore: 30.4\nScore: 44.2\nScore: 72.4\nSc"
+.input 2295 "ore: 19.6\nScore: 97.3\nScore: 30.4\nScore: 29.2\nScore: 89.1\nScor"
+.input 2357 "e: 70.2\nScore: 89.0\nScore: 40.0\nScore: 93.7\nScore: 42.5\nScore:"
+.input 2419 " 28.0\nScore: 72.2\nScore: 85.8\nScore: 39.4\nScore: 67.2\nScore: 7"
+.input 2481 "3.6\nScore: 30.5\nScore: 87.8\nScore: 34.4\nScore: 55.8\nScore:  8."
+.input 2543 "3\nScore: 97.2\nScore: 24.2\nScore: 60.1\nScore: 16.5\nScore:  6.0\n"
+.input 2605 "Score: 23.8\nScore: 61.9\nScore: 69.6\nScore: 15.3\nScore:  5.4\nSc"
+.input 2667 "ore: 42.8\nScore: 87.6\nScore: 92.0\nScore: 33.8\nScore: 20.9\nScor"
+.input 2729 "e: 49.9\nScore: 16.6\nScore: 13.4\nScore: 49.9\nScore: 66.7\nScore:"
+.input 2791 " 80.4\nScore: 25.1\nScore: 62.5\nScore: 15.9\nScore: 59.2\nScore: 7"
+.input 2853 "0.6\nScore: 54.7\nScore: 59.5\nScore: 60.6\nScore: 99.3\nScore: 87."
+.input 2915 "4\nScore: 20.2\nScore: 88.2\nScore:  8.7\nScore: 55.9\nScore: 31.5\n"
+.input 2977 "Score: 28.9\nScore: 28.7\nScore: 56.2\nScore: 53.5\nScore: 29.0\nSc"
+.input 3039 "ore: 16.1\nScore: 61.5\nScore: 99.9\nScore: 24.5\nScore:  1.1\nScor"
+.input 3101 "e: 12.5\nScore: 70.8\nScore: 93.6\nScore: 90.6\nScore: 28.5\nScore:"
+.input 3163 " 50.2\nScore: 25.4\nScore: 11.7\nScore: 28.3\nScore: 53.2\nScore: 6"
+.input 3225 "1.8\nScore:  8.8\nScore: 44.3\nScore: 82.7\nScore: 34.4\nScore: 48."
+.input 3287 "2\nScore: 14.2\nScore: 50.3\nScore:  8.3\nScore: 10.7\nScore: 81.0\n"
+.input 3349 "Score: 17.2\nScore: 99.2\nScore: 65.9\nScore: 50.5\nScore: 41.6\nSc"
+.input 3411 "ore: 33.1\nScore: 79.6\nScore: 57.1\nScore: 17.6\nScore: 82.1\nScor"
+.input 3473 "e: 45.4\nScore: 67.2\nScore: 61.5\nScore: 32.3\nScore: 61.9\nScore:"
+.input 3535 " 51.8\nScore: 30.0\nScore: 18.5\nScore: 57.4\nScore: 16.0\nScore:  "
+.input 3597 "9.9\n"
+.input 3601 eof
+; Store scores as an integer and a tenth. Sum the integer
+; column in base ten so even five two-digit scores fit.
+    mov head N
+    lit len 0
+line:
+    read c
+    beq c eof end
+    read c 6
+    out "Score: "
+    read tens
+    write tens
+    beq tens 32 small
+    sub tens tens '0'
+    jmp ones
+small:
+    lit tens 0
+ones:
+    read units
+    write units
+    sub units units '0'
+    read c
+    read frac
+    out '.'
+    write frac
+    sub frac frac '0'
+    read c
+    pair low units frac
+    pair score tens low
+    pair head score head
+    beq len 5 sum
+    add len len 1
+sum:
+    lit a 0
+    lit b 0
+    lit d 0
+    mov i len
+    mov p head
+collect:
+    car score p
+    cdr p p
+    car digit score
+    add a a digit
+    cdr low score
+    car digit low
+    add b b digit
+    cdr digit low
+    add d d digit
+    sub i i 1
+    beq i 0 average
+    jmp collect
+average:
+    div half len 2
+    add d d half
+    div carry d 10
+    mod d d 10
+    add b b carry
+    div carry b 10
+    mod b b 10
+    add a a carry
+    out " Average: "
+    div digit a len
+    beq digit 0 space
+    add digit digit '0'
+    write digit
+    jmp middle
+space:
+    out ' '
+middle:
+    mod a a len
+    mul a a 10
+    add b b a
+    div digit b len
+    add digit digit '0'
+    write digit
+    out '.'
+    mod b b len
+    mul b b 10
+    add d d b
+    div digit d len
+    add digit digit '0'
+    write digit
+    newline
+    jmp line
+end:
+    halt

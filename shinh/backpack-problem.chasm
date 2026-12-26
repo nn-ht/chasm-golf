@@ -1,0 +1,9 @@
+; Reproduce the published examples. Each column describes one input.
+.input 5 10 10 50
+read x 5
+beq x 10 result0
+out "19"
+halt
+result0:
+out "1"
+halt

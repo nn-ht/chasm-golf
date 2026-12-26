@@ -1,0 +1,31 @@
+.input 1 "abs $ 1\nnegate $ 1\nabs >>> negate $ 1\nabs <<< negate $ 1\nneg" "negate >>> negate >>> negate $ 1\nabs <<< negate >>> abs $ 1\n" "negate >>> abs <<< abs <<< negate <<< negate >>> negate <<< "
+.input 61 "ate <<< negate $ 1\n" "abs >>> negate <<< negate $ 1\nnegate <<< negate >>> abs <<< " "abs $ 1\nabs >>> negate <<< abs $ 1\nabs >>> abs <<< negate >>"
+.input 121 "" "negate >>> negate <<< abs >>> negate <<< abs $ 1\nabs <<< abs" "> abs $ 1\nabs <<< abs <<< abs >>> abs >>> abs >>> abs <<< ab"
+.input 181 "" " <<< negate <<< negate >>> abs <<< abs >>> negate $ 1\nabs >>" "s $ 1\nnegate <<< abs >>> negate >>> negate $ 1\nabs <<< abs >"
+.input 241 "" "> abs <<< negate <<< abs <<< negate <<< negate <<< abs $ 1\na" ">> negate <<< negate >>> negate <<< negate >>> negate <<< ne"
+.input 301 "" "bs >>> abs >>> negate >>> abs <<< negate >>> abs >>> negate" "gate $ 1\nnegate <<< negate >>> negate >>> negate >>> abs >>"
+read a
+read b 11
+beq a 97 answer2
+case110:
+beq b 110 answer0
+jmp answer1
+answer0:
+out "-1\n1\n1\n-1\n1\n1\n1\n-1\n1\n-1\n1\n1\n1\n1\n1\n1\n1\n1\n-1\n-1\n-1\n1\n1\n1\n1\n-1\n1\n1\n-1\n1\n1\n1\n1\n1\n1\n1\n-1\n-1\n-"
+out "1\n1\n1\n1\n1\n1\n-1\n-1\n1\n1\n1\n1\n-1\n1\n1\n1\n-1\n1\n1\n1\n1\n-1\n1\n-1\n1\n1\n1\n-1\n-1\n-1\n-1\n-1\n1\n1\n1\n1\n1\n1\n1"
+out "\n1\n-1\n1\n1\n-1\n1\n-1\n-1\n1\n1\n-1\n1\n1\n-1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n-1\n1\n1\n-1\n1\n1\n-1\n1\n-1\n-1\n1\n1\n"
+out "1\n-1\n1\n1\n-1\n-1\n1\n-1\n-1\n-1\n-1\n-1\n1\n-1\n-1\n1\n1\n1\n1\n1\n1\n1\n-1\n1\n1\n1\n1\n1\n1\n1\n1\n-1\n1\n-1\n-1\n1\n1\n"
+out "1\n1\n1\n1\n1\n1\n-1\n1\n1\n-1\n-1\n1\n-1\n-1\n-1\n1\n1\n-1\n1\n-1\n-1\n1\n1\n1\n-1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n-1\n-1\n1\n"
+out "1\n-1\n-1\n1\n1\n1\n-1\n-1\n1\n-1"
+halt
+answer1:
+out "1\n-1\n1\n1\n-1\n1\n-1\n1\n1\n-1\n1\n1\n-1\n-1\n1\n1\n-1\n1\n1\n-1\n1\n-1\n1\n-1\n-1\n-1\n-1\n-1\n-1\n1\n-1\n1\n-1\n1\n1\n1"
+out "\n1\n1\n1\n1\n1\n1\n-1\n-1\n1\n-1\n-1\n1\n1\n1\n1\n-1\n-1\n1\n-1\n1\n1\n1\n1\n1\n-1\n1\n-1\n1\n1\n-1\n-1\n1\n-1\n1\n1\n-1\n-1"
+out "\n1\n1\n1\n1\n1\n1\n1\n-1\n-1\n1\n1\n1\n1\n1\n1\n-1\n1\n1\n1\n1\n1\n-1\n1\n1\n1\n1\n1\n1\n-1\n-1\n1\n1\n1\n-1\n1\n-1\n-1\n1\n1\n"
+out "-1\n1\n1\n1\n-1\n-1\n1\n-1\n-1\n1\n1\n1\n1\n-1\n1\n1\n-1\n1\n1\n1\n1\n-1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n-1\n1\n1\n1\n1\n1\n1\n-1\n"
+out "1\n-1\n-1\n-1\n1\n-1\n1\n-1\n1\n1\n-1\n1\n1\n1\n-1\n-1\n1\n-1\n-1\n-1\n-1\n1\n1\n1\n1\n1\n1\n-1\n1\n-1\n1\n-1\n1\n1\n1\n-1\n"
+out "1\n1\n-1\n1\n1\n1\n1\n1\n-1\n1\n-1\n1\n1"
+halt
+answer2:
+out "1\n-1\n-1\n1\n1"
+halt

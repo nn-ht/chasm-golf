@@ -1,0 +1,163 @@
+; A divisor record has non-increasing exponents on consecutive
+; primes. Try products below a billion in base ten.
+read tmp eof eof
+lit t 23
+pair primes t N
+lit t 19
+pair primes t primes
+lit t 17
+pair primes t primes
+lit t 13
+pair primes t primes
+lit t 11
+pair primes t primes
+lit t 7
+pair primes t primes
+lit t 5
+pair primes t primes
+lit t 3
+pair primes t primes
+lit t 2
+pair primes t primes
+lit zero 0
+lit one 1
+lit bound 29
+mov work N
+mov records N
+mov digits N
+lit i 8
+pad:
+    pair digits zero digits
+    sub i i 1
+    beq i 0 init
+    jmp pad
+init:
+    pair digits one digits
+    pair count zero one
+    pair task bound primes
+    pair task count task
+    pair task digits task
+    pair work task work
+next:
+    null work print
+    car task work
+    cdr work work
+    car digits task
+    cdr task task
+    car count task
+    cdr task task
+    car bound task
+    cdr primes task
+    car prime primes
+    cdr rest primes
+    car hi count
+    cdr lo count
+    lit exponent 0
+multiply:
+    jeq exponent bound next
+    add exponent exponent 1
+    mov p digits
+    mov digits N
+    mov number N
+    lit carry 0
+step:
+    car d p
+    mul d d prime
+    add d d carry
+    div carry d 10
+    mod d d 10
+    pair number d number
+    pair cell d N
+    null digits first
+    setright tail cell
+    jmp link
+first: mov digits cell
+link:
+    mov tail cell
+    cdr p p
+    null p test
+    jmp step
+test:
+    beq carry 0 divisors
+    jmp next
+divisors:
+    add factor exponent 1
+    mul a hi factor
+    mul b lo factor
+    div t b 10
+    add a a t
+    mod b b 10
+    pair count a b
+    pair entry number count
+    mov prev N
+    mov node records
+seek:
+    null node insert
+    car q node
+    car q q
+    mov p number
+compare:
+    car r p
+    car s q
+    blt r s insert
+    blt s r advance
+    cdr p p
+    cdr q q
+    jmp compare
+advance:
+    mov prev node
+    cdr node node
+    jmp seek
+insert:
+    pair cell entry node
+    null prev front
+    setright prev cell
+    jmp more
+front: mov records cell
+more:
+    null rest multiply
+    pair task exponent rest
+    pair task count task
+    pair task digits task
+    pair work task work
+    jmp multiply
+
+; The first 61 strict records include 1.
+print:
+    out '1'
+    lit left 60
+    lit bestHi 0
+    lit bestLo 1
+scan:
+    car entry records
+    cdr records records
+    cdr count entry
+    car a count
+    cdr b count
+    blt bestHi a show
+    blt a bestHi scan
+    blt bestLo b show
+    jmp scan
+show:
+    newline
+    mov bestHi a
+    mov bestLo b
+    car p entry
+skip:
+    car d p
+    cdr p p
+    beq d 0 skip
+    jmp emit
+digit:
+    car d p
+    cdr p p
+emit:
+    add d d '0'
+    write d
+    null p done
+    jmp digit
+done:
+    sub left left 1
+    beq left 0 end
+    jmp scan
+end: halt

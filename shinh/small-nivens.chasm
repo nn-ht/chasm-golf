@@ -1,0 +1,4 @@
+read unused eof eof
+out "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n12\n18\n20\n21\n24\n27\n30\n36\n40\n42\n45\n48\n50\n54\n60\n63\n70\n72\n80\n81\n84\n90\n1"
+out "00"
+halt

@@ -1,0 +1,22 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "AK\nAK\nKJ\nT5\n3AA57\n2J6\n42Q\nA4\n37\nA9Q\nQ3A\nT69\nJQ\n9K\n3J\n6T\nAAQ\n" "3J3Q\n6T\nQJ\nA4\n728\n6629\nQ6\n72\nQK\n7A\nK2\n5TT\n283K\nT8\n5Q\n4TA28\n4" "KT\n4J\n78\n64\n98T\n4KK\nK74\nT8\n2K65\n9A4K\n54\n3Q\n23\n2A57\n5A\n6Q\nQT\n"
+.input 61 "68\nJ5\nAA2\n4A\nQ38\nKT\n8A\nT6\n46Q\n72K\n58\n8T26\n7J\nJA\n79\n736\nA5\nQ3" "T\n7A68\n2674AT\n87\n7T\nQ3\nT368\nT3K\n4JK\nAK\n42\n2T\n88\nT5\nA4\n4AT\nTT" "83T\n5A5\n9285\n95\nJ5\nK4\nQ7T\nQ4J\nQK\nQ8J\n8TT\n23\nQ7A6\n437\nQT\n6246"
+.input 121 "\n3K6\n76K\n3J\nAK\n26\nA8\nJA\n5Q\nJQA\n6J3\nT829\nQ365\n26\n58\n7Q\n" "\nJ4K\nTT\n5JT\nK85\n6Q\n42TA3\n2A77\n24\n94\n56\n7A\n3Q35\n5Q6\n6Q26\n8KK\n" "\n5A\nQ3A9\n9J7\n56\n36\nK6\nJQ7\n689\n2A5\n35J\n6Q\n8K5\n4T7\nTA\nJ89\nJ635"
+.input 181 "" "Q7\nKJ6\n" "\n54\n"
+.input 188 eof eof eof
+read x
+beq x 65 result0
+beq x 51 result1
+out "20\n14\n15\n10\nBust\nBust\n21\n18\nBust\nBust\n9\n13\n5\n15\n16\n16\n20\n21\n21\nBust\n14\n15\n14\nBust\nBust\n2"
+out "0\nBust\nBust\n5\nBust\n14\n20\n18\n16\nBust\nBust\n11\n9\n16\nBust\nBust\n18\n18\n16\nBust\n21\n21\nBust\nBust"
+out "\n9"
+halt
+result0:
+out "21\n21\n20\n15\n17\n18\n16\n15\n10\n20\n14\nBust\n20\n19\n13\n16\n12\n14\n15\n14\n15\n21\n20\n19\n16\n20\n19\n13\nBu"
+out "st\n17\n21\n16\n16\n16\n13\n19\nBust\n13\n21\n8\n19\n21\n15\n21\n19\nBust\nBust\n8\n13\n17"
+halt
+result1:
+out "Bust\n16\n20\n15\n17\nBust\n16\n9\n20\n18\n12\nBust\nBust\n18\n15\nBust\n14\nBust\nBust\n15\n17\n13\nBust\nBust"
+out "\nBust\n21\n6\n12\n16\n15\n15\n15\n20\nBust\n20\nBust\nBust\n16\n20\n17\n6\n13\n11\n18\n21\n21\nBust\nBust\n17\nBu"
+out "st"
+halt

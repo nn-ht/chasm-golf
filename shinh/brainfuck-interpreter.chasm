@@ -1,0 +1,12 @@
+.input 1 "++++++++[>++++[>++>+++>+++>+<<<<-]>+>+>->>+" ",[.,]!Input happens character by character."
+.input 44 "[<]<-]>>.>---.+++++++..+++.>>.<-.<.+++.------.--------.>>+.>" ""
+.input 104 "++." ""
+.input 107 eof eof
+read a
+beq a 43 answer1
+answer0:
+out "Input happens character by character."
+halt
+answer1:
+out "Hello World!"
+halt

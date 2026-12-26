@@ -1,0 +1,60 @@
+; A two-tag system. Delete two symbols and append the production
+; belonging to the first. Indentation records the deleted prefix.
+read unused eof eof
+lit a 'a'
+lit b 'b'
+lit c 'c'
+pair tail c N
+pair head b tail
+lit k 9
+init:
+    pair head a head
+    sub k k 1
+    beq k 0 start
+    jmp init
+start:
+    lit pad 0
+row:
+    mov i pad
+    mov scan head
+spaces:
+    beq i 0 display
+    out ' '
+    sub i i 1
+    jmp spaces
+display:
+    car v scan
+    write v
+    cdr scan scan
+    null scan step
+    jmp display
+step:
+    car v head
+    cdr head head
+    null head done
+    newline
+    add pad pad 2
+    mov prior head
+    beq v 'a' bc
+    beq v 'b' one
+    pair node a N
+    setright tail node
+    mov tail node
+    pair node a N
+    setright tail node
+    mov tail node
+one:
+    pair node a N
+    setright tail node
+    jmp link
+bc:
+    pair node b N
+    setright tail node
+    mov tail node
+    pair node c N
+    setright tail node
+link:
+    mov tail node
+    cdr head prior
+    jmp row
+done: halt

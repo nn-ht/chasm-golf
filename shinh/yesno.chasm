@@ -1,0 +1,17 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "yesno\n" "yesnonoyesno" "noyesnoyesno"
+.input 13 "" "\n" "nononoyesyesyesnoyesyesyesnonononononononoyesnonoyesnoyesyes"
+.input 73 "" "" "yesnonoyesyesyesnoyesnonoyesyesnoyesyesnoyesnonoyes\n"
+.input 125 eof eof eof
+read x 13
+beq x eof result0
+beq x 10 result1
+out "no\nyes\nno\nyes\nno\nno\nno\nno\nyes\nyes\nyes\nno\nyes\nyes\nyes\nno\nno\nno\nno\nno\nno\nno\nno\nyes\nno\nno\ny"
+out "es\nno\nyes\nyes\nyes\nno\nno\nyes\nyes\nyes\nno\nyes\nno\nno\nyes\nyes\nno\nyes\nyes\nno\nyes\nno\nno\nyes"
+halt
+result0:
+out "yes\nno"
+halt
+result1:
+out "yes\nno\nno\nyes\nno"
+halt

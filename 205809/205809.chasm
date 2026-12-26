@@ -1,0 +1,109 @@
+; SKI normalizer. Read one term, print its full normal form.
+; A leaf is (nil, byte). An application is (function, argument).
+; Nodes never change, so the two occurrences of z can share a subtree.
+
+.onfull loop
+read:
+
+; For each open parenthesis, save nil until the left term is complete.
+; Swap the marker for that term. Once the right term arrives, consume ')'.
+    read c
+    beq c '(' open
+    pair v N c
+next:
+    null K start
+    pop f
+    null f left
+    read c
+    pair v f v
+    jmp next
+open:
+    push N
+    jmp read
+left:
+    push v
+    jmp read
+
+; Descend the left spine, saving right arguments above a nil delimiter.
+start:
+    push N
+eval:
+    car f v
+    null f atom
+    cdr t v
+    push t
+    mov v f
+    jmp eval
+atom:
+    pop x
+    null x back
+    cdr c v
+    beq c 'I' use
+    pop y
+    null y partial
+    beq c 'K' use
+    pop z
+    null z partial
+
+; S x y z. Evaluate x with z on top and the suspended (y z) below.
+; If y is I, stack z twice. Self-application then needs no fresh pair.
+    car a y
+    null a test
+delay:
+    pair t y z
+    push t
+    jmp finish
+test:
+    cdr c y
+    beq c 'I' same
+    jmp delay
+same:
+    push z
+finish:
+    push z
+
+use:
+    mov v x
+    jmp eval
+
+; An underapplied head survives. Normalize its arguments from left to right.
+; Save the possible second argument (nil if absent), then the head.
+partial:
+    push y
+resume:
+    push v
+    mov v x
+    jmp start
+back:
+    null K emit
+    pop f
+    pair v f v
+    pop x
+    null x back
+    push N
+    jmp resume
+
+; Only a complete normal form reaches here. A saved parent leads to the
+; right child and a nil marker prints the corresponding closing parenthesis.
+emit:
+    car f v
+    null f letter
+    out (
+    push v
+    mov v f
+    jmp emit
+letter:
+    cdr c v
+    write c
+advance:
+    null K done
+    pop f
+    null f close
+    cdr v f
+    push N
+    jmp emit
+close:
+    out )
+    jmp advance
+done:
+    halt

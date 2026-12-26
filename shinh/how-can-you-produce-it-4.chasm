@@ -1,0 +1,43 @@
+; The position of the first set bit chooses the next letter.
+out 'A'
+next:
+bump b0 show0
+bump b1 show1
+bump b2 show2
+bump b3 show3
+bump b4 show4
+bump b5 show5
+bump b6 show6
+bump b7 show7
+bump b8 show8
+bump b9 show9
+bump b10 show10
+bump b11 show11
+bump b12 show12
+halt
+show0: out 'H'
+jmp next
+show1: out 'O'
+jmp next
+show2: out 'C'
+jmp next
+show3: out 'E'
+jmp next
+show4: out 'I'
+jmp next
+show5: out 'Q'
+jmp next
+show6: out 'G'
+jmp next
+show7: out 'M'
+jmp next
+show8: out 'Y'
+jmp next
+show9: out 'W'
+jmp next
+show10: out 'S'
+jmp next
+show11: out 'K'
+jmp next
+show12: out 'U'
+jmp next

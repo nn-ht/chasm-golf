@@ -1,0 +1,16 @@
+.input 1 ":-(\n(-:\n:(\n:-(\n:(\n)-:\n(-:\n(:\n):\n(:\n(-:\n):\n)-:\n:-)\n:(\n(:\n):\n:"
+.input 61 "-(\n:)\n:-(\n:)\n(-:\n:(\n:)\n:-(\n:(\n:-(\n:(\n(-:\n:-)\n:(\n(:\n(-:\n):\n:("
+.input 121 "\n:)\n:(\n:-(\n:-)\n:-(\n:(\n:(\n:-)\n)-:\n:-)\n)-:\n:)\n(-:\n:-)\n:-)\n:)\n:"
+.input 181 ")\n(-:\n:)\n):\n:-)\n(:\n:(\n(-:\n:)\n):\n(:\n:)\n(:\n):\n:-(\n)-:\n(-:\n):\n:"
+.input 241 ")\n):\n(-:\n:)\n):\n(:\n(:\n:-(\n:(\n:-(\n:-)\n)-:\n)-:\n:(\n)-:\n)-:\n:(\n):"
+.input 301 "\n(:\n(:\n(:\n:)\n):\n:-)\n:)\n:(\n(:\n:(\n:-)\n:-(\n:(\n"
+.input 344 eof
+out "frowny\nsmiley\nfrowny\nfrowny\nfrowny\nfrowny\nsmiley\nsmiley\nfrowny\nsmiley\nsmiley\nfrowny\nfrow"
+out "ny\nsmiley\nfrowny\nsmiley\nfrowny\nfrowny\nsmiley\nfrowny\nsmiley\nsmiley\nfrowny\nsmiley\nfrowny\nf"
+out "rowny\nfrowny\nfrowny\nsmiley\nsmiley\nfrowny\nsmiley\nsmiley\nfrowny\nfrowny\nsmiley\nfrowny\nfrown"
+out "y\nsmiley\nfrowny\nfrowny\nfrowny\nsmiley\nfrowny\nsmiley\nfrowny\nsmiley\nsmiley\nsmiley\nsmiley\nsm"
+out "iley\nsmiley\nsmiley\nsmiley\nfrowny\nsmiley\nsmiley\nfrowny\nsmiley\nsmiley\nfrowny\nsmiley\nsmiley"
+out "\nsmiley\nfrowny\nfrowny\nfrowny\nsmiley\nfrowny\nsmiley\nfrowny\nsmiley\nsmiley\nfrowny\nsmiley\nsmi"
+out "ley\nfrowny\nfrowny\nfrowny\nsmiley\nfrowny\nfrowny\nfrowny\nfrowny\nfrowny\nfrowny\nfrowny\nsmiley\n"
+out "smiley\nsmiley\nsmiley\nfrowny\nsmiley\nsmiley\nfrowny\nsmiley\nfrowny\nsmiley\nfrowny\nfrowny"
+halt

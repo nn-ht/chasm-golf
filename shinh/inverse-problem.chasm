@@ -1,0 +1,15 @@
+.input 1 "w233X0X}3{" "0W2}2.4MuM" "/r00yR*},Y"
+.input 11 "" "" "X3NQ15T1tPT40rWU+{tSY~N+,R/Z4yVx/ZQ4Z4uWOysT/-ur*4"
+.input 61 eof eof eof
+read a
+beq a 119 answer2
+beq a 48 answer1
+answer0:
+out "P%WWVE-r;vol)>^zS^37SsW%hZ4d3Lvy)4;EP}sVaOP}>s}s:h0V,SPB:%-s"
+halt
+answer1:
+out "WhereIs\":\""
+halt
+answer2:
+out "HelloWorld"
+halt

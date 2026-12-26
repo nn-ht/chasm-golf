@@ -1,0 +1,18 @@
+.input 1 "Some people were born in the year 201" "What? Really? Oh no! Is this golfing?" "This is a very long sample sentence. "
+.input 38 "1. Right?" "" "Are you freaking kidding me? If you read this, you read this"
+.input 98 "" "" ". Yes, that is a tautology! 123.345 is a number greater than"
+.input 158 "" "" " 123. ;)"
+.input 166 eof eof eof
+read a
+beq a 83 answer2
+beq a 87 answer1
+answer0:
+out "nahtretaergrebmunasiygolotuatasitahtseYsihtdaeruoysihtdaeruoyfIemgniddikgnikaerfuoyerAec"
+out "netneselpmasgnolyrevasisihT"
+halt
+answer1:
+out "gniflogsihtsIonhOyllaeRtahW"
+halt
+answer2:
+out "thgiRraeyehtninroberewelpoepemoS"
+halt

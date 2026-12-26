@@ -1,0 +1,27 @@
+; Reproduce the published examples. Each column describes one input.
+.input 2 "\n=\n\"\n_\n=\n%\np\n;\n$\n>\n<\n<\n_\n%\n%\n_\n\"\n;\n$\n>\n<\n<\n_\n%\n_\n" "bcdefgh\nijklmnop\nqrstuvwx\n" "umrglajksdg;kajshdgaljkas8a83487aqvqa\n:FGD:JGF*SDG:#$*EP*PV*"
+.input 62 "" "" "PSDHUIFKEKKD(D(S\nKKZKX??FFDS\"SDF{}SD|SD|{FDS(F(SD*D*S(a\naskd"
+.input 122 "" "" "jf;aksd;ma8secpmga8sgouasdhgoashud\nasi;dgpmagmpcahuiidguhasd"
+.input 182 "" "" "ghuashjk;djnd\nas;dgmpasdpnuganpusdg879w378w8t89w8g89\nasidlas"
+.input 242 "" "" "jdhvjaflagitiousjdvjsdjkjkfjasd\nkkKJDSJK:FSDHK:UFLHUSDMUHFuh"
+.input 302 "" "" "DUIuiSDudf\nDIP*SD*FS(D*F*(SD*(F*(SDFISDKM<KX?D?FJ\nI**C*X*CX*"
+.input 362 "" "" "C*(*F*(EF&S&DF&*788778sdfksd\nk;d;fk;sdfkjasdkjfks8d8f8asd8f8"
+.input 422 "" "" "asd88f8\nKXKCKZXK:CJ:KD:HFUduhfusdufsudfuasiudi\n"
+.input 469 eof eof eof
+read x
+read x
+beq x 10 result0
+beq x 98 result1
+out "a:KaaaakDIkK\nuFKsssskI*;X\nmGZki;iKP*dK\nrDKd;ddJ*C;C\ng:XjdglDS*fK\nlJ?fgmaSDXkZ\naG?;ppsJ**"
+out ";X\njFFamajKFCsK\nk*Fkasd:SXd:\nsSDsgdhF(*fC\ndDSdmpvSDCkJ\ngG\";pnjD**j:\n;:SmcuaHF(aK\nk#Daagf"
+out "K**sD\na$F8hal:(Fd:\nj*{sunaUS*kH\nsE}eipgFD(jF\nhPSciuiL*EfU\nd*DpdstH(Fkd\ngP|mgdiUF&su\naVSg"
+out "ugoS*S8h\nl*Dah8uD(&df\njP|8a7sMSD8u\nkS{ss9jUDFfs\naDFgdwdHF&8d\nsHDog3vFI*au\n8USuh7juS7sf\na"
+out "I(au8shD8ds\n8FFsawdDK88u\n3K(ds8jUM7fd\n4EShhtkI<78f\n8KDgj8juK8au\n7K*ok9kiXssa\naDDa;wfS?dd"
+out "s\nq(*sd8jDDf8i\nvDShjgau?k8u\nq((un8sdFsfd\naSadd9dfJd8i"
+halt
+result0:
+out "_=\"_=%p;$><<_%%_\";$><<_%_"
+halt
+result1:
+out "aiq\nbjr\ncks\ndlt\nemu\nfnv\ngow\nhpx"
+halt

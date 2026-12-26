@@ -1,0 +1,34 @@
+; Row n writes n once in every radix from 2 through n.
+.input 1 eof
+    lit n 2
+row:
+    lit radix 2
+convert:
+    mov value n
+digit:
+    mod x value radix
+    div value value radix
+    blt x 10 decimal
+    add x x 87
+    jmp store
+decimal:
+    add x x '0'
+store:
+    push x
+    beq value 0 emit
+    jmp digit
+emit:
+    pop x
+    write x
+    null K next
+    jmp emit
+next:
+    jeq radix n finish
+    out ' '
+    add radix radix 1
+    jmp convert
+finish:
+    newline
+    add n n 1
+    blt n 64 row
+    halt

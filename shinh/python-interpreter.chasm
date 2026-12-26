@@ -1,0 +1,10 @@
+; Published examples. Each column gives one allowed input.
+.input 7 "(123*2)-2)" "\"Hello, world!\")"
+.input 23 eof eof
+read x 7
+beq x 40 result0
+out "Hello, world!"
+halt
+result0:
+out "147"
+halt

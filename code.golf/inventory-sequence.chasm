@@ -1,0 +1,49 @@
+read tmp eof eof
+; Print each frequency before incrementing the count of that value.
+lit zero 0
+mov counts N
+lit n 100
+init:
+    pair counts zero counts
+    sub n n 1
+    beq n 0 start
+    jmp init
+start:
+    lit blocks 10
+    lit left 100
+row:
+    mov col counts
+next:
+    car v col
+    blt v 10 units
+    div d v 10
+    add d d '0'
+    write d
+units:
+    mod d v 10
+    add d d '0'
+    write d
+    sub left left 1
+    beq left 0 block
+again:
+    newline
+    mov p counts
+    mov i v
+find:
+    beq i 0 update
+    cdr p p
+    sub i i 1
+    jmp find
+update:
+    car i p
+    add i i 1
+    setleft p i
+    beq v 0 row
+    cdr col col
+    jmp next
+block:
+    sub blocks blocks 1
+    beq blocks 0 done
+    lit left 100
+    jmp again
+done: halt

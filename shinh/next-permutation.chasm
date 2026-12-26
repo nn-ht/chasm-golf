@@ -1,0 +1,17 @@
+.input 1 "J\nGolfScript\nPerl\nRuby\nPython\nvi\ngoruby\nFlogScript\nGroovy\nJa"
+.input 61 "vaScript\nAWK\nz80\nC\nPHP\nBash\nHaskell\nBASIC\nCommon\nPostscript\n"
+.input 121 "sed\nArc\nMaxima\nOCaml\nLua\nScheme\nR\nFortran\nIo\nPascal\ndc\nZsh\nS"
+.input 181 "cala\nAsymptote\nXtal\nOctave\nLogo\nD\nProlog\nK\nfish\nwake\nClojure"
+.input 241 "\nSmalltalk\nbc\nPerl6\nBefunge\nTcl\nA+\nJava\nForth\nxgawk\nm4\nDOS\nR"
+.input 301 "EBOL\nUniversal\nCyan\nErlang\nC++\nBrainfuck\nLilyPond\nCurry\nCOBO"
+.input 361 "L\nQCL\nKite\nC#\nGo\nMinus\nUnlambda\nAda\nMind\nNemerle\nLMNtal\nD-co"
+.input 421 "mpile-time\nWhitespace\nObjC\nLazy-K\nPefunge\nFerNANDo\nGrass\ngas"
+.input 481 "\nJVM\nx86\nEuphoria\nVHDL\nWhirl\nPiet\n"
+.input 515 eof
+out "J\nGolfScritp\nPler\nRuyb\nPytnho\niv\ngoruyb\nFlogScritp\nGrooyv\nJavaScritp\nKAW\n08z\nC\nPPH\nBhas\n"
+out "Hasklel\nBCAIS\nComnmo\nPostscritp\ndes\ncAr\nMaxmai\nOClam\naLu\nSchmee\nR\nFortrna\noI\nPascla\ncd\nh"
+out "Zs\nSclaa\nAsymptteo\nXtla\nOcteav\nLoog\nD\nProogl\nK\nfshi\nweak\nCloreju\nSmalltkal\ncb\nPl6er\nBege"
+out "fnu\nTlc\n+A\nJvaa\nFothr\nxgkaw\n4m\nDSO\nRELBO\nUniversla\nCyna\nErlgan\n++C\nBrainfukc\nLilydPno\nCu"
+out "ryr\nCOLBO\nQLC\nKtei\n#C\noG\nMisnu\nUnlamdab\naAd\nMndi\nNemleer\nLMNtla\nD-compile-tmei\nWhitespae"
+out "c\nOjCb\nLazyK-\nPegefnu\nFerNANoD\nGrsas\ngsa\nMJV\n68x\nEuphraio\nVHLD\nWhlir\nPite"
+halt

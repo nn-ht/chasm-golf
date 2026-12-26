@@ -1,0 +1,14 @@
+.input 1 "24" "768" "3371"
+.input 5 eof eof eof
+read a
+beq a 50 answer2
+beq a 55 answer1
+answer0:
+out "5676765"
+halt
+answer1:
+out "293761"
+halt
+answer2:
+out "253"
+halt

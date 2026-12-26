@@ -1,0 +1,33 @@
+read tmp eof eof
+lit n 0
+lit high 0
+lit low 0
+row:
+    add n n 1
+    add low low n
+    blt low 100 print
+    sub low low 100
+    add high high 1
+print:
+    beq high 0 short
+    blt high 10 hundreds
+    out "1"
+hundreds:
+    mod d high 10
+    add d d '0'
+    write d
+    jmp tens
+short:
+    blt low 10 units
+tens:
+    div d low 10
+    add d d '0'
+    write d
+units:
+    mod d low 10
+    add d d '0'
+    write d
+    beq n 40 done
+    newline
+    jmp row
+done: halt

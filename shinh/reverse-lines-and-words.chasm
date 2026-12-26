@@ -1,0 +1,18 @@
+; Reproduce the published examples. Each column describes one input.
+.input 10 "ine 1.\nThis is line 2.\nThis is line 3.\nThis is line 4.\nThis " "n hardcode two solutions, you can't hardcode THREE!\nMWAHAHAH" " testcase so that you won't hardcode your solution that easi"
+.input 70 "is line 5." "AHAHAHAHAHAHAHAHAHAHAHAHA!\n7 3 222 1847 44 6 +-*/%^sqrt" "ly. Y'\nknow, 'cause ppl constantly hardcode their \"solutions"
+.input 130 "" "" "\" here in anagol. Please,\nDO NOT do that!"
+.input 171 eof eof eof
+read x 10
+beq x 105 result0
+beq x 110 result1
+out "that! do NOT DO\nPlease, anagol. in here \"solutions\" their hardcode constantly ppl 'cause"
+out " know,\nY' easily. that solution your hardcode won't you that so testcase a is This"
+halt
+result0:
+out "5. line is This\n4. line is This\n3. line is This\n2. line is This\n1. line is This"
+halt
+result1:
+out "+-*/%^sqrt 6 44 1847 222 3 7\nMWAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHA!\nTHREE! hardcode can't yo"
+out "u solutions, two hardcode can you If"
+halt

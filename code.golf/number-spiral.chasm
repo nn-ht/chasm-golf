@@ -1,0 +1,56 @@
+read tmp eof eof
+; Each clockwise ring starts at 100 minus the square of its width.
+lit y 0
+line:
+    lit x 0
+cell:
+    mov u x
+    mov v y
+    lit n 10
+ring:
+    sub edge n 1
+    beq v 0 top
+    beq u edge right
+    beq v edge bottom
+    beq u 0 left
+    sub u u 1
+    sub v v 1
+    sub n n 2
+    jmp ring
+top:
+    mov pos u
+    jmp print
+right:
+    add pos edge v
+    jmp print
+bottom:
+    mul pos edge 3
+    sub pos pos u
+    jmp print
+left:
+    mul pos edge 4
+    sub pos pos v
+print:
+    mul area n n
+    sub value 100 area
+    add value value pos
+    div tens value 10
+    mod ones value 10
+    beq tens 0 pad
+    add tens tens '0'
+    write tens
+    jmp unit
+pad: out ' '
+unit:
+    add ones ones '0'
+    write ones
+    add x x 1
+    beq x 10 next
+    out ' '
+    jmp cell
+next:
+    add y y 1
+    beq y 10 done
+    newline
+    jmp line
+done: halt

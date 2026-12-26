@@ -1,0 +1,91 @@
+read tmp eof eof
+; Sieve of Eratosthenes. Each node marks a number from 1 through 10000.
+
+mov list N
+lit zero 0
+lit block 100
+page:
+    lit i 100
+cell:
+    pair list zero list
+    sub i i 1
+    beq i 0 close
+    jmp cell
+close:
+    sub block block 1
+    beq block 0 start
+    jmp page
+
+start:
+    lit one 1
+    setleft list one
+    cdr prime list
+    lit step 2
+pass:
+    car flag prime
+    beq flag 1 skip
+    mov node prime
+mark:
+    mov i step
+walk:
+    cdr node node
+    null node skip
+    sub i i 1
+    beq i 0 cross
+    jmp walk
+cross:
+    setleft node one
+    jmp mark
+skip:
+    cdr prime prime
+    add step step 1
+    blt step 101 pass
+    mov node list
+
+lit first 1
+lit hi 0
+lit lo 1
+test:
+    car flag node
+    beq flag 1 next
+
+emit:
+    beq first 0 separator
+    lit first 0
+    jmp format
+separator:
+    newline
+format:
+    beq hi 0 short
+    blt hi 100 four
+    out "10000"
+    jmp next
+four:
+    blt hi 10 hundreds
+    div d hi 10
+    add d d '0'
+    write d
+hundreds:
+    mod d hi 10
+    add d d '0'
+    write d
+    jmp tens
+short:
+    blt lo 10 units
+tens:
+    div d lo 10
+    add d d '0'
+    write d
+units:
+    mod d lo 10
+    add d d '0'
+    write d
+next:
+    cdr node node
+    beq hi 100 done
+    add lo lo 1
+    blt lo 100 test
+    lit lo 0
+    add hi hi 1
+    jmp test
+done: halt

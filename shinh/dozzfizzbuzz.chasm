@@ -1,0 +1,11 @@
+read unused eof eof
+out "1\nDozz\nFizz\nDozz\nBuzz\nDozzFizz\nMezz\nDozz\nFizz\nDozzBuzz\nPazz\nDozzFizz\nQozz\nDozzMezz\nFizzB"
+out "uzz\nDozz\nDizz\nDozzFizz\nFuzz\nDozzBuzz\nFizzMezz\nDozzPazz\nBezz\nDozzFizz\nBuzz\nDozzQozz\nFizz\n"
+out "DozzMezz\nMazz\nDozzFizzBuzz\nPozz\nDozz\nFizzPazz\nDozzDizz\nBuzzMezz\nDozzFizz\nQizz\nDozzFuzz\nF"
+out "izzQozz\nDozzBuzz\nDuzz\nDozzFizzMezz\nFezz\nDozzPazz\nFizzBuzz\nDozzBezz\nBazz\nDozzFizz\nMezz\nDo"
+out "zzBuzz\nFizzDizz\nDozzQozz\nMozz\nDozzFizz\nBuzzPazz\nDozzMezz\nFizzFuzz\nDozzMazz\nPizz\nDozzFizz"
+out "Buzz\nQuzz\nDozzPozz\nFizzMezz\nDozz\nBuzzQozz\nDozzFizzPazz\nDezz\nDozzDizz\nFizzBezz\nDozzBuzzMe"
+out "zz\nFazz\nDozzFizz\nBozz\nDozzQizz\nFizzBuzz\nDozzFuzz\nMezzPazz\nDozzFizzQozz\nMizz\nDozzBuzz\nFiz"
+out "z\nDozzDuzz\nPuzz\nDozzFizzMezz\nBuzzDizz\nDozzFezz\nFizzMazz\nDozzPazz\nQezz\nDozzFizzBuzz\nMezzQ"
+out "ozz\nDozzBezz\nFizzPozz\nDozzBazz\nBuzzFuzz\nDozzFizz\nDazz\nDozzMezz\nFizzPazz\nDozzBuzz"
+halt

@@ -1,0 +1,18 @@
+.input 1 "I have a pen, I have an apple." "I have a pen, I have  pineapple." "Apple pen, Pineapple pen"
+.input 33 eof eof eof
+read a
+read b 21
+beq a 73 case73
+jmp answer0
+case73:
+beq b 97 answer1
+jmp answer2
+answer0:
+out "Pen Pineapple Apple Pen"
+halt
+answer1:
+out "Apple Pen"
+halt
+answer2:
+out "Pineapple Pen"
+halt

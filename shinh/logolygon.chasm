@@ -1,0 +1,7 @@
+.input 1 "ZERO\nONE\nTWO\nTHREE\nFOUR\nFIVE\nSIX\nSEVEN\nEIGHT\nNINE\nTEN\nELEVEN"
+.input 61 "\nTWELVE\nTHIRTEEN\nFOURTEEN\nFIFTEEN\n"
+.input 95 eof
+out "TFOURTEEN\nH       F\nI       I\nR       F\nT       T   OTWO\nE       E   N  T\nE       E   E "
+out " H\nN       NZERO  R\nTWELVEE        E\n      L    FOURE\n      E    F\n      V    I\n      E "
+out "   V\n      N SIXE\n   NTEN S\n   I    E\n   N    V\n   E    E\n   EIGHTN"
+halt

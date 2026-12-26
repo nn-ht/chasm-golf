@@ -1,0 +1,24 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "No news is good news.\n" "Anyone who has never made a mistake has never tried anything" "Love does not consist in gazing at each other but in looking"
+.input 61 "" " new.\n" " outward together in the same direction.\n"
+.input 102 eof eof eof
+read x
+beq x 78 result0
+beq x 65 result1
+out "                        outward \n                       g       t\n         in           "
+out " n       o\n        t  g           i       g\n        s  a   other   k       e\nLove    i  "
+out "z  h     b  o       t   same \n    d   s  i  c     u  o       h  e    d\n    o   n  n  a  "
+out "   t  l       e  h    i\n    e   o  g  e      in        r  t    r\n    s   c   at         "
+out "         in     e\n     not                               c\n                             "
+out "          t\n                                       i\n                                   "
+out "    o\n                                       n\n                                       ."
+halt
+result0:
+out "No    news.\n  n  d\n  e  o\n  w  o\n  s  g\n   is"
+halt
+result1:
+out "                        never \n                       s     t\n           made        a  "
+out "   r        .\n          r    a       h     i        w\nAnyone    e     mistake      e    "
+out "    e\n      w   v                  d        n\n      h   e                   anything \n  "
+out "    o   n\n       has"
+halt

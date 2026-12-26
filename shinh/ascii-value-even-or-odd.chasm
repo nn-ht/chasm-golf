@@ -1,0 +1,13 @@
+.input 1 "A\nB\nC\nD\nE\nF\nG\nH\nI\nJ\nK\nL\nM\nN\nO\nP\nQ\nR\nS\nT\nU\nV\nW\nX\nY\nZ\n" "C\na\nt\ns\n \na\nn\nd\n \nd\no\ng\ns\n \na\nr\ne\n \na\nn\ni\nm\na\nl\ns\n!\n"
+.input 53 "a\nb\nc\nd\ne\nf\ng\nh\ni\nj\nk\nl\nm\nn\no\np\nq\nr\ns\nt\nu\nv\nw\nx\ny\nz\n" ""
+.input 105 eof eof
+next: read x
+    beq x eof done
+    beq x 10 next
+    mod bit x 2
+    beq bit 0 even
+    out "O"
+    jmp next
+    even: out "E"
+    jmp next
+done: halt

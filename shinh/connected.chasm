@@ -1,0 +1,30 @@
+.input 5 "\n*  *\n****\n----\n****\n*  *\n* **\n----\n****\n*\n****\n----\n****\n* " "****\n   *    *\n   *     *\n   *      *\n    *******\n----\n*****" " *\n    * *\n   *   *\n  *     *\n *********\n----\n@@@@\n@  @\n@@@@"
+.input 65 " *\n*  *\n****\n----\n****\n*  *\n * *\n  **\n   *\n----\n *\n* *\n *\n--" "*\n*    *\n*    *\n*    *\n******\n----\n***\n*  *\n****\n----\n***\n* " "\n----\n@@@@@\n@***@\n@* *@\n@***@\n@@@@@\n----\nABCDEFGH\nABCDEFGH\nA"
+.input 125 "--\n *\n*\n *\n----" "  *\n*****\n----\n----\n*******\n*******\n----\n**\n* *\n**\n----\n*\n *" "BCDEFGH\n|*****|*\n|*   *|*\n|*****|*\n++++++++\n----\n**\n**\n----\n"
+.input 185 "" "\n  *\n   *\n----\n**\n**\n----\n----\n***\n* *\n***\n----\n************" "****\n*   *\n *   *\n  *   *\n  *****\n----\n*****\n*   *\n*****\n---"
+.input 245 "" "**********************\n*                                *\n**" "-\n----\nThis challenge is not easy\n----\n*********************"
+.input 305 "" "********************************\n----\n***\n*\n*\n---" "***********************\n*\n *****************\n               "
+.input 365 "" "" "  ***************************\n----\n*********\n*       *\n ****"
+.input 425 "" "" "** *\n      ***\n----\n* ***\n *  *\n ****\n----\n*****\n *  *\n ****"
+.input 485 "" "" "\n----\n**\n* **\n*   **\n******\n----\n***\n** ***\n**     ***\n----\n"
+.input 545 "" "" "*********\n*       *\n *******\n----\n----\n***\n* *\n* *\n* *\n* *\n*"
+.input 605 "" "" " *\n***\n----\n**\n**\n----\n****\n****\n----\nEmbedding is weak!\n---"
+.input 665 "" "" "-\nEmbedding is really weak!\n**\n**\n----\n********\n*\n*\n*\n*\n****"
+.input 725 "" "" "****\n----\n***\n*\n***\n----\n***\n* *\n***\n----\n***\n* *\n\n***\n----\n"
+.input 785 "" "" "****\n*  *\n****\n----\n\n***\n* *\n***\n----\n****\n   *\n   *\n****\n--"
+.input 845 "" "" "--"
+.input 847 eof eof eof
+read b 4
+read a
+beq a 10 answer2
+beq a 42 answer1
+answer0:
+out "yes\nempty\nyes\nno\nmaybe\nyes\nyes\nempty\nempty\nno\nyes\nno\nyes\nyes\nno\nyes\nempty\nyes\nmaybe\nmayb"
+out "e\nempty\nmaybe\nno\nno\nyes\nno\nyes\nyes\nno"
+halt
+answer1:
+out "yes\nyes\nyes\nno\nempty\nmaybe\nyes\nno\nmaybe\nempty\nyes\nyes\nno"
+halt
+answer2:
+out "yes\nno\nno\nyes\nyes\nyes\nno"
+halt

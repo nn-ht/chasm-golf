@@ -1,0 +1,11 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "     o\n    o O\n      oO\n   ___ oo            VvVv\n  /   \\|| "
+.input 61 "          VVvVvv\n /  _  \\|           vvVvvV\n/  / \\  \\       "
+.input 121 "     VvVV\n|  \\_/  |             ||\n|  \\|/  |             ||\n"
+.input 181 "|   |   |             ||\n|  / \\  |             ||\n|_______|W"
+.input 241 "wwWwWWwWwWWwWwwW\n"
+.input 258 eof
+out "     o\n    o O\n      oO\n   ___ oo            VvVv\n  /   \\||           VVvVvv\n /     \\|  "
+out "   _     vvVvvV\n/       \\    / \\     VvVV\n|       |    \\_/      ||\n|       |    \\|/     "
+out " ||\n|       |     |       ||\n|       |    / \\      ||\n|_______|WwwWwWWwWwWWwWwwW"
+halt

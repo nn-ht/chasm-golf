@@ -1,0 +1,4 @@
+; Input is empty. Print abcd and halt.
+read x eof eof
+out "abcd"
+halt

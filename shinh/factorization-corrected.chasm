@@ -1,0 +1,88 @@
+.input 1 "1 0\n3 2\n5 6\n7 12\n9 20\n11 30\n13 42\n15 56\n17 72\n9 0\n0 0\n2 1\n4 4\n"
+.input 63 "6 9\n8 16\n10 25\n12 36\n14 49\n16 64\n18 81\n17 42\n107 1380\n100 2275"
+.input 125 "\n168 7031\n70 1216\n72 1196\n81 1634\n111 2528\n78 1400\n103 1596\n14"
+.input 187 "0 4899\n132 3627\n85 750\n78 1160\n146 4753\n103 2596\n32 60\n94 1248"
+.input 249 "\n102 2480\n106 1720\n45 486\n46 504\n73 1260\n135 4050\n76 1219\n88 1"
+.input 311 "680\n145 5254\n61 910\n111 3038\n134 4389\n94 1680\n162 6417\n158 584"
+.input 373 "1\n106 2793\n162 6336\n103 2052\n112 2880\n82 456\n65 1050\n82 1645\n1"
+.input 435 "7 16\n113 2640\n185 8526\n138 4361\n96 2304\n65 900\n14 48\n11 24\n108"
+.input 497 " 2795\n144 5103\n24 119\n50 600\n170 7189\n137 4560\n148 5332\n24 63\n"
+.input 559 "9 20\n90 344\n92 1540\n112 3120\n74 1288\n108 1620\n73 1176\n77 490\n2"
+.input 621 "7 140\n61 820\n128 3471\n48 407\n95 2256\n45 200\n88 640\n113 2850\n15"
+.input 683 "9 6188\n96 1575\n89 1638\n100 2356\n57 770\n129 3348\n110 1581\n81 80"
+.input 745 "\n"
+.input 746 eof
+; Try x from zero through half the sum. Store the product in base 100.
+next: read c
+    beq c eof done
+init: lit sum 0
+a:
+    sub c c '0'
+    mul sum sum 10
+    add sum sum c
+    read c
+    beq c ' ' start
+    jmp a
+start:
+    lit hi 0
+    lit lo 0
+b:
+    read c
+    beq c 10 search
+    beq c eof search
+    div d lo 10
+    mul hi hi 10
+    add hi hi d
+    mod lo lo 10
+    mul lo lo 10
+    sub c c '0'
+    add lo lo c
+    jmp b
+search: lit x 0
+try:
+    sub y sum x
+    blt y x done
+    mov count y
+    lit p 0
+    lit q 0
+multiply:
+    beq count 0 check
+    sub count count 1
+    add q q x
+    blt q 100 multiply
+    sub q q 100
+    add p p 1
+    jmp multiply
+check:
+    jeq p hi low
+inc: add x x 1
+    jmp try
+low:
+    jeq q lo found
+    jmp inc
+found: mov v x
+print:
+    blt v 100 tens
+    out '1'
+    sub v v 100
+    jmp pair_digits
+tens:
+    blt v 10 units
+pair_digits:
+    div t v 10
+    add t t '0'
+    write t
+    mod v v 10
+units:
+    add v v '0'
+    write v
+    bump second space
+    read c
+    beq c eof done
+    newline
+    jmp init
+space:
+    out ' '
+    mov v y
+    jmp print
+done: halt

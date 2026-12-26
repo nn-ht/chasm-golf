@@ -1,0 +1,161 @@
+read tmp eof eof
+; Walk north. The second-lowest bit of the odd part of each
+; step number selects the turn. Keep a reusable grid of marks.
+lit zero 0
+mov grid N
+lit n 63
+rows:
+    mov line N
+    lit m 95
+cells:
+    pair line zero line
+    sub m m 1
+    beq m 0 row
+    jmp cells
+row:
+    pair grid line grid
+    sub n n 1
+    beq n 0 start
+    jmp rows
+start:
+    lit order 1
+    lit size 2
+    lit pages 0
+curve:
+    lit dir 3
+    lit x 74
+    lit y 42
+    lit left 74
+    lit top 42
+    lit bottom 42
+    lit step 0
+    lit page 0
+    lit moves 0
+mark:
+    mov node grid
+    mov i y
+down:
+    beq i 0 across
+    cdr node node
+    sub i i 1
+    jmp down
+across:
+    car node node
+    mov i x
+right:
+    beq i 0 plot
+    cdr node node
+    sub i i 1
+    jmp right
+plot:
+    setleft node order
+    blt x left west
+height:
+    blt y top north
+    blt bottom y south
+advance:
+    blt moves 2 move
+    lit moves 0
+    add step step 1
+    beq step 0 carry
+test:
+    beq page pages check
+turn:
+    mov k step
+    beq k 128 middle
+    beq k 0 high
+reduce:
+    mod bit k 2
+    beq bit 1 odd
+    div k k 2
+    jmp reduce
+odd:
+    mod bit k 4
+    sub dir dir bit
+    mod dir dir 4
+move:
+    add moves moves 1
+    beq dir 0 east
+    beq dir 1 lower
+    beq dir 2 back
+    sub y y 1
+    jmp mark
+east:
+    add x x 1
+    jmp mark
+lower:
+    add y y 1
+    jmp mark
+back:
+    sub x x 1
+    jmp mark
+carry:
+    add page page 1
+    jmp test
+middle:
+    mul k page 2
+    add k k 1
+    jmp odd
+high:
+    mov k page
+    jmp reduce
+west:
+    mov left x
+    jmp height
+north:
+    mov top y
+    jmp advance
+south:
+    mov bottom y
+    jmp advance
+check:
+    blt step size turn
+    mov rowptr grid
+    lit y 0
+scan:
+    blt y top skip
+    car node rowptr
+    mov x left
+margin:
+    beq x 0 draw
+    sub x x 1
+    cdr node node
+    jmp margin
+draw:
+    lit spaces 0
+col:
+    car v node
+    cdr node node
+    beq v order pad
+    add spaces spaces 1
+    jmp more
+pad:
+    beq spaces 0 dot
+    out " "
+    sub spaces spaces 1
+    jmp pad
+dot:
+    out "#"
+more:
+    null node endrow
+    jmp col
+endrow:
+    beq y bottom last
+    newline
+skip:
+    add y y 1
+    cdr rowptr rowptr
+    jmp scan
+last:
+    beq order 10 done
+    out "\n\n"
+    add order order 1
+    mul pages pages 2
+    beq size 128 widen
+    mul size size 2
+    jmp curve
+widen:
+    lit pages 1
+    lit size 0
+    jmp curve
+done: halt

@@ -1,0 +1,17 @@
+.input 1 "`e @\n`e @ \n`e @\n" "Sorry, the first" "1 1 hello\n1 2 I "
+.input 17 "" " input does not accept CLC-INTERCAL tail input.\n.\n" "am\n1 3 barry scott.\n2 1 Bang\n2 2 AND\n2 3 the dirt\n2 4 \n2 5 i"
+.input 77 "" "" "s\n3 1 GONE!\n"
+.input 89 eof eof eof
+read a
+beq a 96 answer2
+beq a 83 answer1
+answer0:
+out "1 1 hello \n1 2 I am \n1 3 barry scott. \n2 1 Bang \n2 2 AND \n2 3 the dirt \n2 4  \n2 5 is \n3 "
+out "1 GONE!"
+halt
+answer1:
+out "Sorry, the first input does not accept CLC-INTERCAL tail input. \n."
+halt
+answer2:
+out "`e @ \n`e @  \n`e @"
+halt

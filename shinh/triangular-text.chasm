@@ -1,0 +1,27 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "This is a golf server. You can enjoy short coding here in se" "A+\nAda\nArc\nAsymptote\nAWK\nBash\nBASIC\nbc\nBefunge\nBrainfuck\nC\nC"
+.input 61 "veral languages (93 languages). The purpose of this server i" "#\nC++\nCLC-INTERCAL\nClojure\nCOBOL\nCommon\nCurry\nCyan\nD\nD-compi"
+.input 121 "s not serious competition. Joke problems are welcomed and yo" "le-time\ndc\nDOS\nErlang\nEuphoria\nFerNANDo\nfish\nFlogScript\nFort"
+.input 181 "u can speak freely about problems and can release spoilers. " "h\nFortran\ngas\ngnuplot\nGo\nGolfScript\ngoruby\nGrass\nGroovy\nHask"
+.input 241 "For serious competition with ranking, enter Code Golf.\n" "ell\nIcon\nIo\nJ\nJava\nJavaScript\nJVM\nK\nKite\nLazy-K\nLilyPond\nLMN"
+.input 301 "" "tal\nLogo\nLua\nm4\nMalbolge\nMaxima\nMind\nMinus\nNemerle\nObjC\nOCam"
+.input 361 "" "l\nOctave\nPARI/GP\nPascal\nPefunge\nPerl\nPerl6\nPHP\nPiet\nPostscri"
+.input 421 "" "pt\nProlog\nPython\nQCL\nR\nREBOL\nREXX\nRuby\nScala\nScheme\nsed\nSmal"
+.input 481 "" "ltalk\nSNOBOL\nTcl\nUniversal\nUnlambda\nVHDL\nvi\nwake\nWhirl\nWhite"
+.input 541 "" "space\nx86\nxgawk\nXtal\nz80\nZsh\n"
+.input 570 eof eof
+read x
+beq x 84 result0
+out "A\n+A\ndaA\nrcAs\nympto\nteAWKB\nashBASI\nCbcBefun\ngeBrainfu\nckCC#C++CL\nC-INTERCALC\nlojureCOBOL"
+out "C\nommonCurryCya\nnDD-compile-ti\nmedcDOSErlangEu\nphoriaFerNANDofi\nshFlogScriptForth\nFortra"
+out "ngasgnuplotG\noGolfScriptgorubyGr\nassGroovyHaskellIcon\nIoJJavaJavaScriptJVMK\nKiteLazy-KLi"
+out "lyPondLMNt\nalLogoLuam4MalbolgeMaxi\nmaMindMinusNemerleObjCOC\namlOctavePARI/GPPascalPef\nun"
+out "gePerlPerl6PHPPietPostsc\nriptPrologPythonQCLRREBOLRE\nXXRubyScalaSchemesedSmalltal\nkSNOBO"
+out "LTclUniversalUnlambdaVH\nDLviwakeWhirlWhitespacex86xgaw\nkXtalz80Zsh"
+halt
+result0:
+out "T\nhi\nsis\nagol\nfserv\ner.You\ncanenjo\nyshortco\ndingherei\nnseveralla\nnguages(93l\nanguages).T"
+out "h\nepurposeofthi\nsserverisnotse\nriouscompetitio\nn.Jokeproblemsar\newelcomedandyouca\nnspeak"
+out "freelyaboutp\nroblemsandcanreleas\nespoilers.Forserious\ncompetitionwithrankin\ng,enterCodeG"
+out "olf."
+halt

@@ -1,0 +1,11 @@
+.input 1 "ttyy\nab\ncde\naab\ncdee\nf\nfffff\nqwertyui\nkfnfieuhfeifdnfnsdflkn"
+.input 61 "oenfodnflsdknfonfeionsdlfknsdgh\nsdfmppsdfsndfpndsdfdfghfghfg"
+.input 121 "hfghsdsdf\nhtrhriknknknsfgonlgdfgldfgndflgnkdfmgldfkmg\nwerwer"
+.input 181 "werwergfgdfgfdhfghfghhfghgffffffffffffghghg\nqwqwqwqwqwqwqwqw"
+.input 241 "qwqwqwqwqwqw\nqwqwqwqwqwqwqwqwqwqwqwqwqwqwq\nrtyrthgh\ntyrtyerg"
+.input 301 "dfgdgdfg\njujyukiukiupui\nddfsgdh\newetrwh\ndfdfgdfg\nyuyuiyuiyuo"
+.input 361 "\nerert\nsdfsdsfgd\nkkkkkkkkkkkkkkkkkkuyyyyyyyyy\nfgdfgdgd\nhnfgr"
+.input 421 "e\nghghjker\ndfgdfhfgjh"
+.input 442 eof
+out "0\n0\n1\n0\n1\n1\n1\n0\n0\n0\n1\n1\n0\n0\n1\n1\n0\n1\n1\n1\n0\n1\n0\n1\n1\n0\n0\n1"
+halt

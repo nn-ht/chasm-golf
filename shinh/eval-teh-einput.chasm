@@ -1,0 +1,10 @@
+.input 1 "1 1+" "3 4-"
+.input 5 eof eof
+read a
+beq a 49 answer1
+answer0:
+out "-1"
+halt
+answer1:
+out "2"
+halt

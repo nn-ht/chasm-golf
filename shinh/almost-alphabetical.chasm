@@ -1,0 +1,40 @@
+.input 3 "hibit\nbeehive\nchimney\ndeficit\nempress\nflummox\nghostly\nhillto" "besses\nabhorrer\naccesses\naccident\nacchiles\nbeffiest\nbeggings" "dffgijkklmoopqrnrrrrsstuuvwz\naaaddefghijkllnnopqorrstttttvw\n"
+.input 63 "p\nillness\njabbers\nkoodoos\nloosest\nmaggoty\nnabbers\noppress\npi" "\nbeginner\nbloopers\nbuddhist\nchillest\nchoppers\ndeepmost\ndefin" "abbccdeefgghhhmmoooorsistvxyzz\nabbcccefghikkmmnnqqqttuuuuxzr"
+.input 123 "llory" "ers\ndevelops\nfloorers" "z\naaabbcdddffggijklopqrttuuvxxhz\nbbcdefhiiijjjkkkklnntpruvvv"
+.input 183 "" "" "yzz\naabccdsgggjkkkllnoopprtuuvwyzz\naabffbfghhikkkmqqqqsssuuw"
+.input 243 "" "" "wwxxy\nbvbbcffgjjklmmnnooorsssuvyyyyz\naaceeghijjpkkklmmmnopqt"
+.input 303 "" "" "txxyyyy\ndeeffgbiiiijjjklmnnqrsstuuuwwy\nadehfgjkllmoooppppqqq"
+.input 363 "" "" "rssttuwwx\naadebffghhhijjjmmmnnnprsuvyyyz\naabcefkkkmmmoxpprrs"
+.input 423 "" "" "suuvvwxxxyz\nacdeghhhiijjjjkplmooopqrrsuvww\naaabceefgghhhhijl"
+.input 483 "" "" "mnnoprsssdvwz\nbbcddezegghjkllmmmmoppqqttvvxz\nbbcddeefhjrjkmm"
+.input 543 "" "" "mmnooprrstuuvwz\nceefggiiiiklnnnoqqqqmrstttwxyz\naceeefghjklmn"
+.input 603 "" "" "ooppppstvwxxyyyzx\nabgghhijlmmooprppqrrssvvwwxxyz\nbcqggghijjl"
+.input 663 "" "" "lmmnooopqrsuuvwxyyz\naacdeehhiijllnoopqspttuuuvwwyz\najbbbcdgg"
+.input 723 "" "" "giiiimnnnoopqsssvwwxx\nabbbbcdeeghnijllmmoopppqqrtuux\nabccefg"
+.input 783 "" "" "jjklmmnnnorssstuvxmxyyz\nacddefguhiiiiilnnoopprrwwxxxyy\naaabb"
+.input 843 "" "" "eefgvgghikkllmqsstuuvvvwx\naaadefgikklllmmnninorssssvwxzz\naab"
+.input 903 "" "" "ibcefgijklmoopppqrrttuwxxyz\nbcddgghijkkkkllllnjoopqrttwwyz\na"
+.input 963 "" "" "bbcdffhhkkmnoopipsuuuvwwwwxyz\nabddghibjjkllllnopprrrvwwxyzzz"
+.input 1023 "" "" "\nabddefgghijklllnnoppppqtuvwkxz\nacccdfghiiqjllnoopqsstvwwxxy"
+.input 1083 "" "" "zz\nabcdefgiiijldpqqrrrtuuuvvvwwyz\naabbcdffffggijmmnookppqrtu"
+.input 1143 "" "" "wxyz\nabeghitijjjklmmnooprtuuuuwwxxy\nbbdehhijkkklnnnoopprrtww"
+.input 1203 "" "" "wwxyym\nacddeggiiiiijjskkllnppqqrrvwxx\naaacdhjjklllooppqqrsbs"
+.input 1263 "" "" "sttwwwww\nbbbbbcceefgkknoprrstauuvwxxxyy\ndeeffgghhiijkkkvlllm"
+.input 1323 "" "" "nnpqssttww\naabcddefffhhhiijooooppqsrrrrww\nacfgiiijknooopprss"
+.input 1383 "" "" "stuuuuxuuwxz\nceeefgoggghjlllmmopppppqrstxxy"
+.input 1426 eof eof eof
+read b
+read b
+read a
+beq a 104 answer2
+beq a 98 answer1
+answer0:
+out "n\no\ni\nr\nh\nt\ns\nb\nv\np\nb\nh\nb\nx\np\nd\nz\nr\nm\nx\nr\nq\np\nj\nn\nm\nu\nv\ni\ni\nj\ni\nb\nk\nq\nd\nk\nt\nm\ns\nb\na\nv\ns\n"
+out "x\no"
+halt
+answer1:
+out "e\ne\ne\ni\ne\ne\ng\ne\ne\nu\ne\ne\np\ne\nv\ne"
+halt
+answer2:
+out "b\ne\ne\nc\ne\nu\nl\nt\ne\nj\nd\ne\nm\nn\ne\np"
+halt

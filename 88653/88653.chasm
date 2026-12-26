@@ -1,0 +1,8 @@
+lit rows 10
+row:
+    out "**********"
+    sub rows rows 1
+    beq rows 0 done
+    newline
+    jmp row
+done: halt

@@ -1,0 +1,4 @@
+read tmp eof eof
+out "Hare Krishna Hare Krishna\nKrishna Krishna Hare Hare\nHare Rama Hare Rama\nRama Rama Hare H"
+out "are"
+halt

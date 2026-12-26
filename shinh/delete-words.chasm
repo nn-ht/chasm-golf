@@ -1,0 +1,20 @@
+.input 1 "golf\necpjailjefqm\nwcvnmcpnbxmw\nflogwaiurhgm\nvyayzwpcbbod\nkaa" "shinh\nhvtiqlnrwytu\ncfbuveqnqkaw\ngipshinhjppy\nlxioaedwoael\nee" "lisp\nplispbxrarfh\nsccolispeofn\nglnnkrfuelvq\nfmnuptdnfivc\nmbp"
+.input 61 "mnlqyjllk\nspykzgolfefz\nwulyzqpqweet\nuvuyfdsouljw\nfdbzwdfoclz" "yzoyvulafb\ntbgzpguqgenj\nxhahtxbwgwwn\nbnjxrcvrwbbd\nxizqlhfrzf" "siljvosqi\nrpyakjzuhpwu\nhskrivpzwxoy\ntithyncyetwh\nilwwelispyl"
+.input 121 "i\nltbvetwcwgmy\nohcafysvaqig\ngmkreykkvdef\n" "ng\nkhvctfbdmgtt\nqsjlykifffro\nrbuwzxhnihsy" "f\niamyebtllzcf\nepsilbykvvxo\nfbghrhxnrwhw\n"
+.input 162 eof 10 eof
+.input 163 eof eof eof
+read a
+beq a 103 answer2
+beq a 115 answer1
+answer0:
+out "p    bxrarfh\nscco    eofn\nglnnkrfue vq\nfmnuptdnf vc\nmb    jvo qi\nr yakjzuh wu\nh krivpzwx"
+out "oy\nt thyncyetwh\ni wwe    ylf\niamyebtllzcf\ne    bykvvxo\nfbghrhxnrwhw"
+halt
+answer1:
+out "hvtiqlnrwytu\ncfbuveqnqkaw\ngip     jppy\nlxioaedwoael\neeyzoyvulafb\ntbgzpguqgenj\nx ahtxbwgw"
+out "wn\nb jxrcvrwbbd\nx zqlhfrzfng\nk vctfbdmgtt\nq jlykifffro\nrbuwzx     y"
+halt
+answer2:
+out "ecpjailjefqm\nwcvnmcpnbxmw\n    waiurh m\nvyayzwpcbb d\nkaamnlqyjl k\nspykz    e z\nwulyzqpqwe"
+out "et\nuvuyfdsouljw\n dbzwdfoclzi\n tbvetwcwgmy\n hcafysvaqig\n mkreykkvdef"
+halt

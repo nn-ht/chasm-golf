@@ -1,0 +1,23 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "yl rt ty\nqb cw wq\njt tb sj\net tj ze\nlr zh hl\nys ay da\nqy yp " "nd mc cn\nhn wj nw\nvz zo ol\nxo ih oi\ngp uo pu\nxi ih ax\nuq gc "
+.input 61 "wq\nou qh uq\ndz zb rd\nwf je fj\nmf nm un\ntx it xq\nxe ec ct\nkv " "cu\ngj jn nb\nuc bt tu\nwl io ow\nfc if cn\nzw cz wt\nac cl lt\npz "
+.input 121 "vg mk\nyk ny kl\nyg zy oz\nnz ce en\ntj kt pk\ngs yg uy\ndh md jm\n" "zx np\nry jm mr\nrm ki ir\ngf yg qy\nlt dl tp\nit tx xr\nxf fp nx\n"
+.input 181 "al ua lg\nan zb nz\ndx xm rd\nwm fw mn\nzx jz xp\nma aq wm\nah sa " "xp hx pz\nne eg gb\nvb yv bm\ntu gt um\nus xu qx\npi iu uo\nfi kf "
+.input 241 "ht\npb bg gx\nbu ui ig\nsb pw bp\nhm ch me\nvh hg mv\ndz zq qk\nyt " "iz\nql bq eb\nit rm mi\not tf yo\nwu hw rh\nhc cg bh\nnv en vw\ngj "
+.input 301 "oy ho\nyl lw oy\nfb ql lf\nhl wh li\noj ar ja\naj kx jk\nan ns sh\n" "zo jz\nyv zp py\nua nq an\nyl lh iy\ncs nc sq\nso bz ob\nel we lo\n"
+.input 361 "kh hf fl\nnb bg gs\niy cb bi\nrp mr pj\nlc py cp\nmt ku tk\nxn jl " "sq yh qy\nol mo ly\nxq sv vx\noq qf fa\nul ca au\nzm lz ql\nyw jy "
+.input 421 "lx\nkg sk os\ngy yd dh\nrg sr gu\n" "wg\nmi rk ir\njh he qj\nrd wm mr\n"
+.input 451 eof eof
+read x
+beq x 121 result0
+out "mccnnd\nhnnwwj\nvzzool\nxooiih\ngppuuo\naxxiih\ngccuuq\ngjjnnb\nbttuuc\nioowwl\niffccn\nczzwwt\naccl"
+out "lt\nnppzzx\njmmrry\nkiirrm\nqyyggf\ndllttp\nittxxr\nnxxffp\nhxxppz\nneeggb\nyvvbbm\ngttuum\nqxxuus\np"
+out "iiuuo\nkffiiz\nebbqql\nrmmiit\nyoottf\nrhhwwu\nbhhccg\nennvvw\ngjjzzo\nzppyyv\nuaannq\niyyllh\nnccss"
+out "q\nsoobbz\nweello\nsqqyyh\nmoolly\nsvvxxq\noqqffa\ncaauul\nqllzzm\njyywwg\nmiirrk\nqjjhhe\nwmmrrd"
+halt
+result0:
+out "rttyyl\ncwwqqb\nsjjttb\nzeettj\nzhhllr\ndaayys\nwqqyyp\nouuqqh\nrddzzb\nwffjje\nunnmmf\nittxxq\nxeec"
+out "ct\nmkkvvg\nnyykkl\nozzyyg\nceennz\npkkttj\nuyyggs\njmmddh\nuaallg\nannzzb\nrddxxm\nfwwmmn\njzzxxp\nw"
+out "mmaaq\nsaahht\npbbggx\nbuuiig\nsbbppw\nchhmme\nmvvhhg\ndzzqqk\nhooyyt\noyyllw\nqllffb\nwhhlli\nojjaa"
+out "r\najjkkx\nannssh\nkhhffl\nnbbggs\ncbbiiy\nmrrppj\nlccppy\nmttkku\njllxxn\nosskkg\ngyyddh\nsrrggu"
+halt

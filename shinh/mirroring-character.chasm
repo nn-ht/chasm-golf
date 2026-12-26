@@ -1,0 +1,18 @@
+.input 1 ":)\n:(\n:-)\n:-(" "#include <std" "def get_stati"
+.input 14 "" "io.h>\n\nint main(void) {\n  printf(\"Hello, World!\\n\");\n  retur" "stics(s)\n  a=[0,0,0,0]\n  an=/[a-zA-Z0-9]/\n  ws=/[ \\t\\n]/\n  s"
+.input 74 "" "n 0;\n}" ".each_byte{|x|\n    s=x.chr\n    a[an=~s ?2:ws=~s ?1: x<127&&x"
+.input 134 "" "" ">32?3:0]+=1\n  }\n  a\nend"
+.input 157 eof eof eof
+read a
+beq a 58 answer2
+beq a 35 answer1
+answer0:
+out "(s)scitsitats_teg fed\n  [0,0,0,0]=a\n  /[9-0Z-Az-a]/=na\n  /[n\\t\\ ]/=sw\n  |x|}etyb_hcae.s\n"
+out "    rhc.x=s\n    1=+[0:3?23<x&&721>x :1? s~=sw:2? s~=na]a\n  {\n  a\ndne"
+halt
+answer1:
+out "<h.oidts> edulcni#\n\n} (diov)niam tni\n  ;(\"n\\!dlroW ,olleH\")ftnirp\n  ;0 nruter\n{"
+halt
+answer2:
+out "(:\n):\n(-:\n)-:"
+halt

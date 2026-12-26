@@ -1,0 +1,29 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "Luke Sky" "It is a " "It is a "
+.input 9 "walker has returned to his home planet of Tatooine in an att" "dark time for the Rebellion. Although the Death Star has bee" "period of civil war. Rebel spaceships, striking from a hidde"
+.input 69 "empt to rescue his friend Han Solo from the clutches of the " "n destroyed, Imperial troops have driven the Rebel forces fr" "n base, have won their first victory against the evil Galact"
+.input 129 "vile gangster Jabba the Hutt.\nLittle does Luke know that the" "om their hidden base and pursued them across the galaxy.\nEva" "ic Empire.\nDuring the battle, Rebel spies managed to steal s"
+.input 189 " GALACTIC EMPIRE has secretly begun construction on a new ar" "ding the dreaded Imperial Starfleet, a group of freedom figh" "ecret plans to the Empire's ultimate weapon, the DEATH STAR,"
+.input 249 "mored space station even more powerful than the first dreade" "ters led by Luke Skywalker have established a new secret bas" " an armored space station with enough power to destroy an en"
+.input 309 "d Death Star.\nWhen completed, this ultimate weapon will spel" "e on the remote ice world of Hoth.\nThe evil lord Darth Vader" "tire planet.\nPursued by the Empire's sinister agents, Prince"
+.input 369 "l certain doom for the small band of rebels struggling to re" ", obsessed with finding young Skywalker, has dispatched thou" "ss Leia races home aboard her starship, custodian of the sto"
+.input 429 "store freedom to the galaxy..." "sands of remote probes into the far reaches of space...." "len plans that can save her people and restore freedom to th"
+.input 489 "" "" "e galaxy...."
+.input 501 eof eof eof
+read x 9
+beq x 119 result0
+beq x 100 result1
+out "I   eid  ci a. be achi, rii fm  dd ae ae n ei is cor ais e i Gacc mi.\nDig e al, be ie aa"
+out "d  sa ece an  h Eie' lia ean h DA SA a mod ac ain i eog oe  dso a ni lae.\nPre b e mi' ii"
+out "se en, ice La ae m aad e arh, soda  h sle an a a ae e el a eso fed o e aa..."
+halt
+result0:
+out "Le kake a ere o i m lae  Toie  a tep  ece i ie H Sl o h ctce  h ie age Jb h Ht.\nLte e Le"
+out " n ha e AAI EIE a cel bg cnrcin   e ame pa sai ee o oefl a h fr dad Da Sa.\nWe mled hi li"
+out "a ean i pe cra dm o e al a f be srgig  eso fed o e aa.."
+halt
+result1:
+out "I   ak i f h Rbli. lhg h Da Sa a e dsoe, mea rop a die e be oc fm ei dd ae d rsd e aos e"
+out " aa.\nEai h dad Ieia afee  go f edm ghe e b k Swae ae saihd  e ce ae  h eme c od  Hh.\nT e"
+out "i o Dr Vd, bee ih idg og kake a dpacd hsad  eme ob io e a ace  pa..."
+halt

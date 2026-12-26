@@ -1,0 +1,11 @@
+.input 1 50 52 55
+.input 2 eof eof eof
+read a
+beq a 50 answer0
+beq a 52 answer1
+answer0:
+out "yes"
+halt
+answer1:
+out "no"
+halt

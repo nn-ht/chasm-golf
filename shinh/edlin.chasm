@@ -1,0 +1,24 @@
+.input 3 "Nice\nTo\nMeet\nYou\n^Z\n1\nRice\n3\nMeat\nl\nq\ny\n" "1\n2\n4\n5\n^Z\n3i\n3\n^Z\n1d\nl\nq\ny\n" "skjg;sdrljagjk\njfaiowperjvkaj\nfawpfjkgf;ap;g\n^Z\n1Sf\n2Sf\n3Sf\n"
+.input 63 "" "" "1?Sf\nn\nn\nq\ny\n"
+.input 76 eof eof eof
+read b
+read b
+read a
+beq a 78 answer2
+beq a 49 answer1
+answer0:
+out "New file\n*i\n       1:*skjg;sdrljagjk\n       2:*jfaiowperjvkaj\n       3:*fawpfjkgf;ap;g\n "
+out "      4:*^Z\n*1Sf\n       2: jfaiowperjvkaj\n*2Sf\n       2:*jfaiowperjvkaj\n*3Sf\n       3: f"
+out "awpfjkgf;ap;g\n*1?Sf\n       2: jfaiowperjvkaj\nO.K.? n\n       3:*fawpfjkgf;ap;g\nO.K.? n\nNo"
+out "t found\n*q\nAbort edit (Y/N)? y"
+halt
+answer1:
+out "New file\n*i\n       1:*1\n       2:*2\n       3:*4\n       4:*5\n       5:*^Z\n*3i\n       3:*3"
+out "\n       4:*^Z\n*1d\n*l\n       1:*2\n       2: 3\n       3: 4\n       4: 5\n*q\nAbort edit (Y/N)"
+out "? y"
+halt
+answer2:
+out "New file\n*i\n       1:*Nice\n       2:*To\n       3:*Meet\n       4:*You\n       5:*^Z\n*1\n   "
+out "    1:*Nice\n       1:*Rice\n*3\n       3:*Meet\n       3:*Meat\n*l\n       1: Rice\n       2: "
+out "To\n       3:*Meat\n       4: You\n*q\nAbort edit (Y/N)? y"
+halt

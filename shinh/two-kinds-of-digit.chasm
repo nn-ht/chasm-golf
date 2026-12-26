@@ -1,0 +1,67 @@
+.input 1 eof
+; Count the distinct digits by keeping the first two seen.
+lit h 0
+lit l 10
+lit first 1
+number:
+    div a h 10
+    mod b h 10
+    div c l 10
+    mod d l 10
+    beq a 0 three
+    jeq a b same
+    jeq a c last
+    jeq b c last
+    jmp next
+three:
+    beq b 0 two
+    mov a b
+    mov b c
+    jeq a b same
+    jmp last
+two:
+    mov a c
+    jeq a d next
+    jmp print
+same:
+    jeq a c one
+    mov b c
+last:
+    jeq d a print
+    jeq d b print
+    jmp next
+one:
+    jeq d a next
+print:
+    beq first 1 begin
+    newline
+begin:
+    lit first 0
+    beq h 0 short
+    blt h 10 hundreds
+    div c h 10
+    add c c '0'
+    write c
+hundreds:
+    mod c h 10
+    add c c '0'
+    write c
+    jmp tens
+short:
+    blt l 10 units
+tens:
+    div c l 10
+    add c c '0'
+    write c
+units:
+    mod c l 10
+    add c c '0'
+    write c
+next:
+    add l l 1
+    blt l 100 number
+    lit l 0
+    add h h 1
+    blt h 100 number
+    out "\n10000"
+    halt

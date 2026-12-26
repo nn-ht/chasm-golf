@@ -1,0 +1,39 @@
+; Reproduce the published examples. Each column describes one input.
+.input 3 "h 21\na i 111\na o 1\na t 5\na x 77\nb v 105\nb w 47\nb z 10\nc h 2\n" "g 48\na l 46\na y 37\na z 27\nb ba 23\nb e 78\nb g 33\nb h 119\nb v " "l 10\na v 83\nb e 32\nb i 77\nb q 50\nc e 80\nc g 13\nc p 69\nc t 11"
+.input 63 "c k 90\nc v 74\nc y 81\nd m 19\nd q 46\ne j 24\ne p 6\ne r 107\ne w " "18\nb w 49\nb y 115\nc ba 97\nc l 28\nc q 16\nc y 9\nd e 12\nd n 1\nd" "7\nc x 73\nd e 14\nd g 113\nd q 1\nd v 24\ne g 37\ne r 20\ne u 40\ne "
+.input 123 "38\nf o 33\nf q 41\nf s 80\ng ba 18\ng j 57\nh m 64\nh r 101\ni k 83" " w 6\ne u 34\nf ba 114\nf l 71\nf q 104\nf t 84\nf z 20\ng k 110\ng " "x 115\nf t 88\nf u 11\nf y 95\ng i 59\ng y 107\ng z 85\nh j 106\nh y"
+.input 183 "\ni n 78\ni t 40\nj k 3\nj n 51\nj s 54\nj u 28\nk m 71\nk o 106\nk p" "n 105\ng s 38\ng x 25\nh i 87\nh q 56\nh s 58\nh w 90\ni l 60\ni n 1" " 55\ni q 122\ni x 70\ni z 110\nj k 26\nj m 112\nj p 52\nk r 7\nl u 6"
+.input 243 " 25\nk r 48\nk u 13\nk w 70\nk x 96\nk z 50\nl z 58\nn p 31\nn t 69\n" "02\ni o 45\nj p 111\nj x 41\nk t 42\nl m 83\nl s 73\nm bb 92\nm v 74" "4\nm s 53\nn o 102\nn p 103\nn t 92\no bb 61\no p 23\np ba 42\np t 9"
+.input 303 "n v 91\nn y 61\no ba 44\no q 109\no s 104\no t 95\no y 108\np ba 27" "\nn t 14\nn z 53\no bb 89\no q 100\no w 51\no z 70\np s 64\np x 94\nq" "9\np u 68\np w 91\nq x 65\nq y 47\nr s 28\nr x 17\ns u 45\ns v 74\ns "
+.input 363 "\nq v 114\nq w 15\nr ba 9\nt u 66\nt x 99\nu w 93\nv bb 35\ny z 84\nz" " ba 75\nq v 93\nq w 116\nq z 72\nr t 81\nr y 30\ns v 67\nv y 107\nv " "x 51\ns z 71\nt bb 16\nt u 90\nt y 96\nt z 120\nu ba 35\nv bb 57\nw "
+.input 423 " bb 87" "z 3\nw bb 63" "ba 4\nz ba 31"
+.input 435 eof eof eof
+read x 3
+beq x 104 result0
+beq x 103 result1
+out "T d q 1\nT w ba 4\nT k r 7\nT a l 10\nT f u 11\nT c g 13\nT d e 14\nT t bb 16\nT r x 17\nT e r 20"
+out "\nT o p 23\nT d v 24\nT j k 26\nT r s 28\nT z ba 31\nT b e 32\nT u ba 35\nT e g 37\nT e u 40\nT p "
+out "ba 42\nF s u 45\nT q y 47\nF b q 50\nF s x 51\nF j p 52\nT m s 53\nT h y 55\nT v bb 57\nT g i 59\n"
+out "F o bb 61\nT l u 64\nF q x 65\nF p u 68\nF c p 69\nF i x 70\nF s z 71\nF c x 73\nF s v 74\nF b i "
+out "77\nF c e 80\nF a v 83\nF g z 85\nF f t 88\nF t u 90\nF p w 91\nT n t 92\nF f y 95\nF t y 96\nF p "
+out "t 99\nF n o 102\nF n p 103\nF h j 106\nF g y 107\nF i z 110\nF j m 112\nF d g 113\nF e x 115\nF c"
+out " t 117\nF t z 120\nF i q 122"
+halt
+result0:
+out "T a o 1\nT c h 2\nT j k 3\nT a t 5\nT e p 6\nT r ba 9\nT b z 10\nT k u 13\nT q w 15\nT g ba 18\nT "
+out "d m 19\nT a h 21\nT e j 24\nF k p 25\nT p ba 27\nF j u 28\nT n p 31\nT f o 33\nT v bb 35\nT e w 3"
+out "8\nT i t 40\nT f q 41\nF o ba 44\nT d q 46\nT b w 47\nF k r 48\nF k z 50\nF j n 51\nT j s 54\nF g "
+out "j 57\nT l z 58\nT n y 61\nF h m 64\nF t u 66\nF n t 69\nF k w 70\nF k m 71\nT c v 74\nT a x 77\nF "
+out "i n 78\nF f s 80\nF c y 81\nF i k 83\nF y z 84\nF z bb 87\nF c k 90\nF n v 91\nF u w 93\nF o t 95"
+out "\nF k x 96\nF t x 99\nF h r 101\nF o s 104\nF b v 105\nF k o 106\nF e r 107\nF o y 108\nF o q 109"
+out "\nF a i 111\nF q v 114"
+halt
+result1:
+out "T d n 1\nT v z 3\nT d w 6\nT c y 9\nT d e 12\nT n t 14\nT c q 16\nT b v 18\nT f z 20\nT b ba 23\nT"
+out " g x 25\nT a z 27\nT c l 28\nT r y 30\nT b g 33\nT e u 34\nT a y 37\nT g s 38\nT j x 41\nT k t 42"
+out "\nT i o 45\nF a l 46\nF a g 48\nT b w 49\nT o w 51\nF n z 53\nT h q 56\nF h s 58\nF i l 60\nT w bb"
+out " 63\nT p s 64\nF s v 67\nF o z 70\nF f l 71\nF q z 72\nF l s 73\nT m v 74\nF q ba 75\nF b e 78\nF "
+out "r t 81\nF l m 83\nF f t 84\nF h i 87\nF o bb 89\nF h w 90\nF m bb 92\nF q v 93\nF p x 94\nF c ba "
+out "97\nF o q 100\nF i n 102\nF f q 104\nF g n 105\nF v y 107\nF g k 110\nF j p 111\nF f ba 114\nF b "
+out "y 115\nF q w 116\nF b h 119"
+halt

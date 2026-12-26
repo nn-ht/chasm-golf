@@ -1,0 +1,3 @@
+read unused eof eof
+out "Monday \nTuesday \nWednesday \nThursday \nFriday \nSaturday \nSunday"
+halt

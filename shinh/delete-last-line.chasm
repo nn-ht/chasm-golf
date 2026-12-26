@@ -1,0 +1,14 @@
+.input 1 "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n" "Q: Why shouldn't I si"
+.input 22 "" "mply delete the stuff I never use, it's just taking up \n   s"
+.input 82 "" "pace?\nA: This question is in the category of Famous Last Wor"
+.input 142 "" "ds..\n        -- From the Frequently Unasked Questions\n"
+.input 196 eof eof
+read a
+beq a 49 answer1
+answer0:
+out "Q: Why shouldn't I simply delete the stuff I never use, it's just taking up \n   space?\nA"
+out ": This question is in the category of Famous Last Words.."
+halt
+answer1:
+out "1\n2\n3\n4\n5\n6\n7\n8\n9"
+halt

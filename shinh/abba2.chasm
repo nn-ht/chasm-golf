@@ -1,0 +1,12 @@
+.input 2 "\nAA\nAAA\nB\nBB\nBBB\n" "BAB\nAAAABBBB\nABBAABAABABABABBAAB\n"
+.input 1 "A" "A"
+.input 35 eof eof
+read b
+read a
+beq a 10 answer1
+answer0:
+out "AAB\nBAAB\nA"
+halt
+answer1:
+out "A\nAA\nB\nB\nBB\nA"
+halt

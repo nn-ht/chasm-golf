@@ -1,0 +1,44 @@
+; Published examples. Each column gives one allowed input.
+.input 4 "laMatsuri" " quick brown fox jumps over the lazy dog" "t that is is that that is not is not is that it it is"
+.input 57 eof eof eof
+read x 4
+beq x 108 result0
+beq x 32 result1
+out " is\n is is that that is not is not is that it it is\n is not is not is that it it is\n is "
+out "not is that it it is\n is that it it is\n is that that is not is not is that it it is\n it "
+out "is\n it it is\n not is not is that it it is\n not is that it it is\n that is is that that is"
+out " not is not is that it it is\n that is not is not is that it it is\n that it it is\n that t"
+out "hat is not is not is that it it is\nat is is that that is not is not is that it it is\nat "
+out "is not is not is that it it is\nat it it is\nat that is is that that is not is not is that"
+out " it it is\nat that is not is not is that it it is\nhat is is that that is not is not is th"
+out "at it it is\nhat is not is not is that it it is\nhat it it is\nhat that is is that that is "
+out "not is not is that it it is\nhat that is not is not is that it it is\nis\nis is that that i"
+out "s not is not is that it it is\nis not is not is that it it is\nis not is that it it is\nis "
+out "that it it is\nis that that is not is not is that it it is\nit is\nit it is\nnot is not is t"
+out "hat it it is\nnot is that it it is\not is not is that it it is\not is that it it is\ns\ns is "
+out "that that is not is not is that it it is\ns not is not is that it it is\ns not is that it "
+out "it is\ns that it it is\ns that that is not is not is that it it is\nt is\nt is is that that "
+out "is not is not is that it it is\nt is not is not is that it it is\nt is not is that it it i"
+out "s\nt is that it it is\nt it is\nt it it is\nt that is is that that is not is not is that it "
+out "it is\nt that is not is not is that it it is\nthat is is that that is not is not is that i"
+out "t it is\nthat is not is not is that it it is\nthat it it is\nthat that is is that that is n"
+out "ot is not is that it it is\nthat that is not is not is that it it is"
+halt
+result0:
+out "Matsuri\nScalaMatsuri\naMatsuri\nalaMatsuri\natsuri\ncalaMatsuri\ni\nlaMatsuri\nri\nsuri\ntsuri\nur"
+out "i"
+halt
+result1:
+out " brown fox jumps over the lazy dog\n dog\n fox jumps over the lazy dog\n jumps over the laz"
+out "y dog\n lazy dog\n over the lazy dog\n quick brown fox jumps over the lazy dog\n the lazy do"
+out "g\nazy dog\nbrown fox jumps over the lazy dog\nck brown fox jumps over the lazy dog\ndog\ne l"
+out "azy dog\ne quick brown fox jumps over the lazy dog\ner the lazy dog\nfox jumps over the laz"
+out "y dog\ng\nhe lazy dog\nhe quick brown fox jumps over the lazy dog\nick brown fox jumps over "
+out "the lazy dog\njumps over the lazy dog\nk brown fox jumps over the lazy dog\nlazy dog\nmps ov"
+out "er the lazy dog\nn fox jumps over the lazy dog\nog\nover the lazy dog\nown fox jumps over th"
+out "e lazy dog\nox jumps over the lazy dog\nps over the lazy dog\nquick brown fox jumps over th"
+out "e lazy dog\nr the lazy dog\nrown fox jumps over the lazy dog\ns over the lazy dog\nthe lazy "
+out "dog\nthe quick brown fox jumps over the lazy dog\nuick brown fox jumps over the lazy dog\nu"
+out "mps over the lazy dog\nver the lazy dog\nwn fox jumps over the lazy dog\nx jumps over the l"
+out "azy dog\ny dog\nzy dog"
+halt

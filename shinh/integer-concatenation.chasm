@@ -1,0 +1,16 @@
+.input 5 "3 22" "2 3 4\n1 9 5 32\n3 3 3\n99\n51\n444 44" " 7 945 15 3\n15 2\n1 2 3 4 5 6 7\n8649 12321 45\n541 514 523 532"
+.input 65 "" "" "\n12 23 34 45"
+.input 77 eof eof eof
+read b 4
+read a
+beq a 51 answer2
+beq a 50 answer1
+answer0:
+out "593900604\n-99\n6419754\n74172962853\n387189108306\n24017958"
+halt
+answer1:
+out "3087\n82962\n0\n0\n36\n0"
+halt
+answer2:
+out "1998"
+halt

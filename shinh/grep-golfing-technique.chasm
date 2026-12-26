@@ -1,0 +1,17 @@
+.input 1 "grep -e \"abc\" -e \"de*f\" -e \"g[hij]k\"" "grep -e \"a\\(b*c*d\\)e\\{,6\\}\\1\" -e \"^f\" -e \"g.h$\"" "grep -e \"a\\.b[^cd]\" -e \"[[:cntrl:]]\" -e \"[[=g=]][hi]{\""
+.input 55 eof eof eof
+read a
+read b 11
+case103:
+beq b 99 answer0
+beq b 40 answer1
+jmp answer2
+answer0:
+out "grep \"abc\nde*f\ng[hij]k\""
+halt
+answer1:
+out "grep \"a\\(b*c*d\\)e\\{,6\\}\\1\n^f\ng.h$\""
+halt
+answer2:
+out "grep \"a\\.b[^cd]\n[[:cntrl:]]\n[[=g=]][hi]{\""
+halt

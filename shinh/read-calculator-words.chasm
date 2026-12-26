@@ -1,0 +1,23 @@
+.input 2 "83\n30804\n532214\n33553\n45137\n5345175\n51514\n573513\n84\n451771\n3" "773513\n07738\n517738\n4510707\n807804\n53573\n4515\n37\n37045\n051\n2" "077145\n4510505\n4510707\n4515007\n4518807\n5007005\n5150734\n53150"
+.input 62 "53\n380718\n317735\n807804\n318808\n4514\n045\n5537838\n55132\n07340\n" "4\n71\n111\n110\n5037\n01718\n70808\n578\n350370\n1134\n520\n12238\n3150" "08\n5317008\n5317700\n5317708\n5345175\n5370045\n5537710\n5537838\n5"
+.input 122 "57008\n407145\n37045\n351\n110\n50818\n550838\n2237\n573215\n337004" "8\n37702\n377350\n078\n732734\n4518807\n037\n0075" "773207\n5773513\n7381738\n7734538\n53501734\n55373504\n55373807\n55"
+.input 182 "" "" "375507\n77185181\n81817715\n581817715"
+.input 216 eof eof eof
+read b
+read a
+beq a 56 answer2
+beq a 55 answer1
+answer0:
+out "shilloo\nsosoish\nloloish\nloosish\nlobbish\nsooloos\nhelosis\nboosies\nboolies\noollies\nbollies\n"
+out "slishes\nshooles\noilless\nbebless\nlozells\neisells\nbelibel\nbeshell\nhelioses\nhoseless\nlobele"
+out "ss\nlossless\nibisbill\nsillibib\nsillibibs"
+halt
+answer1:
+out "eisells\nbello\nbellis\nloloish\nhoblob\nelses\nsish\nle\nshole\niso\nhz\nil\niii\noii\nleos\nbilio\nbob"
+out "ol\nbls\noleose\nheii\nozs\nbezzi\nbosie\nzolle\noselle\nblo\nhelzel\nlobbish\nleo\nsloo"
+halt
+answer2:
+out "ebs\nhoboe\nhizzes\nessee\nleish\nslishes\nhisis\neisels\nhb\nillish\nese\nbilobe\nsellie\nhoblob\nbob"
+out "bie\nhish\nsho\nbebless\nzeiss\nohelo\nbools\nshiloh\nshole\nise\noii\nbibos\nbeboss\nlezz\nsizels\nhoo"
+out "lee"
+halt

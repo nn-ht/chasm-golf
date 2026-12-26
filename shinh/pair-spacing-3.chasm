@@ -1,0 +1,19 @@
+.input 1 "Sequence spacing demonstration" "Again,  multiple spacing    ca" "The current problem requires o"
+.input 31 "" "n  induce   issues in  non-validated      programs." "nly simple logical structures when implementing the specific"
+.input 91 "" "" "ation completely with most popular programming languages."
+.input 148 eof eof eof
+read a
+beq a 83 answer2
+beq a 65 answer1
+answer0:
+out "Th e cu rr en t pr ob le m re qu ir es on ly si mp le lo gi ca l st ru ct ur es wh en im"
+out " pl em en ti ng th e sp ec if ic at io n co mp le te ly wi th mo st po pu la r pr og ra "
+out "mm in g la ng ua ge s."
+halt
+answer1:
+out "Ag ai n,  mu lt ip le sp ac in g    ca n  in du ce   is su es in  no n- va li da te d   "
+out "   pr og ra ms ."
+halt
+answer2:
+out "Se qu en ce sp ac in g de mo ns tr at io n"
+halt

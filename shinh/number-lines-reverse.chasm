@@ -1,0 +1,14 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "lorem ipsum\net dolore\nsit amen\nque tal\ncomestai\nwhat is this"
+.input 61 "\nhello world\nto mock\na mockingbird\ni don't know\nwhat this is"
+.input 121 "\ndo you\nknow\nwhat this is\nmaybe you do\nmaybe you do not\nbut "
+.input 181 "maybe you should\nbut maybe you should not\nhow are you\nthis i"
+.input 241 "s not a game\nthis is a serious thing\nor is it\nmaybe it is\nma"
+.input 301 "ybe it is not\nwhatever\nlet's just win this race"
+.input 348 eof
+out "1 muspi merol\n2 erolod te\n3 nema tis\n4 lat euq\n5 iatsemoc\n6 siht si tahw\n7 dlrow olleh\n8"
+out " kcom ot\n9 dribgnikcom a\n01 wonk t'nod i\n11 si siht tahw\n21 uoy od\n31 wonk\n41 si siht ta"
+out "hw\n51 od uoy ebyam\n61 ton od uoy ebyam\n71 dluohs uoy ebyam tub\n81 ton dluohs uoy ebyam t"
+out "ub\n91 uoy era woh\n02 emag a ton si siht\n12 gniht suoires a si siht\n22 ti si ro\n32 si ti "
+out "ebyam\n42 ton si ti ebyam\n52 revetahw\n62 ecar siht niw tsuj s'tel"
+halt

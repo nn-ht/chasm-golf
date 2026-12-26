@@ -1,0 +1,15 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "lowercase" "UAC is fine!!!" "abcdefghijklmnopqrstuvwxyz`1234567890-=~!@#$%^&*()_+[]{};:'\""
+.input 61 "" "" "\\|,<.>/?"
+.input 69 eof eof eof
+read x
+beq x 108 result0
+beq x 85 result1
+out "ABCDEFGHIJKLMNOPQRSTUVWXYZ`1234567890-=~!@#$%^&*()_+[]{};:'\"\\|,<.>/?"
+halt
+result0:
+out "LOWERCASE"
+halt
+result1:
+out "UAC IS FINE!!!"
+halt

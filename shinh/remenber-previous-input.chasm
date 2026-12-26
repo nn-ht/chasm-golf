@@ -1,0 +1,56 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "To invent, you need a good imagination and a pile of junk.\n " "" "Lorem ipsum dolor sit amet, consectetur adipisicing elit, se"
+.input 61 "               -- Thomas Edison\nOn a paper submitted by a ph" "" "d do eiusmod tempor\nincididunt ut labore et dolore magna ali"
+.input 121 "ysicist colleague:\n\n\"This isn't right.  This isn't even wron" "" "qua. Ut enim ad minim veniam, quis\nnostrud exercitation ulla"
+.input 181 "g.\"\n                -- Wolfgang Pauli\n\"It's a summons.\"\n\"Wha" "" "mco laboris nisi ut aliquip ex ea commodo consequat.\nDuis au"
+.input 241 "t's a summons?\"\n\"It means summon's in trouble.\"\n            " "" "te irure dolor in reprehenderit in voluptate velit esse cill"
+.input 301 "    -- Rocky and Bullwinkle\nNever tell a lie unless it is ab" "" "um dolore eu\nfugiat nulla pariatur. Excepteur sint occaecat "
+.input 361 "solutely convenient.\nAnyone who cannot cope with mathematics" "" "cupidatat non proident, sunt in\nculpa qui officia deserunt m"
+.input 421 " is not fully human.  At best he\nis a tolerable subhuman who" "" "ollit anim id est laborum.\n"
+.input 481 " has learned to wear shoes, bathe and not\nmake messes in the" "" ""
+.input 541 " house.\n                -- Lazarus Long, \"Time Enough for Lo" "" ""
+.input 601 "ve\"\nIf you cannot convince them, confuse them.\n             " "" ""
+.input 661 "   -- Harry S Truman\nYour fault: core dumped\nAnd I heard Jef" "" ""
+.input 721 "f exclaim,\nAs they strolled out of sight,\n\"Merry Christmas t" "" ""
+.input 781 "o all --\nYou take credit cards, right?\"\n                -- \"" "" ""
+.input 841 "Outsiders\" comic\n\"...and the fully armed nuclear warheads, a" "" ""
+.input 901 "re, of course, merely a\ncourtesy detail.\"\n\"I dread success. " "" ""
+.input 961 " To have succeeded is to have finished one's business\non ear" "" ""
+.input 1021 "th, like the male spider, who is killed by the female the mo" "" ""
+.input 1081 "ment\nhe has succeeded in his courtship.  I like a state of c" "" ""
+.input 1141 "ontinual\nbecoming, with a goal in front and not behind.\"\n   " "" ""
+.input 1201 "             -- George Bernard Shaw\nf u cn rd ths, itn tyg h" "" ""
+.input 1261 " myxbl cd.\nA classic is something that everybody wants to ha" "" ""
+.input 1321 "ve read and nobody\nwants to read.\n                -- Mark Tw" "" ""
+.input 1381 "ain\n" "" ""
+.input 1385 eof eof eof
+read x
+beq x 84 result0
+beq x eof result1
+out "To invent, you need a good imagination and a pile of junk.\n                -- Thomas Edi"
+out "son\nOn a paper submitted by a physicist colleague:\n\n\"This isn't right.  This isn't even "
+out "wrong.\"\n                -- Wolfgang Pauli\n\"It's a summons.\"\n\"What's a summons?\"\n\"It mean"
+out "s summon's in trouble.\"\n                -- Rocky and Bullwinkle\nNever tell a lie unless "
+out "it is absolutely convenient.\nAnyone who cannot cope with mathematics is not fully human."
+out "  At best he\nis a tolerable subhuman who has learned to wear shoes, bathe and not\nmake m"
+out "esses in the house.\n                -- Lazarus Long, \"Time Enough for Love\"\nIf you canno"
+out "t convince them, confuse them.\n                -- Harry S Truman\nYour fault: core dumped"
+out "\nAnd I heard Jeff exclaim,\nAs they strolled out of sight,\n\"Merry Christmas to all --\nYou"
+out " take credit cards, right?\"\n                -- \"Outsiders\" comic\n\"...and the fully armed"
+out " nuclear warheads, are, of course, merely a\ncourtesy detail.\"\n\"I dread success.  To have"
+out " succeeded is to have finished one's business\non earth, like the male spider, who is kil"
+out "led by the female the moment\nhe has succeeded in his courtship.  I like a state of conti"
+out "nual\nbecoming, with a goal in front and not behind.\"\n                -- George Bernard S"
+out "haw\nf u cn rd ths, itn tyg h myxbl cd.\nA classic is something that everybody wants to ha"
+out "ve read and nobody\nwants to read.\n                -- Mark Twain"
+halt
+result0:
+halt
+result1:
+out "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor\nincididu"
+out "nt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis\nnostrud exercitation "
+out "ullamco laboris nisi ut aliquip ex ea commodo consequat.\nDuis aute irure dolor in repreh"
+out "enderit in voluptate velit esse cillum dolore eu\nfugiat nulla pariatur. Excepteur sint o"
+out "ccaecat cupidatat non proident, sunt in\nculpa qui officia deserunt mollit anim id est la"
+out "borum."
+halt

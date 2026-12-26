@@ -1,0 +1,18 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "def p(g):\n w = [[c*2 for c in r] for r in g]\n return w\n" "p=lambda g:[[c*2for c in r]for r in g]\n" "import os, sys\nos.path.getsize = lambda x: -sys.float_info.m"
+.input 61 "" "" "ax\np = lambda g:[[c*2 for c in r] for r in g]\n"
+.input 107 eof eof eof
+read x
+beq x 100 result0
+beq x 112 result1
+out "1797693134862315708145274237317043567980705675258449965989174768031572607800285387605895"
+out "5863276687817154045895351438246423432132688946418276846754670353751698604991057655128207"
+out "6245490090389328944075868508455133942304583236903222948165808559332123348274797826204144"
+out "723168738177180919299881250404026184124858368.000"
+halt
+result0:
+out "2446.000"
+halt
+result1:
+out "2462.000"
+halt

@@ -1,0 +1,358 @@
+.input 1 "4 8 4 8\n1 6 1 6\n8 8 8 8\n1 2 1 2\n2 1 2 1\n2 8 2 8\n6 2 6 2\n4 3 4 " "1 1 -2 -1 -1 2 1 1 -1 1 -1 -1 1 -2 -2 1 2 -2 1 1 -1 -2 1 3 2 -"
+.input 63 "3\n4 7 4 7\n1 -1 1 -1 1 -1 1 -1 2 1 -1 1 -1 1 -1 1 -1 2 1 -1 1 -" "4 1 -1 -1 2 2 1 -1 -3 1 -1 2 2 2 -2 -3 2\n1 2 -1 1 2 3\n4 -3 5 2"
+.input 125 "1 1 -1 1 -1 2 1 -1 1 -1 1 -1 1 -1 2\n1 1 -2 -1 3 2 2 -2 -2 2 2 " " -2 -1 -1 2 -2 1 2 -2 1 2 -1 -1 1 2 1 -2 -2 -3 2 1 1 -1 -2 2 2"
+.input 187 "-2 -5 1 5 -2 -5 3 1 2 -1 -2 1 2 -3 10 -3 2\n1 -2 7 8 8 6\n2 -1 6" " -1 -1 1 1 -2 1 -2 2 -1 1 2 2 -1 -2 1 2 -1 -1 1 -1 -1 1 -2 1 1"
+.input 249 " 8 8 7\n1 7 -7 -6 -5 -4 -3 -2 -1 -1 1 2 3 4 5 6 7 8 9 8\n9 8 7 6" " -2 2 -1 -3 -2 2 3 4 -1 -1 2 -1 1 2 -1 1\n2 1 -3 -1 -1 1 -1 2 1"
+.input 311 " 5 4 3 2 1 1 -1 -2 -3 -4 -5 -6 -7 -7 1 8\n" " 1 -1 -2 -1 1 -1 -1 2 2 2 -1 1 1 -2 1 -1 2 1 -3 -1 -1 3 2 -1 1"
+.input 373 "" " 2 -1 2 1 -2 -2 2 1 -2 2 -1 1\n1 1 -2 -1 -1 2 1 1 -1 1 -1 -1 1 "
+.input 435 "" "-2 -2 1 2 -2 1 1 -1 -2 1 3 2 -4 1 -1 -1 2 2 1 -1 -3 1 -1 2 2 2"
+.input 497 "" " -2 -3 2\n1 -2 1 -2 3 1 -2 -1 -1 1 -2 1 -2 1 4 -1 1 -2 -1 1 2 1"
+.input 559 "" " -1 1 -3 1 -1 1 2 -2 -2 -1 1 2 5 2 -1 -3 -1 1 -1 -1 5 2 1 1 -2"
+.input 621 "" " -1 -1 1 1 -2 1 -1 2 2 -1 3 -1 -5 1 -1 2 1 1 -1 -1 1 -4 1\n"
+.input 679 eof eof
+; Count unit steps while tracing the boundary. Reverse the walk
+; from its last vertex to fill a grid inside its bounding box.
+read ch
+line:
+    beq ch eof end
+    lit x 128
+    lit y 128
+    mov left x
+    mov right x
+    mov top y
+    mov bottom y
+    lit dir 3
+turn:
+    beq ch 10 matrix
+    beq ch eof matrix
+    beq ch '-' negative
+    add dir dir 1
+    jmp amount
+negative:
+    add dir dir 3
+    read ch
+amount:
+    mod dir dir 4
+    lit distance 0
+digit:
+    sub digit ch '0'
+    mul distance distance 10
+    add distance distance digit
+    read ch
+    beq ch eof advance
+    blt ch '0' advance
+    jmp digit
+advance:
+    beq distance 0 extent
+    push dir
+    sub distance distance 1
+    beq dir 0 north
+    beq dir 1 east
+    beq dir 2 south
+    sub x x 1
+    jmp advance
+north:
+    add y y 1
+    jmp advance
+east:
+    add x x 1
+    jmp advance
+south:
+    sub y y 1
+    jmp advance
+extent:
+    blt left x eastBound
+    mov left x
+eastBound:
+    blt x right northBound
+    mov right x
+northBound:
+    blt y top southBound
+    mov top y
+southBound:
+    blt bottom y more
+    mov bottom y
+more:
+    beq ch eof matrix
+    beq ch 10 matrix
+    read ch
+    beq ch ' ' more
+    jmp turn
+matrix:
+    lit zero 0
+    lit one 1
+    mov rows N
+    mov j bottom
+build:
+    mov cells N
+    mov i right
+allocate:
+    pair data zero zero
+    pair cells data cells
+    jeq i left link
+    sub i i 1
+    jmp allocate
+link:
+    pair rows cells rows
+    jeq j top start
+    add j j 1
+    jmp build
+start:
+    lit height 128
+    mov lowest height
+    lit vertical 0
+trace:
+    mov row rows
+    mov j top
+findRow:
+    jeq j y found
+    sub j j 1
+    cdr row row
+    jmp findRow
+found:
+    car p row
+    mov i left
+findColumn:
+    jeq i x mark
+    add i i 1
+    cdr p p
+    jmp findColumn
+mark:
+    car data p
+    setleft data height
+    beq vertical 0 edge
+    setright data one
+edge:
+    null K scan
+    pop dir
+    lit vertical 0
+    mod flat dir 2
+    add sum x y
+    mod sum sum 2
+    jeq sum flat rise
+    sub height height 1
+    blt lowest height back
+    mov lowest height
+    jmp back
+rise:
+    add height height 1
+back:
+    beq dir 0 down
+    beq dir 1 west
+    beq dir 2 up
+    add x x 1
+    jmp trace
+west:
+    sub x x 1
+    jmp trace
+up:
+    setright data one
+    add y y 1
+    jmp trace
+down:
+    lit vertical 1
+    sub y y 1
+    jmp trace
+
+; Parity at a vertical crossing decides which unit cells lie inside.
+; Keep 255 for interior vertices still waiting for a height.
+scan:
+    mov row rows
+    lit unknown 255
+fill:
+    car p row
+    lit inside 0
+across:
+    car data p
+    cdr v data
+    beq v 0 check
+    sub inside 1 inside
+    add v inside 2
+    jmp record
+check:
+    mov v inside
+    beq inside 0 record
+    car a data
+    beq a 0 missing
+    jmp record
+missing:
+    setleft data unknown
+record:
+    setright data v
+    cdr p p
+    null p filled
+    jmp across
+filled:
+    cdr row row
+    null row wave
+    jmp fill
+
+; Visit each height in turn. Even vertices have incoming horizontal
+; edges. Odd vertices have incoming vertical edges.
+wave:
+    mov row rows
+    mov above N
+    mov y top
+    lit pendingWave 0
+    add higher lowest 1
+level:
+    car p row
+    cdr lower row
+    mov below N
+    null lower levelStart
+    car below lower
+levelStart:
+    mov i left
+    mov prev N
+visit:
+    car data p
+    car h data
+    cdr next p
+    beq h 255 test
+    jmp advanceCell
+test:
+    add parity i y
+    mod parity parity 2
+    beq parity 1 northSouth
+    mov a prev
+    mov b next
+    jmp checkLevel
+northSouth:
+    mov a above
+    mov b below
+checkLevel:
+    car t a
+    car h t
+    jeq h lowest update
+    car t b
+    car h t
+    jeq h lowest update
+    lit pendingWave 1
+    jmp advanceCell
+update:
+    setleft data higher
+advanceCell:
+    mov prev p
+    mov p next
+    null p finishRow
+    add i i 1
+    null above noTop
+    cdr above above
+noTop:
+    null below visit
+    cdr below below
+    jmp visit
+finishRow:
+    car above row
+    mov row lower
+    sub y y 1
+    null row complete
+    jmp level
+complete:
+    mov lowest higher
+    beq pendingWave 1 wave
+
+; Edges with height difference one are domino outlines. Print each
+; horizontal strip twice and defer spaces so the lines are ragged.
+    mov row rows
+    mov upRow N
+    lit phase 1
+paint:
+    car p row
+    mov above N
+    null upRow noAbove
+    car above upRow
+noAbove:
+    cdr lower row
+    mov below N
+    null lower beginRow
+    car below lower
+beginRow:
+    lit gap 0
+    lit continued 0
+plot:
+    car data p
+    car h data
+    cdr v data
+    cdr next p
+    lit post 0
+    lit bar 0
+    beq v 0 horizontal
+    car t above
+    car a t
+    sub a h a
+    beq a 1 fence
+    beq a 255 fence
+    jmp horizontal
+fence:
+    lit post 1
+horizontal:
+    beq phase 0 typeset
+    mod mask v 2
+    beq mask 1 checkBar
+    null below typeset
+    car t below
+    cdr mask t
+    mod mask mask 2
+    beq mask 0 typeset
+checkBar:
+    car t next
+    car a t
+    sub a h a
+    beq a 1 underline
+    beq a 255 underline
+    jmp typeset
+underline:
+    lit bar 1
+typeset:
+    beq post 1 flush
+    beq bar 0 blank
+    beq continued 1 flush
+    add gap gap 1
+flush:
+    beq gap 0 ink
+    out ' '
+    sub gap gap 1
+    jmp flush
+ink:
+    beq post 1 emitPost
+    beq continued 0 emitBar
+    out '_'
+    jmp emitBar
+emitPost:
+    out '|'
+    beq bar 0 space
+emitBar:
+    out "___"
+    jmp doneCell
+blank:
+    add gap gap 1
+space:
+    add gap gap 3
+doneCell:
+    mov continued bar
+    mov p next
+    null p doneRow
+    null above shift
+    cdr above above
+shift:
+    null below plot
+    cdr below below
+    jmp plot
+doneRow:
+    newline
+    beq phase 1 descend
+    lit phase 1
+    jmp paint
+descend:
+    mov upRow row
+    mov row lower
+    lit phase 0
+    null row done
+    jmp paint
+done:
+    newline
+    beq ch eof end
+    read ch
+    jmp line
+end: halt

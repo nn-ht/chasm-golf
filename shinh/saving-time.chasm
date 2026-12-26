@@ -1,0 +1,18 @@
+.input 2 "8:00" "2:00" "3:03"
+.input 6 eof eof eof
+read b
+read a
+beq a 56 answer2
+beq a 50 answer1
+answer0:
+out "        m\n    o       o\n\n o             o\n\no               h\n\n o             o\n\n    o   "
+out "    o\n        o"
+halt
+answer1:
+out "        x\n    o       o\n\n o             o\n\no               o\n\n o             o\n\n    o   "
+out "    o\n        o"
+halt
+answer2:
+out "        m\n    o       o\n\n o             o\n\no               o\n\n o             o\n\n    o   "
+out "    o\n        h"
+halt

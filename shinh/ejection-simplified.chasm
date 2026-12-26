@@ -1,0 +1,20 @@
+.input 1 "#######" "#######" "$$$$$$$"
+.input 8 "\n# R   #\n#  R R#\n#     #\n#  RR #\n#RR  R#\n#######" "##\n# R# R  #\n## RR R##\n# #     #\n#R R# # #\n#  #R   #\n# R  #R" "$$$$\n$R  $##  $$\n$  #R  RR $\n$#  $#   #$\n$ R  R # $$\n$$ $R  "
+.input 68 "" "##\n#    R ##\n#########" "#  $\n$    #$  #$\n$ R# RR$  $\n$$ #  $# R$\n$$  R  # $$\n$$$$$$$"
+.input 128 "" "" "$$$$"
+.input 132 eof eof eof
+read b 7
+read a
+beq a 10 answer2
+beq a 35 answer1
+answer0:
+out "$$$$$$$$$$$\n$         $R$##$\n$         $#RRR\n$         $#$##\n$         $RR#$\n$         $"
+out "$$R#\n$         $#$#\n$         $R#RR$\n$         $$#$#R\n$         $$R#$\n$$$$$$$$$$$"
+halt
+answer1:
+out "#########\n#       #R#R\n#       ##RRR#\n#       ##\n#       #RR##\n#       ##R\n#       #R#R#"
+out "\n#       #R#\n#########"
+halt
+answer2:
+out "#######\n#     #R\n#     #RR\n#     #\n#     #RR\n#     #RRR\n#######"
+halt

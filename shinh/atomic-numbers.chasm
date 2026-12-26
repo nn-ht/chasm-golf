@@ -1,0 +1,24 @@
+; Reproduce the published examples. Each column describes one input.
+.input 338 "S\nC\nF\nAl\nSi\nP\nSi\nSi\nAl\nMg\nN\nBe\nAl\nO\nP\nC\nSi\nH\nP\nH\nC\nAr\nP\nN\nAl" "Be\nF\nC\nC\nCl\nF\nNa\nB\nHe\nMg\nO\nH\nBe\nH\nP\nAl\nAr\nAl\nF\nP\nNe\nP\nMg\nAl\n" "Mg\nO\nNa\nO\nAl\nMg\nLi\nHe\nP\nS\nC\nAr\nCl\nO\nP\nBe\nF\nN\nNe\nB\nH\nAl\nO\nO\nS"
+.input 398 "\nH\nBe\nCl\nLi\nS\nAr\nB\nNa\nH\nNe\nH\nC\nLi\nLi\nHe\nHe\nNe\nB\nN\nO\nS\nBe\nF\nB" "Al\nO\nBe\nCl\nLi\nHe\nNe\nSi\nBe\nSi\nLi\nHe\nAl\nF\nNe\nHe\nNa\nMg\nNe\nH\nS\nL" "\nN\nHe\nH\nCl\nC\nCl\nNa\nSi\nHe\nLi\nAr\nB\nC\nS\nNe\nS\nB\nAr\nNa\nP\nB\nP\nCl\nM"
+.input 458 "e\nMg\nSi\nSi\nCl\nAr\nB\nBe\nMg\nS\nH\nN\nLi\nP\nAr\nB\nHe\nN\nC\nN\nN\nS\nP\nN\nH\n" "i\nCl\nHe\nNa\nBe\nLi\nB\nP\nMg\nCl\nCl\nB\nNe\nS\nB\nP\nCl\nB\nC\nSi\nNa\nMg\nAl\n" "g\nC\nN\nNa\nF\nAl\nLi\nBe\nAr\nBe\nP\nP\nSi\nP\nP\nMg\nMg\nF\nHe\nNe\nSi\nSi\nH\nM"
+.input 518 "O\nN\nLi\nSi\nN\nAl\nP\nS\nS\nNe\nH\nNe\nLi\nN\nS\nN\nF\nMg\nHe\nF\nN\nN\nLi\nH\nAl\n" "H\nN\nSi\nLi\nH\nBe\nP\nBe\nHe\nB\nNe\nNa\nS\nAr\nMg\nCl\nAl\nNe\nAr\nO\nMg\nF\nN\n" "g\nS\nLi\nP\nCl\nC\nAl\nMg\nN\nP\nMg\nCl\nO\nN\nAr\nP\nS\nAr\nC\nBe\nO\nS\nS\nBe\nC\n"
+.input 578 "Ne\nH" "O\nH\nP\nF\nAl\nO\nMg\nAl\nLi" "Cl\nNe\nB\nNe"
+.input 599 eof eof eof
+read x 338
+beq x 83 result0
+beq x 66 result1
+out "12\n8\n11\n8\n13\n12\n3\n2\n15\n16\n6\n18\n17\n8\n15\n4\n9\n7\n10\n5\n1\n13\n8\n8\n16\n7\n2\n1\n17\n6\n17\n11\n14\n2\n3\n18"
+out "\n5\n6\n16\n10\n16\n5\n18\n11\n15\n5\n15\n17\n12\n6\n7\n11\n9\n13\n3\n4\n18\n4\n15\n15\n14\n15\n15\n12\n12\n9\n2\n10\n14\n"
+out "14\n1\n12\n16\n3\n15\n17\n6\n13\n12\n7\n15\n12\n17\n8\n7\n18\n15\n16\n18\n6\n4\n8\n16\n16\n4\n6\n17\n10\n5\n10"
+halt
+result0:
+out "16\n6\n9\n13\n14\n15\n14\n14\n13\n12\n7\n4\n13\n8\n15\n6\n14\n1\n15\n1\n6\n18\n15\n7\n13\n1\n4\n17\n3\n16\n18\n5\n11\n1\n1"
+out "0\n1\n6\n3\n3\n2\n2\n10\n5\n7\n8\n16\n4\n9\n4\n12\n14\n14\n17\n18\n5\n4\n12\n16\n1\n7\n3\n15\n18\n5\n2\n7\n6\n7\n7\n16\n15\n7"
+out "\n1\n8\n7\n3\n14\n7\n13\n15\n16\n16\n10\n1\n10\n3\n7\n16\n7\n9\n12\n2\n9\n7\n7\n3\n1\n13\n10\n1"
+halt
+result1:
+out "4\n9\n6\n6\n17\n9\n11\n5\n2\n12\n8\n1\n4\n1\n15\n13\n18\n13\n9\n15\n10\n15\n12\n13\n13\n8\n4\n17\n3\n2\n10\n14\n4\n14\n3\n2"
+out "\n13\n9\n10\n2\n11\n12\n10\n1\n16\n3\n17\n2\n11\n4\n3\n5\n15\n12\n17\n17\n5\n10\n16\n5\n15\n17\n5\n6\n14\n11\n12\n13\n1\n7"
+out "\n14\n3\n1\n4\n15\n4\n2\n5\n10\n11\n16\n18\n12\n17\n13\n10\n18\n8\n12\n9\n7\n8\n1\n15\n9\n13\n8\n12\n13\n3"
+halt

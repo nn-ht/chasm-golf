@@ -1,0 +1,5 @@
+read unused eof eof
+out "ABC  BA  ABC   ABA     B\n     ABA      ABCBAABCAB\n  BC  ABA   ABC     BA     AB\n      AB"
+out "ABCABAABC  B\n  ABC   ABA     BC     ABA      AB\nBAABCABA  BC  AB\n   ABC     BA     ABC  "
+out "    ABAB\nABAABC  BA  ABC   AB\n     BC"
+halt

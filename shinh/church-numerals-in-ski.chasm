@@ -1,0 +1,154 @@
+.input 1 "``s``s`ksk``s`k``s``s`kski``s``s`ksk```s``siii``s``s`kski\n``s`" "``s``s`ksk``s``s`ksk``s``s`ksk``s``s`kski\n```sii```sii``s``s`k" "`````s``s`kski``s``s`ksk``s``s`kski`s``s`ksk``s`k``s``s`ksk``s"
+.input 63 "`s`ksk```s``siii``s``s`kski\n```sii``s``s`kski\n``s``s`ksk``s`k`" "ski\n``s`k``s``s`ksk``s``s`kski``s`k``s``s`kski```s`s``s`ksk``s" "`k``s``s`kski``s``s`ksk``s``s`kski``s``s`ksk```sii``s``s`kski\n"
+.input 125 "`s``s`kski``s``s`ksk```sii``s``s`kski\n```s``s`kski``s`k``s``s`" "ii``s``s`kski\n``s``s`ks``s``s`ks``s`kk``s`k```s`s``s`ksk``sii`" "`````s``s`kski``s``s`ksk``s``s`kski`s``s`ksk````s``s`ksk``s`k`"
+.input 187 "kski``s``s`ksk``s``s`kski\n``s`k``s``s`kski``s``s`ksk``s``s`ksk" "`s``s`kski``s`k`s`k`si``s`k`s`kk``s`k`sik`kk`k`ki\n`````s``s`ks" "`s``s`kski``s``s`ksk``s``s`kski`s``s`ksk```s``s`kski``s``s`ksk"
+.input 249 "i\n```s``s`kski``s``s`ksk``s``s`kski\n``s``s`kski\ni\n````s``s`ksk" "k```sii``s``s`kski``si`k``s``s`ks``s`k`s`k``s``s`ks``s`kk``s`k" "``s``s`kski\n``s`k``s`k``s``s`kski``s``s`ksk``s``s`kski``s`kii\n"
+.input 311 "``s`k``s``s`kski``s``s`ksk``s``s`kski`s``s`ksk```s``siii``s``s" "s``s`k`sik`kk``s`k`s``s`kskk`k`s``s`ksk``s``si`ki`kik\n`````s``" "````s``s`ksk``s``s`kski`s``s`ksk```s``s`kski``s``s`ksk``s``s`k"
+.input 373 "`kski\n```s``s`kski``s``s`ksk```sii``s``s`kski\n`ki\n``s``s`ksk``" "s`kski```s``s`ksk``s``s`kski``si`k``s``s`ks``s`k`s`k``s``s`ks`" "ski\n````s``s`kski```s``s`ksk``s``s`kski`s``s`ksk````s``s`ksk``"
+.input 435 "`s``s`kski``s`k``s``s`kski``s``s`ksk``s``s`kski\n``s``s`ksk``s`" "`s`kk``s`ks``s`k`sik`kk``s`k`s``si`k`s``s`kskk`k`s``s`ksk``s``" "`sii``s``s`kski`s``s`ksk``s``s`kski\n````s``s`kski`s``s`ksk````"
+.input 497 "`s`ksk``s``s`ksk```sii``s``s`ksk``s``s`kski\n```s``siii``s``s`k" "si`k`ki`kik\n```````kkkkkkki\n``s`k`ki``s``s`ksk```sii``s``s`ksk" "s``s`kski`s``s`ksk```s``s`ksk``s``s`kski``s``s`kski\n````s``s`k"
+.input 559 "ski\n``s``s`ksk``s``s`ksk``s``s`ksk```s``siii``s``s`kski\n```s``" "i\n`````s``s`kski```s``s`ksk``s``s`kski``si`k``s``s`ks``s`k`s`k" "sk``s`k``s``s`kski``s``s`ksk``s``s`kski`s``s`ksk``s`k```s``s`k"
+.input 621 "s`ksk``s``s`kski``s``s`kski\n``s`k``s``s`kski``s``s`ksk```s``si" "``s``s`ks``s`kk``s`ks``s`k`sik`kk``s`k`s``s``s``s`kski`k`s``s`" "ski``s``s`ksk``s``s`kski`ki\n``s`k```sii``s``s`kski`````sii``s`"
+.input 683 "ii``s``s`kski\n``s`k```sii``s``s`kski``s``s`ksk```sii``s``s`ksk" "kskk`k`s``s`ksk``s``si`k`ki`kik\n``````s``s`ksk``s``s`kski``s``" "`s`kski`s``s`ksk``s``s`kski\n``s`k```s``s`kski``s``s`ksk``s``s`"
+.input 745 "i\n``s``s`ksk```sii``s``s`ksk``s``s`kski\n``s``s`ksk```sii``s``s" "s`kski``si`k``s``s`ks``s`k`s`k``s``s`ks``s`kk``s`ks``s`k`sik`k" "kski````s``s`ksk``s``s`kski`s``s`ksk``s``s`kski\n``s`ki````s``s"
+.input 807 "`kski\n``s`k```sii``s``s`kski``s`k``s``s`kski``s``s`ksk``s``s`k" "k``s`k`s``si`k`s``s`kskkk``s``si`ki`kik\n``s`k`ki````s``s`ksk``" "`ksk```sii``s``s`kski`s``s`ksk``s``s`ksk``s``s`kski\n````s``s`k"
+.input 869 "ski\n`````sii``s``s`kski`s``s`ksk```sii``s``s`ksk``s``s`kski\n``" "s``s`kski`s``s`ksk``s``s`ksk``s``s`kski\n``s``s`ksk````s``s`ksk" "sk```sii``s``s`kski`s``s`ksk``s`k```s``s`kski``s``s`ksk``s``s`"
+.input 931 "s``s`ksk``s`k``s``s`ksk``s``s`kski```sii``s``s`kski\n``s`k``s``" "i`s``s`ksk``s``s`kski\n``s`k``s``s`kski````s``s`ksk``s``s`kski`" "kski``s``s`ksk``s`k``s``s`kski``s``s`ksk``s``s`kski\n``s`k``s``"
+.input 993 "s`kski``s``s`ksk``s``s`ksk``s``s`ksk```s``siii``s``s`kski\n``s`" "s``s`ksk`ki\n``s`k``s``s`kski``s``s`ksk`ki\n``s`k``s``s`ksk``s``" "s`ksk```sii``s``s`kski``s`k```s``s`ksk``s``s`kski``s``s`kski``"
+.input 1055 "`s`ksk```s``s`kski``s``s`ksk```sii``s``s`kski\n``s`k``s``s`kski" "s`kski````s``s`kski`s``s`kski\n````s``s`ksk``s``s`kski`s``s`ksk" "s``s`kski\n``s`k``s``s`kski``s`k```s``s`kski``s``s`ksk``s``s`ks"
+.input 1117 "``s``s`ksk``s`k``s``s`kski``s``s`ksk``s``s`kski\n``s`k``s``s`ks" "``s``s`kski\n``s`k``s``s`ksk``s``s`kski``s`k``s``s`kski`ki\n``s`" "ki``s`k``s``s`kski``s``s`ksk``s``s`kski\n``s`k```s``s`ksk``s``s"
+.input 1179 "ki``s``s`ksk``s`k``s``s`kski``s``s`ksk```sii``s``s`kski\n````s`" "ki``s`kii\n``s`k`ki````s``s`kski`s``s`ksk``s``s`kski\n``s`ki````" "`kski``s``s`kski````s``s`kski`s``s`kski\n``s`k``s``s`ksk``s``s`"
+.input 1241 "`s`ksk```sii``s``s`kski`s``s`ksk```s``siii``s``s`kski\n``s``s`k" "s``s`kski`s``s`kski\n" "kski`````sii``s``s`kski`s``s`ksk```sii``s``s`kski\n`````sii``s`"
+.input 1303 "sk``s``s`ksk```s``siii``s``s`kski\n``s``s`ksk``s`k``s``s`kski``" "" "`s`kski`s``s`ksk``s`k`ki``s``s`ksk``s``s`kski\n````s``s`kski`s`"
+.input 1365 "s``s`ksk``s``s`ksk``s``s`ksk```s``siii``s``s`kski\n``s`k``s``s`" "" "`s`ksk``s`k``s``s`ksk```sii``s``s`kskii\n````s``s`kski```s``s`k"
+.input 1427 "ksk``s``s`kski```sii``s``s`kski\n``s`k``s``s`ksk```sii``s``s`ks" "" "sk``s``s`kski`s``s`ksk``s``s`ksk``s``s`kski\n``s`k```sii``s``s`"
+.input 1489 "ki```s``s`ksk``s``s`kski``s``s`kski\n``s``s`ksk``s`k``s``s`kski" "" "kski``s``s`ksk``s``s`ksk``s`k``s``s`kski``s``s`ksk``s``s`kski\n"
+.input 1551 "```s``siii``s``s`kski\n``s`k``s``s`ksk``s``s`kski``s``s`ksk```s" "" "``s``s`ksk``s`k```s``s`ksk``s``s`kski``s``s`kski``s``s`ksk```s"
+.input 1613 "ii``s``s`kski\n```sii``s``s`ksk``s``s`kski\n``s``s`ksk``s``s`ksk" "" "ii``s``s`kski\n`````s``s`ksk``s``s`kski``s``s`kski`s``s`ksk````"
+.input 1675 "i\n``s``s`ksk``s``s`ksk```sii``s``s`ksk``s``s`kski\n``s`k``s``s`" "" "`s``s`kski``s``s`ksk``s``s`kski`s``s`ksk`ki\n``s`k``s``s`ksk```"
+.input 1737 "kski```s``siii``s``s`kski\n``s``s`ksk``s`k``s``s`kski``s``s`ksk" "" "sii``s``s`kski````s``s`ksk```sii``s``s`kski`s``s`ksk`ki\n``s`k`"
+.input 1799 "``s``s`kski\n``s`k``s``s`kski``s``s`ksk```sii``s``s`kski\n" "" "``s``s`kski``s``s`ksk``s``s`kski``s`k```sii``s``s`kski``s``s`k"
+.input 1861 "" "" "sk``s``s`kski\n````s``s`kski```s``s`ksk``s``s`kski`s``s`ksk`ki\n"
+.input 1923 "" "" "``s`k`ki````s``s`ksk```sii``s``s`kski`s``s`ksk```s``s`ksk``s``"
+.input 1985 "" "" "s`kski``s``s`kski\n``s`k```s``s`kski``s``s`ksk``s``s`kski`````s"
+.input 2047 "" "" "``s`ksk``s``s`kski``s``s`kski`s``s`ksk``s`k``s``s`kski``s``s`k"
+.input 2109 "" "" "sk``s``s`kski\n``s`k``s``s`ksk```sii``s``s`kski``s`k``s``s`ksk`"
+.input 2171 "" "" "``sii``s``s`kski```sii``s``s`kski\n``s`ki``s``s`ksk``s`k``s``s`"
+.input 2233 "" "" "kski``s``s`ksk``s``s`kski\n``s`ki````s``s`ksk``s``s`kski`s``s`k"
+.input 2295 "" "" "sk```sii``s``s`kski\n`````s``s`kski``s``s`ksk``s``s`kski`s``s`k"
+.input 2357 "" "" "sk````s``s`kski```s``s`ksk``s``s`kski`s``s`ksk``s``s`ksk``s``s"
+.input 2419 "" "" "`kski\n````s``s`kski`s``s`ksk````s``s`ksk``s``s`kski`s``s`ksk``"
+.input 2481 "" "" "s``s`ksk``s`k``s``s`kski``s``s`ksk``s``s`kski\n``s`k```s``s`ksk"
+.input 2543 "" "" "i``s``s`ksk``s``s`kski``s``s`ksk``s`k``s``s`kski``s``s`ksk``s`"
+.input 2605 "" "" "k``s``s`kski```sii``s``s`ksk``s``s`kski\n`````s``s`kski``s``s`k"
+.input 2667 "" "" "sk``s``s`kski`s``s`ksk````s``s`kski```s``s`ksk``s``s`kski`s``s"
+.input 2729 "" "" "`ksk``s``s`ksk```sii``s``s`kski\n``s`k``s``s`ksk``s``s`kski``s`"
+.input 2791 "" "" "`s`ksk`ki\n``s`k``s`k``s``s`kski``s``s`ksk``s``s`kski``s`k```s`"
+.input 2853 "" "" "`s`kski``s``s`ksk``s``s`kski```s``s`ksk``s``s`kski``s``s`kski\n"
+.input 2915 "" "" "``s`k`ki``s`k``s``s`ksk``s`k``s``s`kski``s``s`ksk``s``s`kski``"
+.input 2977 "" "" "`s``s`kski``s``s`ksk``s``s`kski\n````s``s`ksk``s``s`kski`s``s`k"
+.input 3039 "" "" "sk````s``s`ksk``s``s`kski`s``s`ksk```s``s`kski``s``s`ksk``s``s"
+.input 3101 "" "" "`kski\n````s``s`kski```s``s`ksk``s``s`kski`s``s`ksk``s`k``s``s`"
+.input 3163 "" "" "ksk```sii``s``s`kski```s``s`kski``s``s`ksk``s``s`kski\n````s``s"
+.input 3225 "" "" "`kski`s``s`ksk`````sii``s``s`kski`s``s`ksk```sii``s``s`kski\n``"
+.input 3287 "" "" "s``s`ksk``s`k```sii``s``s`kskii\n``s`k``s`k``s``s`kski``s``s`ks"
+.input 3349 "" "" "k``s``s`kski`````s``s`kski``s``s`ksk``s``s`kski`s``s`kski\n"
+.input 3407 eof eof eof
+; Read a prefix application backwards, then reduce n (+1) 0.
+; S reuses its three argument cells to construct y z.
+read c
+lit apply 96
+lit inc '+'
+lit stop '0'
+pair succ inc N
+pair zero stop N
+line:
+    beq c eof end
+    mov rev N
+scan:
+    pair rev c rev
+    read c
+    beq c 10 parse
+    beq c eof parse
+    jmp scan
+parse:
+    mov stack N
+build:
+    null rev start
+    car a rev
+    cdr rev rev
+    beq a 96 app
+    pair f a N
+    pair stack f stack
+    jmp build
+app:
+    car x stack
+    cdr stack stack
+    car y stack
+    pair args x y
+    pair f apply args
+    setleft stack f
+    jmp build
+start:
+    car f stack
+    pair tail zero N
+    pair args succ tail
+    lit hi 0
+    lit lo 0
+eval:
+    car op f
+    beq op 96 unwind
+    beq op '0' show
+    car x args
+    cdr rest args
+    beq op 's' subst
+    mov args rest
+    mov f x
+    beq op 'i' eval
+    beq op 'k' constant
+    add lo lo 1
+    blt lo 100 eval
+    lit lo 0
+    add hi hi 1
+    jmp eval
+constant:
+    cdr args args
+    jmp eval
+unwind:
+    cdr terms f
+    car f terms
+    cdr y terms
+    pair args y args
+    jmp eval
+subst:
+    car y rest
+    cdr tail rest
+    car z tail
+    setleft args y
+    setright args z
+    setleft rest apply
+    setright rest args
+    setleft tail rest
+    pair args z tail
+    mov f x
+    jmp eval
+show:
+    beq hi 0 short
+    add hi hi '0'
+    write hi
+    jmp tens
+short:
+    blt lo 10 units
+tens:
+    div d lo 10
+    add d d '0'
+    write d
+units:
+    mod d lo 10
+    add d d '0'
+    write d
+    beq c eof end
+    newline
+    read c
+    jmp line
+end: halt

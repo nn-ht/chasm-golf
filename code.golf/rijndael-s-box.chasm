@@ -1,0 +1,104 @@
+; Compute and print the forward substitution table in FIPS 197, section 5.1.1.
+read tmp eof eof
+lit x 0
+byte:
+    mov v x
+    lit rounds 7
+square:
+    mov a v
+    mov b v
+    lit squaring 1
+product:
+    lit p 0
+bit:
+    mod low b 2
+    beq low 0 shift
+    mov u a
+    mov w p
+    lit dest 0
+    jmp xor
+shift:
+    div b b 2
+    beq b 0 finish
+    blt a 128 double
+    mul u a 2
+    lit w 27
+    lit dest 1
+    jmp xor
+double:
+    mul a a 2
+    jmp bit
+finish:
+    beq squaring 0 next
+    sub rounds rounds 1
+    beq rounds 0 affine
+    mov a p
+    mov b x
+    lit squaring 0
+    jmp product
+next:
+    mov v p
+    jmp square
+; Add the four rotations and the constant byte 0x63.
+affine:
+    lit v 99
+    lit count 5
+combine:
+    mov u p
+    mov w v
+    lit dest 2
+xor:
+    lit r 0
+    lit place 1
+parity:
+    add t u w
+    mod t t 2
+    mul t t place
+    add r r t
+    div u u 2
+    div w w 2
+    mul place place 2
+    beq place 0 done
+    jmp parity
+done:
+    beq dest 0 add
+    beq dest 1 reduce
+    mov v r
+    sub count count 1
+    beq count 0 format
+    div t p 128
+    mul p p 2
+    add p p t
+    jmp combine
+add:
+    mov p r
+    jmp shift
+reduce:
+    mov a r
+    jmp bit
+format:
+    div c v 16
+    lit high 1
+hex:
+    blt c 10 digit
+    add c c 87
+    jmp print
+digit:
+    add c c '0'
+print:
+    write c
+    beq high 0 advance
+    mod c v 16
+    lit high 0
+    jmp hex
+advance:
+    add x x 1
+    beq x 0 end
+    mod t x 16
+    beq t 0 row
+    out ' '
+    jmp byte
+row:
+    newline
+    jmp byte
+end: halt

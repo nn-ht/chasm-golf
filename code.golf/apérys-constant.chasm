@@ -1,0 +1,290 @@
+; Amdeberhan and Zeilberger's series for zeta(3), evaluated
+; backwards from k = 340. P(k) = 205k^2 + 250k + 77.
+; Start with its eight integer digits and two finite differences.
+read tmp eof eof
+mov front N
+mov back N
+mov delta N
+lit zero 0
+lit a 2
+pair cell a a
+pair node cell N
+mov front node
+mov tail node
+pair back cell back
+lit a 0
+lit b 0
+pair diff a b
+pair delta diff delta
+lit a 3
+pair cell a a
+pair node cell N
+setright tail node
+mov tail node
+pair back cell back
+lit a 0
+lit b 0
+pair diff a b
+pair delta diff delta
+lit a 7
+pair cell a a
+pair node cell N
+setright tail node
+mov tail node
+pair back cell back
+lit a 1
+lit b 0
+pair diff a b
+pair delta diff delta
+lit a 8
+pair cell a a
+pair node cell N
+setright tail node
+mov tail node
+pair back cell back
+lit a 3
+lit b 0
+pair diff a b
+pair delta diff delta
+lit a 3
+pair cell a a
+pair node cell N
+setright tail node
+mov tail node
+pair back cell back
+lit a 9
+lit b 0
+pair diff a b
+pair delta diff delta
+lit a 0
+pair cell a a
+pair node cell N
+setright tail node
+mov tail node
+pair back cell back
+lit a 4
+lit b 4
+pair diff a b
+pair delta diff delta
+lit a 7
+pair cell a a
+pair node cell N
+setright tail node
+mov tail node
+pair back cell back
+lit a 4
+lit b 1
+pair diff a b
+pair delta diff delta
+lit a 7
+pair cell a a
+pair node cell N
+setright tail node
+mov tail node
+pair back cell back
+lit a 5
+lit b 0
+pair diff a b
+pair delta diff delta
+mov integer back
+lit hi 6
+lit lo 81
+layer:
+    lit expand 3
+extend:
+    pair cell zero zero
+    pair node cell N
+    setright tail node
+    mov tail node
+    pair back cell back
+    sub expand expand 1
+    beq expand 0 begin
+    jmp extend
+begin:
+    lit passes 5
+
+; Multiplication by k/(4k+2) is subtraction of a (2k+1)th
+; followed by division by four. Keep the signed digit plus ten.
+fraction:
+    mov p front
+    lit h 0
+    lit l 0
+divide:
+    car cell p
+    car d cell
+    div t l 10
+    mod l l 10
+    mul h h 10
+    add h h t
+    mul l l 10
+    add l l d
+    add d d 10
+compare:
+    blt h hi save
+    blt hi h reduce
+    blt l lo save
+reduce:
+    sub h h hi
+    sub l l lo
+    sub d d 1
+    blt l 100 compare
+    add l l 100
+    sub h h 1
+    jmp compare
+save:
+    setleft cell d
+    cdr p p
+    null p reverse
+    jmp divide
+
+; Multiply by 25, moving two places right as carries travel left.
+reverse:
+    mov p back
+    mov first N
+    mov second N
+    lit carry 0
+    lit borrow 0
+quarter:
+    car cell p
+    car d cell
+    sub d d borrow
+    lit borrow 1
+    blt d 10 small
+    sub d d 10
+    lit borrow 0
+small:
+    mul d d 25
+    add d d carry
+    div carry d 10
+    null second slide
+    mod d d 10
+    setleft second d
+slide:
+    mov second first
+    mov first cell
+    cdr p p
+    null p finish
+    jmp quarter
+finish:
+    div h carry 10
+    mod l carry 10
+    setleft first h
+    setleft second l
+    sub passes passes 1
+    beq passes 0 update
+    jmp fraction
+
+; Step the polynomial and its first difference back once.
+update:
+    mov p integer
+    mov q delta
+    lit b 0
+    lit c 0
+step:
+    car cell p
+    car diff q
+    cdr x cell
+    car y diff
+    cdr z diff
+    sub x x y
+    sub x x b
+    lit b 0
+    blt x 10 next
+    add x x 10
+    lit b 1
+next:
+    setright cell x
+    sub y y z
+    sub y y c
+    lit c 0
+    blt y 10 store
+    add y y 10
+    lit c 1
+store:
+    setleft diff y
+    cdr p p
+    cdr q q
+    null p subtract
+    jmp step
+subtract:
+    mov p back
+    lit b 0
+digit:
+    car cell p
+    car x cell
+    cdr y cell
+    sub y y x
+    sub y y b
+    lit b 0
+    blt y 10 write
+    add y y 10
+    lit b 1
+write:
+    setleft cell y
+    cdr p p
+    null p decrement
+    jmp digit
+decrement:
+    sub lo lo 2
+    blt lo 100 test
+    add lo lo 100
+    sub hi hi 1
+test:
+    beq hi 0 short
+    jmp layer
+short:
+    beq lo 1 scale
+    jmp layer
+
+; Divide the result by 64 and discard the guard digits.
+scale:
+    mov p front
+    lit passes 3
+start:
+    lit carry 0
+four:
+    car cell p
+    car x cell
+    mul carry carry 10
+    add carry carry x
+    div d carry 4
+    mod carry carry 4
+    setleft cell d
+    cdr p p
+    null p repeat
+    jmp four
+repeat:
+    mov p front
+    sub passes passes 1
+    beq passes 0 print
+    jmp start
+print:
+    lit skip 7
+leading:
+    cdr p p
+    sub skip skip 1
+    beq skip 0 output
+    jmp leading
+output:
+    lit groups 5
+    lit n 201
+emit:
+    car cell p
+    car x cell
+    add x x '0'
+    write x
+    cdr p p
+    beq n 201 point
+more:
+    sub n n 1
+    beq n 0 group
+    jmp emit
+point:
+    out '.'
+    jmp more
+group:
+    sub groups groups 1
+    beq groups 0 done
+    lit n 200
+    jmp emit
+done: halt

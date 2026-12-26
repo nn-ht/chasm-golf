@@ -1,0 +1,38 @@
+.input 1 eof
+; Choose the larger factor on ties.
+lit n 1
+next:
+    mov value n
+    lit best 1
+    lit high 0
+    lit p 2
+factor:
+    beq value 1 print
+    lit count 0
+divide:
+    mod r value p
+    beq r 0 take
+    blt count high skip
+    mov best p
+    mov high count
+skip:
+    add p p 1
+    jmp factor
+take:
+    add count count 1
+    div value value p
+    jmp divide
+print:
+    blt best 10 units
+    div a best 10
+    add a a '0'
+    write a
+    mod best best 10
+units:
+    add best best '0'
+    write best
+    beq n 100 done
+    newline
+    add n n 1
+    jmp next
+done: halt

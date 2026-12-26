@@ -1,0 +1,16 @@
+.input 1 "7 7 7\n3 4 5\n10 1 1\n4 4 5\n0 3 2\n30 30 30\n12 13 5\n0 0 0\n9 6 9\n" "1 5 2\n54 55 100\n8 7 7\n6 10 8\n9 0 10\n40 38 8\n12 13 15\n5 9 12\n" "58 11 50\n3 10 7\n13 8 8\n6 4 6\n1 2 3\n4 4 4\n120 0 0\n20 21 29\n9 "
+.input 61 "21 5 17" "123 78 " "41 40\n8"
+.input 68 "" "89\n8 8 3" " 6 3"
+.input 76 eof eof eof
+read a
+beq a 55 answer2
+beq a 49 answer1
+answer0:
+out "obtuse\nnone\nobtuse\nacute\nnone\nacute\nnone\nright\nright\nobtuse"
+halt
+answer1:
+out "none\nobtuse\nacute\nright\nnone\nobtuse\nacute\nobtuse\nobtuse\nacute"
+halt
+answer2:
+out "acute\nright\nnone\nacute\nnone\nacute\nright\nnone\nacute\nobtuse"
+halt

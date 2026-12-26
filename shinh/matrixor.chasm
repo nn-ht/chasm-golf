@@ -1,0 +1,25 @@
+.input 4 "\nOO \nOOO\n\nOOO\n  O\n O " "OO  OO \nO O OOO OO\nOO  OO O  \nO O  OOOOO\n OOOO   O \n    O OO" "   O      OO\nO   O O  OOOO  \n O    O O  OO O\nO           O O"
+.input 64 "" " O\n   O  O OO\n OO       \nOO   OO OO\n O  OO  O \n\n   O O    \nO" "\nOOO O     OO O \n   O OOOO      \nO     O    OOO \n OO O      "
+.input 124 "" " OO OOO  \n  OOO     \n    O  OOO\nOOO   OO  \n  OO O OOO\n OOOO " "  OO\n OO       O   O\n O OOO      O O\n OOO  O   OO  O\n  O  OO"
+.input 184 "" "O   \nO    OO OO\nOOOO  OO O\nOO O OO   " " O O    \n   OO    O OO  \n      O  O     \n  O O    O     \n\nO "
+.input 244 "" "" "     OO   O  \n O OO  OO O   O\n O   O  OO OO O\n OO O OO O  O "
+.input 304 "" "" "O\nO O   O O     O\n    O O  OOOO  \nO   OOO  O O O \n       O  "
+.input 364 "" "" "  O  \n  OO       O OO\n O O   OO OOO  \n  O   OO      O\n  O O "
+.input 424 "" "" "O OOO O  \n O OO O        \n   O  OO   O OO\nO    O  OOO    "
+.input 481 eof eof eof
+read b 3
+read a
+beq a 10 answer2
+beq a 79 answer1
+answer0:
+out "      OOO   OOO\nOO O  OOOO OO O\n     OO  O     \nOOO O OO O     \n O  O O O OO OO\n   OOO O"
+out "OOOOO  \n    OO   O  O  \n OO O  O    OOO\n O O      OO O \n    OO OO OO  O\n O O   O  OO   \n"
+out "    OO   O  O  \n O    O  O OO  \n   O   O O O OO\nO O OO  O O"
+halt
+answer1:
+out " O  OO OO \n   OO  OOO\nOOOO O O  \nO O OOO   \nO  OO OOO \n  OOOOO O \n OO O   OO\nOOO  OO OO\n"
+out "  OO O OO \nO  OO O O"
+halt
+answer2:
+out "OO \nOOO\nO O"
+halt

@@ -1,0 +1,15 @@
+.input 1 53 57 52
+.input 2 eof eof eof
+read a
+beq a 53 answer2
+beq a 57 answer1
+answer0:
+out "1111\n1112\n1123\n1234"
+halt
+answer1:
+out "111111111\n111111112\n111111123\n111111234\n111112345\n111123456\n111234567\n112345678\n12345678"
+out "9"
+halt
+answer2:
+out "11111\n11112\n11123\n11234\n12345"
+halt

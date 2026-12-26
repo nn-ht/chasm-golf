@@ -1,0 +1,17 @@
+.input 1 "23" "12" "1337"
+.input 5 eof eof eof
+read a
+read b
+beq a 50 answer2
+case49:
+beq b 50 answer0
+jmp answer1
+answer0:
+out "zwoelf"
+halt
+answer1:
+out "eintausenddreihundertsiebenunddreissig"
+halt
+answer2:
+out "dreiundzwanzig"
+halt

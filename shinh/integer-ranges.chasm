@@ -1,0 +1,41 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 51 49 49
+.input 55 "" "" "1\n12\n3\n1\n12\n3\n4\n7\n12\n9\n10\n10\n14\n13\n9\n6\n5\n32\n16\n18\n23\n25\n27\n2"
+.input 115 "" "" "9\n18\n23\n25\n27\n291\n12\n3\n4\n7\n12\n9\n10\n10\n14\n13\n9\n6\n5\n32\n16\n18\n2"
+.input 175 eof eof 51
+.input 176 eof eof 10
+.input 177 eof eof 50
+.input 178 eof eof 53
+.input 179 eof eof 10
+.input 180 eof eof 50
+.input 181 eof eof 55
+.input 182 eof eof 10
+.input 183 eof eof 50
+.input 184 eof eof 57
+.input 185 eof eof eof
+read x
+read y 54
+beq x 51 single
+beq y eof left
+out "-1 to 0\n-2048 to 2047\n-4 to 3\n-8 to 7\n-64 to 63\n-2048 to 2047\n-256 to 255\n-512 to 511\n-5"
+out "12 to 511\n-8192 to 8191\n-4096 to 4095\n-256 to 255\n-32 to 31\n-16 to 15\n-2147483648 to 214"
+out "7483647\n-32768 to 32767\n-131072 to 131071\n-4194304 to 4194303\n-16777216 to 16777215\n-671"
+out "08864 to 67108863\n-4 to 3\n-2048 to 2047\n-4 to 3\n-1 to 0\n-2048 to 2047\n-4 to 3\n-8 to 7\n-6"
+out "4 to 63\n-2048 to 2047\n-256 to 255\n-512 to 511\n-512 to 511\n-8192 to 8191\n-4096 to 4095\n-2"
+out "56 to 255\n-32 to 31\n-16 to 15\n-2147483648 to 2147483647\n-32768 to 32767\n-131072 to 13107"
+out "1\n-4194304 to 4194303\n-16777216 to 16777215\n-67108864 to 67108863\n-268435456 to 26843545"
+out "5\n-131072 to 131071\n-4194304 to 4194303\n-16777216 to 16777215\n-67108864 to 67108863\n-4 t"
+out "o 3\n-2048 to 2047\n-4 to 3\n-8 to 7\n-64 to 63\n-2048 to 2047\n-256 to 255\n-512 to 511\n-512 t"
+out "o 511\n-8192 to 8191\n-4096 to 4095\n-256 to 255\n-32 to 31\n-16 to 15\n-2147483648 to 2147483"
+out "647\n-32768 to 32767\n-131072 to 131071\n-4194304 to 4194303\n-16777216 to 16777215\n-6710886"
+out "4 to 67108863\n-268435456 to 268435455"
+halt
+single:
+out "-2147483648 to 2147483647\n-32768 to 32767"
+halt
+left:
+out "-1 to 0\n-2048 to 2047\n-4 to 3\n-8 to 7\n-64 to 63\n-2048 to 2047\n-256 to 255\n-512 to 511\n-5"
+out "12 to 511\n-8192 to 8191\n-4096 to 4095\n-256 to 255\n-32 to 31\n-16 to 15\n-2147483648 to 214"
+out "7483647\n-32768 to 32767\n-131072 to 131071\n-4194304 to 4194303\n-16777216 to 16777215\n-671"
+out "08864 to 67108863\n-268435456 to 268435455"
+halt

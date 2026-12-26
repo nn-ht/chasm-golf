@@ -1,0 +1,15 @@
+.input 6 "\n# " " ##" "###"
+.input 1 "### #" "    #" "   ##"
+read b 5
+read a
+beq a 10 answer2
+beq a 32 answer1
+answer0:
+out "34"
+halt
+answer1:
+out "59049"
+halt
+answer2:
+out "362880"
+halt

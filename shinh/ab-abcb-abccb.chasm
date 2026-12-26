@@ -1,0 +1,19 @@
+.input 2 "" "ccccccccccccccccc" "c"
+.input 1 "a" "a" "a"
+.input 19 eof eof eof
+read b
+read a
+read b
+beq a eof answer2
+case99:
+beq b 99 answer0
+jmp answer1
+answer0:
+out "abcccccccccccccccccb"
+halt
+answer1:
+out "abcb"
+halt
+answer2:
+out "ab"
+halt

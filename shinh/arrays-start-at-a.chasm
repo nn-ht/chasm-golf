@@ -1,0 +1,18 @@
+.input 1 "[e, a, e, b, d, d][b]\n[b, e, d, d, b, d][f]\n[g, a, b, f][b]\n"
+.input 61 "[e, a, f][c]\n[f, b, g, c][c]\n[f, g, b, e][d]\n[f, f, a, g, g]"
+.input 121 "[c]\n[e][a]\n[f, f, g][a]\n[a, a, f][c]\n[g, f][a]\n[f, g, g, b, "
+.input 181 "d][e]\n[g][a]\n[g, b, f, d][b]\n[b, a, e, c][a]\n[d, g, c][a]\n[b"
+.input 241 ", a, a, a, f, c][c]\n[b, g, g, g, d, c, a][d]\n[f, c, c, a][d]"
+.input 301 "\n[g][a]\n[d][a]\n[d, c, b, b, b, a, c][a]\n[b, e, b, g][b]\n[a, "
+.input 361 "f, d, f][a]\n[e, f, d, e, f, d][f]\n[b, a, e, g, d, d][b]\n[e]["
+.input 421 "a]\n[g, b, e, c, d][c]\n[f, c, b, c][a]\n[a, d, f, c, d, a, g]["
+.input 481 "g]\n[e, e, d][a]\n[f, d][b]\n[a, b, b, b, d, a][b]\n[a, a][b]\n[e"
+.input 541 ", a, b, a][d]\n[b][a]\n[e, b, c, g, d][d]\n[e, c, c, a][a]\n[c, "
+.input 601 "e, g, g, g][b]\n[b, g][b]\n[f, a, g, f, e, d, d][g]\n[d, b, b]["
+.input 661 "c]\n[e, f, d, a][a]\n[a, b, e, a, c][a]\n[g, b, c][a]\n[b, d, e,"
+.input 721 " b, c, c, c][a]\n[g, b, g, f, e, c][a]\n[a, e, d, a, d, a][d]\n"
+.input 781 "[d, d, e, b, g][d]\n[e, a][b]\n"
+.input 810 eof
+out "a\nd\na\nf\ng\ne\na\ne\nf\nf\ng\nd\ng\nb\nb\nd\na\ng\na\ng\nd\nd\ne\na\nd\na\ne\ne\nf\ng\ne\nd\nb\na\na\nb\ng\ne\ne\ng\nd\nb\ne\na\n"
+out "g\nb\ng\na\nb\na"
+halt

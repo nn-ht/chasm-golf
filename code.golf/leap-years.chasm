@@ -1,0 +1,26 @@
+read tmp eof eof
+lit century 18
+lit year 4
+row:
+    div d century 10
+    add d d '0'
+    write d
+    mod d century 10
+    add d d '0'
+    write d
+    div d year 10
+    add d d '0'
+    write d
+    mod d year 10
+    add d d '0'
+    write d
+    beq century 24 done
+    newline
+    add year year 4
+    blt year 100 row
+    add century century 1
+    mod year century 4
+    beq year 0 row
+    lit year 4
+    jmp row
+done: halt

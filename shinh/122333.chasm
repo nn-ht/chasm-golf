@@ -1,0 +1,47 @@
+; Published examples. Each column gives one allowed input.
+.input 1 "0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n" "Recent endless problems\n\n    * 463. Enumeration of divisor\n " "HKLdQa?*WuHS6%&1i1LHG $s9?vog*M9x`joh9c_5,ORr}W$AFqZ8r86l5=,"
+.input 61 "" "   * 469. hexdump\n    * 470. hexdump2\n    * 484. Double Squa" "5pCae.\"m,'DcG>bjxGr@\nx&z2mmH@_.Xj^>:)oh|G@:F;!T{1]^`X<>}J@*K"
+.input 121 "" "re Numbers\n    * 489. The Sexiest\n" "0;&I;(1c5K^LvNCE,5AG)F`E'i,xd$HuXad6xK/rw\n'M>\"0,~e*JMfJGbr9T"
+.input 181 "" "" "GiHYV:y#rOsZJZGP/xMS&Og)2#\xc2\xa5QSPJ`nt$!!^nqtM ;auG|ik,[,dtevEO"
+.input 241 "" "" "Qq{\n89_e.DQ{#eD$HLJ]hFWEIg* 7\"OVxwXD<K(~Ql\"#medx<IESsp^Y EWh"
+.input 301 "" "" "5RmQ!LGglfD^yje+lR+F|m'N\n51+8jq't tR5Y,byf6nB} v8 0B-=X&7?;+"
+.input 361 "" "" "L,f,n64E5HR\xc2\xa5f2i[L3*$ ^t2R +(a~NowJ(sqCw7mFS'3\n8TD?=GlYzE#uT"
+.input 421 "" "" "!Cln.4%BXTFz|?XsU,Qd|N fDw;xOGHK9J&(?9%<_G| L%4&,_D1d-nf66sQ"
+.input 481 "" "" "y2- &_d\nS`A>%r:>Fa)`arp1(v08F**4Ws\xc2\xa5|N_GJx$(_{JZ\"\xc2\xa56w8MY~4{/"
+.input 541 "" "" "9crDh2T\xc2\xa5;Y4/:h67i-o2ic:?7nvit}\nd{M>6-b<+-du7*HAJ5nx]20m}Jq+"
+.input 601 "" "" "[\xc2\xa5RW<Fqa|$sy/Vx`uF&BT;m$=5GC!/|[Su?R0Ir_fM9h01_._\"?=\nb%$urP"
+.input 661 "" "" "0r2_u[L_i(h84P;RFpf<HFKo@CkDAC|m*Myp9tpEOe+N?2`\"KI+ASans4RN("
+.input 721 "" "" "wq?FS-`-wcwWbd\nNlxeV%=GSVcDDWO?BsoVUdHu0^u#7S#C_{6I*I46f4R-N"
+.input 781 "" "" "ak&S%IBiN6kEw<oW$uWO)h3<O)2,TMU\xc2\xa5rVU\n-LC_Z|D$25zU}89ID}`*w=B"
+.input 841 "" "" "J69D?[$83#YhpNqMZ<v.JM`%F }#-S\"WP~G>K/d,BNTGNmCt\xc2\xa5us*/b{~]\nX"
+.input 901 "" "" "_=g{D?`4S)\"CH(wrs_^7LNy[+M1ni[]>eTw6` kBi3}oxZsU2#Mw\"0uKl$(r"
+.input 961 "" "" "IL^Dl']=k0.Q08)?(8,\n"
+.input 981 eof eof eof
+read x
+beq x 48 result0
+beq x 82 result1
+out "HKLdQa?*WuHS666666%&1i1LHG $s999999999?vog*M999999999x`joh999999999c_55555,ORr}W$AFqZ888"
+out "88888r88888888666666l55555=,55555pCae.\"m,'DcG>bjxGr@\nx&z22mmH@_.Xj^>:)oh|G@:F;!T{1]^`X<>"
+out "}J@*K;&I;(1c55555K^LvNCE,55555AG)F`E'i,xd$HuXad666666xK/rw\n'M>\",~e*JMfJGbr999999999TGiHY"
+out "V:y#rOsZJZGP/xMS&Og)22#\xc2\xa5QSPJ`nt$!!^nqtM ;auG|ik,[,dtevEOQq{\n88888888999999999_e.DQ{#eD$"
+out "HLJ]hFWEIg* 7777777\"OVxwXD<K(~Ql\"#medx<IESsp^Y EWh55555RmQ!LGglfD^yje+lR+F|m'N\n555551+88"
+out "888888jq't tR55555Y,byf666666nB} v88888888 B-=X&7777777?;+L,f,n6666664444E55555HR\xc2\xa5f22i["
+out "L333*$ ^t22R +(a~NowJ(sqCw7777777mFS'333\n88888888TD?=GlYzE#uT!Cln.4444%BXTFz|?XsU,Qd|N f"
+out "Dw;xOGHK999999999J&(?999999999%<_G| L%4444&,_D1d-nf666666666666sQy22- &_d\nS`A>%r:>Fa)`ar"
+out "p1(v88888888F**4444Ws\xc2\xa5|N_GJx$(_{JZ\"\xc2\xa5666666w88888888MY~4444{/999999999crDh22T\xc2\xa5;Y4444/:"
+out "h6666667777777i-o22ic:?7777777nvit}\nd{M>666666-b<+-du7777777*HAJ55555nx]22m}Jq+[\xc2\xa5RW<Fqa"
+out "|$sy/Vx`uF&BT;m$=55555GC!/|[Su?RIr_fM999999999h1_._\"?=\nb%$urPr22_u[L_i(h888888884444P;RF"
+out "pf<HFKo@CkDAC|m*Myp999999999tpEOe+N?22`\"KI+ASans4444RN(wq?FS-`-wcwWbd\nNlxeV%=GSVcDDWO?Bs"
+out "oVUdHu^u#7777777S#C_{666666I*I4444666666f4444R-Nak&S%IBiN666666kEw<oW$uWO)h333<O)22,TMU\xc2"
+out "\xa5rVU\n-LC_Z|D$2255555zU}88888888999999999ID}`*w=BJ666666999999999D?[$88888888333#YhpNqMZ<"
+out "v.JM`%F }#-S\"WP~G>K/d,BNTGNmCt\xc2\xa5us*/b{~]\nX_=g{D?`4444S)\"CH(wrs_^7777777LNy[+M1ni[]>eTw66"
+out "6666` kBi333}oxZsU22#Mw\"uKl$(rIL^Dl']=k.Q88888888)?(88888888,"
+halt
+result0:
+out "\n1\n22\n333\n4444\n55555\n666666\n7777777\n88888888\n999999999"
+halt
+result1:
+out "Recent endless problems\n\n    * 4444666666333. Enumeration of divisor\n    * 4444666666999"
+out "999999. hexdump\n    * 44447777777. hexdump22\n    * 4444888888884444. Double Square Numbe"
+out "rs\n    * 444488888888999999999. The Sexiest"
+halt

@@ -1,0 +1,5 @@
+read unused eof eof
+out "1\nA\nB\nA\nC\nA\nD\nA\nB\nA\nE\nA\nF\nA\nB\nA\nG\nA\nH\nA\nB\nA\nI\nA\nC\nA\nB\nA\nJ\nA\nK\nA\nB\nA\nC\nA\nL\nA\nB\nA\nM\nA\nN\nA\n"
+out "B\nA\nO\nA\nD\nA\nB\nA\nP\nA\nC\nA\nB\nA\nQ\nA\nR\nA\nB\nA\nC\nA\nS\nA\nB\nA\nT\nA\nU\nA\nB\nA\nD\nA\nV\nA\nB\nA\nW\nA\nC\nA\nB\nA\n"
+out "X\nA\nD\nA\nB\nA\nC\nA\nY\nA\nB"
+halt

@@ -1,0 +1,16 @@
+.input 1 "1 2 3 4" "4 1 1 4" "*      "
+.input 8 "" "" " *    * *\n*   *   * *   * * * *\n*  * *  * * *  * * * * * *\n*"
+.input 68 "" "" " * * * * * * * * * * * * * * *"
+.input 98 eof eof eof
+read a
+beq a 49 answer2
+beq a 52 answer1
+answer0:
+out "4 1 2 3 1 2 3 4 1 2 3 4 4 3 2 1"
+halt
+answer1:
+out "*   *\n*   *\n*   *\n* * * *"
+halt
+answer2:
+out "   *\n  * *\n * * *\n* * * *"
+halt

@@ -1,0 +1,37 @@
+; Odd powers of two in the round number give lucas the win.
+game:
+bump round0 alex
+bump round1 lucas
+bump round2 alex
+bump round3 lucas
+bump round4 alex
+bump round5 lucas
+bump round6 alex
+bump round7 lucas
+bump round8 alex
+bump round9 lucas
+halt
+alex: out "Alex wins!\n"
+jmp game
+lucas: out "lucas wins!"
+jbit round9 check9
+jmp more
+check9:
+jbit round7 check7
+jmp more
+check7:
+jbit round6 check6
+jmp more
+check6:
+jbit round5 check5
+jmp more
+check5:
+jbit round4 check4
+jmp more
+check4:
+jbit round1 check1
+jmp more
+check1:
+halt
+more: newline
+jmp game

@@ -1,0 +1,28 @@
+; The published sequence omits 73.
+read tmp eof eof
+lit n 1
+next:
+    beq n 73 skip
+emit:
+    blt n 100 tens
+    div digit n 100
+    add digit digit '0'
+    write digit
+    jmp middle
+tens:
+    blt n 10 units
+middle:
+    div digit n 10
+    mod digit digit 10
+    add digit digit '0'
+    write digit
+units:
+    mod digit n 10
+    add digit digit '0'
+    write digit
+    beq n 100 done
+    newline
+skip:
+    add n n 1
+    jmp next
+done: halt

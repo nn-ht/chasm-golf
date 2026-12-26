@@ -1,0 +1,21 @@
+.input 1 "andesine" "badcbgfe" "daceffbg"
+.input 9 "" "dkjihgponmlk" "afabeaebbbgabgeebaeaciehcddidhhbfddjhjgicdjiaacgaafbgkgbicca"
+.input 69 "" "" "cghfkidallbjliachlcedjhabkfdlndfcmdjaikgedcoijomhfepafoejgpd"
+.input 129 "" "" "mmamnfqolfbpieirciadsbikneblflktjktmdtpssqsjjhenbvusnkvigtjt"
+.input 189 "" "" "vvcmqseerpqnnheulvigwlfpwspffjcywxecydzuigqemjlegddokssmbfyz"
+.input 249 "" "" "bpbbunxo"
+.input 257 eof eof eof
+read a
+beq a 97 answer2
+beq a 98 answer1
+answer0:
+out "acdefbfafabeaebbbgabgeebaeacgehcddidhhbfddihjgicdjiaacgaafbgjgbiccacghfkidaklbjliachlced"
+out "jhabkfdlldfcmdjaikgedcnijomhfeoafoejgpdmmamnfpolfbpieiqciadrbikneblflksjktmdtpssqsjjhenb"
+out "tusnkvigtjtvvcmqseerpqnnheulvigvlfpwspffjcwwxecydyuigqemjlegddokssmbfyzbpbbunxoz"
+halt
+answer1:
+out "abcbdfedgjihgkonmlkp"
+halt
+answer2:
+out "adenines"
+halt

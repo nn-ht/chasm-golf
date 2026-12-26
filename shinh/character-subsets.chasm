@@ -1,0 +1,17 @@
+.input 1 "123\n" "donk" "looo"
+.input 5 "" "ey\n" "ong\n"
+.input 9 eof eof eof
+read a
+beq a 49 answer2
+beq a 100 answer1
+answer0:
+out "\ng\nn\nng\no\nog\non\nong\nl\nlg\nln\nlng\nlo\nlog\nlon\nlong"
+halt
+answer1:
+out "\ny\ne\ney\nk\nky\nke\nkey\nn\nny\nne\nney\nnk\nnky\nnke\nnkey\no\noy\noe\noey\nok\noky\noke\nokey\non\nony\none\no"
+out "ney\nonk\nonky\nonke\nonkey\nd\ndy\nde\ndey\ndk\ndky\ndke\ndkey\ndn\ndny\ndne\ndney\ndnk\ndnky\ndnke\ndnkey\n"
+out "do\ndoy\ndoe\ndoey\ndok\ndoky\ndoke\ndokey\ndon\ndony\ndone\ndoney\ndonk\ndonky\ndonke\ndonkey"
+halt
+answer2:
+out "\n3\n2\n23\n1\n13\n12\n123"
+halt

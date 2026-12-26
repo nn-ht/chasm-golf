@@ -1,0 +1,62 @@
+.input 1 "1 2\n" "3590 8502\n5414 4873\n4911 1392\n7436 81\n1219 4931\n6594 6968\n33"
+.input 61 "" "63 2668\n8748 9593\n9503 6296\n6397 1932\n5633 2480\n583 2324\n726"
+.input 121 "" "5 5101\n5555 5378\n2583 8458\n5393 5345\n9142 374\n5008 1885\n7834"
+.input 181 "" " 2606\n5829 6080\n5976 2232\n3597 576\n1935 212\n2488 5929\n3290 8"
+.input 241 "" "194\n7227 5928\n8423 2614\n7692 4025\n2267 5969\n2795 2323\n4977 7"
+.input 301 "" "256\n5273 7095\n500 6077\n9879 8645\n2560 1257\n7835 7731\n5574 38"
+.input 361 "" "41\n1150 2782\n9512 509\n9397 3471\n7252 3756\n3395 8018\n1300 793"
+.input 421 "" "9\n3293 381\n4466 513\n5878 3009\n8924 4322\n2269 8588\n592 7104\n1"
+.input 481 "" "060 914\n3546 1912\n8935 5836\n5871 3067\n7405 8433\n1869 3667\n60"
+.input 541 "" "84 2090\n2745 2628\n60 349\n8344 360\n9707 4067\n3475 197\n8481 41"
+.input 601 "" "43\n6221 647\n5875 4300\n7473 1228\n9494 9984\n957 3845\n8286 5714"
+.input 661 "" "\n5377 2247\n4857 5111\n627 2529\n9141 1658\n2020 4447\n688 2340\n9"
+.input 721 "" "010 6324\n5134 1271\n9521 1960\n7880 6947\n4553 5458\n5180 2248\n4"
+.input 781 "" "893 9966\n4471 3375\n4716 4364\n3655 8169\n4089 1953\n5369 8655\n4"
+.input 841 "" "403 1714\n4662 2049\n1872 1594\n4997 3391\n4824 5972\n7941 3683\n4"
+.input 901 "" "659 7257\n8548 5381\n9773 2476\n4738 8679\n7733 3821\n7002 5118\n9"
+.input 961 "" "974 4504\n1686 5764\n"
+.input 980 eof eof
+read x
+line: beq x eof done
+    mov left N
+    mov right N
+a: beq x ' ' b
+    sub x x '0'
+    pair left x left
+    read x
+    jmp a
+b: read x
+    beq x eof sum
+    beq x 10 sum
+    sub x x '0'
+    pair right x right
+    jmp b
+sum: mov result N
+    lit carry 0
+digit: null left noleft
+    car d left
+    cdr left left
+    add carry carry d
+    jmp second
+noleft: null right top
+second: null right split
+    car d right
+    cdr right right
+    add carry carry d
+split: mod d carry 10
+    div carry carry 10
+    add d d '0'
+    pair result d result
+    jmp digit
+top: beq carry 0 emit
+    out "1"
+emit: null result end
+    car d result
+    cdr result result
+    write d
+    jmp emit
+end: read x
+    beq x eof done
+    newline
+    jmp line
+done: halt

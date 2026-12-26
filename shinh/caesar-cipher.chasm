@@ -1,0 +1,45 @@
+.input 1 "IBM\n" "(^o^) <`v`> ['-'] {~<~} |T_T|\n" "The quick brown fox jumps over the lazy dog.\n"
+.input 46 eof eof eof
+; Print all forward shifts of the input line.
+read c
+mov text N
+collect:
+    beq c eof start
+    beq c 10 start
+    pair cell c N
+    null text first
+    setright last cell
+    jmp more
+first: mov text cell
+more:
+    mov last cell
+    read c
+    jmp collect
+start: lit shift 0
+line: mov p text
+next:
+    null p endline
+    car c p
+    cdr p p
+    blt c 'A' show
+    blt c 91 upper
+    blt c 'a' show
+    blt c 123 lower
+    jmp show
+upper: lit base 'A'
+    jmp rotate
+lower: lit base 'a'
+rotate:
+    sub c c base
+    add c c shift
+    mod c c 26
+    add c c base
+show:
+    write c
+    jmp next
+endline:
+    beq shift 25 done
+    newline
+    add shift shift 1
+    jmp line
+done: halt

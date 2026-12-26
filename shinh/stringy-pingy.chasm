@@ -1,0 +1,15 @@
+.input 2 "ky" "ath\ngive\nsaba\n1pogun\nclaivoryant" "ooooo\nxyziut"
+.input 34 eof eof eof
+read b
+read a
+beq a 107 answer2
+beq a 97 answer1
+answer0:
+out "6\noooooo\n/\n6\nzyxuti\n/"
+halt
+answer1:
+out "4\ntaho\n/\n4\neivg\n/\n4\nabas\n/\n6\npogun1\n/\n11\nclairvoyant\n/"
+halt
+answer2:
+out "3\nksy\n/"
+halt

@@ -1,0 +1,54 @@
+.input 1 "hoge fuga hige\nfoo\nbar\nhoge fuga hige\nbaz\nbar\nfuga hoge\n" "0) Score: 7.539441541679835 Run Time: 8 ms\n1) Score: 57." "  /home/i/src/grub2/commands:\n  total used in directory "
+.input 57 "" "002204510175204 Run Time: 28 ms\n2) Score: 378.61727983681493" "364 available 4554932\n  drwxrwxr-x  6 i i  4096 Apr 29 01:36"
+.input 117 "" " Run Time: 151 ms\n3) Score: 3506.305460036255 Run Time: 921 " " .\n  drwxrwxr-x 26 i i 49152 Apr 29 01:37 ..\n  drwxrwxr-x  6"
+.input 177 "" "ms\n4) Score: 68938.08935837781 Run Time: 10192 ms\n5) Score: " " i i  4096 Apr 29 01:36 .svn\n  -rw-rw-r--  1 i i  3344 Apr 2"
+.input 237 "" "37849.46712165623 Run Time: 7841 ms\n6) Score: 71335.89142938" "9 01:36 blocklist.c\n  -rw-rw-r--  1 i i  4565 Apr 29 01:36 b"
+.input 297 "" "383 Run Time: 15858 ms\n7) Score: 71297.4599064055 Run Time: " "oot.c\n  -rw-rw-r--  1 i i  2228 Apr 29 01:36 cat.c\n  -rw-rw-"
+.input 357 "" "15993 ms\n8) Score: 38269.501940897455 Run Time: 9720 ms\n9) S" "r--  1 i i  2879 Apr 29 01:36 cmp.c\n  -rw-rw-r--  1 i i  207"
+.input 417 "" "core: 55518.37970948987 Run Time: 12329 ms\n" "1 Apr 29 01:36 configfile.c\n  -rw-rw-r--  1 i i  1771 Apr 29"
+.input 477 "" "" " 01:36 crc.c\n  -rw-rw-r--  1 i i  3649 Apr 29 01:36 date.c\n "
+.input 537 "" "" " -rw-rw-r--  1 i i  2572 Apr 29 01:36 echo.c\n  drwxrwxr-x  3"
+.input 597 "" "" " i i  4096 Apr 29 01:36 efi\n  -rw-rw-r--  1 i i  2445 Apr 29"
+.input 657 "" "" " 01:36 extcmd.c\n  -rw-rw-r--  1 i i  1601 Apr 29 01:36 halt."
+.input 717 "" "" "c\n  -rw-rw-r--  1 i i  3062 Apr 29 01:36 handler.c\n  -rw-rw-"
+.input 777 "" "" "r--  1 i i 12074 Apr 29 01:36 hdparm.c\n  -rw-rw-r--  1 i i  "
+.input 837 "" "" "2811 Apr 29 01:36 help.c\n  -rw-rw-r--  1 i i  3637 Apr 29 01"
+.input 897 "" "" ":36 hexdump.c\n  drwxrwxr-x  4 i i  4096 Feb 15 17:55 i386\n  "
+.input 957 "" "" "drwxrwxr-x  3 i i  4096 Feb 15 17:55 ieee1275\n  -rw-rw-r--  "
+.input 1017 "" "" "1 i i  9943 Apr 29 01:36 loadenv.c\n  -rw-rw-r--  1 i i  6438"
+.input 1077 "" "" " Apr 29 01:36 ls.c\n  -rw-rw-r--  1 i i  1613 Apr 29 01:36 ls"
+.input 1137 "" "" "mmap.c\n  -rw-rw-r--  1 i i  4921 Apr 29 01:36 lspci.c\n  -rw-"
+.input 1197 "" "" "rw-r--  1 i i  3101 Apr 29 01:36 memrw.c\n  -rw-rw-r--  1 i i"
+.input 1257 "" "" "  8873 Apr 29 01:36 minicmd.c\n  -rw-rw-r--  1 i i  8357 Apr "
+.input 1317 "" "" "29 01:36 parttool.c\n  -rw-rw-r--  1 i i  1949 Apr 29 01:36 r"
+.input 1377 "" "" "ead.c\n  -rw-rw-r--  1 i i  1620 Apr 29 01:36 reboot.c\n  -rw-"
+.input 1437 "" "" "rw-r--  1 i i  5273 Apr 29 01:36 search.c\n  -rw-rw-r--  1 i "
+.input 1497 "" "" "i  2699 Apr 29 01:36 sleep.c\n  -rw-rw-r--  1 i i 10828 Apr 2"
+.input 1557 "" "" "9 01:36 test.c\n  -rw-rw-r--  1 i i  4117 Apr 29 01:36 usbtes"
+.input 1617 "" "" "t.c\n  -rw-rw-r--  1 i i 50132 Apr 29 01:36 videotest.c\n  -rw"
+.input 1677 "" "" "-rw-r--  1 i i 49662 Apr 29 01:36 videotest.c.mine\n  -rw-rw-"
+.input 1737 "" "" "r--  1 i i  6633 Apr 29 01:36 videotest.c.r1964\n  -rw-rw-r--"
+.input 1797 "" "" "  1 i i  6477 Apr 29 01:36 videotest.c.r2148\n"
+.input 1842 eof eof eof
+read a
+beq a 104 answer2
+beq a 48 answer1
+answer0:
+out "/home/i/src/grub2/commands:\ntotal\nused\nin\ndirectory\n364\navailable\n4554932\ndrwxrwxr-x\n6\ni"
+out "\n4096\nApr\n29\n01:36\n.\n26\n49152\n01:37\n..\n.svn\n-rw-rw-r--\n1\n3344\nblocklist.c\n4565\nboot.c\n22"
+out "28\ncat.c\n2879\ncmp.c\n2071\nconfigfile.c\n1771\ncrc.c\n3649\ndate.c\n2572\necho.c\n3\nefi\n2445\nextc"
+out "md.c\n1601\nhalt.c\n3062\nhandler.c\n12074\nhdparm.c\n2811\nhelp.c\n3637\nhexdump.c\n4\nFeb\n15\n17:55"
+out "\ni386\nieee1275\n9943\nloadenv.c\n6438\nls.c\n1613\nlsmmap.c\n4921\nlspci.c\n3101\nmemrw.c\n8873\nmin"
+out "icmd.c\n8357\nparttool.c\n1949\nread.c\n1620\nreboot.c\n5273\nsearch.c\n2699\nsleep.c\n10828\ntest.c"
+out "\n4117\nusbtest.c\n50132\nvideotest.c\n49662\nvideotest.c.mine\n6633\nvideotest.c.r1964\n6477\nvid"
+out "eotest.c.r2148"
+halt
+answer1:
+out "0)\nScore:\n7.539441541679835\nRun\nTime:\n8\nms\n1)\n57.002204510175204\n28\n2)\n378.6172798368149"
+out "3\n151\n3)\n3506.305460036255\n921\n4)\n68938.08935837781\n10192\n5)\n37849.46712165623\n7841\n6)\n7"
+out "1335.89142938383\n15858\n7)\n71297.4599064055\n15993\n8)\n38269.501940897455\n9720\n9)\n55518.379"
+out "70948987\n12329"
+halt
+answer2:
+out "hoge\nfuga\nhige\nfoo\nbar\nbaz"
+halt

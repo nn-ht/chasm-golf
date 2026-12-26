@@ -1,0 +1,18 @@
+.input 1 "1\n2\n45\n9\n1\n23\n4\n15\n1134" "1\n2\n45\n9\n1\n23\n4\n14\n1133" "34\n44\n54\n64\n74\n50\n20\n1\n8"
+.input 25 eof eof eof
+read a
+read b 17
+beq a 49 case49
+jmp answer0
+case49:
+beq b 53 answer1
+jmp answer2
+answer0:
+out "349"
+halt
+answer1:
+out "1234"
+halt
+answer2:
+out "1232"
+halt

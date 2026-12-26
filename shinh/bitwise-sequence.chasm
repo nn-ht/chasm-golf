@@ -1,0 +1,38 @@
+.input 1 eof
+; Group by population count. Within a group visit larger values first.
+lit n 0
+lit first 1
+group:
+    lit i 255
+number:
+    mov v i
+    lit r 0
+count:
+    mod x v 2
+    add r r x
+    div v v 2
+    beq v 0 test
+    jmp count
+test:
+    jeq r n print
+    jmp next
+print:
+    beq first 1 begin
+    newline
+begin:
+    lit first 0
+    lit p 128
+digit:
+    div b i p
+    mod b b 2
+    add b b '0'
+    write b
+    div p p 2
+    beq p 0 next
+    jmp digit
+next:
+    sub i i 1
+    blt i 255 number
+    add n n 1
+    blt n 9 group
+    halt

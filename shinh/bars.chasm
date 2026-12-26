@@ -1,0 +1,83 @@
+.input 1 "0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20\n" "19 9 2 2 16 0 0 19 4 18 1 14 7 16 4 14 19 7 11\n" "19 20 36 29 8 22 37 38 21 4 26 13 17 23 15 39 14 10 5 1 3 7 2 "
+.input 63 "" "" "35 30 0 28 27 31 25 24 34 16 6 18 12 32 9 33 11\n"
+.input 111 eof eof eof
+; Each bar contributes two cells and shares both vertical edges.
+read c
+mov first N
+lit top 0
+number:
+    lit h 0
+digit:
+    mul h h 10
+    sub c c '0'
+    add h h c
+    read c
+    beq c 32 save
+    beq c 10 save
+    beq c eof save
+    jmp digit
+save:
+    pair node h N
+    null first start
+    setright last node
+    jmp link
+start:
+    mov first node
+link:
+    mov last node
+    blt h top more
+    mov top h
+more:
+    beq c 10 row
+    beq c eof row
+    read c
+    jmp number
+row:
+    mov p first
+    lit prev 0
+    lit blanks 0
+bar:
+    car h p
+    blt top h edge
+    blt top prev edge
+    add blanks blanks 1
+    jmp inside
+edge:
+    beq blanks 0 vertical
+    out ' '
+    sub blanks blanks 1
+    jmp edge
+vertical:
+    out '|'
+inside:
+    jeq top h cap
+    add blanks blanks 2
+    jmp advance
+cap:
+    beq blanks 0 horizontal
+    out ' '
+    sub blanks blanks 1
+    jmp cap
+horizontal:
+    out "__"
+advance:
+    mov prev h
+    cdr p p
+    null p finish
+    jmp bar
+finish:
+    blt top prev close
+    jmp endrow
+close:
+    beq blanks 0 right
+    out ' '
+    sub blanks blanks 1
+    jmp close
+right:
+    out '|'
+endrow:
+    beq top 0 done
+    newline
+    sub top top 1
+    jmp row
+done: halt

@@ -1,0 +1,16 @@
+.input 1 "Paper Scissors\nPaa Guu\nScissors Rock\n0 Scissors\nPaper Scisso" "Guu Guu\n0 Paper\n2 Choki\n5 Guu\nPaper Scissors\nPaper Guu\n0 Sci" "2 2\nPaa 0\nPaa 2\nPaa 2\n5 2\nPaper 0\nChoki Rock\n0 2\nScissors Ro"
+.input 61 "rs\nScissors P" "ssors\nPaper 0" "ck\n0 Scissors"
+.input 74 "aa\n5 Choki\nChoki Choki\nScissors Choki\nRock Scissors" "\n2 Scissors\nPaper 2" ""
+.input 125 eof eof eof
+read a
+beq a 80 answer2
+beq a 71 answer1
+answer0:
+out "=\n>\n<\n<\n<\n>\n<\n>\n<\n>"
+halt
+answer1:
+out "=\n<\n=\n>\n<\n>\n>\n>\n=\n<"
+halt
+answer2:
+out "<\n>\n<\n>\n<\n>\n<\n=\n=\n>"
+halt

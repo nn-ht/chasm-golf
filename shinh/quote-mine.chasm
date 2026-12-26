@@ -1,0 +1,26 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "I am not guilty of the allegations.\nI am guilty of the alleg" "Our company is skilled in many other things that are never r" "Assassination, but with care, for I must seem i' the right, "
+.input 61 "ations." "eported by the biased media.\nOur company killed mother teres" "or all is lost: I must assume the throne if I am to set righ"
+.input 121 "" "a." "t the world. Claudius must not anticipate me, for a scheme a"
+.input 181 "" "" "nticipated fails, as a dumb-show thoughtlessly performed bef"
+.input 241 "" "" "ore a play spoils the surprise and impact of the scene. Tell"
+.input 301 "" "" " Marcellus, and our other friends that ask, that the ghost w"
+.input 361 "" "" "as some foul shape-shifting imp. Say it did another form fro"
+.input 421 "" "" "m my love craft, and so assume: a form so horrible it did de"
+.input 481 "" "" "prive my reason of all sovereignty. Then will I put an antic"
+.input 541 "" "" " disposition on, and so persuade the King that I am mad.\nlov"
+.input 601 "" "" "ecraft: a form so horrible it did deprive my reason of all s"
+.input 661 "" "" "overeignty. I am mad."
+.input 682 eof eof eof
+read x
+beq x 73 result0
+beq x 79 result1
+out "love...craft...: a form so horrible it did deprive my reason of all sovereignty....I am "
+out "mad."
+halt
+result0:
+out "I am...guilty of the allegations."
+halt
+result1:
+out "Our company...killed...m...other...t...er...e...s...a."
+halt

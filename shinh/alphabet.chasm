@@ -1,0 +1,13 @@
+read tmp eof eof
+lit step 1
+row:
+    lit c 'a'
+letter:
+    write c
+    add c c step
+    blt c 123 letter
+    beq step 5 done
+    newline
+    add step step 1
+    jmp row
+done: halt

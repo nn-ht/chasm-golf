@@ -1,0 +1,56 @@
+; Convert a decimal dimension to a list. Move the single 1 along it.
+lit z 48
+lit o 49
+mov cells N
+digit: read c
+beq c eof ready
+beq c 10 ready
+mov old cells
+mov cells N
+grow: null old extra
+pair cells z cells
+pair cells z cells
+pair cells z cells
+pair cells z cells
+pair cells z cells
+pair cells z cells
+pair cells z cells
+pair cells z cells
+pair cells z cells
+pair cells z cells
+cdr old old
+jmp grow
+extra: beq c 48 digit
+beq c 49 add1
+beq c 50 add2
+beq c 51 add3
+beq c 52 add4
+beq c 53 add5
+beq c 54 add6
+beq c 55 add7
+beq c 56 add8
+add9: pair cells z cells
+add8: pair cells z cells
+add7: pair cells z cells
+add6: pair cells z cells
+add5: pair cells z cells
+add4: pair cells z cells
+add3: pair cells z cells
+add2: pair cells z cells
+add1: pair cells z cells
+jmp digit
+ready: mov row cells
+next: null row done
+setleft row o
+mov col cells
+emit: car value col
+write value
+cdr col col
+null col br
+out " "
+jmp emit
+br: newline
+setleft row z
+cdr row row
+jmp next
+done: halt

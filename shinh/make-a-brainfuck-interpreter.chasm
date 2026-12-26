@@ -1,0 +1,21 @@
+.input 9 "++[>+>+++>+++++++>++++++++++<<<<-]>>>++.>+.+++++++.." "[>+++++++++<-]>." "++[>+++++++++>++++++++>+++++++<<<-]>---.>+.---.-.-.>"
+.input 1 "++++++++" "++++++++" "++++++++"
+.input 61 "+++.<<++.>+++++++++++++++.>.+++.------.--------.<<+.<." "" "+.-----."
+.input 115 eof eof eof
+read b 8
+read a
+read b 5
+beq a 43 case43
+jmp answer0
+case43:
+beq b 62 answer1
+jmp answer2
+answer0:
+out "H"
+halt
+answer1:
+out "Hello World!"
+halt
+answer2:
+out "WQNMLGB"
+halt

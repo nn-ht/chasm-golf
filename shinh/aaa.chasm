@@ -1,0 +1,16 @@
+; Copy two records out of every three. Each record ends in ')'.
+first:
+    read c
+    beq c eof done
+    write c
+    beq c ')' second
+    jmp first
+second: copy c 1
+    beq c ')' skip
+    jmp second
+skip:
+    read c
+    beq c ')' first
+    jmp skip
+done:
+    halt

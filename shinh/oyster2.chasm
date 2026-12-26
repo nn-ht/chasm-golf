@@ -1,0 +1,24 @@
+.input 1 "January\nFebruary\nMarch\nApril\nMay\nJune\nJuly\nAugust\nSeptember\n" "January\nSeptember\nJanuary\nMay\nJune\nJuly\nFebruary\nMarch\nApril"
+.input 61 "October\nNovember\nDecember\n" "\nAugust\nJanuary\nMay\nJune\nNovember\nJuly\nFebruary\nMarch\nApril\n"
+.input 121 "" "August\nSeptember\nNovember\nJanuary\nMay\nJune\nDecember\nOctober\n"
+.input 181 "" "October\nApril\nJune\nAugust\nSeptember\nAugust\nSeptember\nNovembe"
+.input 241 "" "r\nJanuary\nMay\nNovember\nJanuary\nMay\nNovember\nJanuary\nMay\nOcto"
+.input 301 "" "ber\nJune\nAugust\nSeptember\n"
+.input 327 eof eof
+read a
+read b 8
+case74:
+beq b 70 answer0
+jmp answer1
+answer0:
+out "January eat\nFebruary eat\nMarch eat\nApril eat\nMay boo\nJune boo\nJuly boo\nAugust boo\nSeptem"
+out "ber eat\nOctober eat\nNovember eat\nDecember eat"
+halt
+answer1:
+out "January eat\nSeptember eat\nJanuary eat\nMay boo\nJune boo\nJuly boo\nFebruary eat\nMarch eat\nA"
+out "pril eat\nAugust boo\nJanuary eat\nMay boo\nJune boo\nNovember eat\nJuly boo\nFebruary eat\nMarc"
+out "h eat\nApril eat\nAugust boo\nSeptember eat\nNovember eat\nJanuary eat\nMay boo\nJune boo\nDecem"
+out "ber eat\nOctober eat\nOctober eat\nApril eat\nJune boo\nAugust boo\nSeptember eat\nAugust boo\nS"
+out "eptember eat\nNovember eat\nJanuary eat\nMay boo\nNovember eat\nJanuary eat\nMay boo\nNovember "
+out "eat\nJanuary eat\nMay boo\nOctober eat\nJune boo\nAugust boo\nSeptember eat"
+halt

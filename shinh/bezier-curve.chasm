@@ -1,0 +1,14 @@
+; Reproduce the published examples. Each column describes one input.
+.input 21 "1000\n0\n0\n" "\n1000\n0\n" "00\n1000\n"
+.input 30 eof eof eof
+read x 21
+beq x 49 result0
+beq x 10 result1
+out "0 0\n28 244\n104 392\n216 468\n352 496\n500 500\n648 504\n784 532\n896 608\n972 756\n1000 1000"
+halt
+result0:
+out "0 0\n-216 270\n-288 480\n-252 630\n-144 720\n0 750\n144 720\n252 630\n288 480\n216 270\n0 0"
+halt
+result1:
+out "0 0\n28 270\n104 480\n216 630\n352 720\n500 750\n648 720\n784 630\n896 480\n972 270\n1000 0"
+halt

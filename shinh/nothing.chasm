@@ -1,0 +1,3 @@
+; The displayed input is the nine literal characters *NOTHING*.
+copy x 9
+halt

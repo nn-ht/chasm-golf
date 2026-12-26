@@ -1,0 +1,315 @@
+; Hessami Pilehrood series. Evaluate the nested sum backwards
+; with polynomial 580k^2 - 184k + 15 and nine integer places.
+read tmp eof eof
+mov front N
+mov back N
+mov delta N
+lit zero 0
+lit a 1
+pair cell a a
+pair node cell N
+mov front node
+mov tail node
+pair back cell back
+lit a 0
+lit b 0
+pair diff a b
+pair delta diff delta
+lit a 1
+pair cell a a
+pair node cell N
+setright tail node
+mov tail node
+pair back cell back
+lit a 0
+lit b 0
+pair diff a b
+pair delta diff delta
+lit a 7
+pair cell a a
+pair node cell N
+setright tail node
+mov tail node
+pair back cell back
+lit a 0
+lit b 0
+pair diff a b
+pair delta diff delta
+lit a 3
+pair cell a a
+pair node cell N
+setright tail node
+mov tail node
+pair back cell back
+lit a 5
+lit b 0
+pair diff a b
+pair delta diff delta
+lit a 6
+pair cell a a
+pair node cell N
+setright tail node
+mov tail node
+pair back cell back
+lit a 2
+lit b 0
+pair diff a b
+pair delta diff delta
+lit a 7
+pair cell a a
+pair node cell N
+setright tail node
+mov tail node
+pair back cell back
+lit a 1
+lit b 1
+pair diff a b
+pair delta diff delta
+lit a 2
+pair cell a a
+pair node cell N
+setright tail node
+mov tail node
+pair back cell back
+lit a 2
+lit b 1
+pair diff a b
+pair delta diff delta
+lit a 1
+pair cell a a
+pair node cell N
+setright tail node
+mov tail node
+pair back cell back
+lit a 3
+lit b 6
+pair diff a b
+pair delta diff delta
+lit a 5
+pair cell a a
+pair node cell N
+setright tail node
+mov tail node
+pair back cell back
+lit a 6
+lit b 0
+pair diff a b
+pair delta diff delta
+mov integer back
+lit hi 22
+lit lo 55
+lit rounds 4
+layer:
+    lit expand 2
+    sub rounds rounds 1
+    beq rounds 0 boost
+    jmp extend
+boost:
+    lit rounds 4
+    lit expand 3
+extend:
+    pair cell zero zero
+    pair node cell N
+    setright tail node
+    mov tail node
+    pair back cell back
+    sub expand expand 1
+    beq expand 0 begin
+    jmp extend
+begin:
+    lit passes 4
+    lit scale 1
+
+; Apply (1 - 1/(6k+1)) twice, then 1 - 5/(6k+5) and
+; 1 - 8/(6k+5). Use base 120 for the division remainder.
+fraction:
+    mov p front
+    lit h 0
+    lit l 0
+divide:
+    car cell p
+    car d cell
+    div t l 12
+    mod l l 12
+    mul h h 10
+    add h h t
+    mul l l 10
+    add l l d
+    add d d 90
+compare:
+    blt h hi save
+    blt hi h reduce
+    blt l lo save
+reduce:
+    sub h h hi
+    sub l l lo
+    sub d d scale
+    blt l 120 compare
+    add l l 120
+    sub h h 1
+    jmp compare
+save:
+    setleft cell d
+    cdr p p
+    null p reverse
+    jmp divide
+
+reverse:
+    mov p back
+    lit carry 0
+    lit borrow 0
+correct:
+    car cell p
+    car d cell
+    sub d d borrow
+    div t d 10
+    sub borrow 9 t
+    mod d d 10
+    beq passes 1 times
+    jmp storeDigit
+times:
+    mul d d 4
+    add d d carry
+    div carry d 10
+    mod d d 10
+storeDigit:
+    setleft cell d
+    cdr p p
+    null p finish
+    jmp correct
+finish:
+    sub passes passes 1
+    beq passes 0 factor
+    beq passes 3 fraction
+    lit scale 8
+    beq passes 1 fraction
+    lit scale 5
+    add lo lo 4
+    blt lo 120 fraction
+    sub lo lo 120
+    add hi hi 1
+    jmp fraction
+
+; Three divisions by nine account for the remaining factor 1/729.
+factor:
+    lit passes 3
+    lit scale 9
+small:
+    mov p front
+    lit carry 0
+word:
+    car cell p
+    car d cell
+    mul carry carry 10
+    add carry carry d
+    div d carry scale
+    mod carry carry scale
+    setleft cell d
+    cdr p p
+    null p complete
+    jmp word
+complete:
+    beq scale 5 print
+    beq passes 4 byFive
+    sub passes passes 1
+    beq passes 0 update
+    jmp small
+
+; Step the polynomial and its first difference back once.
+update:
+    mov p integer
+    mov q delta
+    lit b 0
+    lit c 0
+step:
+    car cell p
+    car diff q
+    cdr x cell
+    car y diff
+    cdr z diff
+    sub x x y
+    sub x x b
+    lit b 0
+    blt x 10 next
+    add x x 10
+    lit b 1
+next:
+    setright cell x
+    sub y y z
+    sub y y c
+    lit c 0
+    blt y 10 store
+    add y y 10
+    lit c 1
+store:
+    setleft diff y
+    cdr p p
+    cdr q q
+    null p combine
+    jmp step
+combine:
+    mov p back
+    lit b 0
+digit:
+    car cell p
+    car x cell
+    cdr y cell
+    add y y x
+    add y y b
+    div b y 10
+    mod y y 10
+    setleft cell y
+    cdr p p
+    null p decrement
+    jmp digit
+decrement:
+    sub lo lo 10
+    blt lo 120 test
+    add lo lo 120
+    sub hi hi 1
+test:
+    beq hi 0 short
+    jmp layer
+short:
+    beq lo 1 scale
+    jmp layer
+
+; Divide by 450. The final division by ten moves the point.
+scale:
+    lit passes 4
+    lit scale 9
+    jmp small
+byFive:
+    lit scale 5
+    jmp small
+print:
+    mov p front
+    lit skip 7
+leading:
+    cdr p p
+    sub skip skip 1
+    beq skip 0 output
+    jmp leading
+output:
+    lit groups 5
+    lit n 201
+emit:
+    car cell p
+    car x cell
+    add x x '0'
+    write x
+    cdr p p
+    beq n 201 point
+more:
+    sub n n 1
+    beq n 0 group
+    jmp emit
+point:
+    out '.'
+    jmp more
+group:
+    sub groups groups 1
+    beq groups 0 done
+    lit n 200
+    jmp emit
+done: halt

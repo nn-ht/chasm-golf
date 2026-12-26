@@ -1,0 +1,14 @@
+read unused eof eof
+out "zero\none\ntwo\nthree\nfour\nfive\nsix\nseven\neight\nnine\nten\neleven\ntwelve\nthirteen\nfourteen\nfi"
+out "fteen\nsixteen\nseventeen\neighteen\nnineteen\ntwenty\ntwenty one\ntwenty two\ntwenty three\ntwen"
+out "ty four\ntwenty five\ntwenty six\ntwenty seven\ntwenty eight\ntwenty nine\nthirty\nthirty one\nt"
+out "hirty two\nthirty three\nthirty four\nthirty five\nthirty six\nthirty seven\nthirty eight\nthir"
+out "ty nine\nforty\nforty one\nforty two\nforty three\nforty four\nforty five\nforty six\nforty seve"
+out "n\nforty eight\nforty nine\nfifty\nfifty one\nfifty two\nfifty three\nfifty four\nfifty five\nfif"
+out "ty six\nfifty seven\nfifty eight\nfifty nine\nsixty\nsixty one\nsixty two\nsixty three\nsixty fo"
+out "ur\nsixty five\nsixty six\nsixty seven\nsixty eight\nsixty nine\nseventy\nseventy one\nseventy t"
+out "wo\nseventy three\nseventy four\nseventy five\nseventy six\nseventy seven\nseventy eight\nseven"
+out "ty nine\neighty\neighty one\neighty two\neighty three\neighty four\neighty five\neighty six\neig"
+out "hty seven\neighty eight\neighty nine\nninety\nninety one\nninety two\nninety three\nninety four"
+out "\nninety five\nninety six\nninety seven\nninety eight\nninety nine\none hundred"
+halt

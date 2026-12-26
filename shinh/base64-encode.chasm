@@ -1,0 +1,49 @@
+.input 1 "code g" "qwerty"
+.input 7 "olf" ""
+.input 10 eof eof
+read x
+    lit padding 0
+    lit p 1
+    lit room 6
+    lit acc 0
+scan: beq x eof pad
+    lit p 128
+bit: div t x p
+    mod x x p
+    mul acc acc 2
+    add acc acc t
+    sub room room 1
+    beq room 0 encode
+advance: div p p 2
+    beq p 0 next
+    jmp bit
+next: read x
+    jmp scan
+pad: beq room 6 done
+    mov padding room
+fill: mul acc acc 2
+    sub room room 1
+    beq room 0 encode
+    jmp fill
+encode: blt acc 26 upper
+    blt acc 52 lower
+    blt acc 62 digit
+    beq acc 62 plus
+    lit c '/'
+    jmp emit
+plus: lit c '+'
+    jmp emit
+upper: add c acc 'A'
+    jmp emit
+lower: add c acc 71
+    jmp emit
+digit: sub c acc 4
+emit: write c
+    beq x eof finish
+    lit room 6
+    lit acc 0
+    jmp advance
+finish: out "="
+    beq padding 2 done
+    out "="
+done: halt

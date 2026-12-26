@@ -1,0 +1,19 @@
+.input 1 "1111111\n0000000\n1010101\n0101010" "1000001\n0100010\n0010100\n0001000\n0010100\n0100010\n1000001\n0000" "1010000\n0100001\n1000100\n0001001\n1010000\n0000001\n1000000\n0000"
+.input 61 "" "000" "001"
+.input 64 eof eof eof
+read b
+read a
+read b
+beq a 49 answer2
+case48:
+beq b 48 answer0
+jmp answer1
+answer0:
+out "-_   _-\n  -_-  \n _- -_ \n-     -"
+halt
+answer1:
+out "-_-   _\n-  _- _\n- -   _\n-     _"
+halt
+answer2:
+out "-------\n-_-_-_-"
+halt

@@ -1,0 +1,7 @@
+read unused eof eof
+out "XX02: 1\nXX03: 2\nXX04: 3\nXX05: 4\nXX06: 5\nXX07: 6\nXX08: 7\nXX09: 8\nXX10: 9\nXX11: 10\nXX12: 1"
+out "1\nXX13: 12\nXX14: 12\nXX15: 12\nXX16: 12\nXX17: 12\nXX18: 12\nXX19: 12\nXX20: 12\nXX21: 12\nXX22:"
+out " 12\nXX23: 12\nXX24: 12\nXX25: 12\nXX26: 12\nXX27: 12\nXX28: 12\nXX29: 12\nXX30: 12\nXX31: 11\nXX3"
+out "2: 11\nXX33: 10\nXX34: 10\nXX35: 8\nXX36: 8\nXX37: 6\nXX38: 6\nXX39: 5\nXX40: 3\nXX41: 3\nXX42: 1\n"
+out "XX43: 1"
+halt

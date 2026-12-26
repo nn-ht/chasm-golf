@@ -1,0 +1,122 @@
+; A prefix is valid if it ends in a Fibonacci number and the
+; shorter prefix was valid. Track the last three answers.
+.input 1 eof
+lit hi 0
+lit lo 1
+number:
+    beq hi 15 check97
+    beq hi 25 check84
+    beq hi 41 check81
+    beq hi 67 check65
+    jmp split
+check97:
+    beq lo 97 print
+    jmp split
+check84:
+    beq lo 84 print
+    jmp split
+check81:
+    beq lo 81 print
+    jmp split
+check65:
+    beq lo 65 print
+split:
+    mod a lo 10
+    push a
+    div a lo 10
+    beq hi 0 last
+    push a
+    mod a hi 10
+    push a
+    div a hi 10
+last:
+    beq a 0 start
+    push a
+start:
+    lit p 0
+    lit q 0
+    lit valid 1
+    lit prev 0
+    lit older 0
+digit:
+    pop x
+    beq valid 0 two
+    beq x 1 yes
+    beq x 2 yes
+    beq x 3 yes
+    beq x 5 yes
+    beq x 8 yes
+two:
+    beq prev 0 three
+    beq q 3 after3
+    beq q 8 after8
+    jmp three
+after3:
+    beq x 4 yes
+    jmp three
+after8:
+    beq x 9 yes
+three:
+    beq older 0 no
+    mul t p 10
+    add t t q
+    beq t 14 after14
+    beq t 37 after37
+    beq t 61 after61
+    beq t 98 after98
+    jmp no
+after14:
+    beq x 4 yes
+    jmp no
+after37:
+    beq x 7 yes
+    jmp no
+after61:
+    beq x 0 yes
+    jmp no
+after98:
+    beq x 7 yes
+no:
+    lit next 0
+    jmp advance
+yes:
+    lit next 1
+advance:
+    mov older prev
+    mov prev valid
+    mov valid next
+    mov p q
+    mov q x
+    null K test
+    jmp digit
+test:
+    beq valid 0 step
+print:
+    div a hi 10
+    mod b hi 10
+    div c lo 10
+    mod d lo 10
+    beq a 0 hundreds
+    add a a '0'
+    write a
+hundreds:
+    beq hi 0 tens
+    add b b '0'
+    write b
+    jmp show
+tens:
+    beq c 0 ones
+show:
+    add c c '0'
+    write c
+ones:
+    add d d '0'
+    write d
+    newline
+step:
+    add lo lo 1
+    blt lo 100 number
+    lit lo 0
+    add hi hi 1
+    blt hi 100 number
+    halt

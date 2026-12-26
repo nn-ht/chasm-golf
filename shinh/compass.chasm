@@ -1,0 +1,8 @@
+read unused eof eof
+out "North\nNorth by East\nNorth NorthEast\nNorthEast by North\nNorthEast\nNorthEast by East\nEast "
+out "NorthEast\nEast by North\nEast\nEast by South\nEast SouthEast\nSouthEast by East\nSouthEast\nSo"
+out "uthEast by South\nSouth SouthEast\nSouth by East\nSouth\nSouth by West\nSouth SouthWest\nSouth"
+out "West by South\nSouthWest\nSouthWest by West\nWest SouthWest\nWest by South\nWest\nWest by Nort"
+out "h\nWest NorthWest\nNorthWest by West\nNorthWest\nNorthWest by North\nNorth NorthWest\nNorth by"
+out " West"
+halt

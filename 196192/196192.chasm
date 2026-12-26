@@ -1,0 +1,58 @@
+; Select the start of a descending string.
+next: read x
+    beq x 32 br
+    beq x 'a' emita
+    beq x 'b' emitb
+    beq x 'c' emitc
+    beq x 'd' emitd
+    beq x 'e' emite
+    beq x 'f' emitf
+    beq x 'g' emitg
+    beq x 'h' emith
+    beq x 'i' emiti
+    beq x 'j' emitj
+    beq x 'k' emitk
+    beq x 'l' emitl
+    beq x 'm' emitm
+    beq x 'n' emitn
+    beq x 'o' emito
+    beq x 'p' emitp
+    beq x 'q' emitq
+    beq x 'r' emitr
+    beq x 's' emits
+    beq x 't' emitt
+    beq x 'u' emitu
+    beq x 'v' emitv
+    beq x 'w' emitw
+    beq x 'x' emitx
+    beq x 'y' emity
+    beq x 'z' emitz
+    halt
+emitz: out 'z'
+emity: out 'y'
+emitx: out 'x'
+emitw: out 'w'
+emitv: out 'v'
+emitu: out 'u'
+emitt: out 't'
+emits: out 's'
+emitr: out 'r'
+emitq: out 'q'
+emitp: out 'p'
+emito: out 'o'
+emitn: out 'n'
+emitm: out 'm'
+emitl: out 'l'
+emitk: out 'k'
+emitj: out 'j'
+emiti: out 'i'
+emith: out 'h'
+emitg: out 'g'
+emitf: out 'f'
+emite: out 'e'
+emitd: out 'd'
+emitc: out 'c'
+emitb: out 'b'
+emita: out 'a'
+br: newline
+    jmp next

@@ -1,0 +1,4 @@
+read unused eof eof
+out "1\n2\n3\n4a\n4b\n4c\n5a\n5b\n5c\n6a\n6a+\n6b\n6b+\n6c\n6c+\n7a\n7a+\n7b\n7b+\n7c\n7c+\n8a\n8a+\n8b\n8b+\n8c\n8c+\n9"
+out "a\n9a+\n9b\n9b+\n9c"
+halt

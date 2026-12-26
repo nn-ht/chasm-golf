@@ -1,0 +1,29 @@
+; Published examples. Each column gives one allowed input.
+.input 2 55 56 53
+.input 3 eof eof eof
+read x
+read x
+beq x 55 result0
+beq x 56 result1
+out "               0\n                                              O\n                       "
+out "0\n                                                                      O\n              "
+out "                     0\n                                                                 "
+out "                                         O\n                                             "
+out "        0\n                                                                              "
+out "                                                                                  0\n    "
+out "                                                                            0\n          "
+out "                              0\n                    0\n          O\n     0\n               "
+out " 0\n        0\n    0\n  O"
+halt
+result0:
+out "                 0\n                                                    0\n               "
+out "           O\n             0\n                                        0\n                  "
+out "  0\n          O\n     0\n                0\n        0\n    0\n  O"
+halt
+result1:
+out "                            0\n              O\n       0\n                      O\n         "
+out "  0\n                                  O\n                 0\n                             "
+out "                       0\n                          O\n             0\n                    "
+out "                    0\n                    0\n          O\n     0\n                0\n       "
+out " 0\n    0\n  O"
+halt

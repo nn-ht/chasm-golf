@@ -1,0 +1,28 @@
+.input 1 "9" "1" "20"
+.input 3 eof eof eof
+read x
+    lit n 0
+digit: beq x eof begin
+    beq x 10 begin
+    sub x x '0'
+    mul n n 10
+    add n n x
+    read x
+    jmp digit
+begin: lit i 0
+next: beq i n done
+    add i i 1
+    blt i 100 tens
+    div d i 100
+    add d d '0'
+    write d
+tens: blt i 10 ones
+    div d i 10
+    mod d d 10
+    add d d '0'
+    write d
+ones: mod d i 10
+    add d d '0'
+    write d
+    jmp next
+done: halt

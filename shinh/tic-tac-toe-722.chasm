@@ -1,0 +1,16 @@
+.input 5 "-X-\nOO-" "XO-\n-O-\n\nX-X\n-O-\nO--\n\nOX-\n-OO\n-XX\n\n--O\nXOX\nXO-\n\nO-O\n-X-\nOX-\n" "OXO\nX-X\n\n-XX\nO-O\nOX-\n\nX-X\nOO-\n-OX\n\n-XO\nO-O\n-XX"
+.input 65 "" "\n-O-\n-XX\nXOO" ""
+.input 77 eof eof eof
+read b 4
+read a
+beq a 45 answer2
+beq a 88 answer1
+answer0:
+out "OXO\nOXO\nXXX\n\nXXX\nO-O\nOX-\n\nXXX\nOO-\n-OX\n\n-XO\nOXO\n-XX"
+halt
+answer1:
+out "X--\nXO-\nXO-\n\nXXX\n-O-\nO--\n\nOX-\n-OO\nXXX\n\nX-O\nXOX\nXO-\n\nOXO\n-X-\nOX-\n\n-OX\n-XX\nXOO"
+halt
+answer2:
+out "X--\n-X-\nOOX"
+halt

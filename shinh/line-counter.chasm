@@ -1,0 +1,25 @@
+.input 1 "test 123\nki" "Single line" "Anarchy Gol"
+.input 12 "tty cat\nwooden paw\ncounter 12345\ntest test\ntext text\ntest te" "" "f\n\nThis is a golf server. You can enjoy short coding here in"
+.input 72 "xt" "" " several languages (94 languages). The purpose of this serve"
+.input 132 "" "" "r is not serious competition. Joke problems are welcomed and"
+.input 192 "" "" " you can speak freely about problems and can release spoiler"
+.input 252 "" "" "s. For serious competition with ranking, enter Code Golf.\n\nI"
+.input 312 "" "" "RC channel for this golf server: #anagol in freenode. Please"
+.input 372 "" "" " feel free to join the channel to talk about various things "
+.input 432 "" "" "around golf.\n\nMark Byers kindly prepared a site for this gol"
+.input 492 "" "" "f server. If you would like to join to add tips, please ask "
+.input 552 "" "" "Mark to add you as a collaborator (supposedly, in IRC?).\nAct"
+.input 612 "" "" "ive problems"
+.input 624 eof eof eof
+read a
+beq a 116 answer2
+beq a 83 answer1
+answer0:
+out "8"
+halt
+answer1:
+out "1"
+halt
+answer2:
+out "7"
+halt

@@ -1,0 +1,26 @@
+.input 9 "                      \n                             " "*                     \n       *   *                 " "                      \n                             "
+.input 1 "        " "        " "        "
+.input 61 " \n                              \n                 *         " " \n      *       *               \n     *           *         " " \n                   *          \n                           "
+.input 121 "   \n                              \n                         " "   \n        *       *             \n           *   *         " "   \n          *                   \n                         "
+.input 181 "     \n                              \n                       " "     \n              *               \n                       " "     \n                      *       \n        *              "
+.input 241 "       \n            *         *       \n                     " "       \n                              \n                     " "       \n                              \n                     "
+.input 301 "         \n" "         \n" "         \n"
+.input 311 eof eof eof
+read b 8
+read a
+read b 73
+beq a 32 case32
+jmp answer0
+case32:
+beq b 32 answer1
+jmp answer2
+answer0:
+out "   *         \n  *   *      \n *       *   \n*           *\n   *       * \n      *   *  \n    "
+out "     *"
+halt
+answer1:
+out "     *     \n           \n           \n           \n           \n*         *"
+halt
+answer2:
+out "           *   \n               \n  *            \n               \n              *\n*"
+halt

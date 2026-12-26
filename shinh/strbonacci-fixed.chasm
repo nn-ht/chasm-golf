@@ -1,0 +1,28 @@
+; Reproduce the published examples. Each column describes one input.
+.input 3 "b\n" "y\nx x\nba ab\na ab\nab ab\n" " aaa\nabba a\n0 1\n< >\n] [\n(f f)\n+ 3\n=-= --=\n"
+.input 45 eof eof eof
+read x 3
+beq x 98 result0
+beq x 121 result1
+out "aa aaa aaaaa aaaaaaaa aaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+out "aaaa aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\nabba a aabba aabbaa aabbaaa"
+out "abba aabbaaaabbaaabbaa aabbaaaabbaaabbaaaabbaaaabba aabbaaaabbaaabbaaaabbaaaabbaaabbaaaa"
+out "bbaaabbaa\n0 1 10 101 10110 10110101 1011010110110 101101011011010110101\n< > >< ><> ><>><"
+out " ><>><><> ><>><><>><>>< ><>><><>><>><><>><><>\n] [ [] [][ [][[] [][[][][ [][[][][[][[] []"
+out "[[][][[][[][][[][][\n(f f) f)(f f)(ff) f)(ff)f)(f f)(ff)f)(ff)(ff) f)(ff)f)(ff)(ff)f)(ff)"
+out "f)(f f)(ff)f)(ff)(ff)f)(ff)f)(ff)(ff)f)(ff)(ff)\n+ 3 3+ 3+3 3+33+ 3+33+3+3 3+33+3+33+33+ "
+out "3+33+3+33+33+3+33+3+3\n=-= --= --==-= --==-=--= --==-=--=--==-= --==-=--=--==-=--==-=--= "
+out "--==-=--=--==-=--==-=--=--==-=--=--==-= --==-=--=--==-=--==-=--=--==-=--=--==-=--==-=--="
+out "--==-=--==-=--="
+halt
+result0:
+out "a b ba bab babba babbabab babbababbabba babbababbabbababbabab"
+halt
+result1:
+out "x y yx yxy yxyyx yxyyxyxy yxyyxyxyyxyyx yxyyxyxyyxyyxyxyyxyxy\nx x xx xxx xxxxx xxxxxxxx "
+out "xxxxxxxxxxxxx xxxxxxxxxxxxxxxxxxxxx\nba ab abba abbaab abbaababba abbaababbaabbaab abbaab"
+out "abbaabbaababbaababba abbaababbaabbaababbaababbaabbaababbaabbaab\na ab aba abaab abaababa "
+out "abaababaabaab abaababaabaababaababa abaababaabaababaababaabaababaabaab\nab ab abab ababab"
+out " ababababab abababababababab ababababababababababababab abababababababababababababababab"
+out "ababababab"
+halt

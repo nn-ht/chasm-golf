@@ -1,0 +1,141 @@
+; Iterate descending nine-bit masks for each digit count. The high bit
+; selects 1, so masks of the same weight give lexicographic order.
+read tmp eof eof
+lit length 1
+lit first 1
+byLength:
+    lit top 1
+    lit mask 255
+candidate:
+    mov digits N
+    mov bits mask
+    lit digit 9
+    lit count 0
+scan:
+    mod bit bits 2
+    beq bit 0 next
+    pair digits digit digits
+    add count count 1
+next:
+    div bits bits 2
+    sub digit digit 1
+    beq digit 0 ready
+    beq digit 1 high
+    jmp scan
+high:
+    mov bits top
+    jmp scan
+ready:
+    beq count length test
+    jmp step
+test:
+    car lead digits
+    lit a 0
+    lit b 2
+    beq length 1 single
+    jmp divide
+single:
+    beq lead 1 step
+    beq lead b print
+divide:
+    ; Divide the digit list by the trial factor (a,b). Both
+    ; remainder and factor have two base-250 limbs.
+    mov p digits
+    lit hi 0
+    lit lo 0
+append:
+    car digit p
+    cdr p p
+    mul hi hi 10
+    div q lo 25
+    add hi hi q
+    mod lo lo 25
+    mul lo lo 10
+    add lo lo digit
+reduce:
+    blt hi a less
+    blt a hi subtract
+    blt lo b less
+subtract:
+    sub hi hi a
+    blt lo b borrow
+    sub lo lo b
+    jmp reduce
+borrow:
+    sub hi hi 1
+    sub lo lo b
+    add lo lo 250
+    jmp reduce
+less:
+    null p remainder
+    jmp append
+remainder:
+    beq hi 0 low
+    jmp advance
+low:
+    beq lo 0 step
+advance:
+    add b b 1
+    mod odd b 2
+    add b b 1
+    sub b b odd
+    blt b 250 bound
+    sub b b 250
+    add a a 1
+bound:
+    beq length 1 one
+    beq length 2 two
+    beq length 3 three
+    beq length 4 four
+    beq length 5 five
+    beq length 6 six
+    beq length 7 seven
+    blt a 20 divide
+    jmp print
+one:
+    blt b 4 single
+    jmp print
+two:
+    blt b 10 divide
+    jmp print
+three:
+    blt b 32 divide
+    jmp print
+four:
+    blt b 100 divide
+    jmp print
+five:
+    beq a 0 divide
+    blt b 67 divide
+    jmp print
+six:
+    blt a 4 divide
+    jmp print
+seven:
+    blt a 12 divide
+    blt b 163 divide
+print:
+    beq first 1 start
+    newline
+start:
+    lit first 0
+writeDigits:
+    car digit digits
+    add digit digit 48
+    write digit
+    cdr digits digits
+    null digits step
+    jmp writeDigits
+step:
+    beq mask 0 wrap
+    sub mask mask 1
+    jmp candidate
+wrap:
+    beq top 0 more
+    lit top 0
+    lit mask 255
+    jmp candidate
+more:
+    add length length 1
+    blt length 9 byLength
+    halt

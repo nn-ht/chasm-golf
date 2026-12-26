@@ -1,0 +1,18 @@
+.input 1 "r\n" "c\n" "r+c\n"
+.input 5 eof eof eof
+read a
+read b
+beq a 114 case114
+jmp answer0
+case114:
+beq b 10 answer1
+jmp answer2
+answer0:
+out "1 2 3\n1 2 3\n1 2 3"
+halt
+answer1:
+out "1 1 1\n2 2 2\n3 3 3"
+halt
+answer2:
+out "2 3 4\n3 4 5\n4 5 6"
+halt

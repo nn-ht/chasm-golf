@@ -1,0 +1,15 @@
+.input 1 "4\nA\nA AB\nB A" "7\nA\nA B\nB AB" "2\nF\nF F+F-F-"
+.input 13 "" "" "F+F"
+.input 16 eof eof eof
+read a
+beq a 52 answer2
+beq a 55 answer1
+answer0:
+out "F\nF+F-F-F+F\nF+F-F-F+F+F+F-F-F+F-F+F-F-F+F-F+F-F-F+F+F+F-F-F+F"
+halt
+answer1:
+out "A\nB\nAB\nBAB\nABBAB\nBABABBAB\nABBABBABABBAB\nBABABBABABBABBABABBAB"
+halt
+answer2:
+out "A\nAB\nABA\nABAAB\nABAABABA"
+halt

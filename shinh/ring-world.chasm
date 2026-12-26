@@ -1,0 +1,6 @@
+read unused eof eof
+out "             H            \n       !           e      \n                          \n   d   "
+out "                l  \n                          \n                          \n l            "
+out "           l\n                          \n                          \n   r                 "
+out "  o  \n                          \n       o           ,      \n             w"
+halt

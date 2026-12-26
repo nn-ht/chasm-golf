@@ -1,0 +1,42 @@
+.input 1 "Kacarott\nMeWhenI\nKasperKivimaeki\nprplz\nbricknellj\nryyyn\nvlpx" "lyphyser\nsnoozingnewt\nGrayJoKing\noaiqjuy\nStefanHabel\nLostSyn" "m-tkach\nelgan65536\nlyphyser\nLostSyntax21\nprimo-ppcg\nSeek64\nM"
+.input 61 "\nDialFrost\nrkg-huwdu\nanter69\nSirBogman\nduckyluuk\nkumavale\nSt" "tax21\nCLOStrophobic\nvang1ong7ang\nndren\nprimo-ppcg\ndmrichwa\nA" "eWhenI\nxsot\niczelia\nzzh1996\nmadex\nahmetdemirag\nDialFrost\nSha"
+.input 121 "effan153\nlynn\nWaffle3z\nCaedenHarper\nemgordon154\nvoytxt\nCatsA" "drienHache\npardouin\nlukegustafson\nYax42\naksyristos\nnamelessi" "nethegamer\n2bular\nanter69\npardouin\nerror256\nYax42\nemplv\nanti"
+.input 181 "reFluffy\nantimon2\nCLOStrophobic\npardouin\nbitsandbeyond\nqpwoe" "w\n2bular\nHPWiz\ncommandz0\nMeWhenI\nxsot\nbtnlq\nDialFrost\nblazto" "mon2\nstefangimmillaro\nCornerMercury\nblaztoma\nemgordon154\nCat"
+.input 241 "irut\nemplv\nmadex\nxsot" "ma\nLydxn\njared-hughes" "sAreFluffy\naksyristos"
+.input 262 "\ncodereport\nkg583\nFortuiteMan\nGrayJoKing\nbizy-coder\nsisyphus" "\nannaproxy\nGolfingSuccess\nrkg-huwdu\nqpwoeirut\nnwellnhof\nempl" ""
+.input 322 "-ppcg\nJOrE20\n5cw\nvang1ong7ang\nacotis\nBREMAUCY\nannaproxy\ntarg" "v\nvlpx\ncodereport\nRainVniaR\nryyyn\nhelbling\nantimon2\nFlekay\np" ""
+.input 382 "rik\nLostSyntax21\nm-tkach\nYewzir\ndmrichwa\nsaito-ta\nalbanian-l" "restosilver\nsean-niemann\nscpchicken\nstefangimmillaro\novs-cod" ""
+.input 442 "aundromat\nlifthrasiir\nsnoozingnewt\nRainVniaR\nStefanHabel\ninv" "e\nvoytxt\nanter69\nSteffan153\nbizy-coder\n5cw\nretrohun\nedsrzf\na" ""
+.input 502 "entshah\ndokutan\novs-code\nHPWiz\nsisyphus-gpt\nIanUtley\nnwellnh" "lbanian-laundromat\nCornerMercury\nKatieLG\nJOrE20\nAlephSquirre" ""
+.input 562 "of\nprestosilver\nzzh1996\nelgan65536\nscpchicken\nSeek64\nFlekay\n" "l\nduckyluuk\nNatanaelel\nShanethegamer\nlynn\nsisyphus-gpt\nWaffl" ""
+.input 622 "GolfingSuccess\nhallvabo\nUnderKoen\nbtnlq\nLydxn\njared-hughes\nb" "e3z" ""
+.input 682 "laztoma\nndren\nerror256\nShanethegamer\nprimo-ppcg\nrucin93\nJayX" "" ""
+.input 742 "on\ntomtheisen\nNatanaelel\n2bular\nlyphyser\ncommandz0\nhelbling\n" "" ""
+.input 802 "plcc0\nCornerMercury\niczelia\nretrohun\nedsrzf\nlukegustafson\nna" "" ""
+.input 862 "melessiw\nKatieLG\nstefangimmillaro\naksyristos\ncanissimia\noaiq" "" ""
+.input 922 "juy\nYax42\nAlephSquirrel\nsean-niemann\nAdrienHache\nahmetdemira" "" ""
+.input 982 103 eof eof
+.input 983 eof eof eof
+read a
+beq a 75 answer2
+beq a 108 answer1
+answer0:
+out "nwellnhof\nemgordon154\nlynn\nvang1ong7ang\ncanissimia\nscpchicken\ncodereportlyphyser\nSeek64\n"
+out "MeWhenI\nzzh1996\nDialFrost\nShanethegamer\npardouin\nemplv\nantimon2\nstefangimmillaro\nCornerM"
+out "ercury\nblaztoma\nemgordon154"
+halt
+answer1:
+out "lyphyser\nsnoozingnewt\nGrayJoKing\nvang1ong7ang\nAdrienHache\npardouin\nnamelessiw\nMeWhenI\nDi"
+out "alFrost\nblaztoma\njared-hughes\nGolfingSuccess\nnwellnhof\nemplv\ncodereport\nryyyn\nantimon2\ns"
+out "ean-niemann\nscpchicken\nstefangimmillaro\novs-code\nSteffan153\nbizy-coder\n5cw\nedsrzf\nalbani"
+out "an-laundromat\nCornerMercury\nJOrE20\nAlephSquirrel\nduckyluuk\nNatanaelel\nShanethegamer\nlynn"
+out "\nsisyphus-gpt"
+halt
+answer2:
+out "MeWhenI\nKasperKivimaeki\nbricknellj\nryyyn\nDialFrost\nSirBogman\nduckyluuk\nSteffan153\nlynn\nC"
+out "aedenHarper\nemgordon154\nantimon2\npardouin\nbitsandbeyond\nemplv\ncodereport\nkg583\nGrayJoKin"
+out "g\nbizy-coder\nsisyphus-ppcg\nJOrE20\n5cw\nvang1ong7ang\nsaito-ta\nalbanian-laundromat\nsnoozing"
+out "newt\novs-code\nsisyphus-gpt\nnwellnhof\nzzh1996\nscpchicken\nSeek64\nGolfingSuccess\nhallvabo\nj"
+out "ared-hughes\nblaztoma\nShanethegamer\nrucin93\nJayXon\nNatanaelel\nlyphyser\nplcc0\nCornerMercur"
+out "y\nedsrzf\nnamelessiw\nstefangimmillaro\ncanissimia\nAlephSquirrel\nsean-niemann\nAdrienHache"
+halt

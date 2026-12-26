@@ -1,0 +1,202 @@
+; Count terms from one. The first carry into each new binary place
+; switches parity, so advance by one there and by two elsewhere.
+flip d0b0
+flip count0
+show:
+bump seen3 hidden3
+flip seen3
+flip emit3
+bump d3b0 zero3_0
+flip b0
+zero3_0: flip d3b0
+bump d3b1 zero3_1
+flip b1
+zero3_1: flip d3b1
+bump d3b2 zero3_2
+flip b2
+zero3_2: flip d3b2
+bump d3b3 zero3_3
+flip b3
+zero3_3: flip d3b3
+jmp print
+hidden3: flip seen3
+next3:
+bump seen2 hidden2
+flip seen2
+flip emit2
+bump d2b0 zero2_0
+flip b0
+zero2_0: flip d2b0
+bump d2b1 zero2_1
+flip b1
+zero2_1: flip d2b1
+bump d2b2 zero2_2
+flip b2
+zero2_2: flip d2b2
+bump d2b3 zero2_3
+flip b3
+zero2_3: flip d2b3
+jmp print
+hidden2: flip seen2
+next2:
+bump seen1 hidden1
+flip seen1
+flip emit1
+bump d1b0 zero1_0
+flip b0
+zero1_0: flip d1b0
+bump d1b1 zero1_1
+flip b1
+zero1_1: flip d1b1
+bump d1b2 zero1_2
+flip b2
+zero1_2: flip d1b2
+bump d1b3 zero1_3
+flip b3
+zero1_3: flip d1b3
+jmp print
+hidden1: flip seen1
+next1:
+bump d0b0 zero0_0
+flip b0
+zero0_0: flip d0b0
+bump d0b1 zero0_1
+flip b1
+zero0_1: flip d0b1
+bump d0b2 zero0_2
+flip b2
+zero0_2: flip d0b2
+bump d0b3 zero0_3
+flip b3
+zero0_3: flip d0b3
+print:
+bump b3 is8
+bump b0 is9
+out '9'
+jmp digit
+is9: flip b0
+out '8'
+jmp digit
+is8: flip b3
+bump b2 is4
+bump b1 is6
+bump b0 is7
+out '7'
+jmp digit
+is7: flip b0
+out '6'
+jmp digit
+is6: flip b1
+bump b0 is5
+out '5'
+jmp digit
+is5: flip b0
+out '4'
+jmp digit
+is4: flip b2
+bump b1 is2
+bump b0 is3
+out '3'
+jmp digit
+is3: flip b0
+out '2'
+jmp digit
+is2: flip b1
+bump b0 is1
+out '1'
+jmp digit
+is1: flip b0
+out '0'
+digit:
+bump emit3 inactive3
+jmp next3
+inactive3: flip emit3
+bump emit2 inactive2
+jmp next2
+inactive2: flip emit2
+bump emit1 inactive1
+jmp next1
+inactive1: flip emit1
+out "\n"
+bump count0 two
+bump count1 first1
+bump count2 first2
+bump count3 first3
+bump count4 first4
+bump count5 first5
+bump count6 first6
+bump count7 first7
+bump count8 first8
+bump count9 first9
+halt
+first1: jbit used1 two
+flip used1
+jmp step
+first2: jbit used2 two
+flip used2
+jmp step
+first3: jbit used3 two
+flip used3
+jmp step
+first4: jbit used4 two
+flip used4
+jmp step
+first5: jbit used5 two
+flip used5
+jmp step
+first6: jbit used6 two
+flip used6
+jmp step
+first7: jbit used7 two
+flip used7
+jmp step
+first8: jbit used8 two
+flip used8
+jmp step
+first9: jbit used9 two
+flip used9
+jmp step
+two: flip extra
+step:
+bump d0b0 more
+jbit d0b3 carry0
+bump d0b1 more
+bump d0b2 more
+bump d0b3 more
+carry0:
+flip d0b3
+jbit seen1 inc1
+flip seen1
+inc1:
+bump d1b0 more
+jbit d1b3 carry1
+bump d1b1 more
+bump d1b2 more
+bump d1b3 more
+carry1:
+flip d1b3
+jbit seen2 inc2
+flip seen2
+inc2:
+bump d2b0 more
+jbit d2b3 carry2
+bump d2b1 more
+bump d2b2 more
+bump d2b3 more
+carry2:
+flip d2b3
+jbit seen3 inc3
+flip seen3
+inc3:
+bump d3b0 more
+jbit d3b3 carry3
+bump d3b1 more
+bump d3b2 more
+bump d3b3 more
+carry3:
+flip d3b3
+halt
+more: bump extra one
+jmp step
+one: flip extra
+jmp show

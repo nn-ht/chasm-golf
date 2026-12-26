@@ -1,0 +1,105 @@
+; Read a positive decimal integer.
+; Each decimal digit points to its successor.
+mov zero N
+lit t '9'
+pair zero t zero
+lit t '8'
+pair zero t zero
+lit t '7'
+pair zero t zero
+lit t '6'
+pair zero t zero
+lit t '5'
+pair zero t zero
+lit t '4'
+pair zero t zero
+lit t '3'
+pair zero t zero
+lit t '2'
+pair zero t zero
+lit t '1'
+pair zero t zero
+lit t '0'
+pair zero t zero
+; Convert the decimal input to a unary count.
+mov n N
+pair total zero N
+readnum: read digit
+    beq digit eof ready
+    beq digit 10 ready
+    mov old n
+    mov n N
+grow: mov p zero
+    null old units
+    cdr old old
+ten: pair n Y n
+    cdr p p
+    null p grow
+    jmp ten
+units: beq digit '0' readnum
+    beq digit '1' add1
+    beq digit '2' add2
+    beq digit '3' add3
+    beq digit '4' add4
+    beq digit '5' add5
+    beq digit '6' add6
+    beq digit '7' add7
+    beq digit '8' add8
+add9: pair n Y n
+add8: pair n Y n
+add7: pair n Y n
+add6: pair n Y n
+add5: pair n Y n
+add4: pair n Y n
+add3: pair n Y n
+add2: pair n Y n
+add1: pair n Y n
+    jmp readnum
+
+; Each nonempty suffix of n represents a divisor.
+ready: mov d n
+outer: mov r n
+; Subtract d from r until the result would be negative.
+subtract: mov u d
+    mov v r
+step: null v add
+    cdr v v
+    cdr u u
+    null u exact
+    jmp step
+exact: mov r v
+    jmp subtract
+; Add the remaining units to a little-endian decimal counter.
+add: null r next
+    cdr r r
+    mov u total
+carry: car p u
+    cdr p p
+    null p wrap
+    setleft u p
+    jmp add
+wrap: setleft u zero
+    mov tail u
+    cdr u u
+    null u extend
+    jmp carry
+extend: cdr p zero
+    pair u p N
+    setright tail u
+    jmp add
+next: cdr d d
+    null d startOutput
+    jmp outer
+startOutput: mov stash N
+reverse: car p total
+    car digit p
+    pair stash digit stash
+    cdr total total
+    null total emit
+    jmp reverse
+emit: car digit stash
+    cdr stash stash
+    write digit
+    null stash done
+    jmp emit
+done: halt

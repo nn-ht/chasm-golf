@@ -1,0 +1,20 @@
+.input 1 "[ABC](ABC|DEF)" "AB?(ABC|DEF)?F" "(Objective-|As"
+.input 15 "" "F[XYZ]?" "pect|Concept)?[CD](++|--|#|omega)?"
+.input 49 eof eof eof
+read a
+beq a 91 answer2
+beq a 65 answer1
+answer0:
+out "C\nC++\nC--\nC#\nComega\nD\nD++\nD--\nD#\nDomega\nObjective-C\nObjective-C++\nObjective-C--\nObjectiv"
+out "e-C#\nObjective-Comega\nObjective-D\nObjective-D++\nObjective-D--\nObjective-D#\nObjective-Dom"
+out "ega\nAspectC\nAspectC++\nAspectC--\nAspectC#\nAspectComega\nAspectD\nAspectD++\nAspectD--\nAspect"
+out "D#\nAspectDomega\nConceptC\nConceptC++\nConceptC--\nConceptC#\nConceptComega\nConceptD\nConceptD"
+out "++\nConceptD--\nConceptD#\nConceptDomega"
+halt
+answer1:
+out "AFF\nAFFX\nAFFY\nAFFZ\nAABCFF\nAABCFFX\nAABCFFY\nAABCFFZ\nADEFFF\nADEFFFX\nADEFFFY\nADEFFFZ\nABFF\nAB"
+out "FFX\nABFFY\nABFFZ\nABABCFF\nABABCFFX\nABABCFFY\nABABCFFZ\nABDEFFF\nABDEFFFX\nABDEFFFY\nABDEFFFZ"
+halt
+answer2:
+out "AABC\nADEF\nBABC\nBDEF\nCABC\nCDEF"
+halt

@@ -1,0 +1,15 @@
+.input 1 "Chaos Co" "bellybut" "The Game"
+.input 9 "mputer Club" "tons" ""
+.input 20 eof eof eof
+read a
+beq a 67 answer2
+beq a 98 answer1
+answer0:
+out "The\ne  \nmaG"
+halt
+answer1:
+out "bell\ns  y\nn  b\nottu"
+halt
+answer2:
+out "Chaos \n     C\nb    o\nu    m\nl    p\nC retu"
+halt

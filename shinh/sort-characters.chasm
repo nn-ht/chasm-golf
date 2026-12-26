@@ -1,0 +1,17 @@
+.input 1 "Hello, world!" "http://thelon"
+.input 14 "" "gestlistofthelongeststuffatthelongestdomainnameatlonglast.co"
+.input 74 "" "m/wearejustdoingthistobestupidnowsincethiscangoonforeverande"
+.input 134 "" "verandeverbutitstilllookskindaneatinthebrowsereventhoughitsa"
+.input 194 "" "bigwasteoftimeandenergyandhasnorealpointbutwehadtodoitanyway"
+.input 254 "" "s.html"
+.input 260 eof eof
+read a
+beq a 72 answer1
+answer0:
+out "..///:aaaaaaaaaaaaaaaaaaaabbbbbcccddddddddddeeeeeeeeeeeeeeeeeeeeeeeeeeeefffffggggggggghh"
+out "hhhhhhhhhhiiiiiiiiiiiiiiiijkklllllllllllmmmmmnnnnnnnnnnnnnnnnnnnnnnnoooooooooooooooooooo"
+out "ooppprrrrrrrrrssssssssssssssssssttttttttttttttttttttttttttttttttuuuuuuvvvvwwwwwwyyy"
+halt
+answer1:
+out " !,Hdellloorw"
+halt

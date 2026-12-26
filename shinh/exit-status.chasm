@@ -1,0 +1,15 @@
+.input 1 "true" "fals" "exit"
+.input 5 "" "e" " 255"
+.input 9 eof eof eof
+read a
+beq a 116 answer2
+beq a 102 answer1
+answer0:
+out "255"
+halt
+answer1:
+out "1"
+halt
+answer2:
+out "0"
+halt

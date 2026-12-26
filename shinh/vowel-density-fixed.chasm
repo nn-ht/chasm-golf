@@ -1,0 +1,242 @@
+.input 1 "hello world\necho\n99 shinichiroes of hamaji\nexample_com\nSmileys"
+.input 63 " Triangle\ntennis\npermutater\ndelete blank lines\nDancing Kids\nbo"
+.input 125 "wling scorer\ne\nHamming Numbers\nHole in one\nultimate problem\nCa"
+.input 187 "rd Sharp\neven lines\nsort characters\nSquare root\nFibonacci Numb"
+.input 249 "ers\nprime numbers\ninvert case\nExpression\nAll Expressions\nLCS\nd"
+.input 311 "elete last line\nswap lines\nrotate lines\ntranspose lines\nexit s"
+.input 373 "tatus\nmulti_key sort\nshow the way\nBooklet Printing\nTak y\nFizzB"
+.input 435 "uzz\nLittle Endian Calculator\ninfix to postfix\nGreatest Common "
+.input 497 "Divisor\nbanner\nHQ9Plus\nLeast Common Multiple\njudge Janken\ndele"
+.input 559 "te duplicate lines\nreverse lines\npalindromize\nPhone Key Pad\nL "
+.input 621 "system\neasy regexp\ngoogle\nTetris\nEvil C Compiler\nBracket Match"
+.input 683 "ing\nNearest Smaller Value fixed version\nright time\nCircle Art\n"
+.input 745 "join lines\nduplicate lines\ninverse matrix\nmaze solving\n128 bit"
+.input 807 "s\nSummation\nRule 30\nSierpinski Fractal\n123\nedlin\nMirroring Cha"
+.input 869 "racter\nThe Golden Ratio\nfactoriazation\nQuine\nLife game\nchemica"
+.input 931 "l equation\nCaesar cipher\ndelete words\nBWT\nReverse BWT\nNumeral "
+.input 993 "system\nprint file\nLook and say\nTwin primes\nTwo Dice of A sides"
+.input 1055 "\nRing world\n100\nieee754\nText Compression\nTimeout\nodd lines\nInv"
+.input 1117 "erse problem\nISBN2\nElias delta to Fibonacci\nSphenic Numbers\nTr"
+.input 1179 "ace characters\nNOT gate\nBronspeak\npacked UTF 9\nNothing\nPrint n"
+.input 1241 "umbers _Revised_\nFactorial\nLED counter\nDivide the rectangle\nBe"
+.input 1303 "ssel function J_0\npermission list\nleap year\npostfix to infix\nP"
+.input 1365 "alindromic Quine\nUnderload interpreter\nMinimal scheme interpre"
+.input 1427 "ter\nreverse entire input\nsum input\nuudecode\nTranspose\nrot13\nNu"
+.input 1489 "mber lines\nPeak Detection\nsimple language\nMultiply\nMultiply lo"
+.input 1551 "ng version\nDrop first line\nRPN calculator FIXED NO REALLY\nEnco"
+.input 1613 "der decoder\nCalculator\nPermutations\ncut string\nDuplicate chara"
+.input 1675 "cters\nWord frequency count FIXED\nsegs\nstratum\nexec\nred black t"
+.input 1737 "ree\ncheckers pattern\nstable partition\nnop\nalternating harmonic"
+.input 1799 " series\nMinimum Spanning Tree\nSet symmetric difference\nbinary "
+.input 1861 "alnum symbol\nTopological Sorting\nPrint out a lot _56K BEWARE_\n"
+.input 1923 "1000 digits\nMorse decode\ntrivial encoder\nembed\nRunge Kutta\nDay"
+.input 1985 " of the Week\nGo capture\nTable of divisors\nputter golf for Ruby"
+.input 2047 " kaigi\nCompound interest\nJapanese numeral for Ruby kaigi\nslope"
+.input 2109 " lines\nduplicate certain lines _A_\nduplicate certain lines _C_"
+.input 2171 "\nN Queens\nbaker problem\ncount down\nsum of square numbers\nBrain"
+.input 2233 "fuck\nBrainfuck FIXED\nASCII from 0x01 to 0x7f\nswab\nmain\nexpand "
+.input 2295 "text\nASCII Stars\nBinary Multiplication\nRepeating Decimal\nv\nCAL"
+.input 2357 "C fixed\n196 algorithm\nDouble Parity Vertical Redundancy Check\n"
+.input 2419 "Simultaneous Equations FIXXED\nSierpinski Carpet\nEaster\nMonster"
+.input 2481 " group\nirc\nDerivative\nSmall Change\ncharacter subsets\nRanking\nR"
+.input 2543 "anking __REVENGE__\nAlnum challenge\nChurch Numerals in ski\nLCM "
+.input 2605 "of 1 to n\nGCD of 1 to n\ncal\nX\nError\nWhitespaceless Hello world"
+.input 2667 "\nbubble sort\nY\nZ\n4 in 3\nXYZ\nXYZ _Revised_\nPolynomial Sequences"
+.input 2729 "\ndouble back lines\nChoose\napple lines\nMaximum Cyclic Segment S"
+.input 2791 "um\nhappy new year\nKoch Island\nPlot Circle\nUp and Down\nnumwarp\n"
+.input 2853 "FF PP ZZ\nrotate lines reversely\nTak z _FIXED_\nquote box\nwave l"
+.input 2915 "ine\nWalk the line\nHelloworldless Hello world\nnumber slide\nhexa"
+.input 2977 "gon 2nd fixed\nnumof 1 bits in 0 to 255\nDirections of the star "
+.input 3039 "road\nuniq words\ncapital and small letters\nplastic constant\nflo"
+.input 3101 "wer\napery constant\nGray code\nLinear Congruences\nsimple octagon"
+.input 3163 " tesselation\nlog\nPTR\nnth root of v\nShort Pi\npaper sizes\nDecomp"
+.input 3225 "ose integer into sum of squares\nGoldbach partition\nasunder\npre"
+.input 3287 "fectual capitals\nfootball league standings\nExpression for appr"
+.input 3349 "eciation\nfind minimum cyclic parts\nPubSubHubbub\nHello OCaml\nse"
+.input 3411 "q\nSum of Divisors for OCaml Golf Competition\nfind anagrams\nNeg"
+.input 3473 "atenary\nLED recognition\ntenpai\nCount diamonds level 1\nCount di"
+.input 3535 "amonds level 2\nCount diamonds level 3\nDiamond cards\ncreate tab"
+.input 3597 "le\nTuring Machine\nLED information board\narea of triangle\nbox w"
+.input 3659 "orld\nVerhoeff Algorithm\nRed Balloon Locations\nhappy number\na 3"
+.input 3721 "d obliquous FIXED REALLY\nzero lines\nCounting adventure\nCountin"
+.input 3783 "g Adventure 10\n257\nTower of Hanoi\ntotient function\n369\nrepeat "
+.input 3845 "line\npascal triangle\ncalculation of decimal\nModular Exponentia"
+.input 3907 "tion\nModular Exponentiation 2\nVery small number\nBuffalo\nNormal"
+.input 3969 " Distribution Table\nPractical Numbers\na prime number\nminimal P"
+.input 4031 "ostScript interpreter\nTelephone Keypad Letter Mapping\nTelephon"
+.input 4093 "e Keypad Letter Mapping Fixed\nCollatz Problem\nRemenber Previou"
+.input 4155 "s Input\nSquare free integer\nmix lines\nLevenshtein Distance\nReg"
+.input 4217 "expr Next Input\nVertical writing\nCheck for brainwave activity\n"
+.input 4279 "sort numbers\nBig Number\nLong PI\nBigger Number\nBiggest Number\nm"
+.input 4341 "inus infinity\nPlus\nDECimal number to BINary\nIPv6 Compress\nGhos"
+.input 4403 "t leg solver\nNetwork mask\nchar pyramid\nLocal Alignment\nPrinter"
+.input 4465 "Oriented Banner\nehangc\nHalf Sierpinski\nNetwork mask v2\nMagic s"
+.input 4527 "quare\nComposition Calculus\nPalindromic prime\nInterpret Perl Co"
+.input 4589 "de\nCount asterisks\nMultiplying Polynomials\nFactorization corre"
+.input 4651 "cted\nWrap Words FIXED\nZigzag\nbox in box\nNot Random\nCoasters\npr"
+.input 4713 "int the 2nd\nKronecker product\nShifting Pattern Fixed\nRoman num"
+.input 4775 "eral\nCarriage no return\nprimitive brainfuck code\nMultiplicatio"
+.input 4837 "n Table\nASCII Table\nWide Periodic Table\nAnother Table\nadd_sub_"
+.input 4899 "brainfuck_code\nSubstract from a Googol\nSharkovskii order\nGoogo"
+.input 4961 "l division\ndata order\nbox paint\nnext odd number\nbase convert\ns"
+.input 5023 "udoku\nSort by Length for OCaml Golf Competition\nTriangle\nSorob"
+.input 5085 "an Fixed\nTotient\nSokoban\nHangul resyllabification\nC style cons"
+.input 5147 "tants\nFibonacci Number\nbig number arithmetic\nPuyo Puyo\nSubfact"
+.input 5209 "orial FIXED\nCancel fractions\nNth prime\nLisp like Evaluation\nco"
+.input 5271 "mma format\nTic Tac Toe\nfalling number\nLinux words\nperfect squa"
+.input 5333 "re free\nspreadsheet\nBigger power of two\nLollipop\nLollipop KPop"
+.input 5395 " version\nAscii decode\nweekday names\nelectronic dice\npartition "
+.input 5457 "by parity\ntrimming\nkM4_\nTwelve Days of Christmas\nComparing two"
+.input 5519 " numbers\nSumCount\nChristmas tree\nSquares Fixed\nRandom data\nsor"
+.input 5581 "t\nDivide section\nMental calculation\npermutation date\nChristmas"
+.input 5643 " Decorations FIXED\nlong decimal\nPrint ERROR\nNumber mountain\nLi"
+.input 5705 "st of numbers to factor\n27c3_Generate C\n27c3_Punycode encoder\n"
+.input 5767 "Old Magician\nquickly submit\nSubmit SLOWLY\nBorderizing Texts\nLa"
+.input 5829 "te Christmas tree\nYin Yang\nstrikethrough_H_H_H_H_H_H_H_H_H_H_H"
+.input 5891 "_H_Hbackspace converter FIXED\nCharacter distance\nProduct\nGraph"
+.input 5953 "\nFIXED4 Maths Guessing Game 3IN1\ntoggleCASE\nRuby\nSquares Round"
+.input 6015 " 2\nHeavy Rotation\nEllipse circumference\ncamelCase\nCircle radiu"
+.input 6077 "s\nMD5\nON bit fixed\nSpiral Fixed\nYes\nNumber guess 1000\nHouse of"
+.input 6139 " Santa Claus\nmoo FIXED\nSquares Round 3\nterminal colours\nNumber"
+.input 6201 "ing\nLangtons Ant\nSpoken Numbers\nSTRING\nshell game EASY\nSPOKEN "
+.input 6263 "NUMBER REVERSED\nCircumference of circle\nFace mark\nPATHS\nsplit "
+.input 6325 "line\nSIANGLE\nDragon curve\nKoch Snowflake\nThe list digit\nFarey "
+.input 6387 "sequence\nLASTDIGIT2\nSuanpan abacus\nOver print\nDistributing the"
+.input 6449 " balls\nValue\nASCII GENERATOR\nBoolean\nNon trivial powers Revist"
+.input 6511 "ed\nLASTDIGIT2 fixed and remixed\nFactorize me\nFRACTRAN\n32bit in"
+.input 6573 "teger\nFind the nearest Prime\nBig primes\nFRACTRAN fixed\nnot ech"
+.input 6635 "o\nHow did youtube film you\nLucky numbers\nSumming up Last digit"
+.input 6697 "s\nOutline\nCentral binomial coefficient\nNon Decreasing Digits\na"
+.input 6759 "lphabet ranges\nCentral binomial coefficient 2\nArecibo message\n"
+.input 6821 "Integer Ranges\nSuccess\nUnsighned int Max\nBankers rounding\nDegr"
+.input 6883 "ee of Booleans\nDecomposition\nEKG Sequence\nInstant sudoku maker"
+.input 6945 "\nFunction call expression\nDeadfish\nSQR\nGreeting Animals\nEjecti"
+.input 7007 "on\nBasic Code Golf\nEjection simplified\nNABEATSU of the world\nR"
+.input 7069 "eversing numbers\nDifference of\nZero\nPower Set\nEnumeration of d"
+.input 7131 "ivisor\nFifth Identity\nEquations\nTwo coins\nJoshephus or MamakoD"
+.input 7193 "ate Sequence EASY\nStringy Pingy\nhexdump\nhexdump2\nNumber Sequen"
+.input 7255 "ce\nExcess3\nbinary increment\nOutput Sequence\nIQ Test\nPythagorea"
+.input 7317 "n triple\nPythagorean triple fixed\nDecode Caesar ciphers\nALPHA_"
+.input 7379 "ASCII\nFactoradic Counter\nFactoradic Encoder\nFactoradic Decoder"
+.input 7441 "\nCGA Palette\nDouble Square Numbers\nPower Tree\nPower Tree slow\n"
+.input 7503 "Translate American to Canadian\nSix or more\nThe Sexiest\nMonth N"
+.input 7565 "ame\nDouble quote\nttp\nttp2\n122333\nOyster\nEuclids orchard\nPolyno"
+.input 7627 "mial Sequences part 2\nsin curve\nFibBuzz\nBuzzFib\n121321\nOyster2"
+.input 7689 "\nABBA\nABBA2\nsort by first occurrence\nreplace last occurrence\nr"
+.input 7751 "eplace last occurrence FIXED\nprefix to postfix\nstraight line f"
+.input 7813 "loodfill\nSmiley face\nstraight line floodfill SIMPLIFIED\nGolomb"
+.input 7875 " Sequence\nread calculator words\nstrbonacci FIXED\nSaving Time\nD"
+.input 7937 "NA\nIPv6 prefix representation\nGaussian Prime\nAverage Character"
+.input 7999 "\nBroken Line\nMariko from above\nCup size magic\nStarburst\nA Japa"
+.input 8061 "nese counting system\nHTML paragraph\nMultifactorials\nSteps line"
+.input 8123 "\nSteps line FIXED\nBrain Fuck Really fixed\nedge of cuboid\nRolli"
+.input 8185 "ng division\nHofstadter Q sequence\nQuixey Challenge\nFour Number"
+.input 8247 " Game\nAlphabet\nBead Sort\ndelayed echo\nReverse Bits FIXED\nSelf "
+.input 8309 "Numbers\nBezier Curve\nReal Zero\nXOR Lines FIXED\nBox Coloring\nLo"
+.input 8371 "ngest Palindrome\nEqual Temperament\nLongest Repeated Substring "
+.input 8433 "FIXED\nI love you\nA plus B problem\nfoofoo_free sequence\nASCII v"
+.input 8495 "alue even or odd\nEgyptian fraction\nEgyptian fractions eaiser\nE"
+.input 8557 "gyptian fractions eaiser fixed\nCount of circles in a number ak"
+.input 8619 "a 2581\nTag system\npretty maze\nLadder corner problem\nFM radio d"
+.input 8681 "ial\nBowling again\nABC\nNext Permutation\nFactorial1000\nPileup\nCo"
+.input 8743 "nvert to hex\nGolf ball pyramid\nSwitzerhegg 2012\nRotation\nSymme"
+.input 8805 "tric matrix\nDo it\nDo it HYPER\nDo it ANOTHER\nDo it BLACK ANOTHE"
+.input 8867 "R\nNest function\nTriangle Inequality\nMake menu\nPlus insert\npare"
+.input 8929 "n matching\nExpand number ranges\nExpand number ranges FIXED\n4 9"
+.input 8991 " skip numbers\nInvert FizzBuzz\nalphamirror\nGuess what it does\ng"
+.input 9053 "uess what it does extreme\nRot123456789\nNumber in number\nSign o"
+.input 9115 "f inequality\nPalindromic formula\nplus equals OR\nTime Arithmeti"
+.input 9177 "c\nguess what simple\nguess what a little harder\nfill dots\nhelp "
+.input 9239 "caesar\nNumber Sequence II\n06040\nPolynomial interpolation\nICUP\n"
+.input 9301 "tritri fixed description\nRegular polygon\nTriangle ASCII art\nth"
+.input 9363 "e same ArrayA as ArrayB\nDigital root\nDigital root Fixed\nInclud"
+.input 9425 "ed in Circle\nCross Product of two Strings\nPresort array\nGCD Ag"
+.input 9487 "ain\nFixed Rows\nSimilarity Expansion\nConnected\nHexdraw\nMaze\nDis"
+.input 9549 "tribute\nAll Factors\nAll Factors 2\nSort Strings\nBitwise Countin"
+.input 9611 "g\nAlphabet texture\nNumloop\n123456789\ngroup elements\nBitwise Se"
+.input 9673 "quence\nMinesweeper\nMaxMinSwap\nIncreasing Split\nSimple Preproce"
+.input 9735 "ssor\nStagger Encode FIXED\nWinged Edge\nLazy Cater Symbols\nJump "
+.input 9797 "Numbers\nString Halving\nMedal Rankings\nDigMul Series\nTriangular"
+.input 9859 " Text\nDigMul Series FIXED\nSpace Index\nSpirals\nString Assembly\n"
+.input 9921 "alternating case lines\nHello broken keyboard\nmultiples\nEnginee"
+.input 9983 "ring notation\nMRMCD12 write squared\nMRMCD12 every other char\nM"
+.input 10045 "RMCD12 deutsche zahlen\nEngineering notation no embed\nhex table"
+.input 10107 "\nHilbert Curve FIXED\nsum of subsequences\nalphabetically ordere"
+.input 10169 "d words\nAccumulated value\nScrabble score\nClassic 99 bottles of"
+.input 10231 " beer\nSum of all permutations\nsum of all permutations no leadi"
+.input 10293 "ng 0\nBefunge Trace\nreversed squares FIXED\nsimple rainbow\nWinge"
+.input 10355 "d Edge 2\nVowel Heavy\nHarshad numbers\nBack and forth\nMoving Ave"
+.input 10417 "rage\nRectangle\nalphabet maze\nElementary Cellular Automaton\nMon"
+.input 10479 "thly Calendar\nsum of divisors of n\nLower ASCII value\nFill in t"
+.input 10541 "he blanks\nJack o lantern generator\nLine counter\nPragraph count"
+.input 10603 "er\nidentity matrix\nmagnitude correlation\nThe same birthday\n6N "
+.input 10665 "plus minus one\nReduce fractions\nReduce fractions FIXED\ntwo kin"
+.input 10727 "ds of digit\nScale byte values\nword block\nScale byte values FIX"
+.input 10789 "ED\nLuke Two\nLiouville number\nLangford Sequence\nPartition funct"
+.input 10851 "ion\nPaths in matrix\nPaths in matrix 2\nGrouping\nLeast Number Wi"
+.input 10913 "th N Divisors\nCut Down\nKolakoski Sequence\nLinus Sequence\nDigit"
+.input 10975 " sum square\nCut Down FIXED\nDigit sum square REVISED\nEmpty list"
+.input 11037 "\nRevers empty list\nscrabble\nscrrable fix\nshortest non occuring"
+.input 11099 " sequence\nQuote Mine\nQuote Mine fixed\nUlam spiral\ninsert word "
+.input 11161 "length\nAegilops\nfish simulation\nMove To Front Encode\nMove To F"
+.input 11223 "ront Decode\nsubset sum problem\nErratic Countdown\nRepeated Numb"
+.input 11285 "er\nGottfried Sequence\nFor Loop\nDraw Hailstones\nEvery third lin"
+.input 11347 "e\nA005836\nbase one to ten\nfor for number loop\ntic tac toe\nPrim"
+.input 11409 "e differences\nuniq chars\nPrint EAN13 Barcodes\nRead EAN13 barco"
+.input 11471 "des\ninteger concatenation\ninfinite vortex\nEven first\nRead Diag"
+.input 11533 "onally\nascending chars\nLucky Numbers\nDiamond Matrix\nDecimation"
+.input 11595 "\nColor Inversion\nparity of numbers\nMustachify\nRelative Frequen"
+.input 11657 "cy\nBe cool like JavaScript\nSierspinski Triangle\nDouble Period\n"
+.input 11719 "Multiplication Table\nVowel Density\nVowel Density FIXED"
+.input 11773 eof
+; Ignore spaces. Divide forty times the vowel count by the width.
+; The asterisk occupies the last column, with a minimum of one.
+line:
+    lit width 0
+    lit vowels 0
+readChar:
+    read c
+    beq c eof final
+    beq c 10 finish
+    beq c ' ' readChar
+    add width width 1
+    blt c 'A' readChar
+    mod low c 32
+    beq low 1 vowel
+    beq low 5 vowel
+    beq low 9 vowel
+    beq low 15 vowel
+    beq low 21 vowel
+    jmp readChar
+vowel:
+    add vowels vowels 1
+    jmp readChar
+final:
+    beq width 0 done
+finish:
+    lit remain 40
+    lit carry 0
+    lit spaces 0
+scale:
+    add carry carry vowels
+    blt carry width next
+    sub carry carry width
+    add spaces spaces 1
+next:
+    sub remain remain 1
+    beq remain 0 print
+    jmp scale
+print:
+    beq spaces 0 star
+    sub spaces spaces 1
+pad:
+    beq spaces 0 star
+    out ' '
+    sub spaces spaces 1
+    jmp pad
+star:
+    out "*\n"
+    beq c eof done
+    jmp line
+done:
+    halt

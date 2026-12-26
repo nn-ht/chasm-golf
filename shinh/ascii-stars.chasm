@@ -1,0 +1,21 @@
+.input 1 "1" "2" "10"
+.input 3 eof eof eof
+read a
+read b
+beq a 49 case49
+jmp answer0
+case49:
+beq b eof answer1
+jmp answer2
+answer0:
+out " *\n***\n *"
+halt
+answer1:
+out "*"
+halt
+answer2:
+out "         *\n        ***\n       *****\n      *******\n     *********\n    ***********\n   ****"
+out "*********\n  ***************\n *****************\n*******************\n *****************\n  "
+out "***************\n   *************\n    ***********\n     *********\n      *******\n       ***"
+out "**\n        ***\n         *"
+halt

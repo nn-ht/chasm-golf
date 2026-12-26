@@ -1,0 +1,14 @@
+.input 1 "2" "33" "9"
+.input 3 eof eof eof
+read a
+beq a 50 answer2
+beq a 51 answer1
+answer0:
+out "W"
+halt
+answer1:
+out "E"
+halt
+answer2:
+out "A"
+halt

@@ -1,0 +1,14 @@
+.input 1 "$" "+-" "==-==11abc"
+.input 11 eof eof eof
+read a
+beq a 36 answer2
+beq a 43 answer1
+answer0:
+out "cba11==-=="
+halt
+answer1:
+out "-+"
+halt
+answer2:
+out "$"
+halt

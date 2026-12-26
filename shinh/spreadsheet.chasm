@@ -1,0 +1,53 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "Acme Computer Co. Official Invoice\t\t\t\t\nQty.\tDescription\tPric" "=E9+E4+F1+H4\t826\t368\t702\t340\t431\t=D6*A4+G9+C3\t562\t=E10-D9\t36" "Find the standard deviation of\t30\tdata points.\t\t\nData Point\t"
+.input 61 "e\tExtended Price\tTotal\n7\tRack Mount Servers\t795\t=A3*C3\t=D3\n3" "2\n325\t=H7/D1-A4+G4\t578\t356\t=C1*B1/J4/B7-J8\t905\t626\t25\t=B9/E7" "Total\tError\tSquared Error\tTotal Squared Error\n52\t=A3\t=A3-B34"
+.input 121 "\t16 GB Flash Drives\t59.99\t=A4*C4\t=E3+D4\n6\tWireless Mice\t42.9" "\t414\n512\t=E5-A5\t361\t504\t622\t933\t949\t411\t873\t465\n533\t154\t730\t" "\t=C3*C3\t=D3\n46\t=B3+A4\t=A4-B34\t=C4*C4\t=E3+D4\n45\t=B4+A5\t=A5-B3"
+.input 181 "9\t=A5*C5\t=E4+D5\n2\t1080p HDTVs\t388.88\t=A6*C6\t=E5+D6\n0\tDesk La" "46\t265\t69\t587\t904\t837\t181\n853\t=G6/H5+G5/J8/J8-A1\t=A4/J9/I8-J" "4\t=C5*C5\t=E4+D5\n38\t=B5+A6\t=A6-B34\t=C6*C6\t=E5+D6\n47\t=B6+A7\t=A"
+.input 241 "mps\t14.99\t=A7*C7\t=E6+D7\n1\tArmchair\t144.95\t=A8*C8\t=E7+D8\n5\tPo" "7\t21\t296\t686\t973\t290\t710\t505\n687\t674\t59\t=H7/G2+F7+E4+B4\t487\t" "7-B34\t=C7*C7\t=E6+D7\n44\t=B7+A8\t=A8-B34\t=C8*C8\t=E7+D8\n33\t=B8+A"
+.input 301 "wer Cords\t0.99\t=A9*C9\t=E8+D9\n\t\t\t\t\n\tSales Tax\t0.08\t=C11*E9\t\n\t" "173\t521\t548\t11\t567\n=B6-G5/I6\t399\t440\t33\t179\t91\t64\t413\t344\t82" "9\t=A9-B34\t=C9*C9\t=E8+D9\n39\t=B9+A10\t=A10-B34\t=C10*C10\t=E9+D10"
+.input 361 "\t\t\t\n\tPLEASE PAY THIS AMOUNT ==========\t\t\t=E9+D11\n" "\n282\t425\t332\t754\t926\t880\t=D2-A9*D3\t668\t764\t38\n65\t365\t=G2/E7+" "\n31\t=B10+A11\t=A11-B34\t=C11*C11\t=E10+D11\n33\t=B11+A12\t=A12-B34"
+.input 421 "" "D8-D10-C10\t366\t781\t=I5*H10\t=H5+G10\t331\t86\t945\n856\t280\t2\t473\t" "\t=C12*C12\t=E11+D12\n55\t=B12+A13\t=A13-B34\t=C13*C13\t=E12+D13\n46"
+.input 481 "" "245\t164\t612\t=C10*J8-G4\t36\t609\n" "\t=B13+A14\t=A14-B34\t=C14*C14\t=E13+D14\n45\t=B14+A15\t=A15-B34\t=C"
+.input 541 "" "" "15*C15\t=E14+D15\n39\t=B15+A16\t=A16-B34\t=C16*C16\t=E15+D16\n48\t=B"
+.input 601 "" "" "16+A17\t=A17-B34\t=C17*C17\t=E16+D17\n46\t=B17+A18\t=A18-B34\t=C18*"
+.input 661 "" "" "C18\t=E17+D18\n37\t=B18+A19\t=A19-B34\t=C19*C19\t=E18+D19\n33\t=B19+"
+.input 721 "" "" "A20\t=A20-B34\t=C20*C20\t=E19+D20\n27\t=B20+A21\t=A21-B34\t=C21*C21"
+.input 781 "" "" "\t=E20+D21\n26\t=B21+A22\t=A22-B34\t=C22*C22\t=E21+D22\n36\t=B22+A23"
+.input 841 "" "" "\t=A23-B34\t=C23*C23\t=E22+D23\n27\t=B23+A24\t=A24-B34\t=C24*C24\t=E"
+.input 901 "" "" "23+D24\n25\t=B24+A25\t=A25-B34\t=C25*C25\t=E24+D25\n23\t=B25+A26\t=A"
+.input 961 "" "" "26-B34\t=C26*C26\t=E25+D26\n24\t=B26+A27\t=A27-B34\t=C27*C27\t=E26+"
+.input 1021 "" "" "D27\n25\t=B27+A28\t=A28-B34\t=C28*C28\t=E27+D28\n21\t=B28+A29\t=A29-"
+.input 1081 "" "" "B34\t=C29*C29\t=E28+D29\n21\t=B29+A30\t=A30-B34\t=C30*C30\t=E29+D30"
+.input 1141 "" "" "\n16\t=B30+A31\t=A31-B34\t=C31*C31\t=E30+D31\n14\t=B31+A32\t=A32-B34"
+.input 1201 "" "" "\t=C32*C32\t=E31+D32\n\t\t\t\t\nMean\t=B32/B1\t\t\t\nVariance (n-1)\t=E32/"
+.input 1261 "" "" "(B1-1)\t\t\t\nStandard Deviation (n-1)\t=SQRT(B35)\t\t\t\n"
+.input 1310 eof eof eof
+read x
+beq x 65 result0
+beq x 61 result1
+out "Find the standard deviation of\t30\tdata points.\t\t\nData Point\tTotal\tError\tSquared Error\tTo"
+out "tal Squared Error\n52\t52\t17.27\t298.14\t298.14\n46\t98\t11.27\t126.94\t425.08\n45\t143\t10.27\t105.4"
+out "\t530.48\n38\t181\t3.27\t10.67\t541.15\n47\t228\t12.27\t150.47\t691.62\n44\t272\t9.27\t85.87\t777.49\n33\t"
+out "305\t-1.73\t3\t780.5\n39\t344\t4.27\t18.2\t798.7\n31\t375\t-3.73\t13.94\t812.64\n33\t408\t-1.73\t3\t815.64"
+out "\n55\t463\t20.27\t410.74\t1226.38\n46\t509\t11.27\t126.94\t1353.32\n45\t554\t10.27\t105.4\t1458.72\n39\t5"
+out "93\t4.27\t18.2\t1476.93\n48\t641\t13.27\t176\t1652.93\n46\t687\t11.27\t126.94\t1779.87\n37\t724\t2.27\t5."
+out "14\t1785.01\n33\t757\t-1.73\t3\t1788.01\n27\t784\t-7.73\t59.8\t1847.82\n26\t810\t-8.73\t76.27\t1924.09\n3"
+out "6\t846\t1.27\t1.6\t1925.69\n27\t873\t-7.73\t59.8\t1985.5\n25\t898\t-9.73\t94.74\t2080.24\n23\t921\t-11.73"
+out "\t137.67\t2217.91\n24\t945\t-10.73\t115.2\t2333.11\n25\t970\t-9.73\t94.74\t2427.85\n21\t991\t-13.73\t188"
+out ".6\t2616.45\n21\t1012\t-13.73\t188.6\t2805.06\n16\t1028\t-18.73\t350.94\t3156\n14\t1042\t-20.73\t429.87"
+out "\t3585.87\n\t\t\t\t\nMean\t34.73\t\t\t\nVariance (n-1)\t123.65\t\t\t\nStandard Deviation (n-1)\t11.12"
+halt
+result0:
+out "Acme Computer Co. Official Invoice\t\t\t\t\nQty.\tDescription\tPrice\tExtended Price\tTotal\n7\tRac"
+out "k Mount Servers\t795\t5565\t5565\n3\t16 GB Flash Drives\t59.99\t179.97\t5744.97\n6\tWireless Mice\t"
+out "42.99\t257.94\t6002.91\n2\t1080p HDTVs\t388.88\t777.76\t6780.67\n0\tDesk Lamps\t14.99\t0\t6780.67\n1\t"
+out "Armchair\t144.95\t144.95\t6925.62\n5\tPower Cords\t0.99\t4.95\t6930.57\n\t\t\t\t\n\tSales Tax\t0.08\t554."
+out "45\t\n\t\t\t\t\n\tPLEASE PAY THIS AMOUNT ==========\t\t\t7485.02"
+halt
+result1:
+out "2381\t826\t368\t702\t340\t431\t273444.64\t562\t-121\t362\n325\t54.59\t578\t356\t-33.79\t905\t626\t25\t2.04"
+out "\t414\n512\t-557\t361\t504\t622\t933\t949\t411\t873\t465\n533\t154\t730\t46\t265\t69\t587\t904\t837\t181\n853\t"
+out "-2378.53\t-82\t21\t296\t686\t973\t290\t710\t505\n687\t674\t59\t510.66\t487\t173\t521\t548\t11\t567\n585.55\t"
+out "399\t440\t33\t179\t91\t64\t413\t344\t82\n282\t425\t332\t754\t926\t880\t-32404\t668\t764\t38\n65\t365\t282.5\t3"
+out "66\t781\t-362810\t902\t331\t86\t945\n856\t280\t2\t473\t245\t164\t612\t-511\t36\t609"
+halt

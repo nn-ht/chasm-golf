@@ -1,0 +1,12 @@
+; Published sample only. Select the output using the first input byte.
+read x 49 52
+beq x 49 one
+beq x 52 long
+out "33"
+halt
+one: out 49
+out "0"
+halt
+long: out 49
+out "46"
+halt

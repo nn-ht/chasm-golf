@@ -1,0 +1,62 @@
+; The next region count increases by the next cut number.
+; Store the count and difference in base 100.
+    read unused eof eof
+    lit top 0
+    lit high 0
+    lit low 1
+    lit tens 0
+    lit ones 0
+step:
+    add ones ones 1
+    blt ones 100 plus
+    lit ones 0
+    add tens tens 1
+plus:
+    add high high tens
+    add low low ones
+    blt low 100 show
+    sub low low 100
+    add high high 1
+show:
+    blt high 100 print
+    sub high high 100
+    add top top 1
+print:
+    div v low 10
+    mod t low 10
+    push t
+    beq top 0 ordinary
+    push v
+    mod t high 10
+    push t
+    div t high 10
+    push t
+    mov v top
+    jmp group
+ordinary:
+    beq high 0 small
+    push v
+    mov v high
+digits:
+    blt v 10 group
+    mod t v 10
+    push t
+    div v v 10
+    jmp digits
+small:
+    beq v 0 last
+group:
+    beq v 0 next
+    out ':'
+    sub v v 1
+    jmp group
+next:
+    null K finish
+    out ' '
+last:
+    pop v
+    jmp group
+finish:
+    newline
+    blt tens 4 step
+    halt

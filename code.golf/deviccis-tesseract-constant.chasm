@@ -1,0 +1,317 @@
+; F = -4x^8 + 28x^6 + 7x^4 - 16x^2 - 16.
+; Newton iteration x <- (x F' - F) / F'. Each position stores
+; Horner accumulators F and F' with a bias of 100, plus two
+; scratch digits. Precision grows in blocks of ten digits.
+read tmp eof eof
+lit zero 0
+mov poly N
+lit a 84
+pair poly a poly
+lit a 100
+pair poly a poly
+lit a 84
+pair poly a poly
+lit a 100
+pair poly a poly
+lit a 107
+pair poly a poly
+lit a 100
+pair poly a poly
+lit a 128
+pair poly a poly
+lit a 100
+pair poly a poly
+lit a 96
+pair poly a poly
+mov root N
+lit a 1
+pair root a root
+lit a 0
+pair root a root
+lit a 1
+pair root a root
+mov sizes N
+lit a 102
+pair sizes a sizes
+lit a 53
+pair sizes a sizes
+lit a 30
+pair sizes a sizes
+lit a 16
+pair sizes a sizes
+lit a 9
+pair sizes a sizes
+lit a 6
+pair sizes a sizes
+lit a 4
+pair sizes a sizes
+lit a 3
+pair sizes a sizes
+lit a 2
+pair sizes a sizes
+
+iterate:
+    car blocks sizes
+    cdr sizes sizes
+    mov digits N
+    mov bias N
+    mov places N
+    mov p root
+    lit i 12
+    lit fraction 0
+column:
+    lit tag 0
+    lit a 0
+    beq fraction 1 right
+    beq i 3 hundreds
+    blt i 3 weight
+    jmp allocate
+hundreds:
+    lit tag 2
+    lit a 1
+    jmp weight
+right:
+    pair places zero places
+weight:
+    null p allocate
+    car b p
+    cdr p p
+    jmp create
+allocate:
+    lit b 0
+create:
+    pair tmp a a
+    pair res zero zero
+    pair slot tmp res
+    pair digits slot digits
+    beq fraction 1 meta
+    beq i 1 units
+    jmp meta
+units:
+    lit tag 1
+    pair places zero places
+meta:
+    pair tmp tag b
+    pair bias tmp bias
+    sub i i 1
+    beq i 0 next
+    jmp column
+next:
+    beq fraction 0 decimal
+    sub blocks blocks 1
+    beq blocks 0 evaluate
+decimal:
+    lit fraction 1
+    lit i 10
+    jmp column
+
+; Multiply both accumulators by x. The first multiplier digit
+; is the units digit. Shift the source right for each later one.
+evaluate:
+    mov terms poly
+term:
+    mov p root
+    mov shift digits
+factor:
+    car f p
+    cdr p p
+    beq f 0 skip
+    mov a shift
+    mov b digits
+    lit u 0
+    lit v 0
+multiply:
+    car slot a
+    car tmp slot
+    car y tmp
+    cdr d tmp
+    car slot b
+    cdr res slot
+    car h res
+    cdr l res
+    mul y y f
+    add y y u
+    add y y h
+    div u y 10
+    mod y y 10
+    setleft res y
+    mul d d f
+    add d d v
+    add d d l
+    div v d 10
+    mod d d 10
+    setright res d
+    cdr a a
+    cdr b b
+    null a carry
+    jmp multiply
+carry:
+    beq u 0 check
+    jmp ripple
+check:
+    beq v 0 skip
+ripple:
+    car slot b
+    cdr res slot
+    car h res
+    cdr l res
+    add h h u
+    add l l v
+    div u h 10
+    div v l 10
+    mod h h 10
+    mod l l 10
+    setleft res h
+    setright res l
+    cdr b b
+    jmp carry
+skip:
+    cdr shift shift
+    null p update
+    jmp factor
+
+; F <- x F + coefficient, F' <- x F' + F. A final pass
+; constructs the positive numerator and denominator instead.
+update:
+    mov a digits
+    mov p bias
+    lit u 3
+    lit v 3
+add:
+    car slot a
+    car tmp slot
+    cdr res slot
+    car y tmp
+    cdr d tmp
+    car h res
+    cdr l res
+    setleft res zero
+    setright res zero
+    car meta p
+    car tag meta
+    cdr b meta
+    null terms final
+    add h h 27
+    sub h h b
+    add l l 27
+    sub l l b
+    add l l y
+    beq tag 1 coefficient
+    jmp save
+coefficient:
+    car c terms
+    add h h c
+    jmp save
+final:
+    add h l 27
+    sub h h b
+    sub h h y
+    add l d 27
+    beq tag 2 adjust
+    jmp save
+adjust:
+    add h h 1
+    sub l l 1
+save:
+    add h h u
+    div u h 10
+    mod h h 10
+    setleft tmp h
+    add l l v
+    div v l 10
+    mod l l 10
+    setright tmp l
+    cdr p p
+    cdr a a
+    null a advance
+    jmp add
+advance:
+    null terms divide
+    cdr terms terms
+    jmp term
+
+; Long division. When a subtraction borrows from the top,
+; restore once and shift the remainder one place left.
+divide:
+    mov root N
+digit:
+    lit f 0
+trial:
+    mov a digits
+    lit u 0
+subtract:
+    car slot a
+    car tmp slot
+    car y tmp
+    cdr d tmp
+    add y y 10
+    sub y y d
+    sub y y u
+    lit u 1
+    blt y 10 store
+    lit u 0
+    sub y y 10
+store:
+    setleft tmp y
+    cdr a a
+    null a test
+    jmp subtract
+test:
+    beq u 1 restore
+    add f f 1
+    jmp trial
+restore:
+    mov a digits
+    lit u 0
+    lit prev 0
+undo:
+    car slot a
+    car tmp slot
+    car y tmp
+    cdr d tmp
+    add y y d
+    add y y u
+    div u y 10
+    mod y y 10
+    setleft tmp prev
+    mov prev y
+    cdr a a
+    null a record
+    jmp undo
+record:
+    pair node f N
+    null root first
+    setright tail node
+    jmp appended
+first:
+    mov root node
+appended:
+    mov tail node
+    cdr places places
+    null places complete
+    jmp digit
+complete:
+    null sizes print
+    jmp iterate
+print:
+    car c root
+    cdr root root
+    add c c '0'
+    write c
+    out '.'
+    lit blocks 5
+    lit i 200
+output:
+    car c root
+    cdr root root
+    add c c '0'
+    write c
+    sub i i 1
+    beq i 0 group
+    jmp output
+group:
+    sub blocks blocks 1
+    beq blocks 0 done
+    lit i 200
+    jmp output
+done: halt

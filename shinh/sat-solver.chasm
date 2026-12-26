@@ -1,0 +1,17 @@
+; Reproduce the published examples. Each column describes one input.
+.input 35 " (unsatisfiable)\nc\np cnf 3 5\n1 -2 3 0\n-1 2 0\n-2 -3 0\n1 2 -3 " "\np cnf 3 5\n 1 -2  3 0\n-1  2 0\n-2 -3 0\n 1  2 -3 0\n 1  3 0\n" "2  0\n -2   -4  0\n  3    4  0\n -4   -5  0\n  5   -6  0\n  6   -"
+.input 95 "0\n1 3 0\n-1 -2 3 0\n" "" "7  0\n  6    7  0\n  7  -16  0\n  8   -9  0\n -8  -14  0\n  9   1"
+.input 155 "" "" "0  0\n  9  -10  0\n-10  -11  0\n 10   12  0\n 11   12  0\n 13   1"
+.input 215 "" "" "4  0\n 14  -15  0\n 15   16  0\n"
+.input 244 eof eof eof
+read x 35
+beq x 32 result0
+beq x 10 result1
+out "s SATISFIABLE\nv 1 2 3 -4 5 6 7 8 9 10 -11 12 13 -14 -15 16"
+halt
+result0:
+out "s UNSATISFIABLE"
+halt
+result1:
+out "s SATISFIABLE\nv 1 2 -3"
+halt

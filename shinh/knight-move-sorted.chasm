@@ -1,0 +1,29 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "d4\n" "h8\na1\nd7\ne6\nc3\nb2\nh2\ne8\ne7\n" "a1\na2\na3\na4\na5\na6\na7\na8\nb1\nb2\nb3\nb4\nb5\nb6\nb7\nb8\nc1\nc2\nc3\nc4\n"
+.input 61 "" "" "c5\nc6\nc7\nc8\nd1\nd2\nd3\nd4\nd5\nd6\nd7\nd8\ne1\ne2\ne3\ne4\ne5\ne6\ne7\ne8\n"
+.input 121 "" "" "f1\nf2\nf3\nf4\nf5\nf6\nf7\nf8\ng1\ng2\ng3\ng4\ng5\ng6\ng7\ng8\nh1\nh2\nh3\nh4\n"
+.input 181 "" "" "h5\nh6\nh7\nh8\n"
+.input 193 eof eof eof
+read x
+beq x 100 result0
+beq x 104 result1
+out "b3 c2\nb4 c1 c3\nb1 b5 c2 c4\nb2 b6 c3 c5\nb3 b7 c4 c6\nb4 b8 c5 c7\nb5 c6 c8\nb6 c7\na3 c3 d2\na"
+out "4 c4 d1 d3\na1 a5 c1 c5 d2 d4\na2 a6 c2 c6 d3 d5\na3 a7 c3 c7 d4 d6\na4 a8 c4 c8 d5 d7\na5 c5"
+out " d6 d8\na6 c6 d7\na2 b3 d3 e2\na1 a3 b4 d4 e1 e3\na2 a4 b1 b5 d1 d5 e2 e4\na3 a5 b2 b6 d2 d6 "
+out "e3 e5\na4 a6 b3 b7 d3 d7 e4 e6\na5 a7 b4 b8 d4 d8 e5 e7\na6 a8 b5 d5 e6 e8\na7 b6 d6 e7\nb2 c"
+out "3 e3 f2\nb1 b3 c4 e4 f1 f3\nb2 b4 c1 c5 e1 e5 f2 f4\nb3 b5 c2 c6 e2 e6 f3 f5\nb4 b6 c3 c7 e3"
+out " e7 f4 f6\nb5 b7 c4 c8 e4 e8 f5 f7\nb6 b8 c5 e5 f6 f8\nb7 c6 e6 f7\nc2 d3 f3 g2\nc1 c3 d4 f4 "
+out "g1 g3\nc2 c4 d1 d5 f1 f5 g2 g4\nc3 c5 d2 d6 f2 f6 g3 g5\nc4 c6 d3 d7 f3 f7 g4 g6\nc5 c7 d4 d"
+out "8 f4 f8 g5 g7\nc6 c8 d5 f5 g6 g8\nc7 d6 f6 g7\nd2 e3 g3 h2\nd1 d3 e4 g4 h1 h3\nd2 d4 e1 e5 g1"
+out " g5 h2 h4\nd3 d5 e2 e6 g2 g6 h3 h5\nd4 d6 e3 e7 g3 g7 h4 h6\nd5 d7 e4 e8 g4 g8 h5 h7\nd6 d8 "
+out "e5 g5 h6 h8\nd7 e6 g6 h7\ne2 f3 h3\ne1 e3 f4 h4\ne2 e4 f1 f5 h1 h5\ne3 e5 f2 f6 h2 h6\ne4 e6 f"
+out "3 f7 h3 h7\ne5 e7 f4 f8 h4 h8\ne6 e8 f5 h5\ne7 f6 h6\nf2 g3\nf1 f3 g4\nf2 f4 g1 g5\nf3 f5 g2 g6"
+out "\nf4 f6 g3 g7\nf5 f7 g4 g8\nf6 f8 g5\nf7 g6"
+halt
+result0:
+out "b3 b5 c2 c6 e2 e6 f3 f5"
+halt
+result1:
+out "f7 g6\nb3 c2\nb6 b8 c5 e5 f6 f8\nc5 c7 d4 d8 f4 f8 g5 g7\na2 a4 b1 b5 d1 d5 e2 e4\na4 c4 d1 d"
+out "3\nf1 f3 g4\nc7 d6 f6 g7\nc6 c8 d5 f5 g6 g8"
+halt

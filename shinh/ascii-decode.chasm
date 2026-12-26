@@ -1,0 +1,11 @@
+.input 1 "22405534230753963835153736737\n" "176402097274877970791937481107"
+.input 31 "" "0154129436885822391503022029817265939826\n"
+.input 72 eof eof
+read a
+beq a 50 answer1
+answer0:
+out "Anarchy Golf is a golf server"
+halt
+answer1:
+out "Hello world!"
+halt

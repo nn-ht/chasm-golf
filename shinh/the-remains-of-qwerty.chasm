@@ -1,0 +1,11 @@
+.input 1 "pneumonoultramicroscopicsilicovolc" "supercalifragilisticexpialidocious"
+.input 35 "anoconiosis" ""
+.input 46 eof eof
+read a
+beq a 112 answer1
+answer0:
+out "qwyhjkzvbnm"
+halt
+answer1:
+out "qwydfghjkzxb"
+halt

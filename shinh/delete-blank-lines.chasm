@@ -1,0 +1,55 @@
+.input 1 "0\n\n1\n\n2\n\n3\n\n4\n\n5\n" "The end of the wo"
+.input 18 "" "rld will occur at three p.m., this Friday, with\nsymposium to"
+.input 78 "" " follow.\nShe can kill all your files;\nShe can freeze with a "
+.input 138 "" "frown.\nAnd a wave of her hand brings the whole system down.\n"
+.input 198 "" "And she works on her code until ten after three.\nShe lives l"
+.input 258 "" "ike a bat but she's always a hacker to me.\n\t\t-- Apologies to"
+.input 318 "" " Billy Joel\n\nAll things are possible, except for skiing thro"
+.input 378 "" "ugh a revolving door.\nLinus Torvalds wrote:\n> Or are they ju"
+.input 438 "" "st trying to strongarm the move to the horrid ACPI tables?\n\n"
+.input 498 "" "They are certainly involved in the latter but whether this i"
+.input 558 "" "s related  or\na seperate evil empire scheme is open to quest"
+.input 618 "" "ion\n\n\t- Alan Cox on linux-kernel\n\nData for intranet got rout"
+.input 678 "" "ed through the extranet and landed on the internet.\n\"What ar"
+.input 738 "" "e we going to do tonight, Bill?\"\n\"Same thing we do every nig"
+.input 798 "" "ht Steve, try to take over the world!\"\nElite Nerds Create Li"
+.input 858 "" "nux Distro From Hell \n\nHELL, MICHIGAN -- A group of long-tim"
+.input 918 "" "e Linux zealots and newbie haters\nhave thrown together a new"
+.input 978 "" " Linux distro called Hellix that is so\nuser-hostile, so anti"
+.input 1038 "" "-newbie, so cryptic, and so old-fashioned that it\nactually m"
+.input 1098 "" "akes MS-DOS look like a real operating system. Said the foun"
+.input 1158 "" "der\nof the project, \"I'm sick and tired of the Windowsificat"
+.input 1218 "" "ion of the Linux\ndesktop in a fruitless attempt to make the "
+.input 1278 "" "system more appealing to\nnewbies, PHBs, and MCSEs. Linux has"
+.input 1338 "" " always been for nerds only, and we\nwant to make sure it sta"
+.input 1398 "" "ys that way!\" \n\nOne of the other Bastard Distributors From H"
+.input 1458 "" "ell explained, \"In the last\nfive years think of all the hack"
+.input 1518 "" "ing effort spent on Linux... and for what?\nWe have nothing t"
+.input 1578 "" "o show for it but half-finished Windows-like desktops, vi\nda"
+.input 1638 "" "ncing paperclips, and graphical front-ends to configuration "
+.input 1698 "" "files. Real\nnerds use text files for configuration, darnit, "
+.input 1758 "" "and they like it! It's\ntime to take a stand against the hord"
+.input 1818 "" "es of newbies that are polluting our\nexclusive operating sys"
+.input 1878 "" "tem.\" \n\nOne Anonymous Coward said, \"This is so cool... It's "
+.input 1938 "" "just like Unix back in\nthe good old days of the 70's when me"
+.input 1998 "" "n were men and the only intuitive\ninterface was still the ni"
+.input 2058 "" "pple.\"\n\"Roman Polanski makes his own blood.  He's smart -- t"
+.input 2118 "" "hat's why his movies work.\"\n-- A brilliant director at \"Fran"
+.input 2178 "" "k's Place\"\nIf we could sell our experiences for what they co"
+.input 2238 "" "st us, we would\nall be millionaires.\n\t\t-- Abigail Van Buren\n"
+.input 2298 "" "\nWe didn't pay the Internet bill and it's been cut off.\n\n0\n"
+.input 2357 eof eof
+start: read x
+    beq x eof done
+    beq x 10 start
+copy: write x
+    read x
+    beq x eof done
+    beq x 10 end
+    jmp copy
+end: read x
+    beq x eof done
+    beq x 10 end
+    newline
+    jmp copy
+done: halt

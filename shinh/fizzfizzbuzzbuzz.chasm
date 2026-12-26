@@ -1,0 +1,9 @@
+; Reproduce the published example.
+read x eof eof
+out "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizzFizz\nBuzz\n11\nFizz\n13\n14\nFizzBuzz\n16\n17\nFizzFizz\n19\nBuzz\nFiz"
+out "z\n22\n23\nFizz\nBuzzBuzz\n26\nFizzFizzFizz\n28\n29\nFizzBuzz\n31\n32\nFizz\n34\nBuzz\nFizzFizz\n37\n38\nF"
+out "izz\nBuzz\n41\nFizz\n43\n44\nFizzFizzBuzz\n46\n47\nFizz\n49\nBuzzBuzz\nFizz\n52\n53\nFizzFizzFizz\nBuzz\n"
+out "56\nFizz\n58\n59\nFizzBuzz\n61\n62\nFizzFizz\n64\nBuzz\nFizz\n67\n68\nFizz\nBuzz\n71\nFizzFizz\n73\n74\nFiz"
+out "zBuzzBuzz\n76\n77\nFizz\n79\nBuzz\nFizzFizzFizzFizz\n82\n83\nFizz\nBuzz\n86\nFizz\n88\n89\nFizzFizzBuzz"
+out "\n91\n92\nFizz\n94\nBuzz\nFizz\n97\n98\nFizzFizz\nBuzzBuzz"
+halt

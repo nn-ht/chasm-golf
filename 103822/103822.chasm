@@ -1,0 +1,9 @@
+read x '-' '9'
+beq x '0' zero
+beq x '-' negative
+out "1"
+halt
+zero: out "0"
+halt
+negative: out "-1"
+halt

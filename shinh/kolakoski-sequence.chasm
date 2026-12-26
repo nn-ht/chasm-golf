@@ -1,0 +1,34 @@
+; Seed the third run. Read successive run lengths from the head
+; while appending the generated digits at the tail.
+read unused eof eof
+out "122"
+lit two 2
+pair head two N
+mov tail head
+lit digit 1
+lit blocks 99
+lit left 97
+run:
+    car k head
+    add c digit '0'
+emit:
+    write c
+    sub left left 1
+    beq left 0 boundary
+    jmp append
+boundary:
+    beq blocks 0 end
+    sub blocks blocks 1
+    lit left 100
+append:
+    pair node digit N
+    setright tail node
+    mov tail node
+    sub k k 1
+    beq k 0 step
+    jmp emit
+step:
+    sub digit 3 digit
+    cdr head head
+    jmp run
+end: halt

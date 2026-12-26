@@ -1,0 +1,15 @@
+.input 1 "2022 + 5\n" "11 * 2022" "4 * 2022 "
+.input 10 "" "\n" "+ 87 * 3 - 2022\n"
+.input 26 eof eof eof
+read a
+beq a 50 answer2
+beq a 49 answer1
+answer0:
+out "6330"
+halt
+answer1:
+out "22253"
+halt
+answer2:
+out "2028"
+halt

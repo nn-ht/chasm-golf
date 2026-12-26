@@ -1,0 +1,120 @@
+.input 1 "1" "2\n" "3"
+.input 3 eof eof eof
+; Rotate each quadrant while converting a distance to grid coordinates.
+; Draw the edge from the preceding point into a two-column raster.
+read order
+lit side 1
+scale:
+    mul side side 2
+    sub order order 1
+    beq order '0' paper
+    jmp scale
+paper:
+    mul count side side
+    mul width side 2
+    mov image N
+    lit space ' '
+    lit lf 10
+    mov rows side
+row:
+    pair image lf image
+    sub cols width 1
+col:
+    pair image space image
+    sub cols cols 1
+    beq cols 0 ready
+    jmp col
+ready:
+    sub rows rows 1
+    beq rows 0 start
+    jmp row
+start:
+    lit prevx 0
+    lit prevy 0
+    lit index 1
+point:
+    mov t index
+    lit x 0
+    lit y 0
+    lit size 1
+quadrant:
+    div rx t 2
+    mod rx rx 2
+    add ry t rx
+    mod ry ry 2
+    beq ry 1 shift
+    beq rx 0 swapAxes
+    sub last size 1
+    sub x last x
+    sub y last y
+swapAxes:
+    mov old x
+    mov x y
+    mov y old
+shift:
+    mul dx size rx
+    mul dy size ry
+    add x x dx
+    add y y dy
+    div t t 4
+    mul size size 2
+    jeq size side draw
+    jmp quadrant
+draw:
+    mov u x
+    mov v y
+    lit stroke '|'
+    lit offset 0
+    jeq x prevx vertical
+    lit stroke '_'
+    lit offset 1
+    blt x prevx locate
+    mov u prevx
+    jmp locate
+vertical:
+    blt y prevy locate
+    mov v prevy
+locate:
+    sub yrow side v
+    sub yrow yrow 1
+    mul where yrow width
+    mul colno u 2
+    add where where colno
+    add where where offset
+    mov p image
+walk:
+    beq where 0 mark
+    cdr p p
+    sub where where 1
+    jmp walk
+mark:
+    setleft p stroke
+    mov prevx x
+    mov prevy y
+    add index index 1
+    jeq index count startRow
+    jmp point
+startRow:
+    lit prior 10
+display:
+    car c image
+    beq c ' ' gap
+    jmp put
+gap:
+    beq prior '_' join
+    jmp put
+join:
+    cdr right image
+    car after right
+    beq after '_' fill
+    jmp put
+fill:
+    lit c '_'
+put:
+    write c
+    mov prior c
+    cdr image image
+    null image done
+    jmp display
+done:
+    halt

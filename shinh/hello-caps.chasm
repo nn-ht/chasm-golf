@@ -1,0 +1,7 @@
+; Fixed output for the single published input.
+out "helloworldhelloworldhelloworld\nhellowORLDhelloworldHELLoworld\nhellOWORLDHElloworLDHELLOW"
+out "orld\nheLLOWORLDHELLowORLDHELLOWORld\nhELLOWORLDHELLOWORLDHELLOWORLd\nhELLOWORLDHELLOWORLDH"
+out "ELLOWORLd\nheLLOWORLDHELLOWORLDHELLOWORld\nhelLOWORLDHELLOWORLDHELLOWOrld\nhelloWORLDHELLOW"
+out "ORLDHELLOworld\nhelloworLDHELLOWORLDHElloworld\nhelloworldhELLOWORLdhelloworld\nhelloworldh"
+out "elLOWOrldhelloworld\nhelloworldhellOWorldhelloworld\nhelloworldhelloworldhelloworld"
+halt

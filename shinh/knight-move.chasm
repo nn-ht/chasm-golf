@@ -1,0 +1,16 @@
+.input 2 "4" "5\nh1" "8\nf6\nb2\ng5\nd2\ne1\nh3\nc7"
+.input 24 eof eof eof
+read b
+read a
+beq a 52 answer2
+beq a 53 answer1
+answer0:
+out "c7 b6\ne8 g8 h7 h5 g4 e4 d5 d7\na4 c4 d3 d1\nf7 h7 h3 f3 e4 e6\nc4 e4 f3 f1 b1 b3\nd3 f3 g2 c"
+out "2\ng5 g1 f2 f4\ne8 e6 d5 b5 a6 a8"
+halt
+answer1:
+out "b7 c6 c4 b3\ng3 f2"
+halt
+answer2:
+out "c6 e6 f5 f3 e2 c2 b3 b5"
+halt

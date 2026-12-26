@@ -1,0 +1,133 @@
+.input 1 "|AA\n|BBAA\n|CCCBB\n|DEDDC\n|EAEED\n|AAA\n" "|BDBEBBAABEDBCEDEBA\n|DAADEBDBBAEECCEADDEDDEEADBEDEEA\n|EDCDEACA" "|AAAEBDDDEEECCEDBDAE\n|EDDEBECCBCDCADCEACADDCABDCC\n|EBDBEBADCBE"
+.input 63 "" "EBCCDEAC\n|CBBACEBDBCADACDBBEAEDDDEB\n|BBEACBDBCDBEBBEEAABEBACD\n" "BCADCADDACCBBDDEECCE\n|DAABADCBAEAEEEADCADCA\n|BEEBBEBBCCACBCDAC"
+.input 125 "" "|AAECAA\n" "E\n|CAAC\n"
+.input 133 eof eof eof
+; Gravity points left. A row is a list of (color, component)
+; pairs. A component root stores its current size.
+    mov rows N
+    lit one 1
+readRow:
+    read c
+    beq c eof begin
+    mov line N
+readCell:
+    read c
+    beq c 10 save
+    pair cell c N
+    pair node cell N
+    null line first
+    setright last node
+    jmp keep
+first:
+    mov line node
+keep:
+    mov last node
+    jmp readCell
+save:
+    pair head N line
+    pair row head N
+    null rows top
+    setright tail row
+    jmp saved
+top:
+    mov rows row
+saved:
+    mov tail row
+    jmp readRow
+begin:
+    lit id 0
+    mov above N
+    mov row rows
+scanRow:
+    car head row
+    cdr at head
+    mov previous N
+    out '|'
+scan:
+    null at nextRow
+    car cell at
+    car color cell
+    write color
+    add id id 1
+    pair info one id
+    pair group info N
+    setright cell group
+    lit pass 0
+    mov other previous
+test:
+    null other advance
+    car candidate other
+    car value candidate
+    jeq value color connect
+    jmp advance
+connect:
+    cdr p candidate
+find:
+    cdr parent p
+    null parent root
+    mov p parent
+    jmp find
+root:
+    ; A second neighbor may already be in this component.
+    car found p
+    cdr key found
+    jeq key id advance
+    car size found
+    car total info
+    add total total size
+    setleft info total
+    setright p group
+advance:
+    beq pass 1 step
+    lit pass 1
+    mov other above
+    null above test
+    cdr above above
+    jmp test
+step:
+    mov previous at
+    cdr at at
+    jmp scan
+nextRow:
+    newline
+    cdr above head
+    cdr row row
+    null row remove
+    jmp scanRow
+remove:
+    lit changed 0
+    mov row rows
+removeRow:
+    car previous row
+    cdr at previous
+inspect:
+    null at rowDone
+    car cell at
+    cdr p cell
+chase:
+    cdr parent p
+    null parent count
+    mov p parent
+    jmp chase
+count:
+    car found p
+    car size found
+    blt size 4 stay
+    lit changed 1
+    cdr at at
+    setright previous at
+    jmp inspect
+stay:
+    mov previous at
+    cdr at at
+    jmp inspect
+rowDone:
+    cdr row row
+    null row repeat
+    jmp removeRow
+repeat:
+    beq changed 0 done
+    newline
+    jmp begin
+done:
+    halt

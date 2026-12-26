@@ -1,0 +1,41 @@
+.input 1 "a\nb\nc\nz\naa\nab\naz\nba\nhello\nworld\nhelloworld\nyoucanenjoyshortc" "openai\nchatgpt\nshortcoding\nabcdefghij\njihgfedcba\nqwertyuiop\n" "e\nah\nggk\njglob\naxljjpwd\nqxmpfejvvr\nsrethrfstwwvg\nrdectccdeqf"
+.input 61 "odinghereinseverallanguages\nabcdefghijklmnopqrstuvwxyz\nzyxwv" "asdfghjkl\nzxcvbnm\nprogramming\nlanguage\ncomputer\nscience\nalgo" "dsjwyr\nwfjkccsfluleipmdxfmtqwjpgk\nrsamlgynlvvnoxahjiwzfswqfs"
+.input 121 "utsrqponmlkjihgfedcba\nperl\ncode\ngolf\nchecksum\nlowercase\nasci" "rithm\nfunction\nvariable\niteration\nrecursion\ntesting\nvalidati" "dqizf\njckyxxbgkpljqbnlfwtgpztpcprgezhcupkooori\nx\nbh\nkmw\nvvgx"
+.input 181 "i\nzzzzzzzzzz\naaaaaaaaaa\nmmmmmmmmmm\nqwertyuiop\nthequickbrownf" "on\nchallenge\nabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstu" "d\neaazejzo\nkzanmhunmv\nwomtpnbvygurq\ncdbkvsfifvisqgkta\naitwmn"
+.input 241 "oxjumpsoverthelazydog" "vwxyz\nzzzzzzzzza\naaaa" "dqwpcsfpjzqfgkibtldf\n"
+.input 262 "" "aaaaab\nxyzxyzxyz\nmississippi" "izyjiqkgvzqssqgcdqtmbbetsdnshnh\ngpijikjliitkrokxpyjhkpijvouk"
+.input 322 "" "" "zzbmoykawqdf\ni\nws\nkax\nnpxzg\ndxchwyns\npeqzdaqmcz\nyltirkrpxzhi"
+.input 382 "" "" "z\nqdyaitriegfuaibrz\negqogjtopdzlielacvoafoyqkn\nbyhijxpdgisgy"
+.input 442 "" "" "thuuxvthompshxciyx\ncprpiqbagnmpnvvbovozbnpdfkqoqtnnmdwqctxb\n"
+.input 502 "" "" "f\nlf\nmjg\nlimcd\neqzcpufy\ndbuwxzwtsz\nvufopwebixwri\nujscfsdokql"
+.input 562 "" "" "radbve\nzdwicftinrjyhqdaqyabxpskqe\nxduzkvgqncxxjekeyrmpvjbeoy"
+.input 622 "" "" "lacmd\nwknczlynxwucgzlbxsnfbgxlmtkoqwnquovskinz\nh\nrj\ntak\nslro"
+.input 682 "" "" "y\ndohlstsv\njpwrmezzgg\nnaxhhauubgxsy\nrfailvskasovmkoir\nnoisse"
+.input 742 "" "" "ydsvewjvhrixccmjirfh\nibexxwkiyjuhyynowbgarncneldzeqy\nbjqqcdp"
+.input 802 "" "" "bhllscwwwzoeemrkwvrmugwlhtquovacu\ni\nld\nmwg\nftjfb\nvwcbqymv\nwi"
+.input 862 "" "" "anmauzdy\nvshmbzqqxoujg\ncddeuuykvlbmitqmw\ncpridigxwhqhovzmjes"
+.input 922 "" "" "jkjocjr\nuwnfvatkieuhtyyjzyjgtpnmqbybdji\nluwpkvsnyzbauqkmeggm"
+.input 982 "" "" "zdcdnbzplvwpcfgbbciq\na\ncz\nwct\nhwdlw\njunafrhj\ngkofifseak\niesp"
+.input 1042 "" "" "hsgrlsjvv\nvuipzxbwjfbrhdsgq\nrbbacmsxeqjemdqudltvkxjccl\nmjeei"
+.input 1102 "" "" "slcabhyezxkncegnrbilmbuose\newmsjaegcnaconygiugvdfdjihlkifqpk"
+.input 1162 "" "" "yiezfrz\nv\noz\ntno\npzgyj\npfbqkuwm\npttbpnguka\nckwpaljikirsb\nqra"
+.input 1222 "" "" "bmoesawfcfvsgy\ndkqizmmyxcdaunvpsvllnxybii\nkmvsdgrlkxplgixuwg"
+.input 1282 "" "" "iftemachkeium\narxfidomppqbgttknzwaezwdvqkgibdqzfklmwpc\nq\ncr\n"
+.input 1342 "" "" "ezi\nicsmo\nmctzkiof\nzeecyrhvpu\nortcjtgepvluc\nzwsiduybksjoyabo"
+.input 1402 "" "" "j\ntvufxzhtcnievehjmtiyuajvgg\nbpgmsdrnxqixthbsmolrrwnxeugakno"
+.input 1462 "" "" "\nfcrzxfghlynromxislphixqhuatzdxsrxaogddzd\nu"
+.input 1505 eof eof eof
+line: read x
+    beq x eof done
+    lit total 0
+sum: beq x 10 emit
+    sub x x 'a'
+    add total total x
+    mod total total 26
+    read x
+    beq x eof emit
+    jmp sum
+emit: add total total 'a'
+    write total
+    jmp line
+done: halt

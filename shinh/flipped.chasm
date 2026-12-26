@@ -1,0 +1,4 @@
+; Fixed output for the single published input.
+out "a3\nf2\nc3\nb5\nh7\nb1\nc1\ne4\nd8\na5\nd6\ng4\nc5\nc7\nh4\nf1\ng5\ng3\ng8\nh8\ne5\nd2\nb3\nb6\nd7\nd1\nd4\ne2\ne7\ng"
+out "7\ne6\nh2\nc8\na2\nb4\na1\na8\nc2\ne8\nc4\nb2\nf7\ng2\nd5\nh5\ne1\nf3\nb7\ng1\nc6"
+halt

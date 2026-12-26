@@ -1,0 +1,21 @@
+.input 1 "main(){\n  printf( \"Hello, world!\" );\n}\n" "main(){\n  char*x=\"uffalo buffalo\";\n  printf( \"B%s B%s b%s B%" "c;f;\nmain(){\n  for( f=0 ; (c=getchar())!=-1 ; ){\n    if( c=="
+.input 61 "" "s.\", x, x, x, x );\n}\n" "10 ) continue;\n    if( c==32 && f==0 ) continue;\n    putchar"
+.input 121 "" "" "( c );\n    if( c==34 ) f = 1-f;\n  }\n}\n"
+.input 159 eof eof eof
+read a
+read b 10
+beq a 109 case109
+jmp answer0
+case109:
+beq b 112 answer1
+jmp answer2
+answer0:
+out "c;f;main(){for(f=0;(c=getchar())!=-1;){if(c==10)continue;if(c==32&&f==0)continue;putchar"
+out "(c);if(c==34)f=1-f;}}"
+halt
+answer1:
+out "main(){printf(\"Hello, world!\");}"
+halt
+answer2:
+out "main(){char*x=\"uffalo buffalo\";printf(\"B%s B%s b%s B%s.\",x,x,x,x);}"
+halt

@@ -1,0 +1,16 @@
+.input 2 "etc\n/etc/passwd\n/root\n" "home\n/home/foo\n/home/foo/.config\n/home/foo/.config/bar\n/home" "x\n/xx\n/xxx\n/x/xx/xxx\n"
+.input 62 "" "/foo/.config/bar/baz\n" ""
+.input 83 eof eof eof
+read b
+read a
+beq a 101 answer2
+beq a 104 answer1
+answer0:
+out "/xx\n/xxx\n/x/xx/xxx"
+halt
+answer1:
+out "/home/foo/.config/bar/baz"
+halt
+answer2:
+out "/etc/passwd\n/root"
+halt

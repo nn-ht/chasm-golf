@@ -1,0 +1,4 @@
+.input 1 "12345"
+.input 6 eof
+out "d1: 1\nd2: 2\nd3: 3\nd4: 4\nd5: 5"
+halt

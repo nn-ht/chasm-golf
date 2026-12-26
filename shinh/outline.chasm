@@ -1,0 +1,27 @@
+; Reproduce the published examples. Each column describes one input.
+.input 6 "other Goose,\n When she wanted to wander,\nWould ride through " "  /\\\n      /  \\______\n ____/ ___\\__  /\n \\  /  \\     \\/\n  \\ \\" "Why am I hungry hungry all the time?\n       We make fights t"
+.input 66 "the air\n On a very fine gander.\n" "   \\____ \\\n   \\/\\  /   /  \\\n   /  \\/   /____\\\n  /_______/ /\n" "hen am I hungry?\n     However we make up, then I am hungry.\n"
+.input 126 "" "        \\  /\n         \\/\n" "              Mummy, Mummy\nI'lll be starving, I'll be satrvi"
+.input 186 "" "" "ng today again.\n"
+.input 202 eof eof eof
+read x 6
+beq x 111 result0
+beq x 32 result1
+out "####################################################\n#                                  "
+out "                #\n#      Why am I hungry hungry all the time?        #\n#        We make "
+out "fights then am I hungry?          #\n#      However we make up, then I am hungry.       #"
+out "\n#               Mummy, Mummy                       #\n# I'lll be starving, I'll be satrv"
+out "ing today again. #\n#                                                  #\n################"
+out "####################################"
+halt
+result0:
+out "###############################\n#                             #\n# Old Mother Goose,     "
+out "      #\n#  When she wanted to wander, #\n# Would ride through the air  #\n#  On a very fin"
+out "e gander.     #\n#                             #\n###############################"
+halt
+result1:
+out "#####################\n#                   #\n#        /\\         #\n#       /  \\______  #\n"
+out "#  ____/ ___\\__  /  #\n#  \\  /  \\     \\/   #\n#   \\ \\   \\____ \\   #\n#    \\/\\  /   /  \\  #\n"
+out "#    /  \\/   /____\\ #\n#   /_______/ /     #\n#         \\  /      #\n#          \\/       #\n"
+out "#                   #\n#####################"
+halt

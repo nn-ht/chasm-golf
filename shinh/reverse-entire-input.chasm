@@ -1,0 +1,14 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "1\n\n2\n3\n45\n\n\n6\n" "abcdefghijklmnopqrstuvwxyz" "The quick brown fox jumps over the lazy dog."
+.input 45 eof eof eof
+read x
+beq x 49 result0
+beq x 97 result1
+out ".god yzal eht revo spmuj xof nworb kciuq ehT"
+halt
+result0:
+out "\n6\n\n\n54\n3\n2\n\n1"
+halt
+result1:
+out "zyxwvutsrqponmlkjihgfedcba"
+halt

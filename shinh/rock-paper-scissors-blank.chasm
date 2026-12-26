@@ -1,0 +1,17 @@
+; Reproduce the published examples. Each column describes one input.
+.input 2 "<_\np_s\n_>r\np_p\np=_\nr=_\np_r\np<_\n_>s\nr_s\nr_p\nr>_\ns_s" "=s\n_>p\n_=p\ns=_\ns_r\ns_p\ns>_\nr_r\nr<_\n_<s\n_=r\n_<r\n_<p\np>_" ">_\n_=s\n_>r\np_p\n_>p\n_>s\np_s\ns=_\np=_\n_=r\nr>_\ns_p\nr=_\nr_p\n_=p\ns"
+.input 62 "" "" "<_\np>_\ns_s\ns_r\np_r\n_<r\n_<s\nr_r\np<_\nr_s\n_<p\nr<_"
+.input 108 eof eof eof
+read x
+read x
+beq x 60 result0
+beq x 61 result1
+out "s>p\ns=s\np>r\np=p\ns>p\nr>s\np<s\ns=s\np=p\nr=r\nr>s\ns>p\nr=r\nr<p\np=p\ns<r\np>r\ns=s\ns<r\np>r\ns<r\np<s\n"
+out "r=r\np<s\nr>s\nr<p\nr<p"
+halt
+result0:
+out "s<r\np<s\np>r\np=p\np=p\nr=r\np>r\np<s\nr>s\nr>s\nr<p\nr>s\ns=s"
+halt
+result1:
+out "s=s\ns>p\np=p\ns=s\ns<r\ns>p\ns>p\nr=r\nr<p\np<s\nr=r\ns<r\nr<p\np>r"
+halt

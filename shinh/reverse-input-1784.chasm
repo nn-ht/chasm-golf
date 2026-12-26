@@ -1,0 +1,15 @@
+.input 1 "ass" "swi" "pen"
+.input 4 "" "zzle magic" "is cock"
+.input 14 eof eof eof
+read a
+beq a 97 answer2
+beq a 115 answer1
+answer0:
+out "kcoc sinep"
+halt
+answer1:
+out "cigam elzziws"
+halt
+answer2:
+out "ssa"
+halt

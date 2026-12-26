@@ -1,0 +1,4 @@
+read unused eof eof
+out "pi/pi\nfloor(pi-pi/pi)\nfloor(pi)\nceil(pi)\nceil(pi+pi/pi)\nfloor(pi+pi)\nceil(pi+pi)\nfloor(p"
+out "i*pi-pi/pi)\nfloor(pi*pi)\nceil(pi*pi)\nceil(pi*pi+pi/pi)\nfloor(pi)*ceil(pi)"
+halt

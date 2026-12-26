@@ -1,0 +1,20 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "teebee\nclock\npooq\ntails\nmitchs\nllhuii\nleonid\nHendrik\nnn\n%20\n"
+.input 61 "murky-satyr\nkaki\ntwobit\nDingledooper\neban\nlynn"
+.input 107 eof
+out "      teebee -------+\n                    |-------+\n       clock -------+       |\n      "
+out "                      |-------+\n        pooq -------+       |       |\n                  "
+out "  |-------+       |\n       tails -------+               |\n                              "
+out "      |-------+\n      mitchs -------+               |       |\n                    |-----"
+out "--+       |       |\n      llhuii -------+       |       |       |\n                      "
+out "      |-------+       |\n      leonid -------+       |               |\n                  "
+out "  |-------+               |\n     Hendrik -------+                       |\n              "
+out "                              +------- winner!\n          nn -------+                    "
+out "   |\n                    |-------+               |\n         %20 -------+       |        "
+out "       |\n                            |-------+       |\n murky-satyr -------+       |    "
+out "   |       |\n                    |-------+       |       |\n        kaki -------+        "
+out "       |       |\n                                    |-------+\n      twobit -------+    "
+out "           |\n                    |-------+       |\nDingledooper -------+       |       |"
+out "\n                            |-------+\n        eban -------+       |\n                   "
+out " |-------+\n        lynn -------+"
+halt

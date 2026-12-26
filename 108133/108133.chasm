@@ -1,0 +1,3 @@
+read x eof eof
+out "\x00\x00\x00!!!)))"
+halt

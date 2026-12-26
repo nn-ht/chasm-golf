@@ -1,0 +1,5 @@
+read unused eof eof
+out "If you're happy and you know it, clap your hands!\nIf you're happy and you know it, clap "
+out "your hands!\nIf you're happy and you know it, and you really want to show it;\nIf you're h"
+out "appy and you know it, clap your hands!"
+halt

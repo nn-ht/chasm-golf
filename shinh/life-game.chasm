@@ -1,0 +1,18 @@
+.input 4 "\n011" "01\n10100\n00011" "001101\n100000110\n111101100\n000011000"
+.input 40 eof eof eof
+read b 3
+read a
+read b
+beq a 10 answer2
+case48:
+beq b 49 answer0
+jmp answer1
+answer0:
+out "01110\n00101\n00010"
+halt
+answer1:
+out "010001100\n100110000\n111100010\n011111100"
+halt
+answer2:
+out "011\n011"
+halt

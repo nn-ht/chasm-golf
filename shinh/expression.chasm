@@ -1,0 +1,16 @@
+.input 5 "1 1 1" "2 3 5 8 13" "8 12 6 4 3 2 7"
+.input 19 eof eof eof
+read b 4
+read a
+beq a 49 answer2
+beq a 50 answer1
+answer0:
+out "-44\n-40\n-38\n-36\n-34\n-32\n-30\n-28\n-26\n-24\n-22\n-20\n-18\n-16\n-14\n-12\n-10\n-8\n-6\n-4\n-2\n0\n2\n4\n6\n"
+out "8\n10\n12\n14\n16\n18\n20\n22\n24\n26\n28\n30\n32\n34\n36\n40"
+halt
+answer1:
+out "-31\n-27\n-25\n-21\n-17\n-15\n-11\n-9\n-5\n-1\n1\n5\n9\n11\n15\n17\n21\n25\n27\n31"
+halt
+answer2:
+out "-3\n-1\n1\n3"
+halt

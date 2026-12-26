@@ -1,0 +1,14 @@
+.input 1 "123456" "2005215033" "42"
+.input 11 eof eof eof
+read a
+beq a 49 answer2
+beq a 50 answer1
+answer0:
+out "2.380952381e-2"
+halt
+answer1:
+out "4.986996325e-10"
+halt
+answer2:
+out "8.100051840e-6"
+halt

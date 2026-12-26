@@ -1,0 +1,15 @@
+.input 1 "Hello, world!" "\"The pen is m"
+.input 14 "" "ightier than the sword.\"\n\"\\\n\"apple\"\"orange\"\"banana\"\nC:\\Progr"
+.input 74 "" "am Files\\\n3 Billion Devices Run Java\n\"\\\"The pen is mightier "
+.input 134 "" "than the sword.\\\"\"\nanarchy\\ngolf.\nA\\\\B\n\"\"\n\\\"\\\\\"\""
+.input 182 eof eof
+read a
+beq a 72 answer1
+answer0:
+out "\"\\\"The pen is mightier than the sword.\\\"\"\n\"\\\"\\\\\"\n\"\\\"apple\\\"\\\"orange\\\"\\\"banana\\\"\"\n\"C:\\\\Pr"
+out "ogram Files\\\\\"\n\"3 Billion Devices Run Java\"\n\"\\\"\\\\\\\"The pen is mightier than the sword.\\\\"
+out "\\\"\\\"\"\n\"anarchy\\\\ngolf.\"\n\"A\\\\\\\\B\"\n\"\\\"\\\"\"\n\"\\\\\\\"\\\\\\\\\\\"\\\"\""
+halt
+answer1:
+out "\"Hello, world!\""
+halt

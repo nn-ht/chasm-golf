@@ -1,0 +1,55 @@
+.input 1 "A\nB\nC    NOP\nD    M QRSTUV\nE  JKL      W\nFGHI      ZYX\n" "H owo\nell rl\n     d" "qq\n qq\n  q\n  q\n  qq\n   q\n   q\n   qqqqqqqq\n          qqq"
+.input 56 eof eof eof
+; Store nonspace cells by their position on a grid with stride 16.
+; Start at the upper left and remove every cell as we visit it.
+read c
+mov grid N
+lit col 0
+lit row 0
+scan:
+    beq c eof walk
+    beq c 10 nextrow
+    beq c ' ' skip
+    add pos row col
+    pair cell pos c
+    pair grid cell grid
+skip:
+    add col col 1
+    jmp get
+nextrow:
+    add row row 16
+    lit col 0
+get:
+    read c
+    jmp scan
+walk:
+    lit here 0
+    lit start 1
+    mov node grid
+search:
+    null node end
+    car cell node
+    car pos cell
+    beq pos 255 next
+    beq start 1 origin
+    sub delta pos here
+    beq delta 1 visit
+    beq delta 16 visit
+    beq delta 255 visit
+    beq delta 240 visit
+    jmp next
+origin:
+    beq pos 0 visit
+next:
+    cdr node node
+    jmp search
+visit:
+    lit start 0
+    mov here pos
+    cdr c cell
+    write c
+    lit mark 255
+    setleft cell mark
+    mov node grid
+    jmp search
+end: halt

@@ -1,0 +1,25 @@
+; Preserve a sign and distinguish isolated zero or one from a longer coefficient.
+read c
+beq c 45 minus
+jmp first
+minus: write c
+read c
+first: beq c 98 unit
+beq c 48 special
+beq c 49 special
+jmp copy
+special: read d
+beq d 47 short
+beq d 98 short
+write c
+mov c d
+copy: write c
+read c
+beq c 47 unit
+beq c 98 unit
+jmp copy
+short: beq c 49 unit
+out "0"
+halt
+unit: out 98
+halt

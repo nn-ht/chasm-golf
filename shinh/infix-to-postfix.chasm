@@ -1,0 +1,35 @@
+.input 1 "a+b+c*d\na*b*(c+d)+e\n" "k/r/(v*((g/(o*p*d/q*" "(m/k/((f/r/q*o/i/x/c"
+.input 21 "" "(((l+(z*n)-(h/y*w)-j+x)+(i)*a)*c+s)/m))/b)/u-e-f)\nu*g*i*d/b*" ")-h/(((u-n+v*g/b)-w)-e-(l*z))-s*a)+t*j)\nm*k/((l/d/((v*w/(z/i"
+.input 81 "" "h/((z*(e*l-c)+w)*q-(a)/v)*f\na/n/e*(d*(y/b*p*(k/s/w/((m/(v/j/" "+(h))/s*x))))\n(c*q/t/(n/v/e*f*m/h/s-(a))*((p))+((x*g)+y/(b*z"
+.input 141 "" "i)*t))))-q/g)/c*r\n(a/(((l*((((f*b*r*h))*n/q)-(s/o-(v)*c*t))*" "*(o/(j*d/l)))/r)*w)\nd/x/m*b*q*n/u/r/(w/y-(o+k+z/(c)*p)/f-e/a"
+.input 201 "" "x)+d)/i/j))\n(((i/((m/(y*q*o/g/w/r-k)+u*n)+b*((x/f*((l-(a/e))" ")\n((g*h/((k*f/v*(z*t*l-(y*x/s)*o*(i/(m/(q)+a*w*(u*c*d)))/p*j"
+.input 261 "" "/j))))))*t*d-c*h)\nk/(t/x/((e/j*a/d*r*m-i)*n*f-q*(h-v*c*(l+o)" ")))))-r\n((((m*n*w*(o/((u/a*q)+d+f)-(p)*h*r+c*i))))/(k)+(b))+"
+.input 321 "" ")*g)+u*s*p)\nf/((t*(v/j*(c*y/(g/(l-(m*(z*i*(q*d*x)))/o)-n-p-b" "s\nj/((x/h*((z*a*p*f*t*(((o))/u*q)/(w*i*(r)*c/b)))/e))-d\n(y*j"
+.input 381 "" ")/e))+k)+u*w-h*a)\n((i*n*p/v/j*x/(u*b*(q-r/(h/t/a/(l+(c+(e/f)" "/u/(k/(w*(n*g*d*(v/o/q)*(r-h/s/f*z)+t*m))/e))\n(w/n*(((v/((q/"
+.input 441 "" ")-k)/z))+y/o-d/s)-g))-m\nd*((((z/f/r*(p*l/(e-m*((i/w*h)*k/(x/" "a/f/j)+x*t*b*(((y)/l/p*k-d+u)/e)/m*g)/(o*r/i/c))-s))/h)-z\n(j"
+.input 501 "" "c+g))+(o)-n)))/j)))/b\n(b/p*((((t*(v/a*y/((e*j/m)-(s/z-r+(h-(" "/(((((z*c*p*i*(o/x-(h*g/t-a/e/b*(n-y))))*l*k+s+v)))*d*w))\n(("
+.input 561 "" "n))))*u/i)+d)))))\na/d*v*l/(e/y/x*(q/z-s)/p/j)\nb/a/(v/(w*g/i*" "y*(u*v/(h*b*e/i*j)*f)*(k))*g)\n((u*o*(r/y*e*(p*s/(h)*b-(j))*d"
+.input 621 "" "q/j*(((l-c)))-(d/(y/(m)*f)+o+p)*s))/(x)-r\n" "+l/f)))-(i)\n"
+.input 663 eof eof eof
+read a
+beq a 97 answer2
+beq a 107 answer1
+answer0:
+out "mk/fr/q/o*i/x/c/hun-vg*b/+w-e-lz*-/-sa*-/tj*+\nmk*ld/vw*zi/h+/s/x*//\ncq*t/nv/e/f*m*h/s/a-"
+out "/p*xg*ybz*ojd*l//*/r/+w*+\ndx/m/b*q*n*u/r/wy/ok+zc/p*+f/-ea/-/\ngh*kf*v/zt*l*yx*s/o*imq/aw"
+out "*uc*d**+/*p/j*-*/r-\nmn*w*oua/q*d+f+/ph*r*-ci*+*k/b+s+\njxh/za*p*f*t*ou/q**wi*r*c*b//*e//d"
+out "-\nyj*u/kwng*d*vo/q/*rhs/f/z*-*tm*+*/e//\nwn/vqa/f/j/xt*b*yl/p/k*d-u+e/*m/g*+/or*i/c//s-*h"
+out "/z-\njzc*p*i*ox/hg*t/ae/b/ny-*--*l*k*s+v+d*w*/\nyuv*hb*e*i/j*/f**k*g*\nuo*ry/e*ps*h/b*j-*d*"
+out "lf/+*i-"
+halt
+answer1:
+out "kr/vgop*d*q/lzn*+hy/w*-j-x+ia*+c*s+*m//b/*u/e-f-/\nug*i*d*b/h*zel*c-*w+q*av/-/f*\nan/e/dyb"
+out "/p*ks/w/mvj/i//t*/**qg/-*c/r*\nalfb*r*h*n*q/so/vc*t*--*x*d+i/j//\nimyq*o*g/w/r/k-/un*+bxf/"
+out "lae/-j/**+/t*d*ch*-\nktx/ej/a*d/r*m*i-n*f*qhvc*lo+*-*g*-/us*p*+/\nftvj/cy*glmzi*qd*x***o/-"
+out "/n-p-b-/e/**k+uw*+ha*-/\nin*p*v/j/x*ub*qrht/a/lcef/++k-/z//-*yo/+ds/-/g-m-\ndzf/r/pl*emiw/"
+out "h*k*xc/g+/*-o+n-/*j/*b/\nbp/tva/y*ej*m/sz/r-hn-+-/u*i/*d+*\nad/v*l*ey/x/qz/s-*p/j//\nba/vwg"
+out "*i/q*j/lc-*dym/f*/o+p+s*-//x/r-"
+halt
+answer2:
+out "ab+cd*+\nab*cd+*e+"
+halt

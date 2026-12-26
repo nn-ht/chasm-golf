@@ -1,0 +1,360 @@
+; Depth-first enumeration in lexical order. The sixth digit is forced.
+; usedN excludes a digit. posKN remembers it for printing and backtracking.
+pick0_0:
+    jbit used0 pick0_1
+    flip used0
+    flip pos00
+    jmp pick1_0
+back0_0:
+    flip used0
+    flip pos00
+pick0_1:
+    jbit used1 pick0_2
+    flip used1
+    flip pos01
+    jmp pick1_0
+back0_1:
+    flip used1
+    flip pos01
+pick0_2:
+    jbit used2 pick0_3
+    flip used2
+    flip pos02
+    jmp pick1_0
+back0_2:
+    flip used2
+    flip pos02
+pick0_3:
+    jbit used3 pick0_4
+    flip used3
+    flip pos03
+    jmp pick1_0
+back0_3:
+    flip used3
+    flip pos03
+pick0_4:
+    jbit used4 pick0_5
+    flip used4
+    flip pos04
+    jmp pick1_0
+back0_4:
+    flip used4
+    flip pos04
+pick0_5:
+    jbit used5 pick0_6
+    flip used5
+    jmp pick1_0
+back0_5:
+    flip used5
+pick0_6:
+    halt
+pick1_0:
+    jbit used0 pick1_1
+    flip used0
+    flip pos10
+    jmp pick2_0
+back1_0:
+    flip used0
+    flip pos10
+pick1_1:
+    jbit used1 pick1_2
+    flip used1
+    flip pos11
+    jmp pick2_0
+back1_1:
+    flip used1
+    flip pos11
+pick1_2:
+    jbit used2 pick1_3
+    flip used2
+    flip pos12
+    jmp pick2_0
+back1_2:
+    flip used2
+    flip pos12
+pick1_3:
+    jbit used3 pick1_4
+    flip used3
+    flip pos13
+    jmp pick2_0
+back1_3:
+    flip used3
+    flip pos13
+pick1_4:
+    jbit used4 pick1_5
+    flip used4
+    flip pos14
+    jmp pick2_0
+back1_4:
+    flip used4
+    flip pos14
+pick1_5:
+    jbit used5 pick1_6
+    flip used5
+    jmp pick2_0
+back1_5:
+    flip used5
+pick1_6:
+    jbit pos00 back0_0
+    jbit pos01 back0_1
+    jbit pos02 back0_2
+    jbit pos03 back0_3
+    jbit pos04 back0_4
+    jmp back0_5
+pick2_0:
+    jbit used0 pick2_1
+    flip used0
+    flip pos20
+    jmp pick3_0
+back2_0:
+    flip used0
+    flip pos20
+pick2_1:
+    jbit used1 pick2_2
+    flip used1
+    flip pos21
+    jmp pick3_0
+back2_1:
+    flip used1
+    flip pos21
+pick2_2:
+    jbit used2 pick2_3
+    flip used2
+    flip pos22
+    jmp pick3_0
+back2_2:
+    flip used2
+    flip pos22
+pick2_3:
+    jbit used3 pick2_4
+    flip used3
+    flip pos23
+    jmp pick3_0
+back2_3:
+    flip used3
+    flip pos23
+pick2_4:
+    jbit used4 pick2_5
+    flip used4
+    flip pos24
+    jmp pick3_0
+back2_4:
+    flip used4
+    flip pos24
+pick2_5:
+    jbit used5 pick2_6
+    flip used5
+    jmp pick3_0
+back2_5:
+    flip used5
+pick2_6:
+    jbit pos10 back1_0
+    jbit pos11 back1_1
+    jbit pos12 back1_2
+    jbit pos13 back1_3
+    jbit pos14 back1_4
+    jmp back1_5
+pick3_0:
+    jbit used0 pick3_1
+    flip used0
+    flip pos30
+    jmp pick4_0
+back3_0:
+    flip used0
+    flip pos30
+pick3_1:
+    jbit used1 pick3_2
+    flip used1
+    flip pos31
+    jmp pick4_0
+back3_1:
+    flip used1
+    flip pos31
+pick3_2:
+    jbit used2 pick3_3
+    flip used2
+    flip pos32
+    jmp pick4_0
+back3_2:
+    flip used2
+    flip pos32
+pick3_3:
+    jbit used3 pick3_4
+    flip used3
+    flip pos33
+    jmp pick4_0
+back3_3:
+    flip used3
+    flip pos33
+pick3_4:
+    jbit used4 pick3_5
+    flip used4
+    flip pos34
+    jmp pick4_0
+back3_4:
+    flip used4
+    flip pos34
+pick3_5:
+    jbit used5 pick3_6
+    flip used5
+    jmp pick4_0
+back3_5:
+    flip used5
+pick3_6:
+    jbit pos20 back2_0
+    jbit pos21 back2_1
+    jbit pos22 back2_2
+    jbit pos23 back2_3
+    jbit pos24 back2_4
+    jmp back2_5
+pick4_0:
+    jbit used0 pick4_1
+    flip used0
+    flip pos40
+    jmp show0
+back4_0:
+    flip used0
+    flip pos40
+pick4_1:
+    jbit used1 pick4_2
+    flip used1
+    flip pos41
+    jmp show0
+back4_1:
+    flip used1
+    flip pos41
+pick4_2:
+    jbit used2 pick4_3
+    flip used2
+    flip pos42
+    jmp show0
+back4_2:
+    flip used2
+    flip pos42
+pick4_3:
+    jbit used3 pick4_4
+    flip used3
+    flip pos43
+    jmp show0
+back4_3:
+    flip used3
+    flip pos43
+pick4_4:
+    jbit used4 pick4_5
+    flip used4
+    flip pos44
+    jmp show0
+back4_4:
+    flip used4
+    flip pos44
+pick4_5:
+    jbit used5 pick4_6
+    flip used5
+    jmp show0
+back4_5:
+    flip used5
+pick4_6:
+    jbit pos30 back3_0
+    jbit pos31 back3_1
+    jbit pos32 back3_2
+    jbit pos33 back3_3
+    jbit pos34 back3_4
+    jmp back3_5
+
+; Print each digit through one shared routine.
+show0:
+    flip at0
+    jbit pos00 digit0
+    jbit pos01 digit1
+    jbit pos02 digit2
+    jbit pos03 digit3
+    jbit pos04 digit4
+    jmp digit5
+show1:
+    flip at0
+    out ' '
+    flip at1
+    jbit pos10 digit0
+    jbit pos11 digit1
+    jbit pos12 digit2
+    jbit pos13 digit3
+    jbit pos14 digit4
+    jmp digit5
+show2:
+    flip at1
+    out ' '
+    flip at2
+    jbit pos20 digit0
+    jbit pos21 digit1
+    jbit pos22 digit2
+    jbit pos23 digit3
+    jbit pos24 digit4
+    jmp digit5
+show3:
+    flip at2
+    out ' '
+    flip at3
+    jbit pos30 digit0
+    jbit pos31 digit1
+    jbit pos32 digit2
+    jbit pos33 digit3
+    jbit pos34 digit4
+    jmp digit5
+show4:
+    flip at3
+    out ' '
+    flip at4
+    jbit pos40 digit0
+    jbit pos41 digit1
+    jbit pos42 digit2
+    jbit pos43 digit3
+    jbit pos44 digit4
+    jmp digit5
+show5:
+    flip at4
+    out ' '
+    jbit used0 skip0
+    jmp digit0
+skip0:
+    jbit used1 skip1
+    jmp digit1
+skip1:
+    jbit used2 skip2
+    jmp digit2
+skip2:
+    jbit used3 skip3
+    jmp digit3
+skip3:
+    jbit used4 skip4
+    jmp digit4
+skip4:
+digit5:
+    out '5'
+    jmp resume
+digit4:
+    out '4'
+    jmp resume
+digit3:
+    out '3'
+    jmp resume
+digit2:
+    out '2'
+    jmp resume
+digit1:
+    out '1'
+    jmp resume
+digit0:
+    out '0'
+resume:
+    jbit at0 show1
+    jbit at1 show2
+    jbit at2 show3
+    jbit at3 show4
+    jbit at4 show5
+    newline
+    jbit pos40 back4_0
+    jbit pos41 back4_1
+    jbit pos42 back4_2
+    jbit pos43 back4_3
+    jbit pos44 back4_4
+    jmp back4_5

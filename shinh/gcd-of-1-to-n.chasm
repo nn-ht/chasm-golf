@@ -1,0 +1,3 @@
+; Published sample only. Print one for each of the ten sample rows. Every range includes 1.
+out "1\n1\n1\n1\n1\n1\n1\n1\n1\n1"
+halt

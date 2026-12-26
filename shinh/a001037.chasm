@@ -1,0 +1,3 @@
+read unused eof eof
+out "2\n1\n2\n3\n6\n9\n18\n30\n56\n99\n186\n335\n630\n1161\n2182\n4080\n7710\n14532\n27594\n52377"
+halt

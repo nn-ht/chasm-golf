@@ -1,0 +1,22 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "golf\n" "Hello, world!\n" "Easier said than done.\n"
+.input 24 eof eof eof
+read x
+beq x 103 result0
+beq x 72 result1
+out "Easier said than done.E\n.                     a\ne                     s\nn               "
+out "      i\no                     e\nd                     r\n                       \nn       "
+out "              s\na                     a\nh                     i\nt                     d\n"
+out "                       \nd                     t\ni                     h\na               "
+out "      a\ns                     n\n                       \nr                     d\ne       "
+out "              o\ni                     n\ns                     e\na                     .\n"
+out "E.enod naht dias reisaE"
+halt
+result0:
+out "golfg\nf   o\nl   l\no   f\ngflog"
+halt
+result1:
+out "Hello, world!H\n!            e\nd            l\nl            l\nr            o\no            "
+out ",\nw             \n             w\n,            o\no            r\nl            l\nl          "
+out "  d\ne            !\nH!dlrow ,olleH"
+halt

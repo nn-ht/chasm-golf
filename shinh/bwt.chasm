@@ -1,0 +1,36 @@
+.input 1 "ABCABC\nabracadabra\nBurrowsWheelerTransform" "gaattcctgggcctggggctgtggcagctgcctcgtccct\nt" "1001110010001111110101011101101110010100\n1"
+.input 43 "" "cacctcctggcttattctctccctccatatcttagcaat\nctcatgcctgtaatcccagc" "100111011000100110110010000011011100111\n10001000010000010101"
+.input 103 "" "attttggtaggccaaggcgg\ngtcggatcacctgaggtcaggagttcgagggccagcctg" "01101000010110000011\n000000000011111100010010000101101010001"
+.input 163 "" "a\ntgaccatggtgaaaccccatctctactaaaaatacaaaat\ntaatcgggcatggtggc" "1\n0011011000001111001010010001001011101111\n00101101101010111"
+.input 223 "" "acatgcctgtaatcccagctact\nctgaggcaggagaatcgcttaaacccaggaagtgga" "00100010011000000010000\n110101111001010000100011100100010001"
+.input 283 "" "ggtt\ntcagtgagctgagattgtgccattgcactccagcctgggt\naacaagagcaaaac" "1001\n0011001010001001001110100000101001001101\n11101101000010"
+.input 343 "" "tccatcaaaaaaaataatatatgtat\natatatattacaattttatatatatatacacat" "01100110001010101001100100\n111000101110111011000011010001101"
+.input 403 "" "tatgtaa\ntaccattttatatatatacattacgtaatggtaaatgttt\ngatcgtctccc" "1100001"
+.input 463 "" "tggagaataatccccaatgtgaaattact\nctaagtggtgggattacaggcgtgtgccca" ""
+.input 523 "" "acttttcctg\nagccttttgaggctgacaccagaggtagaagcccagcctc\ntccccact" ""
+.input 583 "" "ggccatgtggggagaggctccagcctgcagca\naccagggatctggcctcaagtgatgcc" ""
+.input 643 "" "ccaacagtgggcg" ""
+.input 656 eof eof eof
+read a
+beq a 65 answer2
+beq a 103 answer1
+answer0:
+out "21 1111100100111011001010010110111100010110\n30 1010101011001100100011011111001110010010\n"
+out "30 1110100100000000001010111001001100000100\n0 1000001010101000001010010101000100101110\n8"
+out " 1010101110010001010110010101010110111000\n13 1010000010010010001010111100101010001000\n35"
+out " 1101110010011000010001000011101011010100\n9 1010011101111110100000000000100010010100\n39 "
+out "1010101111110011000010011100010001000010\n36 1110100000101001110111011110011010101000"
+halt
+answer1:
+out "16 gcagtgctgtccgccgtgtgagtggtgtctgtcccgccca\n28 cctctatgtcttcatctctctgagttattcccctacccaa\n"
+out "17 ctctaacccctggctgggcagtggaacttgggcaatctta\n31 cccgggggtctgagttcccttgggaacgaagaaagtgccg\n"
+out "37 tacgaaaaatgataccaacccacaatttttgcaccagtaa\n31 ttctcaaccgcagctgtgcaggtatgcttggtcaaagacc\n"
+out "17 taggagccggaacgcattggagtggcaataaagtatcgcg\n29 cgcgccggctctggagcttattaatgatgtccgtgctgaa\n"
+out "8 caaacaaatacataaagtaatcttgactaaataagaaaca\n11 tacttctttttattttcaaaatgtaaaaataataaatata\n2"
+out "5 ttatttttttaaccacaatgctggattaaataatatttga\n25 ggtcatgaagaacccttcttactagttctatacaggccaa\n1"
+out "3 cttacagcacgtggcagtgtgatttgaccttgcgggattc\n7 ggctcaccggacctacgggcgcattaaaagaaggcctttc\n35"
+out " cgccgcccgcgcctgctggcagatagaggtagttcaccga\n3 ccagcacggctcacacgggctcgttgggtgataacagacg"
+halt
+answer2:
+out "0 CCAABB\n2 rdarcaaaabb\n0 mrsrhelsWerafreToruwnBo"
+halt

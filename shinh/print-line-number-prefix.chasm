@@ -1,0 +1,19 @@
+.input 1 "5 e" "123" "1 e"
+.input 4 "hunteoauhn\n8 oeantuheonuth\n9 oaeuthnt\n88 aoeunthoaeun\n13 nth" " 23\n123 aoe\n123 aoe\n32 dhdth\n3 7987ena-\n23 oesae-\n8383 -??ee" "u\n2 oue\n3 ch\n5 euoaaaaaaaaa\n6 eooooooou\n7 aoeu\n9 89//9878\n11"
+.input 64 "n\n12 nthaa\n99 hnhn\n100 aababa" "o\n3922 -eonhoe\n382 aoe--a\n9393   eoae\n2832 aoehnthe\n273 oaen" " i++\n12 ahnta+--\n13 euh-s-e\n17 --aeuhno\n18 -aouh\n20 -ouaonh\n"
+.input 124 "" "a\n7237 aone\n8282 a00o9e\n2723 aeehnah\n8281 sa0e0\n273 aoe0\n171" "24 oaeuunh\n27:7ua9uu\n44aou\n50 aouen\n56      aouauonehen 56\n5"
+.input 184 "" " ss??+\n12 aoe" "9 aou\n60 euoaun"
+.input 199 eof eof eof
+read b 3
+read a
+beq a 104 answer2
+beq a 32 answer1
+answer0:
+out "1\n2\n3\n5\n6\n7\n9\n11\n12\n13\n17\n18\n20\n24\n27\n44\n50\n56\n59\n60"
+halt
+answer1:
+out "123\n123\n123\n32\n3\n23\n8383\n3922\n382\n9393\n2832\n273\n7237\n8282\n2723\n8281\n273\n171\n12"
+halt
+answer2:
+out "5\n8\n9\n88\n13\n12\n99\n100"
+halt

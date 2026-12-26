@@ -1,0 +1,17 @@
+.input 1 "left" "right" "right&left"
+.input 11 eof eof eof
+read a
+read b 5
+beq a 108 answer2
+case114:
+beq b eof answer0
+jmp answer1
+answer0:
+out "\\('-')\n  |_|\\\n  | |"
+halt
+answer1:
+out "\\('-')/\n  |_|\n  | |"
+halt
+answer2:
+out " ('-')/\n /|_|\n  | |"
+halt

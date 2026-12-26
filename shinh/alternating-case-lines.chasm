@@ -1,0 +1,35 @@
+.input 1 "'Twas brillig, and the slithy toves\nDid gyre and gimble in t"
+.input 61 "he wabe;\nAll mimsy were the borogoves,\nAnd the mome raths ou"
+.input 121 "tgrabe.\n\"Beware the Jabberwock, my son!\nThe jaws that bite, "
+.input 181 "the claws that catch!\nBeware the Jubjub bird, and shun\nThe f"
+.input 241 "rumious Bandersnatch!\"\nHe took his vorpal sword in hand:\nLon"
+.input 301 "g time the manxome foe he sought-\nSo rested he by the Tumtum"
+.input 361 " tree,\nAnd stood awhile in thought.\nAnd as in uffish thought"
+.input 421 " he stood,\nThe Jabberwock, with eyes of flame,\nCame whifflin"
+.input 481 "g through the tulgey wood,\nAnd burbled as it came!\nOne, two!"
+.input 541 " One, two! and through and through\nThe vorpal blade went sni"
+.input 601 "cker-snack!\nHe left it dead, and with its head\nHe went galum"
+.input 661 "phing back.\n\"And hast thou slain the Jabberwock?\nCome to my "
+.input 721 "arms, my beamish boy!\nO frabjous day! Callooh! Callay!\"\nHe c"
+.input 781 "hortled in his joy.\n'Twas brillig, and the slithy toves\nDid "
+.input 841 "gyre and gimble in the wabe;\nAll mimsy were the borogoves,\nA"
+.input 901 "nd the mome raths outgrabe."
+.input 928 eof
+next: read x
+    beq x eof done
+    beq x 10 line
+    blt x 'A' emit
+    jbit odd lower
+    blt x 'a' emit
+    blt x 123 upper
+    jmp emit
+    lower: blt x 91 small
+    jmp emit
+    small: add x x 32
+    jmp emit
+    upper: sub x x 32
+    jmp emit
+    line: flip odd
+    emit: write x
+    jmp next
+done: halt

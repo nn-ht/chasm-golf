@@ -1,0 +1,42 @@
+.input 1 "ZGF0YQ==" "Y29kZSBn" "aHR0cDov"
+.input 9 "" "b2xm" "L2dvbGYuc2hpbmgub3Jn"
+.input 29 eof eof eof
+read x
+begin: lit acc 0
+    lit room 8
+scan: beq x eof done
+    beq x 10 line
+    beq x '=' next
+    beq x '+' plus
+    beq x '/' slash
+    blt x 'A' digit
+    blt x 'a' upper
+    sub val x 71
+    jmp bits
+upper: sub val x 'A'
+    jmp bits
+digit: add val x 4
+    jmp bits
+plus: lit val 62
+    jmp bits
+slash: lit val 63
+bits: lit p 32
+bit: div t val p
+    mod val val p
+    mul acc acc 2
+    add acc acc t
+    sub room room 1
+    beq room 0 emit
+    jmp advance
+emit: write acc
+    lit acc 0
+    lit room 8
+advance: div p p 2
+    beq p 0 next
+    jmp bit
+next: read x
+    jmp scan
+line: newline
+    read x
+    jmp begin
+done: halt

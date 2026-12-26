@@ -1,0 +1,8 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "2014\n0\n1571\n2646\n3099\n1157\n449\n840\n691\n986\n752\n2731\n2941\n132"
+.input 61 "\n3694\n3271\n3499\n3861\n2249\n313\n696\n2156\n2936\n1711\n2712\n3863\n1"
+.input 121 "151\n3080\n2392\n2948\n1647\n2790\n4000"
+.input 154 eof
+out "2646\n3099\n2731\n2941\n3694\n3271\n3499\n3861\n2249\n2156\n2936\n2712\n3863\n3080\n2392\n2948\n2790\n400"
+out "0"
+halt

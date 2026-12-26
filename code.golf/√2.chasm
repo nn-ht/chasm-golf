@@ -1,0 +1,97 @@
+read tmp eof eof
+; Longhand square root of 2. The next digit counts the successful
+; subtractions of 20 times the partial root plus successive odd numbers.
+lit zero 0
+lit one 1
+lit first 2
+pair rem first N
+pair trial one N
+lit groups 5
+lit count 201
+begin:
+    lit digit 0
+subtract:
+    mov t trial
+    mov p rem
+    lit borrow 0
+place:
+    car a p
+    car b t
+    add a a 10
+    sub a a borrow
+    sub a a b
+    lit borrow 1
+    blt a 10 put
+    sub a a 10
+    lit borrow 0
+put:
+    setleft p a
+    cdr p p
+    cdr t t
+    null t high
+    jmp place
+high:
+    null p top
+    car a p
+    blt a borrow restore
+    sub a a borrow
+    setleft p a
+    jmp success
+top:
+    beq borrow 1 restore
+success:
+    add digit digit 1
+    mov t trial
+    lit carry 2
+increment:
+    car a t
+    add a a carry
+    blt a 10 finish
+    sub a a 10
+    setleft t a
+    lit carry 1
+    cdr t t
+    jmp increment
+finish:
+    setleft t a
+    jmp subtract
+restore:
+    mov t trial
+    mov p rem
+    lit carry 0
+addBack:
+    car a p
+    car b t
+    add a a carry
+    add a a b
+    div carry a 10
+    mod a a 10
+    setleft p a
+    cdr p p
+    cdr t t
+    null t emit
+    jmp addBack
+emit:
+    add digit digit '0'
+    write digit
+    beq count 201 point
+more:
+    sub count count 1
+    beq count 0 block
+shift:
+    pair rem zero rem
+    pair rem zero rem
+    car a trial
+    sub a a 1
+    setleft trial a
+    pair trial one trial
+    jmp begin
+point:
+    out "."
+    jmp more
+block:
+    sub groups groups 1
+    beq groups 0 done
+    lit count 200
+    jmp shift
+done: halt

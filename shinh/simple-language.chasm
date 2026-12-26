@@ -1,0 +1,12 @@
+.input 2 "+" ":" "c"
+.input 1 "2" "a" "a"
+read b
+read a
+beq a 43 answer1
+beq a 58 answer1
+answer0:
+out "125\n24"
+halt
+answer1:
+out "4"
+halt

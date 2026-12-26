@@ -1,0 +1,12 @@
+.input 1 "not" "ASS" "swi"
+.input 4 " swizzle string here" "" "zzle potato"
+.input 24 eof eof eof
+read a
+beq a 110 answer1
+beq a 65 answer0
+answer0:
+out "extremely swizzle"
+halt
+answer1:
+out "not swizzle"
+halt

@@ -1,0 +1,15 @@
+.input 1 "D`h@D`@dB`E@@h@pAB" "@BPb@AD@@@PpCA@@T@" "R@AXPBS@x@EHM@U@Dh"
+.input 19 "" "Eh`HpPDdED@ddDCB@@BbPhDdPD@`AX`DHh@@`H`BAP" "L`T`aD"
+.input 61 eof eof eof
+read a
+beq a 68 answer2
+beq a 64 answer1
+answer0:
+out "I@PCAHY@C`TBV@U@dBf@e@Pd"
+halt
+answer1:
+out "@HaH@PD@@@aAXP@@E@tB@bAadDTD`DDdXH@@hHaBdDAD`@PC@dbB@@@b@hPA"
+halt
+answer2:
+out "d@B`d@`Dh@T@`B`APH"
+halt

@@ -1,0 +1,72 @@
+; Process triangles in increasing order of their first two vertices.
+; A triangle i,j,k leaves the interval j..k for a later row and
+; extends the current fan from k. Advance the last free choice.
+read tmp eof eof
+lit end 'C'
+lit zero 0
+mov choices N
+    pair choices zero choices
+line:
+    mov rows N
+    lit i 'B'
+init:
+    pair rows zero rows
+    add i i 1
+    blt i end init
+    pair rows end rows
+    lit i 'A'
+    mov path choices
+    mov more N
+row:
+    car last rows
+    add j i 1
+    cdr rows rows
+    mov cell rows
+    blt j last triangle
+    jmp advance
+triangle:
+    car k path
+    beq k 0 first
+    jmp visit
+first:
+    add k j 1
+    setleft path k
+visit:
+    setleft cell k
+    write i
+    write j
+    write k
+    beq k last fixed
+    mov more path
+fixed:
+    cdr path path
+    null path next
+    out ' '
+walk:
+    add j j 1
+    cdr cell cell
+    blt j k walk
+    blt k last triangle
+advance:
+    add i i 1
+    jmp row
+next:
+    null more larger
+    car k more
+    add k k 1
+    setleft more k
+clear:
+    cdr more more
+    null more again
+    setleft more zero
+    jmp clear
+again:
+    newline
+    jmp line
+larger:
+    beq end 'H' done
+    add end end 1
+    pair choices zero choices
+    mov more choices
+    jmp clear
+done:

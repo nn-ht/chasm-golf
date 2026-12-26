@@ -1,0 +1,118 @@
+.input 1 "[seven, two, four, five, zero, fourteen, fourteen, thirteen, t" "[five, twelve, fourteen, thirteen, one, three, three, twelve]\n" "[six, two, two, six]\n[fourteen, four, fourteen]\n[zero, ten, fo"
+.input 63 "en]\n[four, ten, eight, thirteen, three, three, thirteen, eight" "[four, six, nine, nine, four, eight, ten, seven, eleven]\n[thre" "ur, six, twelve, twelve, three, zero, one]\n[zero, seven, three"
+.input 125 ", ten, four]\n[zero, eleven, one, two, twelve, ten, ten, twelve" "e, seven, five, one, eleven, one, five, seven, three]\n[six, fo" ", eleven, three, seven, zero]\n[twelve, one, twelve, two, four,"
+.input 187 ", two, one, eleven, zero]\n[twelve, nine, eleven, eight, thirte" "ur, two, twelve, zero, zero, twelve, two, four, six]\n[zero, si" " two, twelve, one, twelve]\n[eleven, four, eight, eleven, seven"
+.input 249 "en, three, eleven, five, nine, twelve, ten]\n[four, three, eigh" "x, seven, six, zero]\n[eight, two, fourteen, one, thirteen, ele" ", three, four, three, seven, eleven, eight, four, eleven]\n[fiv"
+.input 311 "t, nine, seven, two, one, one, two, seven, nine, eight, three," "ven]\n[thirteen, ten, eleven, zero, one, two, two, twelve, thir" "e, three, three, two, seven, one]\n[one, three, one, eleven, ni"
+.input 373 " four]\n[three, two, nine, nine, two, three]\n[eight, three, thi" "teen, fourteen, nine, four, seven]\n[thirteen, one, seven, one," "ne, twelve, four, seven, thirteen]\n[one, four, four, one]\n[fou"
+.input 435 "rteen, four, thirteen, three, eight]\n[six, thirteen, five]\n[fo" " eight, six, eleven, five, four, three, one, seven, twelve]\n[t" "rteen, three, five, ten, thirteen, ten, two, thirteen, eleven,"
+.input 497 "urteen, eleven, six, one, three, five, ten, five, six, fourtee" "welve, fourteen, fourteen, one, thirteen, thirteen, one, fourt" " four, five, four, six]\n[thirteen, seven, eleven, eleven, seve"
+.input 559 "n, thirteen, five, four]\n[zero, six, eight, twelve, five, two," "een, fourteen, twelve]\n[six, zero, nine, fourteen]\n[seven, two" "n, fourteen, ten, ten, fourteen, seven, eleven, eleven, seven,"
+.input 621 " two]\n[zero, four, four]\n[seven, fourteen, fourteen, seven]\n[s" ", fourteen, fourteen, eight, zero, thirteen, zero]\n[eight, sev" " thirteen]\n[twelve, fourteen, twelve, zero, ten, five, ten, fi"
+.input 683 "even, nine, zero, eight, four, twelve, four, eight, zero, nine" "en, ten, nine, eleven, three, nine, ten, ten]\n[nine, fourteen," "ve]\n[four, one, six, nine, ten, ten, fourteen, twelve, five, f"
+.input 745 ", seven]\n[three, zero, five, seven, zero, fourteen, twelve, ni" " twelve, thirteen, zero, six, six, zero, thirteen, twelve, fou" "ive]\n[zero, thirteen, seven, seven, thirteen, zero]\n[five, ten"
+.input 807 "ne, eleven, two, one, two, five]\n[five, one, three, nine, thre" "rteen, nine]\n[nine, zero, eleven, zero]\n[five, six, nine, one," ", zero, one, fourteen, fourteen, nine, three, eight, twelve, s"
+.input 869 "e, one, five]\n[two, one, thirteen, fourteen, fourteen]\n[ten, f" " twelve, three, six, eight]\n[zero, two, eleven, zero, eight]\n[" "even, four, one, one]\n[five, three, four, thirteen, eight, thi"
+.input 931 "our, six, thirteen, five, eleven, five, ten]\n[eleven, zero, fo" "three, eleven, thirteen, eleven, thirteen, eleven, three]\n[one" "rteen, ten, five, one, eleven]\n[zero, two, nine, two, zero]\n[n"
+.input 993 "ur, eight, five, thirteen, five, thirteen, five, eight, four, " ", twelve, one]\n[six, one, eleven, zero]\n[ten, five, three, thi" "ine, fourteen, one, four, ten, seven]\n[two, two, two, two]\n[th"
+.input 1055 "zero, eleven]\n[twelve, ten, eleven, one, one, twelve, zero, te" "rteen, three, twelve, one, twelve, three, thirteen, three, fiv" "ree, ten, thirteen]\n[seven, four, six, six, four, ten]\n[twelve"
+.input 1117 "n, fourteen, thirteen]\n[five, one, five]\n[two, zero, seven, ze" "e, ten]\n[nine, two, three, three, twelve, thirteen, eight, ten" ", six, twelve]\n[five, zero, thirteen]\n[three, four, zero]\n[sev"
+.input 1179 "ro, seven, eleven, seven, zero, seven, zero, two]\n[fourteen, s" ", five, twelve, ten, fourteen, twelve]\n[six, fourteen, eight, " "en, three, seven]\n[nine, five, twelve, ten, four, fourteen, fo"
+.input 1241 "even, eleven, seven, fourteen]\n[eleven, two, four, zero, six, " "fourteen, fourteen, eight, fourteen, six]\n[one, ten, six]\n[fou" "urteen, four, ten, twelve, five, nine]\n[five, one, one, ten, t"
+.input 1303 "one]\n[five, five, twelve, five, twelve, five, five]\n[five, six" "rteen, fourteen, three, twelve, twelve, fourteen, ten, fourtee" "welve, two, seven]\n[eleven, four, eight, thirteen, two]\n[seven"
+.input 1365 ", three, three, four, two]\n[twelve, three, six, six, ten, ten," "n, twelve, twelve, three, fourteen, fourteen]\n[thirteen, nine," ", nine, eleven, eight, thirteen, four, eight, four, thirteen, "
+.input 1427 " six, six, three, twelve]\n[fourteen, zero, three, fourteen, el" " thirteen, four, zero, zero, nine, zero, zero, four, thirteen," "eight, eleven, nine, seven]\n[zero, three, twelve, eight, three"
+.input 1489 "even, ten, thirteen]\n[seven, five, nine, eight, eight, one, on" " nine, thirteen]\n[zero, nine, six, three, fourteen, nine, zero" ", nine, three, three, nine, three, eight, twelve, three, zero]"
+.input 1551 "e, one, eight, eight, nine, five, seven]\n[zero, thirteen, seve" ", zero, nine, fourteen, three, six, nine, zero]\n[eight, five, " "\n[thirteen, three, thirteen, zero, twelve, thirteen, twelve, z"
+.input 1613 "n, ten, seven, four, ten, fourteen]\n[eight, seven, five, eleve" "five, six, nine, ten, nine]\n[thirteen, thirteen, five, zero, s" "ero, thirteen, three, thirteen]\n[three, ten, three, five, one,"
+.input 1675 "n, two]\n[nine, fourteen, twelve, eight, zero, five, eleven, ze" "ix, nine, three]\n[seven, three, six]\n[two, one, zero, fourteen" " nine, thirteen, ten, six, four]\n[zero, eight, ten, nine, zero"
+.input 1737 "ro, seven, three, five, seven, eight]\n[seven, ten, seven, seve" ", ten, ten, four, eight, three, eleven, nine]\n[one, five, thir" ", seven, eleven, seven, zero, nine, ten, eight, zero]\n[eleven,"
+.input 1799 "n, ten, seven]\n[four, fourteen, four, three, seven, one, fourt" "teen, two, six, six, two, thirteen, five, one]\n[four, two, sev" " fourteen, three, twelve, fourteen, twelve, three, fourteen, e"
+.input 1861 "een, thirteen, nine, fourteen, seven, zero]\n[seven, one, thirt" "en, two, twelve, zero]\n[four, four, five, seven, four, eight, " "leven]\n[fourteen, zero, zero, fourteen]\n[seven, seven, fourtee"
+.input 1923 "een, nine, thirteen, eight, six, zero]\n[five, two, five]\n[five" "fourteen, twelve, nine]\n[three, thirteen, fourteen, fourteen, " "n, twelve, zero, three, nine, eleven, three, eleven, fourteen,"
+.input 1985 ", zero, six, ten]\n[two, six, ten, ten, six, two]\n[zero, thirte" "thirteen, three]\n[three, one, fourteen, ten]\n[thirteen, ten, t" " two]\n[one, eight, four, nine, seven, ten, thirteen, zero, zer"
+.input 2047 "en, ten, eleven, ten, thirteen, zero]\n[four, thirteen, two, el" "hirteen]\n[four, thirteen, four, nine, twelve, two, eleven, ele" "o, five, five, three, five]\n[seven, ten, ten, seven]\n[eight, e"
+.input 2109 "even, four, ten, thirteen, thirteen, ten, four, eleven, two, t" "ven, ten, thirteen, six, four, nine, thirteen]\n[seven, one, fo" "leven, five, eleven, twelve, zero, zero, twelve, eleven, five,"
+.input 2171 "hirteen, four]\n[five, fourteen, thirteen, nine, eight, nine, f" "ur, nine, twelve, four, three, four, twelve, nine, four, one, " " eleven, eight]\n[six, thirteen, five, seven, seven, five, thir"
+.input 2233 "ive, fourteen, zero, twelve, ten]\n" "seven]\n[two, two, two, two, two]\n[eleven, eight, nine, fourtee" "teen, six]\n[nine, nine, eight, seven, one, two, thirteen, one,"
+.input 2295 "" "n, seven, eight, ten]\n[eleven, four, six, six, seven, one, thi" " six]\n[six, two, six]\n[two, twelve, seven, thirteen, zero, thi"
+.input 2357 "" "rteen, thirteen, twelve]\n[zero, thirteen, zero]\n[ten, ten, fou" "rteen, eleven, zero, five, one, six, two, five]\n[four, six, ze"
+.input 2419 "" "r, seven, two, nine]\n[zero, four, seven, seven, seven, seven, " "ro, one, four, one, zero, six, four]\n[eight, ten, ten, five]\n["
+.input 2481 "" "four, zero]\n[nine, nine, nine]\n[nine, ten, three, ten, nine]\n[" "seven, zero, fourteen, four, four, fourteen, zero, seven]\n[fiv"
+.input 2543 "" "eleven, fourteen, six, seven, eight, fourteen, one, five, twel" "e, nine, four, eleven, ten, thirteen]\n[one, five, fourteen, fi"
+.input 2605 "" "ve, twelve, four, five]\n[seven, fourteen, one, six, one, one, " "ve, eleven, eight, fourteen, nine]\n[eleven, thirteen, fourteen"
+.input 2667 "" "six, one, fourteen, seven]\n[four, ten, one]\n[eight, three, fiv" ", zero, eight, nine, nine, eight, zero, fourteen, thirteen, el"
+.input 2729 "" "e, zero, zero, seven, thirteen, seven, zero, zero, five, three" "even]\n[two, zero, fourteen, zero, two]\n[fourteen, eight, one, "
+.input 2791 "" ", eight]\n[eleven, twelve, thirteen, fourteen, fourteen, thirte" "thirteen, ten, thirteen, seven, one, zero]\n[two, twelve, eleve"
+.input 2853 "" "en, twelve, eleven]\n[seven, three, two, one]\n[ten, ten, seven," "n, eleven, eleven, eleven, eleven, twelve, two]\n[four, five, t"
+.input 2915 "" " zero, thirteen, four, two]\n[three, one, three]\n[six, seven, t" "welve, eight, two, seven, fourteen, twelve, zero, seven, five,"
+.input 2977 "" "welve, twelve, seven, six]\n[fourteen, fourteen, zero, twelve, " " twelve, twelve]\n[two, six, eleven, five, two, eleven, five, e"
+.input 3039 "" "twelve, two, two, twelve, twelve, zero, fourteen, fourteen]\n[t" "leven, ten, fourteen, one]\n[two, twelve, eleven, nine, seven, "
+.input 3101 "" "wo, two, fourteen, three, ten, two, zero, zero, two, ten, thre" "zero, eight, fourteen, one, thirteen, two]\n[zero, six, thirtee"
+.input 3163 "" "e, fourteen, two, two]\n[nine, four, zero, twelve, one, ten, fo" "n, thirteen, five, five, thirteen, five, five, thirteen, thirt"
+.input 3225 "" "urteen, eight, eleven, thirteen, eleven, eight, six]\n[seven, s" "een, six, zero]\n[four, twelve, eight, eight, eleven, thirteen,"
+.input 3287 "" "ix, eleven, eleven, twelve, four, eight, four, five, one]\n[fou" " two]\n[nine, fourteen, eleven, eleven, eleven, eleven, fourtee"
+.input 3349 "" "r, four, four, eleven, seven, eleven, four, four, four]\n" "n, nine]\n[twelve, two, eight]\n[three, ten, twelve, one, twelve"
+.input 3411 "" "" ", five, eight, two, six, eleven, nine, zero]\n"
+.input 3456 eof eof eof
+; A list and a stack hold the same words in opposite order.
+line:
+    read c
+    beq c eof end
+    pair head N N
+    mov tail head
+word:
+    mov letters N
+letter:
+    read c
+    beq c ',' save
+    beq c ']' save
+    beq c ' ' letter
+    pair letters c letters
+    jmp letter
+save:
+    pair node letters N
+    setright tail node
+    mov tail node
+    push letters
+    beq c ',' word
+    cdr words head
+    lit bad 0
+compare:
+    pop x
+    car y words
+    cdr words words
+check:
+    null x leftDone
+    null y mismatch
+    car a x
+    car b y
+    cdr x x
+    cdr y y
+    jeq a b check
+mismatch:
+    lit bad 1
+    jmp next
+leftDone:
+    null y next
+    jmp mismatch
+next:
+    null K answer
+    jmp compare
+answer:
+    out "Why, "
+    beq bad 1 negative
+    out "yes"
+    jmp common
+negative:
+    out "no"
+common:
+    out ", good sir or madam, this list is "
+    beq bad 0 suffix
+    out "not "
+suffix:
+    out "in fact a palindrome\n"
+    read c
+    jmp line
+end:
+    halt

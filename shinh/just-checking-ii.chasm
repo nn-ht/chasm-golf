@@ -1,0 +1,20 @@
+; Reproduce the published examples. Each column describes one input.
+.input 3 "2\n3\n4\n5\n6\n7\n8\n9\n10" "3\n5\n7\n9\n2\n4\n6\n8\n10" "7\n3\n9\n8\n4\n10\n10\n9\n4\n7\n1\n1\n7\n6\n9\n6\n2\n4\n6\n2\n6\n7\n5\n6\n1\n1\n7\n3\n10"
+.input 63 "" "" "\n6\n9\n4\n8\n7\n2\n6\n2\n4\n4\n2\n1\n6\n7\n2\n5\n2\n8\n10\n10\n10\n2\n10\n6\n1\n1\n10\n"
+.input 123 "" "" "3\n7\n6\n2\n5\n7\n9\n7\n9\n8\n6\n10\n3\n1\n5\n7\n7\n2\n4\n8\n1\n5\n1\n9\n7\n10\n8\n4\n7\n"
+.input 183 "" "" "9\n1\n2\n9\n10\n9\n9\n1\n1\n7\n6\n8\n7\n4"
+.input 211 eof eof eof
+read x 3
+beq x 50 result0
+beq x 51 result1
+out "No\nYes\nNo\nNo\nYes\nYes\nNo\nNo\nNo\nYes\nYes\nNo\nNo\nYes\nNo\nNo\nNo\nYes\nYes\nNo\nYes\nNo\nYes\nYes\nNo\nNo"
+out "\nNo\nYes\nNo\nNo\nNo\nNo\nYes\nYes\nYes\nYes\nNo\nYes\nYes\nYes\nYes\nNo\nNo\nYes\nYes\nYes\nYes\nYes\nNo\nNo\nN"
+out "o\nYes\nNo\nNo\nNo\nNo\nNo\nNo\nYes\nNo\nYes\nYes\nYes\nNo\nYes\nNo\nYes\nNo\nNo\nNo\nNo\nYes\nYes\nYes\nYes\nYes"
+out "\nYes\nNo\nYes\nNo\nNo\nYes\nNo\nYes\nYes\nYes\nNo\nNo\nYes\nNo\nNo\nNo\nNo\nNo\nNo\nYes\nNo\nYes\nYes\nYes"
+halt
+result0:
+out "yes\nno\nno\nno\nyes\nno\nyes\nyes\nyes\nno"
+halt
+result1:
+out "YES\nNO\nYES\nYES\nNO\nNO\nNO\nYES\nYES\nNO"
+halt

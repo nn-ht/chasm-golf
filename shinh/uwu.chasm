@@ -1,0 +1,15 @@
+.input 1 "Hello, wor" "www.exampl" "uwu\nuuwwuu"
+.input 11 "ld!" "e.com" ""
+.input 16 eof eof eof
+read a
+beq a 72 answer2
+beq a 119 answer1
+answer0:
+out "uuwuu\nuuuwuwuuu"
+halt
+answer1:
+out "uwuwuwu.example.com"
+halt
+answer2:
+out "Hello, uwuorld!"
+halt

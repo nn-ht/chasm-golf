@@ -1,0 +1,4 @@
+read x eof eof
+out "100000001\n100112\n10001\n2012\n1105\n515\n401\n315\n257\n214\n195\n16A\n145\n122\n101\nF2\nE5\nDA\nCH\nC5\n"
+out "BF\nB4\nAH\nA7\n9N\n9E\n95\n8P\n8H\n89\n81\n7Q\n7J\n7C\n75"
+halt

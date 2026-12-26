@@ -1,0 +1,16 @@
+.input 1 "SS0 + S" "SS0 + S"
+.input 8 "0\nSSS0 * SS0\n0 + SSSSS0\nSSSS0 * 0" "SSS0\n0 + 0\n0 + S0\nSS0 + 0\nSSS0 + SSSS0\nSS0 + 0\nSSS0 + S0\n0 *"
+.input 68 "" " 0\nSSSS0 * SSSSS0\nSSSS0 + SSS0\n0 * SS0\nS0 * SSSS0\nSS0 + 0\nS0"
+.input 128 "" " + S0\nSSSSS0 * 0\n0 * SSS0\nSSSS0 * S0\nSSS0 * S0\nSSSSS0 * SSSS"
+.input 188 "" "S0\nSSSSS0 + SSSS0"
+.input 205 eof eof
+read b 7
+read a
+beq a 48 answer1
+answer0:
+out "SSSSSS0\n0\nS0\nSS0\nSSSSSSS0\nSS0\nSSSS0\n0\nSSSSSSSSSSSSSSSSSSSS0\nSSSSSSS0\n0\nSSSS0\nSS0\nSS0\n0\n0"
+out "\nSSSS0\nSSS0\nSSSSSSSSSSSSSSSSSSSSSSSSS0\nSSSSSSSSS0"
+halt
+answer1:
+out "SSS0\nSSSSSS0\nSSSSS0\n0"
+halt

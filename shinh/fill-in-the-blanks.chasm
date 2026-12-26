@@ -1,0 +1,28 @@
+; Reproduce the published examples. Each column describes one input.
+.input 2 "sagoevYanjyhodgrerlnug4lgushppofisrtrucptkrmawcdyapafyotbmac" "cohm0zbliyrtralnssbedecrfosdnPhfrmwvogtfmuptoebnlcuyisnhdaa1"
+.input 62 "lairFisptwhngtdGo\nT_i_ is _ __lf s_r_er. _ou c__ en_o_ s__rt" "8scyhotsldy0\nT_e s__re is t_e su_ of 100_0 * <si_e of _est s"
+.input 122 " co_in_ he_e in s_ve_a_ la_g_a_es\n(9_ _an__age_). T_e _ur__s" "o_ution> / <s_ze of _ou_\nsolu_ion> fo_ e_ch prob_ems. O_ly s"
+.input 182 "e o_ th_s _e_ver is no_ se_io_s _om_eti_ion. Jo_e\np_oble_s _" "ubmi__ions _efore th_ dea_line ar_\n_onside_ed i_ the pr_blem"
+.input 242 "re _el_ome_ and _ou c_n s_e_k _reel_ ab_u_ pro_le_s _nd _an " " ha_ the _eadli_e. _arent_eses a_ter you_ na_e _ill\nbe remo_"
+.input 302 "re_e_se\nspo_le_s. _or ser_ou_ com_eti_ion _it_ ra_kin_, en_e" "ed bef_re the ag_rega_ion. I_ you sub_itted m_lti_le solu_io"
+.input 362 "r Co_e __lf." "ns int_ a\nprobl_m, the _etter o_e wil_ be cal_ulated. (E.g.,"
+.input 422 "" " s_ppose _ou subm_tted a_\n\"shi_h (c_eat)\" an_ \"shinh\" _nd e_"
+.input 482 "" "rned _0000 and _000, re_pe_tivel_. T_en, y_ur\nto_al _core wi"
+.input 542 "" "_l be a_ded b_ 10_00)"
+.input 563 eof eof
+read x
+read x
+beq x 115 result0
+out "The score is the sum of 10000 * <size of best solution> / <size of your\nsolution> for ea"
+out "ch problems. Only submissions before the deadline are\nconsidered if the problem has the "
+out "deadline. Parentheses after your name will\nbe removed before the aggregation. If you sub"
+out "mitted multiple solutions into a\nproblem, the better one will be calculated. (E.g., supp"
+out "ose you submitted as\n\"shinh (cheat)\" and \"shinh\" and earned 10000 and 8000, respectively"
+out ". Then, your\ntotal score will be added by 10000)"
+halt
+result0:
+out "This is a golf server. You can enjoy short coding here in several languages\n(94 language"
+out "s). The purpose of this server is not serious competition. Joke\nproblems are welcomed an"
+out "d you can speak freely about problems and can release\nspoilers. For serious competition "
+out "with ranking, enter Code Golf."
+halt

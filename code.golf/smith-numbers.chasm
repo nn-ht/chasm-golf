@@ -1,0 +1,119 @@
+read ignored eof eof
+; Trial division below 10000. Compare the digit sum with the sum
+; over all prime factors, including repetitions.
+lit zero 0
+lit hi 0
+lit lo 4
+lit first 1
+start:
+    div a hi 10
+    mod b hi 10
+    div c lo 10
+    mod d lo 10
+    add total a b
+    add total total c
+    add total total d
+    mov x hi
+    mov y lo
+    lit factor 2
+    lit sum 0
+trial:
+    beq x 0 small
+    mod r x factor
+    lit k 2
+timesTen:
+    add t r r
+    mod t t factor
+    add t t t
+    mod t t factor
+    add t t r
+    mod t t factor
+    add t t t
+    mod r t factor
+    sub k k 1
+    blt zero k timesTen
+    add t r y
+    mod t t factor
+    beq t 0 take
+    jmp advance
+small:
+    beq y 1 finish
+    blt y factor finish
+    mod t y factor
+    beq t 0 take
+advance:
+    add factor factor 1
+    blt factor 100 trial
+    beq sum 0 next
+finish:
+    beq sum 0 next
+    div t x 10
+    add sum sum t
+    mod t x 10
+    add sum sum t
+    div t y 10
+    add sum sum t
+    mod t y 10
+    add sum sum t
+    jmp check
+take:
+    beq x 0 last
+divide:
+    div t factor 10
+    add sum sum t
+    mod t factor 10
+    add sum sum t
+    blt total sum next
+    div q x factor
+    mod r x factor
+    lit l 0
+remaining:
+    beq r 0 low
+    blt y factor borrow
+reduce:
+    sub y y factor
+    add l l 1
+    jmp remaining
+borrow:
+    sub r r 1
+    add y y 100
+    jmp reduce
+low:
+    div t y factor
+    add y l t
+    mov x q
+    jmp trial
+last:
+    beq y factor finish
+    jmp divide
+check:
+    beq total sum emit
+next:
+    add lo lo 1
+    blt lo 100 start
+    lit lo 0
+    add hi hi 1
+    blt hi 100 start
+    halt
+emit:
+    beq first 1 digits
+    newline
+digits:
+    lit first 0
+    beq hi 0 short
+    beq a 0 hundreds
+    add a a '0'
+    write a
+hundreds:
+    add b b '0'
+    write b
+    jmp tens
+short:
+    beq c 0 units
+tens:
+    add c c '0'
+    write c
+units:
+    add d d '0'
+    write d
+    jmp next

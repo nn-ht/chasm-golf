@@ -1,0 +1,9 @@
+.input 1 "SOME MORE BLOODY STUPID TESTING!" " "
+.input 33 eof eof
+; Copy bytes, stopping before any backend tries to print EOF.
+loop: read ch
+    beq ch eof done
+    write ch
+    jmp loop
+done:
+    halt

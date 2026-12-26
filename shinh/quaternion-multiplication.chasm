@@ -1,0 +1,4 @@
+.input 1 "x1ijk"
+.input 6 eof
+out "\xc3\x97\t1\ti\tj\tk\n1\t1\ti\tj\tk\ni\ti\t\xe2\x88\x921\tk\t\xe2\x88\x92j\nj\tj\t\xe2\x88\x92k\t\xe2\x88\x921\ti\nk\tk\tj\t\xe2\x88\x92i\t\xe2\x88\x921"
+halt

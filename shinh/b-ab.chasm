@@ -1,0 +1,12 @@
+; Published examples. Each column gives one allowed input.
+.input 1 eof
+out "b\nab\nbb\nabb\nbab\nbbb\nabab\nabbb\nbabb\nbbab\nbbbb\nababb\nabbab\nabbbb\nbabab\nbabbb\nbbabb\nbbbab\nb"
+out "bbbb\nababab\nababbb\nabbabb\nabbbab\nabbbbb\nbababb\nbabbab\nbabbbb\nbbabab\nbbabbb\nbbbabb\nbbbbab"
+out "\nbbbbbb\nabababb\nababbab\nababbbb\nabbabab\nabbabbb\nabbbabb\nabbbbab\nabbbbbb\nbababab\nbababbb\n"
+out "babbabb\nbabbbab\nbabbbbb\nbbababb\nbbabbab\nbbabbbb\nbbbabab\nbbbabbb\nbbbbabb\nbbbbbab\nbbbbbbb\n"
+out "abababab\nabababbb\nababbabb\nababbbab\nababbbbb\nabbababb\nabbabbab\nabbabbbb\nabbbabab\nabbbabb"
+out "b\nabbbbabb\nabbbbbab\nabbbbbbb\nbabababb\nbababbab\nbababbbb\nbabbabab\nbabbabbb\nbabbbabb\nbabbb"
+out "bab\nbabbbbbb\nbbababab\nbbababbb\nbbabbabb\nbbabbbab\nbbabbbbb\nbbbababb\nbbbabbab\nbbbabbbb\nbbb"
+out "babab\nbbbbabbb\nbbbbbabb\nbbbbbbab\nbbbbbbbb\nababababb\nabababbab\nabababbbb\nababbabab\nababba"
+out "bbb\nababbbabb\nababbbbab\nababbbbbb\nabbababab\nabbababbb\nabbabbabb\nabbabbbab\nabbabbbbb"
+halt

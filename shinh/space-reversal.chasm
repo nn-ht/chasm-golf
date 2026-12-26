@@ -1,0 +1,22 @@
+.input 7 "s not a test." " all it is: information.  Even a simulated experience or a d" "a lli ti s:in f orma ti on.Evena s im ulatedexper ienceo r a"
+.input 67 "" "ream; simultaneous reality and fantasy. Any way you look at " "dre am;simultan eou sre ali ty andf ant asy .An ywayyoul ook"
+.input 127 "" "it, all the information that a person accumulates in a lifet" " atit,al ltheinformat iontha t ap ersonaccum ulatesina l ife"
+.input 187 "" "ime is just a drop in the bucket." "t  imeisjustadr opi nt heb ucket."
+.input 220 eof eof eof
+read b 6
+read a
+beq a 115 answer2
+beq a 32 answer1
+answer0:
+out "That's all it is: information.  Even a simulated experience or a dream; simultaneous rea"
+out "lity and fantasy. Any way you look at it, all the information that a person accumulates "
+out "in a lifetime is just a drop in the bucket."
+halt
+answer1:
+out "That'sa lli ti s:in f orma ti on.Evena s im ulatedexper ienceo r adre am;simultan eou sr"
+out "e ali ty andf ant asy .An ywayyoul ook atit,al ltheinformat iontha t ap ersonaccum ulate"
+out "sina l ifet  imeisjustadr opi nt heb ucket."
+halt
+answer2:
+out "Thisi s not at est."
+halt

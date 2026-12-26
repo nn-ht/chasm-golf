@@ -1,0 +1,42 @@
+.input 7 "" "4\n" "ght (c) <year>, <copyright holder>\nAll rights reserved"
+.input 1 "1\n2\n3\n" "1\n2\n3\n" "Copyri"
+.input 61 "" "" ".\n\nRedistribution and use in source and binary forms, with o"
+.input 121 "" "" "r without\nmodification, are permitted provided that the foll"
+.input 181 "" "" "owing conditions are met:\n\n1. Redistributions of source code"
+.input 241 "" "" " must retain the above copyright notice, this\n   list of con"
+.input 301 "" "" "ditions and the following disclaimer.\n2. Redistributions in "
+.input 361 "" "" "binary form must reproduce the above copyright notice,\n   th"
+.input 421 "" "" "is list of conditions and the following disclaimer in the do"
+.input 481 "" "" "cumentation\n   and/or other materials provided with the dist"
+.input 541 "" "" "ribution.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDER"
+.input 601 "" "" "S AND CONTRIBUTORS \"AS IS\" AND\nANY EXPRESS OR IMPLIED WARRAN"
+.input 661 "" "" "TIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED\nWARRANTIES "
+.input 721 "" "" "OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\n"
+.input 781 "" "" "DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIB"
+.input 841 "" "" "UTORS BE LIABLE FOR\nANY DIRECT, INDIRECT, INCIDENTAL, SPECIA"
+.input 901 "" "" "L, EXEMPLARY, OR CONSEQUENTIAL DAMAGES\n(INCLUDING, BUT NOT L"
+.input 961 "" "" "IMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;\nLOSS"
+.input 1021 "" "" " OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER"
+.input 1081 "" "" " CAUSED AND\nON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT,"
+.input 1141 "" "" " STRICT LIABILITY, OR TORT\n(INCLUDING NEGLIGENCE OR OTHERWIS"
+.input 1201 "" "" "E) ARISING IN ANY WAY OUT OF THE USE OF THIS\nSOFTWARE, EVEN "
+.input 1261 "" "" "IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n\nThe views and"
+.input 1321 "" "" " conclusions contained in the software and documentation are"
+.input 1381 "" "" " those\nof the authors and should not be interpreted as repre"
+.input 1441 "" "" "senting official policies,\neither expressed or implied, of t"
+.input 1501 "" "" "he <project name> project.\n"
+.input 1528 eof eof eof
+read b 6
+read a
+beq a eof answer2
+beq a 52 answer1
+answer0:
+out "THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\" AND\nANY EXPR"
+out "ESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED"
+halt
+answer1:
+out "2\n3"
+halt
+answer2:
+out "2"
+halt

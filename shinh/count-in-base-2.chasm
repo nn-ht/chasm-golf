@@ -1,0 +1,8 @@
+; Published examples. Each column gives one allowed input.
+.input 1 eof
+out "a\nb\nba\nc\nca\ncb\ncba\nd\nda\ndb\ndba\ndc\ndca\ndcb\ndcba\ne\nea\neb\neba\nec\neca\necb\necba\ned\neda\nedb\ned"
+out "ba\nedc\nedca\nedcb\nedcba\nf\nfa\nfb\nfba\nfc\nfca\nfcb\nfcba\nfd\nfda\nfdb\nfdba\nfdc\nfdca\nfdcb\nfdcba\nf"
+out "e\nfea\nfeb\nfeba\nfec\nfeca\nfecb\nfecba\nfed\nfeda\nfedb\nfedba\nfedc\nfedca\nfedcb\nfedcba\ng\nga\ngb\ng"
+out "ba\ngc\ngca\ngcb\ngcba\ngd\ngda\ngdb\ngdba\ngdc\ngdca\ngdcb\ngdcba\nge\ngea\ngeb\ngeba\ngec\ngeca\ngecb\ngec"
+out "ba\nged\ngeda\ngedb\ngedba\ngedc\ngedca\ngedcb\ngedcba\ngf\ngfa\ngfb\ngfba\ngfc"
+halt

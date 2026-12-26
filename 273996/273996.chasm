@@ -1,0 +1,29 @@
+read x '0' 'z'
+beq x, 'i', yes
+beq x, 'k', yes
+beq x, 'q', yes
+beq x, 'r', yes
+beq x, 's', yes
+beq x, 'g', yes
+beq x, 'l', yes
+beq x, 'n', yes
+beq x, 'o', yes
+beq x, 'A', yes
+beq x, 'a', yes
+beq x, 'C', yes
+beq x, 'm', yes
+beq x, 'x', yes
+beq x, '1', yes
+beq x, 'F', yes
+beq x, 'p', yes
+beq x, 'H', yes
+beq x, 'L', yes
+beq x, 'R', yes
+beq x, 'd', yes
+beq x, 'S', yes
+beq x, 'f', yes
+beq x, 't', yes
+beq x, 'c', yes
+halt
+yes: write x
+halt

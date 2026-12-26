@@ -1,0 +1,62 @@
+read tmp eof eof
+; Every positive digit-square orbit reaches 1 or the cycle through 4.
+lit first 1
+lit hi 0
+lit lo 1
+begin:
+    div x lo 10
+    mod y lo 10
+    mod z hi 10
+    div k hi 10
+    mul k k k
+orbit:
+    mul x x x
+    mul y y y
+    mul z z z
+    add x x y
+    add x x z
+    add x x k
+    lit k 0
+    beq x 1 emit
+    beq x 4 next
+    mod y x 10
+    div z x 100
+    div x x 10
+    mod x x 10
+    jmp orbit
+
+emit:
+    beq first 0 separator
+    lit first 0
+    jmp format
+separator:
+    newline
+format:
+    beq hi 0 short
+    blt hi 10 hundreds
+    div d hi 10
+    add d d '0'
+    write d
+hundreds:
+    mod d hi 10
+    add d d '0'
+    write d
+    jmp tens
+short:
+    blt lo 10 units
+tens:
+    div d lo 10
+    add d d '0'
+    write d
+units:
+    mod d lo 10
+    add d d '0'
+    write d
+
+next:
+    add lo lo 1
+    blt lo 100 begin
+    lit lo 0
+    add hi hi 1
+    blt hi 20 begin
+done: halt

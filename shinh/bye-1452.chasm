@@ -1,0 +1,7 @@
+read unused eof eof
+out "bye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\n"
+out "bye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\ncya\nbye\n"
+out "bye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\n"
+out "bye\nbye\nbye\ncya\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\n"
+out "bye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye\nbye"
+halt

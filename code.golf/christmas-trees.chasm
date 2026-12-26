@@ -1,0 +1,36 @@
+read tmp eof eof
+lit height 3
+tree:
+    lit row 0
+line:
+    sub i height row
+spaces:
+    out " "
+    sub i i 1
+    beq i 0 leaves
+    jmp spaces
+leaves:
+    add i row row
+    add i i 1
+stars:
+    out "*"
+    sub i i 1
+    beq i 0 endrow
+    jmp stars
+endrow:
+    newline
+    add row row 1
+    blt row height line
+    mov i height
+trunk:
+    out " "
+    sub i i 1
+    beq i 0 finish
+    jmp trunk
+finish:
+    out "*"
+    beq height 9 done
+    out "\n\n"
+    add height height 1
+    jmp tree
+done: halt

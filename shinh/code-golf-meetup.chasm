@@ -1,0 +1,15 @@
+.input 1 "ortho" "Micha" "HPWiz"
+.input 6 "plex\nlynn\nstefangimmillaro\ndefterade\nannaproxy\nIrratix" "lMarsalek" ""
+.input 60 eof eof eof
+read a
+beq a 111 answer2
+beq a 77 answer1
+answer0:
+out "maybe"
+halt
+answer1:
+out "no"
+halt
+answer2:
+out "yes\nyes\nyes\nyes\nyes\nyes"
+halt

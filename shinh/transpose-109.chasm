@@ -1,0 +1,15 @@
+.input 1 "abcdefg\nhijklmn\nopqrstu" "hello, world\nanother te" "00000\n01234\n02413\n03142"
+.input 24 "" "st\nexample no 3" "\n04321"
+.input 39 eof eof eof
+read a
+beq a 97 answer2
+beq a 104 answer1
+answer0:
+out "00000\n01234\n02413\n03142\n04321"
+halt
+answer1:
+out "hae\nenx\nloa\nltm\nohp\n,el\n re\nw  \notn\nreo\nls \ndt3"
+halt
+answer2:
+out "aho\nbip\ncjq\ndkr\nels\nfmt\ngnu"
+halt

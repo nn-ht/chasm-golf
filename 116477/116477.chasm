@@ -1,0 +1,16 @@
+read x 32 126 eof
+out "  __\n /"
+write x
+write x
+out "\\\n/"
+write x
+write x
+write x
+write x
+out "\\\n|"
+write x
+write x
+write x
+write x
+out "|\n\\____/"
+halt

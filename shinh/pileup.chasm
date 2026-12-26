@@ -1,0 +1,21 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "Man is what he reads.\n" "Love is being stupid together.\n" "There is nothing in this world constant but inconstancy.\n"
+.input 58 eof eof eof
+read x
+beq x 77 result0
+beq x 76 result1
+out "There is nothing in this world constant but inconstancy.\nTh ereis nothing in this world "
+out "constant but inconstancy.\nTh ereisno thing in this world constant but inconstancy.\nTh er"
+out "eisno th ingin this world constant but inconstancy.\nTh ereisno th ingi nthis world const"
+out "ant but inconstancy.\nTh ereisno th ingi nthis world constant but inconstancy.\nTh ereisno"
+out " th ingi nthis worldcon stant but inconstancy.\nTh ereisno th ingi nthis worldcon sta ntb"
+out "ut inconstancy.\nTh ereisno th ingi nthis worldcon sta ntbutinconst ancy."
+halt
+result0:
+out "Man is what he reads.\nMa nis what he reads.\nMa nisw hat he reads.\nMa nisw ha the reads.\n"
+out "Ma nisw ha therea ds."
+halt
+result1:
+out "Love is being stupid together.\nLo veis being stupid together.\nLo veisb eing stupid toget"
+out "her.\nLo veisb eingst upid together.\nLo veisb eingst upidtoget her."
+halt

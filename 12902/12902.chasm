@@ -1,0 +1,24 @@
+; Keep the character in a register. The digit chooses how many writes remain.
+next: read ch
+beq ch eof done
+beq ch 10 done
+read n
+beq n '1' times1
+beq n '2' times2
+beq n '3' times3
+beq n '4' times4
+beq n '5' times5
+beq n '6' times6
+beq n '7' times7
+beq n '8' times8
+times9: write ch
+times8: write ch
+times7: write ch
+times6: write ch
+times5: write ch
+times4: write ch
+times3: write ch
+times2: write ch
+times1: write ch
+jmp next
+done: halt

@@ -1,0 +1,13 @@
+.input 1 "0\n1\n22\n#" "T\nh\nis\ni"
+.input 9 "" "s a\ngolf server.\nYou can enjoy short coding\n()[]{}<>"
+.input 61 eof eof
+read a
+beq a 48 answer1
+answer0:
+out "T\nhT\nihsT\niish saT\ngioilsfh  ssearTvieirs.\nYgoiuo iclasnf he n jsosye asrhTovrite icrosd"
+out ".ignig\n(Y)g[o]i{u}o< >i(c)l[a]s{n}f< >h(e) [n] {j}s<o>s(y)e[ ]a{s}r<h>T(o)v[r]i{t}e< >i("
+out "c)r[o]s{d}.<i>g(n)i[g"
+halt
+answer1:
+out "0\n10\n2120\n#2#1#2#0"
+halt

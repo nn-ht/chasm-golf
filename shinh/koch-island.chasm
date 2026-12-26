@@ -1,0 +1,124 @@
+.input 1 "1\n" "2\n" "3\n"
+.input 3 eof eof eof
+; The four sides start at the west corner. Each stack entry
+; encodes depth times four plus a clockwise direction.
+    read level
+    sub level level '0'
+    mov depth level
+    lit side 2
+scale:
+    mul side side 4
+    sub level level 1
+    beq level 0 canvas
+    jmp scale
+canvas:
+    mov rows N
+    lit space 32
+    mov i side
+row:
+    mov line N
+    mov j side
+column:
+    pair line space line
+    sub j j 1
+    beq j 0 save
+    jmp column
+save:
+    pair rows line rows
+    sub i i 1
+    beq i 0 seed
+    jmp row
+seed:
+    lit x 0
+    div y side 2
+    mul a depth 4
+    add b a 1
+    add c a 2
+    add d a 3
+    push d
+    push c
+    push b
+    push a
+walk:
+    null K dump
+    pop a
+    blt a 4 segment
+    sub a a 4
+    mod dir a 4
+    sub base a dir
+    add d dir 3
+    mod d d 4
+    add d d base
+    add b dir 1
+    mod b b 4
+    add b b base
+    ; Straight, left, straight, twice right, straight, left, straight.
+    push a
+    push d
+    push a
+    push b
+    push b
+    push a
+    push d
+    push a
+    jmp walk
+segment:
+    mov i y
+    mov j x
+    beq a 0 ne
+    beq a 1 se
+    beq a 2 sw
+    sub x x 1
+    sub y y 1
+    mov i y
+    mov j x
+    jmp back
+ne:
+    add x x 1
+    sub y y 1
+    mov i y
+    jmp slash
+se:
+    add x x 1
+    add y y 1
+back:
+    lit glyph 92
+    jmp locate
+sw:
+    sub x x 1
+    add y y 1
+    mov j x
+slash:
+    lit glyph '/'
+locate:
+    mov p rows
+down:
+    beq i 0 found
+    sub i i 1
+    cdr p p
+    jmp down
+found:
+    car p p
+across:
+    beq j 0 draw
+    sub j j 1
+    cdr p p
+    jmp across
+draw:
+    setleft p glyph
+    jmp walk
+dump:
+    null rows done
+    car p rows
+    cdr rows rows
+next:
+    car glyph p
+    write glyph
+    cdr p p
+    null p finish
+    jmp next
+finish:
+    newline
+    jmp dump
+done:
+    halt

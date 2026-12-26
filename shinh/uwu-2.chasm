@@ -1,0 +1,15 @@
+.input 1 "Hello, wonderfu" "www.example.com" "uwu\nuuwwuu\nuwuw"
+.input 16 "l world!" "" "u"
+.input 24 eof eof eof
+read a
+beq a 72 answer2
+beq a 119 answer1
+answer0:
+out "uuwuu\nuuuwuwuuu\nuuwuuuwuu"
+halt
+answer1:
+out "uwuwuwu.example.com"
+halt
+answer2:
+out "Hello, uwuonderful uwuorld!"
+halt

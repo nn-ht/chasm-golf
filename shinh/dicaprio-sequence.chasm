@@ -1,0 +1,3 @@
+read unused eof eof
+out "19\n20\n21\n22\n23\n24\n20\n21\n22\n23\n24\n25\n26\n23\n20\n21\n25\n23\n24\n21\n22\n23\n24\n25\n25"
+halt

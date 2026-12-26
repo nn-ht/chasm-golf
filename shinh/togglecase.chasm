@@ -1,0 +1,17 @@
+.input 1 "isUpperCase\nfirstCodePoint\ngetSimpleName\nattributeChangeNoti"
+.input 61 "fication\nremoveNotificationListener\nsetInitialResultLogConfi"
+.input 121 "g\nqueueStateChangedNotification\ncancelSessionTask\ndelayBefor"
+.input 181 "eNext\napplyConfiguration\naudioSampleRat\nopenForReadingAndWri"
+.input 241 "ting\nobjectWithUniqueId\npauseCurrentAndResumeSelf\ndnsQueryPa"
+.input 301 "cketForHostName\nunionWithScreenRect\nsetDataWidthHeightCompon"
+.input 361 "entCount\ninstanceVariableNames\nvalueWithArguments\nreverseFin"
+.input 421 "dSeq\ncontainsAnyCaseSeq\nlastPathComponent\ninterpolateInPlace"
+.input 481 10
+.input 482 eof
+out "isUPPERcase\nfirstCODEpoint\ngetSIMPLEname\nattributeCHANGEnotification\nremoveNOTIFICATIONl"
+out "istener\nsetINITIALresultLOGconfig\nqueueSTATEchangedNOTIFICATION\ncancelSESSIONtask\ndelayB"
+out "EFOREnext\napplyCONFIGURATION\naudioSAMPLErat\nopenFORreadingANDwriting\nobjectWITHuniqueID\n"
+out "pauseCURRENTandRESUMEself\ndnsQUERYpacketFORhostNAME\nunionWITHscreenRECT\nsetDATAwidthHEIG"
+out "HTcomponentCOUNT\ninstanceVARIABLEnames\nvalueWITHarguments\nreverseFINDseq\ncontainsANYcase"
+out "SEQ\nlastPATHcomponent\ninterpolateINplace"
+halt

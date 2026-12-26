@@ -1,0 +1,28 @@
+.input 1 "abcfgjlmpqrstuxy\ndddfgjlmpqrstuxy\neeefgjlmpqrstuxy\nhhhhhjlmp" "zVtqSEnmCQKydvpUwbGPihJslHgYNjeDfkc\nooooSEnmCQKydvpUwbGPihJs" "AJVHZdPgnhqpSLtMUrGBCabXvoDlcz\nkJVHZdPgnhqpSLtMUrGBCabXvoDlc"
+.input 61 "qrstuxy\niiiiijlmpqrstuxy\nkkkkkklmpqrstuxy\nnnnnnnnnpqrstuxy\no" "lHgYNjeDfkc\nZZZZSEnmCQKydvpUwbGPihJslHgYNjeDfkc\nRRRRRRRRCQKy" "z\nQQQQZdPgnhqpSLtMUrGBCabXvoDlcz\nWWWWZdPgnhqpSLtMUrGBCabXvoD"
+.input 121 "ooooooopqrstuxy\nvvvvvvvvvvvvvvxy\nwwwwwwwwwwwwwwxy\nzzzzzzzzzz" "dvpUwbGPihJslHgYNjeDfkc\nXXXXXXXXXQKydvpUwbGPihJslHgYNjeDfkc\n" "lcz\nTTTTTTPgnhqpSLtMUrGBCabXvoDlcz\nffffffPgnhqpSLtMUrGBCabXv"
+.input 181 "zzzzzz" "TTTTTT" "oDlcz\n"
+.input 187 "" "TTTTTydvpUwbGPihJslHgYNjeDfkc\nrrrrrrrrrrrydvpUwbGPihJslHgYNj" "KKKKKKPgnhqpSLtMUrGBCabXvoDlcz\nxxxxxxPgnhqpSLtMUrGBCabXvoDlc"
+.input 247 "" "eDfkc\nAAAAAAAAAAAydvpUwbGPihJslHgYNjeDfkc\nuuuuuuuuuuuudvpUwb" "z\nuuuuuuPgnhqpSLtMUrGBCabXvoDlcz\nEEEEEEEgnhqpSLtMUrGBCabXvoD"
+.input 307 "" "GPihJslHgYNjeDfkc\nLLLLLLLLLLLLLLLLLLLLLLLslHgYNjeDfkc\nMMMMMM" "lcz\njjjjjjjjnhqpSLtMUrGBCabXvoDlcz\niiiiiiiiiiqpSLtMUrGBCabXv"
+.input 367 "" "MMMMMMMMMMMMMMMMMMlHgYNjeDfkc\naaaaaaaaaaaaaaaaaaaaaaaaaHgYNj" "oDlcz\nYYYYYYYYYYYpSLtMUrGBCabXvoDlcz\nIIIIIIIIIIIIILtMUrGBCab"
+.input 427 "" "eDfkc\nBBBBBBBBBBBBBBBBBBBBBBBBBBBBBjeDfkc\nWWWWWWWWWWWWWWWWWW" "XvoDlcz\nsssssssssssssLtMUrGBCabXvoDlcz\nRRRRRRRRRRRRRLtMUrGBC"
+.input 487 "" "WWWWWWWWWWWjeDfkc\nxxxxxxxxxxxxxxxxxxxxxxxxxxxxxjeDfkc\nIIIIII" "abXvoDlcz\neeeeeeeeeeeeeetMUrGBCabXvoDlcz\nwwwwwwwwwwwwwwwwwww"
+.input 547 "" "IIIIIIIIIIIIIIIIIIIIIIIIeDfkc\nFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF" "wwabXvoDlcz\nyyyyyyyyyyyyyyyyyyyyyyyyyoDlcz\nmmmmmmmmmmmmmmmmm"
+.input 607 "" "FFfkc\nOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO" "mmmmmmmmmmlcz\nNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN\nOOOOOOOOOOOOOOO"
+.input 667 "" "" "OOOOOOOOOOOOOOO\nFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF"
+.input 713 eof eof eof
+read a
+beq a 97 answer2
+beq a 122 answer1
+answer0:
+out "Avk>J>V>HvQvW>Z>dvTvfvKvxvu>PvE>gvj>n>hvi>qvY>p>SvIvsvR>Lve>t>M>U>r>G>B>Cvw>a>b>X>vvy>o>"
+out "Dvm>l>c>zvNvOvF"
+halt
+answer1:
+out "z>V>t>qvovZ>S>E>n>mvR>CvX>Q>KvTvrvA>yvu>d>v>p>U>w>b>G>P>i>h>JvL>svM>lva>H>g>Y>NvBvWvx>jv"
+out "I>e>DvF>f>k>cvO"
+halt
+answer2:
+out "a>b>cvdve>f>gvhvi>jvk>l>mvnvo>p>q>r>s>t>uvvvw>x>yvz"
+halt

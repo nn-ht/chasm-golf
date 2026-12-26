@@ -1,0 +1,11 @@
+.input 1 "Asobou\nBaka\nM" "Is this echo?"
+.input 14 "ou asobanai\nGomenne" ""
+.input 33 eof eof
+read a
+beq a 65 answer1
+answer0:
+out "No. Everyone does."
+halt
+answer1:
+out "Asobou\nBaka\nMou asobanai\nGomenne"
+halt

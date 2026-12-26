@@ -1,0 +1,10 @@
+.input 1 "1\n11\n111\n2\n22\n222\n3\n33\n333" "2\n22\n222\n1\n11\n111\n3\n33\n333"
+.input 27 eof eof
+read a
+beq a 49 answer1
+answer0:
+out "12\n22\n32\n11\n21\n31\n13\n23\n33"
+halt
+answer1:
+out "11\n21\n31\n12\n22\n32\n13\n23\n33"
+halt

@@ -1,0 +1,15 @@
+.input 1 "lowercase" "UPPERCASE" "ABcdefgHI"
+.input 10 "" "" "JKlmnopqrSTUvwxYZ"
+.input 27 eof eof eof
+read a
+beq a 108 answer2
+beq a 85 answer1
+answer0:
+out "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+halt
+answer1:
+out "UPPERCASE"
+halt
+answer2:
+out "LOWERCASE"
+halt

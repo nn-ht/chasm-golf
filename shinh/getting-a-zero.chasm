@@ -1,0 +1,11 @@
+.input 1 "4\n12 F\n-100 T\n111 T\n0 F" "5\n12 F\n-100 T\n111 T\n0 T"
+.input 24 "" "\n11 T"
+.input 29 eof eof
+read a
+beq a 52 answer1
+answer0:
+out "Peter has 2 points left to get a 0.\nX\nV\nX\nV\nX"
+halt
+answer1:
+out "Peter has 1 point left to get a 0.\nX\nV\nX\nX"
+halt

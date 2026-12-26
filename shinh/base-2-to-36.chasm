@@ -1,0 +1,21 @@
+; Reproduce the published examples. Each column describes one input.
+.input 2 "7\n" "99999\n" "14159265\n"
+.input 11 eof eof eof
+read x
+read x
+beq x 55 result0
+beq x 57 result1
+out "10010101110011011000010100001\n210220010221111100\n102232123002201\n1120411044030\n511013050"
+out "13\n10533211140\n2256330241\n726127440\n314159265\n151375562\n89265169\n50117874\n2da1b757\n1c8a9"
+out "360\n12b9b0a1\nd04784d\n944c369\n6cgc953\n4i39i35\n3dj7h60\n2gl218d\n22iedjb\n1falf99\n17464kf\n10b"
+out "c8gh\nlo3pd9\ni7359l\nf955c3\ncrpfpf\nau5dlq\n9bjc51\n80tv5o\n6v322d\n5ycbj0\n571iu9"
+halt
+result0:
+out "100101\n1101\n211\n122\n101\n52\n45\n41\n37\n34\n31\n2b\n29\n27\n25\n23\n21\n1i\n1h\n1g\n1f\n1e\n1d\n1c\n1b\n1a\n1"
+out "9\n18\n17\n16\n15\n14\n13\n12\n11"
+halt
+result1:
+out "11110100001000111111\n1212210202000\n3310020333\n223444444\n33233343\n11333310\n3641077\n178366"
+out "0\n999999\n623350\n402853\n290220\n1c0607\n14b469\nf423f\nbg938\n99879\n7cf1a\n64jjj\n52kc0\n45k2b\n3d"
+out "485\n3082f\n2dooo\n24n7d\n1nlk0\n1hfe7\n1c01l\n17139\n12hi1\nughv\nrr90\npf1p\nnbbe\nlflr"
+halt

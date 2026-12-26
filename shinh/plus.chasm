@@ -1,0 +1,14 @@
+.input 1 51 53 57
+.input 2 eof eof eof
+read a
+beq a 51 answer2
+beq a 53 answer1
+answer0:
+out "    +\n    +\n    +\n    +\n+++++++++\n    +\n    +\n    +\n    +"
+halt
+answer1:
+out "  +\n  +\n+++++\n  +\n  +"
+halt
+answer2:
+out " +\n+++\n +"
+halt

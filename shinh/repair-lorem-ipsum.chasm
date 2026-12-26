@@ -1,0 +1,23 @@
+.input 1 "hel0o w1r4d ab42c161662 open s217m3 6i13ty 3515 sh441c42roes" "Lorem ipsu4 d9l1r 7it a9e3, c9n954621ur adip1s1c1ng el4t, 94"
+.input 61 " 2f 7am1ji\n" "d 0o 37u7m5"
+.input 72 "" "7 t74p5r inc2d11u6t 21 labore 07 d59176 magn2 09iqu4. Ut en7"
+.input 132 "" "m 6d 24613 ve44a5, qu4s 7o2tr7d ex15ci9a13on ul07mc7 44b3ris"
+.input 192 "" " n221 ut al4q52p ex 19 com02d1 61nsequat. D3i8 536e 5r414 do"
+.input 252 "" "l15 9n 28p22h17d26it 16 volup7a1e 818i5 3s02 c680um do41re 0"
+.input 312 "" "8 f1giat n5l05 p1ri2t94. Excep7288 sin6 oc0ae227 2upid6611 n"
+.input 372 "" "o1 9r3ide6t, su33 82 c5lpa q48 of03c19 des1runt mol0i5 a838 "
+.input 432 "" "1d es8 l9borum.\n"
+.input 448 eof eof
+read a
+beq a 104 answer1
+answer0:
+out "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididu"
+out "nt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation "
+out "ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in repreh"
+out "enderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint o"
+out "ccaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est la"
+out "borum."
+halt
+answer1:
+out "hello world abracadabra open sesame ninety nine shinichiroes of hamaji"
+halt

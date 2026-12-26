@@ -1,0 +1,50 @@
+.input 1 "true\nfalse\nif true then false else true\nif false then false " "if if if if if if if if if if if if if if if if if if if if " "if if if true then if true then false else false else if tru"
+.input 61 "else true\nif if true then false else false then true else fa" "if if if if if if if if if if true then false else true then" "e then true else false then if false then true else if true "
+.input 121 "lse\nif if true then true else false then true else false\nif " " false else true then false else true then false else true t" "then false else false else if true then false else false the"
+.input 181 "if if true then true else true then true else true then true" "hen false else true then false else true then false else tru" "n false else true\nif if false then if false then false else "
+.input 241 " else true\n" "e then false else true then false else true then false else " "true else false then if false then false else true else if f"
+.input 301 "" "true then false else true then false else true then false el" "alse then true else true\nif if if true then if true then fal"
+.input 361 "" "se true then false else true then false else true then false" "se else false else false then if true then false else false "
+.input 421 "" " else true then false else true then false else true then fa" "else if true then false else false then false else false\nif "
+.input 481 "" "lse else true then false else true then false else true then" "if false then false else if true then false else true then i"
+.input 541 "" " false else true then false else true then false else true t" "f if true then true else true then true else false else if t"
+.input 601 "" "hen false else true then false else true then false else tru" "rue then true else true\nif if if false then false else false"
+.input 661 "" "e then false else true then false else true then false else " " then if false then true else false else if true then true e"
+.input 721 "" "true\nif true then if true then if true then if true then if " "lse false then false else if if if false then true else fals"
+.input 781 "" "true then if true then if true then if true then if true the" "e then true else false then if false then false else true el"
+.input 841 "" "n if true then if true then if true then if true then if tru" "se false\nif true then if true then true else true else if tr"
+.input 901 "" "e then if true then if true then if true then if true then i" "ue then if false then true else true else if false then true"
+.input 961 "" "f true then if true then if true then if true then if true t" " else false\nif if if true then if true then false else false"
+.input 1021 "" "hen if true then if true then if true then if true then if t" " else false then if true then true else false else if true t"
+.input 1081 "" "rue then if true then if true then false else true else true" "hen false else false then if false then true else false else"
+.input 1141 "" " else true else true else true else true else true else true" " if if true then false else false then if false then false e"
+.input 1201 "" " else true else true else true else true else true else true" "lse false else if if true then true else true then if false "
+.input 1261 "" " else true else true else true else true else true else true" "then false else false else if true then true else false\nif f"
+.input 1321 "" " else true else true else true else true else true else true" "alse then if true then if false then true else false else fa"
+.input 1381 "" " else true else true else true else true\nif false then false" "lse else true\nif false then if if true then true else true t"
+.input 1441 "" " else if false then false else if false then false else if f" "hen if if true then true else false then false else if true "
+.input 1501 "" "alse then false else if false then false else if false then " "then false else true else if true then true else true else i"
+.input 1561 "" "false else if false then false else if false then false else" "f false then false else false\nif if false then if false then"
+.input 1621 "" " if false then false else if false then false else if false " " false else true else true then if if if false then true els"
+.input 1681 "" "then false else if false then false else if false then false" "e false then false else true then if false then if true then"
+read a
+read b 9
+beq a 116 answer2
+case105:
+beq b 105 answer0
+jmp answer1
+answer0:
+out "true\nfalse\ntrue"
+halt
+answer1:
+out "true\ntrue\nfalse\ntrue\nfalse\ntrue\nfalse\ntrue\nfalse\ntrue\ntrue\ntrue\ntrue\nfalse\ntrue\nfalse\nfa"
+out "lse\ntrue\ntrue\ntrue\nfalse\nfalse\ntrue\nfalse\nfalse\ntrue\ntrue\ntrue\nfalse\nfalse\ntrue\nfalse\ntr"
+out "ue\ntrue\nfalse\ntrue\ntrue\ntrue\ntrue\nfalse\ntrue\ntrue\nfalse\ntrue\nfalse\nfalse\nfalse\ntrue\nfals"
+out "e\nfalse\nfalse\nfalse\nfalse\ntrue\ntrue\ntrue\nfalse\nfalse\ntrue\ntrue\nfalse\nfalse\nfalse\nfalse\nf"
+out "alse\ntrue\nfalse\ntrue\ntrue\ntrue\ntrue\ntrue\nfalse\ntrue\nfalse\nfalse\nfalse\nfalse\nfalse\nfalse\n"
+out "true\nfalse\ntrue\nfalse\ntrue\nfalse\ntrue\ntrue\ntrue\ntrue\nfalse\ntrue\ntrue\nfalse\ntrue\nfalse\nfa"
+out "lse\ntrue\ntrue\ntrue"
+halt
+answer2:
+out "true\nfalse\nfalse\ntrue\nfalse\ntrue\ntrue"
+halt

@@ -1,0 +1,17 @@
+; Reproduce the published examples. Each column describes one input.
+.input 2 "t was a bright cold day in april and the clocks were strikin" " was the shadow of the waxwing slain by the false azure in t" "he cold passed reluctantly from the earth and the retiring f"
+.input 62 "g thirteen" "he windowpane" "ogs revealed an army stretched out on the hills resting"
+.input 117 eof eof eof
+read x
+read x
+beq x 116 result0
+beq x 32 result1
+out "hec oldp assedr eluctantlyf romt hee artha ndt her etiringf ogsr evealeda na rmys tretch"
+out "edo uto nt heh illsr estingt"
+halt
+result0:
+out "tw asa b rightc oldd ayi na prila ndt hec locksw eres trikingt hirteent"
+halt
+result1:
+out "w ast hes hadowo ft hew axwings lainb yt hef alsea zurei nt hew indowpanei"
+halt

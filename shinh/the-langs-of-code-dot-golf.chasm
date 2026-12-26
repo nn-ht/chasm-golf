@@ -1,0 +1,6 @@
+read unused eof eof
+out "><>\nAssembly\nAWK\nBash\nBASIC\nBerry\nbrainfuck\nC\nC#\nC++\nClojure\nCOBOL\nCrystal\nD\nDart\nElixir"
+out "\nF#\nFactor\nForth\nFortran\nGo\nGolfScript\nHaskell\nHexagony\nJ\nJanet\nJava\nJavaScript\nJulia\nK\n"
+out "Lisp\nLua\nNim\nOCaml\nPascal\nPerl\nPHP\nPowerShell\nProlog\nPython\nR\nRaku\nRuby\nRust\nsed\nSQL\nSwi"
+out "ft\nTcl\nTeX\nV\nVimL\nWren\nZig"
+halt

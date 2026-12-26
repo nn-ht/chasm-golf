@@ -1,0 +1,134 @@
+.input 1 eof
+; Keep the unused numbers below 4000 in increasing order.
+; Consecutive terms must be coprime. Terms two apart must not be.
+lit zero 0
+lit hi 39
+lit lo 99
+mov unused N
+fill:
+    pair value hi lo
+    pair unused value unused
+    beq lo 0 carry
+    sub lo lo 1
+    blt zero hi fill
+    beq lo 3 start
+    jmp fill
+carry:
+    sub hi hi 1
+    lit lo 99
+    jmp fill
+start:
+    out "1\n2\n3"
+    pair head N unused
+    lit oldHi 0
+    lit oldLo 2
+    lit prevHi 0
+    lit prevLo 3
+    lit groups 5
+    lit count 197
+choose:
+    mov before head
+    cdr node head
+test:
+    car value node
+    car hi value
+    cdr lo value
+    lit second 0
+    mov x prevHi
+    mov y prevLo
+gcd:
+    mov a hi
+    mov b lo
+; Two base-100 digits. Switch to byte remainders as soon as possible.
+reduce:
+    beq x 0 small
+    blt x a subtract
+    blt a x swap
+    blt b y swap
+    beq b y shared
+subtract:
+    sub a a x
+    blt b y borrow
+minus:
+    sub b b y
+    jmp reduce
+borrow:
+    sub a a 1
+    add b b 100
+    jmp minus
+swap:
+    mov t a
+    mov a x
+    mov x t
+    mov t b
+    mov b y
+    mov y t
+    jmp reduce
+small:
+    beq y 1 coprime
+    mod r a y
+    lit k 2
+timesTen:
+    add t r r
+    mod t t y
+    add t t t
+    mod t t y
+    add t t r
+    mod t t y
+    add t t t
+    mod r t y
+    sub k k 1
+    blt zero k timesTen
+    add r r b
+euclid:
+    mod t r y
+    mov r y
+    mov y t
+    beq y 1 coprime
+    blt zero y euclid
+shared:
+    beq second 1 found
+next:
+    mov before node
+    cdr node node
+    jmp test
+coprime:
+    beq second 1 next
+    lit second 1
+    mov x oldHi
+    mov y oldLo
+    jmp gcd
+found:
+    cdr rest node
+    setright before rest
+    mov oldHi prevHi
+    mov oldLo prevLo
+    mov prevHi hi
+    mov prevLo lo
+    newline
+    beq hi 0 short
+    blt hi 10 hundreds
+    div d hi 10
+    add d d '0'
+    write d
+hundreds:
+    mod d hi 10
+    add d d '0'
+    write d
+    jmp tens
+short:
+    blt lo 10 units
+tens:
+    div d lo 10
+    add d d '0'
+    write d
+units:
+    mod d lo 10
+    add d d '0'
+    write d
+    sub count count 1
+    blt zero count choose
+    lit count 200
+    sub groups groups 1
+    blt zero groups choose
+    halt

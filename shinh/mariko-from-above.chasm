@@ -1,0 +1,23 @@
+.input 1 "mariko\n" "mariko\n" "this\nis"
+.input 8 "mariko\nmariko\nmariko\nmariko\nmariko\n" "arikom\nrikoma\nikomar\nkomari\nomarik\n" "\na\ngolf\nserver.\nyou\ncan\nenjoy\nshort\ncoding\nhere\nin\nseveral\nl"
+.input 68 "" "" "anguages\n(83 languages).\nthe\npurpose\nof\nthis\nserver\nis\nnot\ns"
+.input 128 "" "" "erious\ncompetition.\njoke\nproblems\nare\nwelcomed\nand\nyou\ncan\ns"
+.input 188 "" "" "peak\nfreely\nabout\nproblems\nand\ncan\nrelease\nspoilers.\nfor\nser"
+.input 248 "" "" "ious\ncompetition\nwith\nranking,\nenter\ncode\ngolf.\n"
+.input 296 eof eof eof
+read b 7
+read a
+beq a 109 answer2
+beq a 97 answer1
+answer0:
+out "this\nis\na\ngolf\nserver.\nyou\ncan\nenjoy\nshort\ncoding\nhere\nin\nseveral\nlanguages\n(83 language"
+out "s).\nthe\npurpose\nof\nthis\nserver\nis\nnot\nserious\ncoMpetition.\njoke\nproblems\nAre\nwelcomed\nan"
+out "d\nyou\ncan\nspeak\nfReely\nabout\nproblems\nand\ncan\nrelease\nspoIlers.\nfor\nserious\ncompetition\n"
+out "with\nranKing,\nenter\ncOde\ngolf."
+halt
+answer1:
+out "Mariko\nArikom\nRikoma\nIkomar\nKomari\nOmarik"
+halt
+answer2:
+out "Mariko\nmAriko\nmaRiko\nmarIko\nmariKo\nmarikO"
+halt

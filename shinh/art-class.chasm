@@ -1,0 +1,29 @@
+; Reproduce the published examples. Each column describes one input.
+.input 8 "fbgbhbibjcecfcgchcicjdedfdgdhdidjeeefegeheiejfefffgfhfifjgeg" "cbdbebfcbcccdcecfcgdadbdcdddedfdgeaebecedeeefegfafbfcfdfefff" "jakbfbgbhbibjbkblcecfchciclcmdedidjdmedeiejekemfdfkflfmgcghg"
+.input 68 "fggghhehfhghjhkhlhmhnieifigiiijikiliminjbjcjejfjgjijjjkjljmj" "ggbgcgdgegfggghhbhchdhehfhghhhmhnicidieifigihiiijikilimjcjdj" "kglgmhchhhihkhlhmibihiiijikilimjbjhjijljmkbkgkhklkmlblglilll"
+.input 128 "njokakbkckekfkgkikjkkklkmknkolalclelflgliljlklllmlnlomambmcm" "ejfjgjhjijjjkjljmkbkckdkekfkgkhkikjkklblcldlelflglhliljmambm" "mmamfmimlmmnanenfninknlnmoaobodoeofoiojokompapbpcpdpepfpgpip"
+.input 188 "emfmgmimjmkmmmnmonanbncndnenfngninjnknmnooaobocodoeofogoiojo" "cmdmemfmgmhmimjnanbncndnenfngnhninjnloaobocodoeofogohoiojoko" "jpkpmqaqbqcqeqgqhqiqjqmrarbrcrerhrirjrmsascsesisjsmtatctetht"
+.input 248 "komonoopapbpcpdpepfpgpipjpkqbqcqdqeqfqgqiqjqkrbrcrdrerfrirjr" "lpapbpcpdpepfpgphpkplqaqbqcqdqeqfqgqhqiqjqkqlrarbrcrdrerfrgr" "itjtktmuaudueuhukumvavdvevfvgvlvmwbwdwewfwgwlwmxbxcxdxexfxgx"
+.input 308 "kshsisjsktftgthtitjtkufuguhuiujukvfvgvhvivjvkwfwgwhwiwjwkxfx" "hrirjrkrlsasbscsdsesfsgshsitatbtctdtetftgubucudueufuguhvcvdv" "hxixjxkxlxmycydyeyfygyhyiyjykylym\n"
+.input 368 "gxhxixjxkygyhyi\n" "evfvgvhvivjvlwdwewfwgwhwiwjwkwlwmxdxexfxgxhxjxlxmyeyfygyhzf\n" ""
+.input 428 eof eof eof
+read x 8
+beq x 102 result0
+beq x 99 result1
+out "            ##########\n        ####  ####    ##\n      ##       #####   ##\n    ##        "
+out "##    #####\n  ##         ############\n ##         ####     ####\n##        ##   ##    ###"
+out "#\n###   #####     ## ##  ##\n#####  ### #########   ##\n## ##   #     ######   ##\n##  ####"
+out "#    ###   ##  ##\n ##  #########       ####\n  #######################"
+halt
+result0:
+out "          ######\n         ## ######\n         #########\n             #####\n  ############"
+out "####\n ################# #####\n#################  ######\n#######           #######\n######"
+out "  #################\n ##### #################\n       #################\n       #####\n     "
+out "  ########\n       ###### #\n         ######"
+halt
+result1:
+out "   ###      ########\n########  ###########\n######################\n #####################"
+out "##\n ########################\n #########################\n  #######################\n      "
+out "############# #####\n        ####### ###  ##\n        ####### ##   ###\n        ###   #### "
+out "   #\n        ##   #####   ###\n       ###            ##\n       #"
+halt

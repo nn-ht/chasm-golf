@@ -1,0 +1,15 @@
+.input 1 "2 2 +\n0 /\n1 +\n" "5 2 mod\n5 * 5 " "9.2 0.1 +\n5 -\n"
+.input 15 "" "^\n1 2 /\n2 *\n" "1048 36 +\n2 /\n3105 220 6 +\n+\n*\n1.2 *\n482.3 -\n"
+.input 60 eof eof eof
+read a
+beq a 50 answer2
+beq a 53 answer1
+answer0:
+out "9.3\n4.3\n1084\n542\n226\n3331\n1805402\n2166482.4\n2166000.1"
+halt
+answer1:
+out "1\n3125\n0.5\n1"
+halt
+answer2:
+out "4\nERR\n5"
+halt

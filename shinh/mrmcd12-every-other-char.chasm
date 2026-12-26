@@ -1,0 +1,24 @@
+.input 1 "foobar" "nerd2n" "Oh hai"
+.input 7 "" "erd" ". In teh beginnin Ceiling Cat maded teh skiez An da Urfs, bu"
+.input 67 "" "" "t he did not eated dem. Da Urfs no had shapez An haded dark "
+.input 127 "" "" "face, An Ceiling Cat rode invisible bike over teh waterz. At"
+.input 187 "" "" " start, no has lyte. An Ceiling Cat sayz, i can haz lite? An"
+.input 247 "" "" " lite wuz.4 An Ceiling Cat sawed teh lite, to seez stuffs, A"
+.input 307 "" "" "n splitted teh lite from dark but taht wuz ok cuz kittehs ca"
+.input 367 "" "" "n see in teh dark An not tripz over nethin.5 An Ceiling Cat "
+.input 427 "" "" "sayed light Day An dark no Day. It were FURST!!!1\n"
+.input 477 eof eof eof
+read a
+beq a 102 answer2
+beq a 110 answer1
+answer0:
+out "O a.I e einnCiigCtmddthsizA aUf,bth i o ae e.D rsn a hpzA ae akfc,A eln a oeivsbebk vrth"
+out "wtr.A tr,n a ye nCiigCtsy,icnhzlt?A iewz4A eln a ae e ie ose tfs nslte e iefo akbtth u k"
+out "czktescnsei e akA o rp vrnti. nCiigCtsydlgtDyA akn a.I eeFRT!1"
+halt
+answer1:
+out "nr2ed"
+halt
+answer2:
+out "foa"
+halt

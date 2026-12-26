@@ -1,0 +1,123 @@
+.input 1 eof
+; Multiplication by ten with a base-100 remainder.
+lit first 1
+lit a 0
+lit b 1
+number:
+    mov hi a
+    mov lo b
+    ; After ten steps the powers are periodic for every n up to
+    ; 1000. Find the period starting at the tenth power.
+    lit phase 0
+    lit count 10
+start:
+    lit h 0
+    lit l 1
+times:
+    div q l 10
+    mod l l 10
+    mul h h 10
+    add h h q
+    mul l l 10
+compare:
+    blt h hi complete
+    blt hi h reduce
+    blt l lo complete
+reduce:
+    sub l l lo
+    sub h h hi
+    blt l 100 compare
+    add l l 100
+    sub h h 1
+    jmp compare
+complete:
+    beq phase 1 period
+    beq phase 3 exponent
+    sub count count 1
+    beq count 0 finish
+    jmp times
+finish:
+    beq phase 2 residue
+    mov x h
+    mov y l
+    lit u 0
+    lit v 0
+    lit phase 1
+    jmp times
+period:
+    add v v 1
+    blt v 100 check
+    add u u 1
+    lit v 0
+check:
+    jeq x h low
+    jmp times
+low:
+    jeq y l power
+    jmp times
+power:
+    ; Compute 10^100 modulo the period.
+    mov hi u
+    mov lo v
+    lit phase 2
+    lit count 100
+    jmp start
+residue:
+    ; Raise the representative until it is in the periodic part.
+    mov u h
+    mov v l
+raise:
+    beq u 0 small
+    jmp compute
+small:
+    blt v 10 extend
+    jmp compute
+extend:
+    add u u hi
+    add v v lo
+    blt v 100 raise
+    sub v v 100
+    add u u 1
+    jmp raise
+compute:
+    mov hi a
+    mov lo b
+    lit phase 3
+    jmp start
+exponent:
+    sub v v 1
+    blt v 100 last
+    sub u u 1
+    lit v 99
+last:
+    beq u 0 unitsLeft
+    jmp times
+unitsLeft:
+    beq v 0 print
+    jmp times
+print:
+    beq first 1 begin
+    newline
+begin:
+    lit first 0
+    beq h 0 short
+    add c h '0'
+    write c
+    jmp tens
+short:
+    blt l 10 units
+tens:
+    div c l 10
+    add c c '0'
+    write c
+units:
+    mod c l 10
+    add c c '0'
+    write c
+    beq a 10 done
+    add b b 1
+    blt b 100 number
+    lit b 0
+    add a a 1
+    jmp number
+done: halt

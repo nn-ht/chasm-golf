@@ -1,0 +1,107 @@
+.input 1 "3456\n1\n0\n1\n0\n0\n1\n0\n0\n1\n0\n0\n0\n1\n" "7777\n0\n1\n0\n0\n1\n0\n0\n1\n0\n0\n0\n1\n0\n" "1024\n1\n1\n1\n0\n0\n1\n1\n0\n1\n1\n0\n0\n1\n"
+.input 32 48 49 eof
+.input 33 10 10 eof
+.input 34 48 48 eof
+.input 35 10 10 eof
+.input 36 48 48 eof
+.input 37 10 10 eof
+.input 38 eof 49 eof
+.input 39 eof 10 eof
+.input 40 eof 48 eof
+.input 41 eof 10 eof
+.input 42 eof eof eof
+
+; Search the half-open interval [lo, hi). Use two base-100 digits.
+read a
+read b
+read c
+read d
+read sep
+sub a a '0'
+sub b b '0'
+sub c c '0'
+sub d d '0'
+mul h a 10
+add h h b
+mul j c 10
+add j j d
+lit l 0
+lit k 0
+again:
+    out "Now I know the value is not less than "
+    mov a l
+    mov b k
+    lit ret 0
+    jmp number
+upper:
+    out " but less than "
+    mov a h
+    mov b j
+    lit ret 1
+    jmp number
+bisect:
+    out ".\n\n"
+    add a l h
+    div m a 2
+    mod carry a 2
+    mul carry carry 50
+    add b k j
+    div t b 2
+    add t t carry
+    blt t 100 check
+    sub t t 100
+    add m m 1
+check:
+    blt l m ask
+    beq k t found
+ask:
+    out "Is the value less than "
+    mov a m
+    mov b t
+    lit ret 2
+    jmp number
+answer:
+    out "?\n"
+    read c
+    read sep
+    beq c '1' yes
+    out "No!\n"
+    mov l m
+    mov k t
+    jmp again
+yes:
+    out "Yes!\n"
+    mov h m
+    mov j t
+    jmp again
+found:
+    out "That is, the value is "
+    mov a l
+    mov b k
+    lit ret 3
+number:
+    beq a 0 short
+    blt a 10 hundreds
+    div c a 10
+    add c c '0'
+    write c
+hundreds:
+    mod a a 10
+    add a a '0'
+    write a
+    jmp tens
+short:
+    blt b 10 units
+tens:
+    div c b 10
+    add c c '0'
+    write c
+units:
+    mod b b 10
+    add b b '0'
+    write b
+    beq ret 0 upper
+    beq ret 1 bisect
+    beq ret 2 answer
+    out '.'
+    halt

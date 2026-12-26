@@ -1,0 +1,16 @@
+.input 1 49 54 50
+.input 2 eof eof eof
+read a
+beq a 49 answer2
+beq a 54 answer1
+answer0:
+out "Bloody Mary\nBloody Mary\nBloody Mary\nBloody Mary\nBloody Mary\nBloody Mary"
+halt
+answer1:
+out "Bloody Mary\nBloody Mary\nBloody Mary\nBloody Mary\nBloody Mary\nBloody Mary\nBloody Mary\nBloo"
+out "dy Mary\nBloody Mary\nBloody Mary\nBloody Mary\nBloody Mary\nBloody Mary\nBloody Mary\nBloody M"
+out "ary\nBloody Mary\nBloody Mary\nBloody Mary"
+halt
+answer2:
+out "Bloody Mary\nBloody Mary\nBloody Mary"
+halt

@@ -1,0 +1,32 @@
+; Adjacent Stern values a,b give the next value (2 floor(a/b)+1)b-a.
+; Each power of two starts a new row with 1.
+read unused eof eof
+lit a 0
+lit b 1
+loop:
+    beq b 1 row
+    out " "
+    jmp print
+row:
+    beq a 10 done
+    beq a 0 print
+    newline
+print:
+    div tens b 10
+    beq tens 0 units
+    add tens tens '0'
+    write tens
+units:
+    mod digit b 10
+    add digit digit '0'
+    write digit
+    div c a b
+    add c c c
+    add c c 1
+    mul c c b
+    sub c c a
+    mov a b
+    mov b c
+    jmp loop
+done:
+    halt

@@ -1,0 +1,329 @@
+; Walk the seven subdivisions with the bits of the column and row.
+; Each leaf paints one diagonal position and a horizontal pair.
+; Blank columns after the right edge advance the counters silently.
+node113:
+    jbit x6 node112
+node111:
+    jbit y6 node109
+node108:
+    jbit x5 node104
+node103:
+    jbit y5 node97
+stroke1:
+    out "   "
+    jmp step
+node97:
+    jbit x4 node88
+    jmp stroke1
+node88:
+    jbit y4 node82
+node79:
+    jbit x3 node69
+    jmp stroke1
+node69:
+    jbit y3 node57
+node55:
+    jbit x2 node44
+    jmp stroke1
+node44:
+    jbit y2 node38
+node35:
+    jbit x1 node25
+    jmp stroke1
+node25:
+    jbit y1 node13
+node11:
+    jbit x0 node2
+    jmp stroke1
+node2:
+    jbit y0 stroke2
+    jmp stroke1
+stroke2:
+    out " __"
+    jmp step
+node13:
+    jbit x0 node5
+    jmp stroke1
+node5:
+    jbit y0 stroke3
+stroke4:
+    out "/  "
+    jmp step
+stroke3:
+    out "\\__"
+    jmp step
+node38:
+    jbit x1 node29
+node20:
+    jbit y1 node11
+    jmp stroke1
+node29:
+    jbit y1 node16
+node19:
+    jbit x0 node9
+node7:
+    jbit y0 stroke4
+    jmp stroke2
+node9:
+    jbit y0 stroke5
+    jmp stroke1
+stroke5:
+    out "\\  "
+    jmp step
+node16:
+    jbit x0 node5
+node3:
+    jbit y0 stroke4
+    jmp stroke5
+node57:
+    jbit x2 node48
+node47:
+    jbit y2 node35
+    jmp stroke1
+node48:
+    jbit y2 node41
+node40:
+    jbit x1 node31
+node22:
+    jbit y1 node15
+    jmp node13
+node15:
+    jbit x0 node8
+    jmp node7
+node8:
+    jbit y0 stroke3
+    jmp stroke1
+node31:
+    jbit y1 node17
+    jmp stroke1
+node17:
+    jbit x0 stroke1
+    jmp node3
+node41:
+    jbit x1 node29
+node30:
+    jbit y1 node15
+    jmp node17
+node82:
+    jbit x3 node73
+node64:
+    jbit y3 node55
+    jmp stroke1
+node73:
+    jbit y3 node60
+node63:
+    jbit x2 node53
+node50:
+    jbit y2 node33
+    jmp node38
+node33:
+    jbit x1 node23
+    jmp node22
+node23:
+    jbit y1 node16
+    jmp node11
+node53:
+    jbit y2 node36
+    jmp stroke1
+node36:
+    jbit x1 stroke1
+node26:
+    jbit y1 node19
+    jmp node17
+node60:
+    jbit x2 node48
+node45:
+    jbit y2 node33
+    jmp node36
+node104:
+    jbit y5 node98
+node96:
+    jbit x4 node87
+node86:
+    jbit y4 node77
+node76:
+    jbit x3 node65
+    jmp node64
+node65:
+    jbit y3 node56
+node54:
+    jbit x2 node43
+node42:
+    jbit y2 node33
+node32:
+    jbit x1 node21
+    jmp node20
+node21:
+    jbit y1 node12
+node10:
+    jbit x0 node1
+node0:
+    jbit y0 stroke4
+stroke6:
+    out " __\n"
+    jmp step
+node1:
+    jbit y0 stroke7
+    jmp step
+stroke7:
+    out "\\\n"
+    jmp step
+node12:
+    jbit x0 node4
+    jmp node3
+node4:
+    jbit y0 stroke8
+stroke9:
+    out "/\n"
+    jmp step
+stroke8:
+    out "\\__\n"
+    jmp step
+node43:
+    jbit y2 node34
+    jmp step
+node34:
+    jbit x1 step
+node24:
+    jbit y1 node10
+node14:
+    jbit x0 step
+node6:
+    jbit y0 stroke9
+    jmp stroke7
+node56:
+    jbit x2 node46
+    jmp node45
+node46:
+    jbit y2 node39
+node37:
+    jbit x1 node28
+node27:
+    jbit y1 node15
+node18:
+    jbit x0 node4
+    jmp stroke1
+node28:
+    jbit y1 node14
+    jmp step
+node39:
+    jbit x1 node21
+    jmp node30
+node77:
+    jbit x3 node67
+node66:
+    jbit y3 node59
+    jmp node57
+node59:
+    jbit x2 node51
+    jmp node50
+node51:
+    jbit y2 node41
+    jmp node35
+node67:
+    jbit y3 node60
+    jmp node55
+node87:
+    jbit y4 node78
+    jmp step
+node78:
+    jbit x3 step
+node68:
+    jbit y3 node54
+node58:
+    jbit x2 step
+node49:
+    jbit y2 node37
+    jmp node34
+node98:
+    jbit x4 node90
+node89:
+    jbit y4 node77
+node80:
+    jbit x3 stroke1
+node70:
+    jbit y3 node63
+node61:
+    jbit x2 stroke1
+node52:
+    jbit y2 node40
+    jmp node36
+node90:
+    jbit y4 node83
+node81:
+    jbit x3 node72
+node71:
+    jbit y3 node59
+node62:
+    jbit x2 node46
+    jmp node47
+node72:
+    jbit y3 node58
+    jmp step
+node83:
+    jbit x3 node65
+node74:
+    jbit y3 node59
+    jmp node61
+node109:
+    jbit x5 node106
+node105:
+    jbit y5 node101
+node99:
+    jbit x4 node92
+node91:
+    jbit y4 node79
+    jmp stroke1
+node92:
+    jbit y4 node85
+node84:
+    jbit x3 node75
+    jmp node66
+node75:
+    jbit y3 node61
+    jmp stroke1
+node85:
+    jbit x3 node73
+    jmp node74
+node101:
+    jbit x4 node95
+node94:
+    jbit y4 node77
+    jmp node82
+node95:
+    jbit y4 node85
+    jmp node79
+node106:
+    jbit y5 node102
+    jmp node97
+node102:
+    jbit x4 node92
+    jmp node89
+node112:
+    jbit y6 node110
+    jmp step
+node110:
+    jbit x5 step
+node107:
+    jbit y5 node96
+node100:
+    jbit x4 step
+node93:
+    jbit y4 node81
+    jmp node78
+step:
+    bump x0 node113
+    bump x1 node113
+    bump x2 node113
+    bump x3 node113
+    bump x4 node113
+    bump x5 node113
+    bump x6 node113
+    bump y0 node113
+    bump y1 node113
+    bump y2 node113
+    bump y3 node113
+    bump y4 node113
+    bump y5 node113
+    bump y6 node113
+    halt

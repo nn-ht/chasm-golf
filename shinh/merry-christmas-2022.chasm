@@ -1,0 +1,16 @@
+.input 1 "______MA_\nCH__S_M_S\n_H___TMA_\n_HR_S_M_S\n_HRIS__A_\nCH__ST___\n"
+.input 61 "_HR___MAS\n_____T_AS\n_HRI_T__S\n__R_STM__\nC_R_S_MA_\n__R__TMAS\n"
+.input 121 "CHR_ST___\n_H____M_S\n_____T__S\n____STMA_\n_____T_A_\n__R_S_M_S\n"
+.input 181 "CHR__T__S\nC_R___MAS\n_____TMAS\nCH__STM__\n__RISTM__\nCH_IST___\n"
+.input 241 "C_R___MA_\n______MAS\n__R_S_MA_\n__R_STMA_\nCH__ST_A_\nCHR__TM__\n"
+.input 301 "_H__ST_AS\n_H_ISTM__\n_HR_ST__S\n__R_S_MAS\n_HR___M_S\nCH___TM_S\n"
+.input 361 "_HR___MA_\nCHRI_T___\n____STM_S\n_H___TMAS\nCH__ST__S\n______M_S\n"
+.input 421 "_H__STMA_\n_________\nCH____MAS\n_H__S_MAS\nCH_I__MA_\nC_R_ST_A_\n"
+.input 481 "CH___TMA_\n__R_STM_S\nC_R__TMA_\nCHR__T_A_\nC_RIST___\n_H_IS_MA_\n"
+.input 541 "_H____MAS\nC_R_ST__S\n"
+.input 561 eof
+out "CHRISTS\nRITA\nCRISS\nCITA\nCTMS\nRIMAS\nCIST\nCHRISM\nCSMA\nCHIAS\nHITS\nCHIS\nIMAS\nCRISTA\nCHRISMA\n"
+out "CHRIS\nCHRISMS\nCHITA\nISMA\nHIST\nCHRIS\nRIAS\nCHAS\nRMAS\nHISTS\nCHRIST\nCHITS\nCHIS\nRIMS\nISAS\nCRI"
+out "M\nCRAS\nCIMA\nCHIT\nCISTA\nRISA\nCISTS\nSMAS\nCHRIA\nCRIS\nRIMA\nCHRISTA\nCRIS\nCHRISTMAS\nRIST\nCRIT\n"
+out "RSTS\nHIMS\nRISS\nCHIA\nHISS\nISMS\nHMAS\nCRTS\nCRIST\nHIMA"
+halt

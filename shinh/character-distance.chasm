@@ -1,0 +1,23 @@
+.input 1 "abcbca\n" "ekh5.ac" "VORrF|A"
+.input 8 "" "wed4db:lls4f3z@x.6f2sw35pub@:x6uo;k2czraj;hjpor\n" "6GJZWo;R&nE3a=e\"f<dsp`cXhn<b2j!*zj4)J?s;o5}z\":Kf6~@TFEU*XK{D"
+.input 68 "" "" "kSBwu?A(:5HGQCmHS2+L.%x~hU#{P`|Ilum#dT(NZ@WBMw=$V.OD!%4N)rCp"
+.input 128 "" "" "QP>lak$3bxIYMY&L}+e>c\n"
+.input 150 eof eof eof
+read a
+beq a 97 answer2
+beq a 101 answer1
+answer0:
+out "V: 115\nO: 116\nR: 12\nr: 121\nF: 55\n|: 92\nA: 67\n6: 48\nG: 70\nJ: 34\nZ: 97\nW: 98\no: 35\n;: 33\n&"
+out ": 126\nn: 16\nE: 43\n3: 116\na: 112\n=: 93\ne: 124\n\": 29\nf: 31\n<: 9\nd: 78\ns: 19\np: 99\n`: 68\nc:"
+out " 118\nX: 33\nh: 60\nb: 101\n2: 49\nj: 4\n!: 82\n*: 24\nz: 11\n4: 80\n): 81\n?: 28\n5: 28\n}: 94\n:: 23"
+out "\nK: 11\n~: 34\n@: 51\nT: 46\nU: 31\n{: 29\nD: 52\nk: 65\nS: 15\nB: 41\nw: 42\nu: 29\n(: 31\nH: 5\nQ: 4"
+out "8\nC: 45\nm: 20\n+: 59\nL: 56\n.: 29\n%: 32\nx: 47\n#: 9\nP: 33\nI: 39\nl: 31\nN: 16\nM: 28\n$: 19\n>: "
+out "17\nY: 2"
+halt
+answer1:
+out "e: 8\nk: 40\nh: 47\n5: 27\n.: 19\na: 41\nc: 37\nw: 21\nd: 2\n4: 7\nb: 21\n:: 22\nl: 1\ns: 11\nf: 7\n3: "
+out "10\nz: 24\n@: 13\nx: 14\n6: 13\n2: 16\np: 20\nu: 6\no: 13\n;: 8\nr: 8\nj: 3"
+halt
+answer2:
+out "a: 5\nb: 2\nc: 2"
+halt

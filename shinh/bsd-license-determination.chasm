@@ -1,0 +1,40 @@
+.input 518 "THIS SOFTWARE IS PROVID" "3. Neither the name of " "OUS ACTION, ARISING OUT"
+.input 1 "Copyright <YEAR> <COPYRIGHT HOLDER>\n\nRedistribution and use " "Copyright <YEAR> <COPYRIGHT HOLDER>\n\nRedistribution and use " "Permission to use, copy, modify, and/or distribute this soft"
+.input 61 "in source and binary forms, with or without modification, ar" "in source and binary forms, with or without modification, ar" "ware for any purpose with or without fee is hereby granted.\n"
+.input 121 "e permitted provided that the following conditions are met:\n" "e permitted provided that the following conditions are met:\n" "\nTHE SOFTWARE IS PROVIDED \"AS IS\" AND THE AUTHOR DISCLAIMS A"
+.input 181 "\n1. Redistributions of source code must retain the above cop" "\n1. Redistributions of source code must retain the above cop" "LL WARRANTIES WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMP"
+.input 241 "yright notice, this list of conditions and the following dis" "yright notice, this list of conditions and the following dis" "LIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT "
+.input 301 "claimer.\n\n2. Redistributions in binary form must reproduce t" "claimer.\n\n2. Redistributions in binary form must reproduce t" "SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT, INDIRECT"
+.input 361 "he above copyright notice, this list of conditions and the f" "he above copyright notice, this list of conditions and the f" ", OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTI"
+.input 421 "ollowing disclaimer in the documentation and/or other materi" "ollowing disclaimer in the documentation and/or other materi" "NG FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION O"
+.input 481 "als provided with the distribution.\n\n" "als provided with the distribution.\n\n" "F CONTRACT, NEGLIGENCE OR OTHER TORTI"
+.input 541 "ED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\" AND ANY" "the copyright holder nor the names of its contributors may b" " OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOF"
+.input 601 " EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED T" "e used to endorse or promote products derived from this soft" "TWARE."
+.input 661 "O, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR" "ware without specific prior written permission.\n\nTHIS SOFTWA" ""
+.input 721 " A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE " "RE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS" ""
+.input 781 "COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, I" " IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT N" ""
+.input 841 "NDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DA" "OT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND" ""
+.input 901 "MAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTIT" " FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVEN" ""
+.input 961 "UTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUS" "T SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR A" ""
+.input 1021 "INESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIAB" "NY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONS" ""
+.input 1081 "ILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLU" "EQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMEN" ""
+.input 1141 "DING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE " "T OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PRO" ""
+.input 1201 "USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF " "FITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY TH" ""
+.input 1261 "SUCH DAMAGE." "EORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR" ""
+.input 1321 "" " TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY" ""
+.input 1381 "" " OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POS" ""
+.input 1441 "" "SIBILITY OF SUCH DAMAGE." ""
+.input 1465 eof eof eof
+read b 517
+read a
+beq a 84 answer2
+beq a 51 answer1
+answer0:
+out "Zero-Clause BSD / Free Public License 1.0.0 (0BSD)"
+halt
+answer1:
+out "3-clause BSD License (BSD-3-Clause)"
+halt
+answer2:
+out "2-clause BSD License (BSD-2-Clause)"
+halt

@@ -1,0 +1,38 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n" "To invent, you need a good imagination and a pile of junk.\n "
+.input 61 "" "               -- Thomas Edison\nOn a paper submitted by a ph"
+.input 121 "" "ysicist colleague:\n\n\"This isn't right.  This isn't even wron"
+.input 181 "" "g.\"\n                -- Wolfgang Pauli\n\"It's a summons.\"\n\"Wha"
+.input 241 "" "t's a summons?\"\n\"It means summon's in trouble.\"\n\t\t-- Rocky a"
+.input 301 "" "nd Bullwinkle\nNever tell a lie unless it is absolutely conve"
+.input 361 "" "nient.\nAnyone who cannot cope with mathematics is not fully "
+.input 421 "" "human.  At best he\nis a tolerable subhuman who has learned t"
+.input 481 "" "o wear shoes, bathe and not\nmake messes in the house.\n\t\t-- L"
+.input 541 "" "azarus Long, \"Time Enough for Love\"\nIf you cannot convince t"
+.input 601 "" "hem, confuse them.\n\t\t-- Harry S Truman\nYour fault: core dump"
+.input 661 "" "ed\nAnd I heard Jeff exclaim,\nAs they strolled out of sight,\n"
+.input 721 "" "\"Merry Christmas to all --\nYou take credit cards, right?\"\n\t\t"
+.input 781 "" "-- \"Outsiders\" comic\n\"...and the fully armed nuclear warhead"
+.input 841 "" "s, are, of course, merely a\ncourtesy detail.\"\n\"I dread succe"
+.input 901 "" "ss.  To have succeeded is to have finished one's business\non"
+.input 961 "" " earth, like the male spider, who is killed by the female th"
+.input 1021 "" "e moment\nhe has succeeded in his courtship.  I like a state "
+.input 1081 "" "of continual\nbecoming, with a goal in front and not behind.\""
+.input 1141 "" "\n\t\t-- George Bernard Shaw\nf u cn rd ths, itn tyg h myxbl cd."
+.input 1201 "" "\nA classic is something that everybody wants to have read an"
+.input 1261 "" "d nobody\nwants to read.\n\t\t-- Mark Twain\n"
+.input 1301 eof eof
+read x
+beq x 49 result0
+out "                -- Thomas Edison\n\n                -- Wolfgang Pauli\n\"What's a summons?\"\n"
+out "\t\t-- Rocky and Bullwinkle\nAnyone who cannot cope with mathematics is not fully human.  A"
+out "t best he\nmake messes in the house.\nIf you cannot convince them, confuse them.\nYour faul"
+out "t: core dumped\nAs they strolled out of sight,\nYou take credit cards, right?\"\n\"...and the"
+out " fully armed nuclear warheads, are, of course, merely a\n\"I dread success.  To have succe"
+out "eded is to have finished one's business\nhe has succeeded in his courtship.  I like a sta"
+out "te of continual\n\t\t-- George Bernard Shaw\nA classic is something that everybody wants to "
+out "have read and nobody\n\t\t-- Mark Twain"
+halt
+result0:
+out "2\n4\n6\n8\n10"
+halt

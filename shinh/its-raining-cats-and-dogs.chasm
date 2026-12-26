@@ -1,0 +1,18 @@
+.input 1 "cat\ncat\ncat\ncat\ndog\ndog\ndog\ndog\n" "cat\ndog\ncat\ndog\ndog\ndog\ncat\ncat\n" "dog\ncat\ncat\ncat\ndog\ncat\ndog\ndog\n"
+.input 33 eof eof eof
+read a
+read b 4
+beq a 99 case99
+jmp answer0
+case99:
+beq b 99 answer1
+jmp answer2
+answer0:
+out "w\nm\nme\nmeo\nwo\nmeow\nwoo\nwoof"
+halt
+answer1:
+out "m\nme\nmeo\nmeow\nw\nwo\nwoo\nwoof"
+halt
+answer2:
+out "m\nw\nme\nwo\nwoo\nwoof\nmeo\nmeow"
+halt

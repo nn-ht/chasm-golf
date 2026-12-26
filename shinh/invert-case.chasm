@@ -1,0 +1,15 @@
+.input 1 "FooBAR" "foobar" "FOOBAR"
+.input 7 eof eof eof
+next: read x
+    beq x eof done
+    blt x 'A' emit
+    blt x 91 lower
+    blt x 'a' emit
+    blt x 123 upper
+    jmp emit
+    lower: add x x 32
+    jmp emit
+    upper: sub x x 32
+    emit: write x
+    jmp next
+done: halt

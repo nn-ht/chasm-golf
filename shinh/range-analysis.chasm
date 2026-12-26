@@ -1,0 +1,34 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "range(2," "range(-4" "range(2,"
+.input 9 "2) * range(-4,-1)\nrange(-2,-2) * range(-5,3)\nrange(-5,0) * r" ",-2) * range(-3,0)\nrange(1,3) * range(1,2)\nrange(-4,4) * ran" "4) * range(-5,-1)\nrange(0,2) * range(-2,-1)\nrange(3,4) * ran"
+.input 69 "ange(-4,2)\nrange(-1,1) * range(0,2)\nrange(0,1) * range(-1,4)" "ge(-3,3)\nrange(1,4) * range(-1,0)\nrange(4,4) * range(-3,-3)\n" "ge(-3,4)\nrange(3,4) * range(-5,1)\nrange(-3,3) * range(-5,3)\n"
+.input 129 "\nrange(-4,-1) * range(-1,-1)\nrange(-3,5) * range(-4,5)\nrange" "range(-5,2) * range(-1,4)\nrange(1,4) * range(-3,4)\nrange(-5," "range(3,4) * range(-2,5)\nrange(-5,3) * range(-4,3)\nrange(-4,"
+.input 189 "(-2,5) * range(3,4)\nrange(-1,3) * range(-3,2)\nrange(-2,0) * " "3) * range(1,2)\nrange(-3,3) * range(2,4)\nrange(-3,3) * range" "4) * range(-2,5)\nrange(-3,1) * range(-2,2)\nrange(0,0) * rang"
+.input 249 "range(-3,3)\nrange(-1,3) * range(-3,3)\nrange(-5,1) * range(-5" "(-5,3)\nrange(-3,1) * range(-1,1)\nrange(1,5) * range(-5,3)\nra" "e(-1,-1)\nrange(0,4) * range(-5,2)\nrange(2,3) * range(-4,-4)\n"
+.input 309 ",1)\nrange(-3,-2) * range(-2,1)\nrange(-1,0) * range(-2,-1)\nra" "nge(-5,0) * range(3,3)\nrange(1,2) * range(-3,3)\nrange(-3,-2)" "range(-5,-4) * range(-2,3)\nrange(-3,3) * range(-1,-1)\nrange("
+.input 369 "nge(-1,1) * range(-3,0)\nrange(-4,5) * range(-5,4)\nrange(0,4)" " * range(-2,1)\nrange(-5,3) * range(-4,5)\nrange(0,2) * range(" "3,4) * range(3,5)\nrange(-4,5) * range(-5,5)\nrange(-2,-1) * r"
+.input 429 " * range(-4,-2)\nrange(-3,-2) * range(-1,3)\nrange(2,3) * rang" "-1,4)\nrange(-4,-2) * range(-1,1)\nrange(-3,-2) * range(1,5)\nr" "ange(-3,2)\nrange(2,4) * range(-2,2)\nrange(0,1) * range(-3,-1"
+.input 489 "e(3,4)\nrange(-3,0) * range(-1,3)\nrange(0,5) * range(0,3)\nran" "ange(-5,0) * range(1,2)\nrange(-4,0) * range(-5,-3)\nrange(-3," ")\nrange(0,3) * range(-4,-1)\nrange(0,2) * range(2,4)\nrange(1,"
+.input 549 "ge(4,5) * range(-5,-4)\nrange(-4,5) * range(-5,1)\nrange(-3,3)" "-3) * range(-5,2)\nrange(0,4) * range(1,5)\nrange(-4,3) * rang" "2) * range(-3,2)\nrange(-2,5) * range(-3,-1)\nrange(-3,0) * ra"
+.input 609 " * range(2,5)\nrange(-2,-2) * range(-1,1)\n" "e(-1,1)\nrange(-2,-2) * range(-5,-4)\n" "nge(-5,2)\nrange(3,4) * range(-5,5)\n"
+.input 650 eof eof eof
+read x 9
+beq x 50 result0
+beq x 44 result1
+out "range(-20,-2)\nrange(-4,0)\nrange(-12,16)\nrange(-20,4)\nrange(-15,15)\nrange(-8,20)\nrange(-1"
+out "5,20)\nrange(-20,20)\nrange(-6,6)\nrange(0,0)\nrange(-20,8)\nrange(-12,-8)\nrange(-15,10)\nrang"
+out "e(-3,3)\nrange(9,20)\nrange(-25,25)\nrange(-4,6)\nrange(-8,8)\nrange(-3,0)\nrange(-12,0)\nrange"
+out "(0,8)\nrange(-6,4)\nrange(-15,6)\nrange(-6,15)\nrange(-20,20)"
+halt
+result0:
+out "range(-8,-2)\nrange(-6,10)\nrange(-10,20)\nrange(-2,2)\nrange(-1,4)\nrange(1,4)\nrange(-20,25)"
+out "\nrange(-8,20)\nrange(-9,6)\nrange(-6,6)\nrange(-9,9)\nrange(-5,25)\nrange(-3,6)\nrange(0,2)\nra"
+out "nge(-3,3)\nrange(-25,20)\nrange(-16,0)\nrange(-9,3)\nrange(6,12)\nrange(-9,3)\nrange(0,15)\nran"
+out "ge(-25,-16)\nrange(-25,20)\nrange(-15,15)\nrange(-2,2)"
+halt
+result1:
+out "range(0,12)\nrange(1,6)\nrange(-12,12)\nrange(-4,0)\nrange(-12,-12)\nrange(-20,8)\nrange(-12,1"
+out "6)\nrange(-10,6)\nrange(-12,12)\nrange(-15,15)\nrange(-3,3)\nrange(-25,15)\nrange(-15,0)\nrange"
+out "(-6,6)\nrange(-3,6)\nrange(-25,20)\nrange(-2,8)\nrange(-4,4)\nrange(-15,-2)\nrange(-10,0)\nrang"
+out "e(0,20)\nrange(-6,15)\nrange(0,20)\nrange(-4,4)\nrange(8,10)"
+halt

@@ -1,0 +1,3 @@
+read tmp eof eof
+out "333333333"
+halt

@@ -1,0 +1,54 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "School\nNever gonna give you up\nCharacter" "9pvb MR\n x4PCel\nY9Y0Z5 pdIDZ5 fSCNdyz\nMwmbcsVBz5R p XRZGIuoZ" ";WO,\nxe@M=Fj*o$9s|JgA[6n#&bJrzZ#=HW\n:2kDXjsYNM]y(c&\"pK.q={9L"
+.input 61 "" "  1 eYV\n6 3QB\nMqa6LPObfNrIfO62\nOUjVf41c\nsbOr cytq5Qd7Ffsv3dN" "Q2=#j4\nDy/3bfT.T$y4\nL\\A4dSGY8''`yCTsI\nDgxpr}\n9{m@csTUL=hNc~X"
+.input 121 "" "QkAdN\nX33ps J\neNVYFCCQeVBu fcW  PsS  J iM1 w\nwdGU T   \n0tINU" "TLQ{gFX,c&\n|` \\4}h#wn3$)GG`X]N7vd%u@F?t\nk&/:UE:||S4Z/D*]S31W"
+.input 181 "" " \nd0VblVITJ \nFMYk Dberj  JYA3uMHmHxAmWUQP0mJGX\n v TVs06iGoK7" "'Zp3Cy\n^mL46i}}O-Ww9McvK.E;GK?%p>j\n#J^hLK:2l39s]c\nee)tL}-`8("
+.input 241 "" " dpCtNarb \nbahJrbTK  C xl BTWVqGz1d  EqE\nQ1QwfZ zcL3 nkxO Wc" "( ExK^C2lg*[3h=:r|lJWx\n@ oXCwZ'R@*iHa<R_n\nBi0M(xt!X8|%L\n;_|W"
+.input 301 "" "AaltZxXLE4s\nc3H2O 5q6yHR J00\ndF RS8lS 98j1sy\nuoptrhIuB 6ubS3" "YT {/}9SWQ\nc%,DA{mD'!k`SKXb0CNH]!O0{B%?)\np7J=@XYYDUun<>tUJMO"
+.input 361 "" "N \nQ8YvJAC vRNRuMKqa O2 bN\nIlhBrD2\nL51fPX1H5 M3u\nETP  9U  \nh" "i7j\nVm{U|dC^vbDCRoZ[v^lG'g* sKv&/h\nAz1-%2}NE-yJ\"4Xb5#^8>g<^W"
+.input 421 "" "6oy lPNsp   jIg21 Nf SZP\nnc Yx4qXI uC\ne8 tjL Mhg\nP Cg\nUYnZao" ">yY~Z\nW*B*Q[/1Pzp_T\n2DPw|FmM7nqG*HGS[iDWPg>B#^\\d\n|)iU>,PIFn`"
+.input 481 "" "\nXIDGZIkgjFG hc\nbllnw8T1dtveB1 \n p vM  xAtUr 5g  WlfKLcokb4F" "WX&N2,Q!)i$@RZ E+?V*dd\nj#9Ii%t7J\nyJYCl`O!e)d}p\n)^>X|'C2LPIAU"
+.input 541 "" "4wsha\n JgJjv7W j3mgxQWe5f1 plYLc9I88\nKG 2i3Nh8 bisdECPdkespP" "Bc['dqiSbg!@Z%un3Q\n'THrjfR[*JC[7gUJsGa0n?/?D~k\nl\";Ql~Rk0?Q%/"
+.input 601 "" "Bam8wca  \nSVmrrH0sT JeQvdQOH aMVRG\nIpnd0vwBt gaAVGqn\nh UqHD3" "{m^).|mII&\n*{Bezb[R\nDZNj/^G#yGJC:BeGQZm}!s[+,Mp58t^\n4I?z}D*'"
+.input 661 "" "sA9Eo0 CrlBbX 6 vHv2\nOC27xDqmk fgo0 3tfh p4izHe5YXH\no4FyRRS " "I9B\"IDm'd*GVsW,B4[X-d>W\n.!7gzt|Eq9Cv*%_DLe>jFA+sW@*\nomh.qa^j"
+.input 721 "" " X6K wyo54gArSlYRV\naryz ri\nC w6rPFp3S8v UIDWNL2 E a46qdWudal" "T3vC(d@z>!0r\nEIT};sIAd2'+npNJ\n\\;XkL\ntL8UoF:V{LQ5kf/LHTivHE|>"
+.input 781 "" "\n27v9omd3 2 IZ2Wd v6mVggWRA e0z\n1N2bZ6L1 rWK Xt8FJOcA Z \n j4" "V0;jO\"~(J\n>;9.;g:FI[<+\\_7!st+}c:\no=R-v8?Mbb={O^60i,XMZHu75p<"
+.input 841 "" "OO VYg6o2  SoaL Un yYjx\ntNYz8a uYuyKTM\n8lts3gVsL8 A6bhyLqkhW" "])\nCE8(o5aa!66v0e~Wey\nF.5*=.pS$Q\nsdA\"_U*vq\"X$<q~]L`ei\nH,h@j#"
+.input 901 "" "GW\n  am m8 0X lTcpUmz8lXOb3puUE3Q\n f  V6ij6iBYMk   HOpuAj4x " "S\n>$N{A-S51[h&\n#7ZGF}vscid*\\caT\\ZQUk%s\nGjDZ2#Veuht4U.o8{5\n9R"
+.input 961 "" "cQj 3\nJO  6D7jRNt e jtg4B\nHvXOf4 WDVoRJz cjtXIcn jgOSY RqmP" "b>g~y^JNv!nwj]h1+\\<z&\n):Cf_\nqG\"zoAD|[`;.Fi}b~lGfMgE^un)\n8yz\""
+.input 1021 "" "" ",\nOr,'h}PvK-IJ.qxLF18p1WPUhXwOi\nc+]lCvhF&"
+.input 1062 eof eof eof
+read x
+beq x 83 result0
+beq x 57 result1
+out ";OW,\nx@e=MjFo*9$|sgJ[An6&#Jbzr#ZH=W\n:k2XDsjNY]M(y&cp\".K=q9{QL=2j#4\nD/yb3TfT.y$4\nLA\\d4GS8"
+out "Y''y`TCsI\nDxgrp}\n9m{c@TsLUh=cNX~LT{QFg,Xc&\n| `4\\h}w#3n)$GGX`N]v7%d@u?Ft\nk/&U::E||4S/Z*DS"
+out "]13'WpZC3y\n^Lm64}iO}W-9wcMKvE.G;?Kp%>j\n#^JLh:Kl293]sc\ne)eLt-}8`((E KxC^l2*g3[=hr:l|WJx\n@"
+out "o CXZwR'*@Hi<a_Rn\nB0i(MtxX!|8%L\n;|_YW T/{9}WSQ\nc,%ADm{'Dk!S`XK0bNC]HO!{0%B?)\npJ7@=YXDYuU"
+out "<nt>JUOM7ij\nV{m|UCdv^DbRCZov[l^'G*gs vK/&h\nA1z%-}2ENy-\"JX45b^#>8<gW^y>~YZ\nWB*Q*/[P1pz_T\n"
+out "2PD|wmF7Mqn*GGH[SDiPW>g#B\\^d\n|i)>UP,FI`nXWN&,2!Qi)@$ZRE ?+*Vdd\nj9#iIt%7J\nyYJlCO`e!d)}p\n)"
+out ">^|XC'L2IPUAcB'[qdSigb@!%Znu3Q\n'HTjrRf*[CJ7[UgsJaGn0/?D?~k\nl;\"lQR~0kQ?/%m{)^|.ImI&\n*B{ze"
+out "[bR\nDNZ/jG^y#JG:CeBQGmZ!}[s,+pM85t^\n4?I}z*DI'B9I\"mDd'G*sV,W4BX[d->W\n.7!zg|tqEC9*v_%LD>eF"
+out "j+AWs@*\nohmq.^aTjv3(C@d>z0!r\nETI;}IsdA'2n+NpJ\n\\X;kL\nt8LoU:F{VQLk5/fHLiTHv|EV>;0Oj~\"(J\n>9"
+out ";;.:gIF<[\\+7_s!+tc}:\noR=v-?8bM=bO{6^i0X,ZMuH57<p])\nC8Eo(a5!a660v~eeWy\nF5.=*p.$SQ\nsAd_\"*U"
+out "qvX\"<$~qL]e`i\nHh,j@#S\n>N$A{S-15h[&\n#Z7FGv}csdi\\*ac\\TQZkU%s\nGDj2ZV#uethU4o.{85\n9bRg>y~J^v"
+out "Nn!jwh]+1<\\z&\n)C:f_\nq\"GozDA[|;`F.}i~bGlMfEgu^n)\n8zy\",\nO,rh'P}KvI-.JxqFL811pPWhUwXOi\nc]+C"
+out "lhvF&"
+halt
+result0:
+out "Shcool\nNvereg noang vi eoy uup\nCahartcer"
+halt
+result1:
+out "9vp bMR\n 4xCPel\nYY9Z0 5dpDI5Zf CSdNyz\nMmwcbVszBR5p X ZRIGou Z1 e YV\n63 QB\nMaqL6OPfbrNfI6"
+out "O2\nOjUfV14c\nsOb rycqtQ57dfFvsd3QNAkdN\nX33sp J\neVNFYCCeQBV ucf WP Ss   JMi 1w\nwGd U T  \n0"
+out "ItUN \ndV0lbIVJT \nFYM kbDre jJ AYu3HMHmAxWmQU0PJmGX\n  vVT0si6oG7Kd CpNtrab \nbharJTb KC x "
+out " lTBVWGq1z dE qE\nQQ1fw Zcz3Ln xk OcWaAtlxZLX4Es\ncH3O25 6qHy R0J0\nd FSRl8 S891jsy\nuportIh"
+out "Bu6 bu3SN \nQY8JvCAv NRuRKMaqO  2bN\nIhlrBD2\nL15Pf1X5HM 3u\nEPT  U9  \nho6 yPlsN p  Ij2g 1fN"
+out "S ZP\nn cxYq4IXu C\ne 8jt LhMg\nPC g\nUnYaZo\nXDIZGkIjgGFh c\nbllwnT8d1vtBe1 \n  pMv  AxUt rg5 "
+out " lWKfcLko4b4Fswha\n gJjJ7v W3jgmQxeWf5 1lpLY9c8I8\nK Gi2N38hb siEdPCkdsePpaB8mcw a \nSmVrr0"
+out "HTsJ QedvOQ HMaRVG\nInp0dwvtBg AaGVqn\nhU Hq3DAsE90oC lrbB X 6Hvv2\nO2Cx7qDkmf og 0t3hfp i4"
+out "Hz5eXYH\noF4RySR  6X Kyw5og4rAlSRYV\nayr zri\nCw r6FP3p8S vIUWDLN 2 E4aq6Wddual\n2v7o9dm 3 2"
+out "ZIW2 d6vVmggRW A0ez\n12NZbL6 1Wr KtXF8OJAcZ  \n 4jOOV gYo6 2S ao LnUy jYx\ntYN8z aYuyuTKM\n8"
+out "tl3sVgLs 86AhbLykqWhGW\n a  m8m0  XTlpcmU8zXlbOp3Uu3EQ\n  fV i66jBiMY k  OHupjAx4c jQ 3\nJ "
+out "O6 7DRjtNe j gt4B\nHXvfO 4DWoVJR zjcXtcI ngjSO YqRmP"
+halt

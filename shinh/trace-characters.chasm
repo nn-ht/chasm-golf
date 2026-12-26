@@ -1,0 +1,21 @@
+.input 1 "qwertyuiop@[asdfghjkl;:]zxcvbnm,./\\1234567890-^\\\n           " "W        mybowanda\n h      h         rrow,I\n  o     t       " "LondonBridgeIsfal\n                l         riafyM,nwodgn\n  "
+.input 61 "                                    Q\niop@[asdfghjkl;:]zxcvb" "        k\n   k    i    n?I,sai   i\n    i    W  i       d  l\n" "    gnil      i        l            i\n      d   l     n     "
+.input 121 "nm,./\\1234567890-^\\QWER  W\nu                                " "     l    , b       t  l\n      l    worrapSeh   e\n       e  " "   a            l\n      own,Fallingdown.LondonBridgeIsfal\n  "
+.input 181 "            T E\ny                        " "  R           d\n        dCock .niboRkcoC\n" "          F   d        y\n             ,nw"
+.input 222 "                    Y R\ntrewq|=~)('&%$#\"!_?><MNBVCXZ}*+LKJHG" "" "o        .\n"
+.input 282 "FDSA{`POIUYT\n                                             I\n" "" ""
+.input 342 "                                            PO\n" "" ""
+.input 389 eof eof eof
+read a
+beq a 113 answer2
+beq a 87 answer1
+answer0:
+out "LondonBridgeIsfallingdown,Fallingdown,Fallingdown.LondonBridgeIsfallingdown,Myfairlady."
+halt
+answer1:
+out "WhokilledCockRobin?I,saidtheSparrow,Withmybowandarrow,IkilledCockRobin."
+halt
+answer2:
+out "qwertyuiop@[asdfghjkl;:]zxcvbnm,./\\1234567890-^\\QWERTYUIOP`{ASDFGHJKL+*}ZXCVBNM<>?_!\"#$%"
+out "&'()~=|qwertyuiop@[asdfghjkl;:]zxcvbnm,./\\1234567890-^\\QWERTYUIOP"
+halt

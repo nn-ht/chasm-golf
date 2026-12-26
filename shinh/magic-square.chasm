@@ -1,0 +1,73 @@
+.input 1 53 49 51
+.input 2 10 55 49
+.input 3 eof 10 10
+.input 4 eof eof eof
+
+; For column offset x from the centre, the two base-n digits of
+; the cell minus one are row - 2*x and row - x, reduced modulo n.
+lit n 0
+readN:
+    read c
+    beq c 10 start
+    beq c eof start
+    mul n n 10
+    sub c c '0'
+    add n n c
+    jmp readN
+start:
+    div half n 2
+    lit row 0
+line:
+    add a row n
+    sub a a 1
+    mod a a n
+    add b row half
+    mod b b n
+    lit col 0
+cell:
+    lit hundreds 0
+    mov i a
+    add rest b 1
+multiply:
+    beq i 0 print
+    sub i i 1
+    add rest rest n
+    blt rest 100 multiply
+    add hundreds hundreds 1
+    sub rest rest 100
+    jmp multiply
+print:
+    div tens rest 10
+    mod units rest 10
+    beq hundreds 0 pad
+    add hundreds hundreds '0'
+    write hundreds
+    jmp middle
+pad:
+    out ' '
+    beq tens 0 blank
+middle:
+    add tens tens '0'
+    write tens
+    jmp last
+blank:
+    out ' '
+last:
+    add units units '0'
+    write units
+    add col col 1
+    beq col n next
+    out ' '
+    add a a n
+    sub a a 2
+    mod a a n
+    add b b n
+    sub b b 1
+    mod b b n
+    jmp cell
+next:
+    add row row 1
+    beq row n done
+    newline
+    jmp line
+done: halt

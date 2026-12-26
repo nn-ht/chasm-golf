@@ -1,0 +1,53 @@
+; Reproduce the published examples. Each column describes one input.
+.input 5 "\nf(f(f))\nf(f(f(f)))\nf(f(f(f(f))))\nf(f)(f)\nf(f)(f)(f)\nf(f)(f)" "f(f(f)(f))))(f)\nf(f(f(f(f)(f)))(f))(f)\nf(f(f)(f(f(f(f)(f)(f)" "(f(f(f(f)(f)))(f))\nf(f)(f(f)(f(f)))\nf(f)(f(f))(f)\nf(f(f(f)(f"
+.input 65 "(f)(f)" "))))\nf(f)(f(f)(f)(f)(f))(f)(f)\nf(f(f(f)(f(f(f(f))))(f)))\nf(f" "(f)))(f)(f(f(f(f)))(f(f)))(f(f))(f(f(f)(f))))\nf(f(f)(f(f)))\n"
+.input 125 "" ")(f(f)(f)(f))\nf(f(f(f)))(f)(f(f(f(f)(f))(f)(f)(f)))\nf(f(f(f)" "f(f(f))(f(f))\nf(f)(f)(f)(f(f))(f(f(f))(f(f(f(f)(f)))))\nf(f(f"
+.input 185 "" ")(f)(f)(f)(f(f(f(f(f)(f))))(f)))\nf(f)(f(f(f(f))(f)(f)))(f)\nf" "(f)))(f(f(f)(f))(f))\nf(f(f(f(f(f(f)(f)))))(f(f(f(f)))(f))(f)"
+.input 245 "" "(f(f(f(f))(f)))\nf(f)(f(f(f)(f))(f))\nf(f(f)(f(f(f))(f(f))(f(f" ")\nf(f(f)(f)(f(f))(f))\nf(f)(f(f(f)))\nf(f(f)(f(f)(f)(f))(f))\nf"
+.input 305 "" ")(f)))(f)(f(f(f)))(f))\nf(f(f(f)(f(f(f)(f))(f))(f)))\nf(f(f(f)" "(f)(f(f)(f))\nf(f(f)(f(f(f(f)(f))(f(f)))(f(f))))(f)\nf(f(f(f))"
+.input 365 "" ")(f))\nf(f(f(f(f))(f))(f(f)(f(f))))\nf(f)(f)(f(f(f))(f))(f)\nf(" ")(f)\nf(f(f(f)(f)(f(f(f)(f(f))))(f)(f)))(f)\nf(f(f(f(f)))(f))("
+.input 425 "" "f(f)(f)(f(f(f)(f)(f)(f))))(f)(f(f))\nf(f)(f)(f(f))(f)(f)\nf(f)" "f(f))(f)(f)\nf(f(f(f))(f(f))(f)(f)(f)(f))\nf(f)(f)(f(f(f(f(f)("
+.input 485 "" "(f)(f(f(f)))\nf(f)(f(f)(f(f(f)(f))(f)))\nf(f(f(f(f(f))(f)(f)))" "f)(f))))(f)(f(f(f(f)))(f)))\nf(f(f(f)(f(f))))\nf(f(f(f)(f(f(f)"
+.input 545 "" "(f)(f))\nf(f(f(f)(f))(f))\nf(f)(f(f)(f(f)(f(f)))(f)(f))\nf(f(f)" "))))\nf(f)(f(f)(f(f)))(f(f))\nf(f(f)(f(f)(f)(f(f))(f)(f(f)(f))"
+.input 605 "" ")(f(f(f)(f)(f(f))(f(f(f))))(f))(f)(f(f(f)))\nf(f(f))(f(f)(f))" "(f)))\nf(f(f))(f)\nf(f(f)(f(f)(f(f)(f)(f(f(f(f))(f(f)))))(f(f)"
+.input 665 "" "\nf(f(f)(f)(f)(f(f(f))))\nf(f(f(f)(f)(f(f)))(f)(f(f(f)))(f)(f)" "(f(f))(f)(f))))\nf(f(f))(f)(f)\nf(f(f(f(f(f))))(f)(f))\nf(f(f(f"
+.input 725 "" ")\nf(f)(f(f(f(f(f))(f)))(f))" ")(f)(f)))\nf(f(f))(f)(f(f)(f))(f)\nf(f)(f)(f)(f)(f)\nf(f)(f(f)("
+.input 785 "" "" "f)(f(f)(f)))(f(f)(f)(f(f)(f(f)(f)(f))))(f)\nf(f(f(f)(f(f))(f)"
+.input 845 "" "" ")(f(f)))(f(f(f)(f(f)(f))(f(f))(f)))(f)(f)"
+.input 886 eof eof eof
+read x 5
+beq x 10 result0
+beq x 102 result1
+out "((f f) ((f (f ((f f) f))) f))\n((f f) ((f f) (f f)))\n(((f f) (f f)) f)\n(f (((((f ((f f) ("
+out "f f))) f) ((f (f (f f))) (f f))) (f f)) (f ((f f) f))))\n(f ((f f) (f f)))\n((f (f f)) (f "
+out "f))\n(((((f f) f) f) (f f)) ((f (f f)) (f (f ((f f) f)))))\n((f (f (f f))) ((f ((f f) f)) "
+out "f))\n(f (((f (f (f (f ((f f) f))))) ((f (f (f f))) f)) f))\n(f ((((f f) f) (f f)) f))\n((f "
+out "f) (f (f f)))\n(f (((f f) (((f f) f) f)) f))\n((f f) ((f f) f))\n((f ((f f) ((f ((f ((f f) "
+out "f)) (f f))) (f f)))) f)\n((f (f (f f))) f)\n((f (f (((((f f) f) (f ((f f) (f f)))) f) f)))"
+out " f)\n((((f ((f (f (f f))) f)) (f f)) f) f)\n(f ((((((f (f f)) (f f)) f) f) f) f))\n(((f f) "
+out "f) (((f (f (f (((f f) f) f)))) f) ((f (f (f f))) f)))\n(f (f ((f f) (f f))))\n(f (f ((f f)"
+out " (f (f f)))))\n(((f f) ((f f) (f f))) (f f))\n(f ((f f) ((((((f f) f) (f f)) f) ((f f) f))"
+out " f)))\n((f (f f)) f)\n(f ((f f) (((f f) (((f f) f) (f ((f (f f)) (f f))))) ((((f f) (f f))"
+out " f) f))))\n(((f (f f)) f) f)\n(f (((f (f (f (f f)))) f) f))\n(f (f (((f f) f) f)))\n((((f (f"
+out " f)) f) ((f f) f)) f)\n(((((f f) f) f) f) f)\n((((f f) (((f f) f) ((f f) f))) (((f f) f) ("
+out "(f f) (((f f) f) f)))) f)\n((((f ((f (((f f) (f f)) f)) (f f))) (f ((((f f) ((f f) f)) (f"
+out " f)) f))) f) f)"
+halt
+result0:
+out "(f f)\n(f (f f))\n(f (f (f f)))\n(f (f (f (f f))))\n((f f) f)\n(((f f) f) f)\n((((f f) f) f) f"
+out ")"
+halt
+result1:
+out "((f (f (f ((f f) f)))) f)\n((f ((f (f ((f f) f))) f)) f)\n(f ((f f) (f (f (((f f) f) f))))"
+out ")\n((((f f) ((((f f) f) f) f)) f) f)\n(f (f (((f f) (f (f (f f)))) f)))\n((f f) (((f f) f) "
+out "f))\n(((f (f (f f))) f) (f ((((f ((f f) f)) f) f) f)))\n(f (((((f (f f)) f) f) f) ((f (f ("
+out "f ((f f) f)))) f)))\n(((f f) (f (((f (f f)) f) f))) f)\n(f (f ((f (f f)) f)))\n((f f) ((f ("
+out "(f f) f)) f))\n(f (((((f f) (((f (f f)) (f f)) ((f f) f))) f) (f (f f))) f))\n(f (f (((f f"
+out ") ((f ((f f) f)) f)) f)))\n(f ((f (f f)) f))\n(f ((f ((f (f f)) f)) ((f f) (f f))))\n((((f "
+out "f) f) ((f (f f)) f)) f)\n(((f (((f f) f) (f ((((f f) f) f) f)))) f) (f f))\n(((((f f) f) ("
+out "f f)) f) f)\n(((f f) f) (f (f f)))\n((f f) ((f f) ((f ((f f) f)) f)))\n(f (((f (f (((f (f f"
+out ")) f) f))) f) f))\n(f ((f ((f f) f)) f))\n((f f) ((((f f) ((f f) (f f))) f) f))\n((((f (f f"
+out ")) ((f ((((f f) f) (f f)) (f (f f)))) f)) f) (f (f f)))\n((f (f f)) ((f f) f))\n(f ((((f f"
+out ") f) f) (f (f f))))\n(f (((((f (((f f) f) (f f))) f) (f (f f))) f) f))\n((f f) ((f (f ((f "
+out "(f f)) f))) f))"
+halt

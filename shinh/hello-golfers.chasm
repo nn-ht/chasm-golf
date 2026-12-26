@@ -1,0 +1,14 @@
+; Published examples. Each column gives one allowed input.
+.input 1 "" "golfers" "shinichiro.h"
+.input 13 eof eof eof
+read x
+beq x eof result0
+beq x 103 result1
+out "Hello, shinichiro.h!"
+halt
+result0:
+out "Hello, world!"
+halt
+result1:
+out "Hello, golfers!"
+halt

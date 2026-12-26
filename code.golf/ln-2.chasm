@@ -1,0 +1,150 @@
+read tmp eof eof
+; ln(2) = 2 atanh(1/3). Divide each power of 1/3 by its odd index.
+; Each slot holds a power digit, an answer digit and a temporary quotient.
+; Divide forwards, then add backwards with eight guard places.
+mov digits N
+mov back N
+lit zero 0
+lit groups 5
+lit count 209
+allocate:
+    pair data zero zero
+    pair slot data zero
+    pair digits slot digits
+    pair prev slot N
+    null back first
+    setright last prev
+    jmp linked
+first:
+    mov back prev
+linked:
+    mov last prev
+    sub count count 1
+    beq count 0 group
+    jmp allocate
+group:
+    sub groups groups 1
+    beq groups 0 start
+    lit count 200
+    jmp allocate
+start:
+    lit scale 2
+    lit base 3
+series:
+    mov head digits
+    car slot head
+    car data slot
+    setleft data scale
+    lit h 0
+    lit l 1
+factor:
+    mov p head
+    lit a 0
+    lit b 0
+small:
+    car slot p
+    car data slot
+    car d data
+    mul b b 10
+    add b b d
+    div q b base
+    mod b b base
+    setleft data q
+    cdr p p
+    null p skip
+    jmp small
+term:
+    mov hi h
+    mov lo l
+    mov p head
+    lit a 0
+    lit b 0
+; Long division with a two-byte base-100 remainder.
+divide:
+    car slot p
+    car data slot
+    car d data
+    div t b 10
+    mod b b 10
+    mul a a 10
+    add a a t
+    mul b b 10
+    add b b d
+    lit q 0
+compare:
+    blt a hi save
+    blt hi a take
+    blt b lo save
+take:
+    sub a a hi
+    blt b lo borrow
+reduce:
+    sub b b lo
+    add q q 1
+    jmp compare
+borrow:
+    sub a a 1
+    add b b 100
+    jmp reduce
+save:
+    setright slot q
+    cdr p p
+    null p finish
+    jmp divide
+finish:
+    mov p back
+    lit carry 0
+accumulate:
+    car slot p
+    car data slot
+    cdr d data
+    cdr q slot
+    add q q carry
+    add d d q
+    div carry d 10
+    mod d d 10
+    setright data d
+    setright slot zero
+    cdr p p
+    null p advance
+    jmp accumulate
+advance:
+    add l l 2
+    blt l 100 odd
+    sub l l 100
+    add h h 1
+odd:
+    lit base 9
+    jmp factor
+skip:
+    car slot head
+    car data slot
+    car a data
+    blt zero a term
+    cdr head head
+    null head complete
+    jmp skip
+complete:
+    lit groups 5
+    lit count 201
+emit:
+    car slot digits
+    car data slot
+    cdr d data
+    add d d '0'
+    write d
+    cdr digits digits
+    beq count 201 point
+more:
+    sub count count 1
+    beq count 0 block
+    jmp emit
+point:
+    out "."
+    jmp more
+block:
+    sub groups groups 1
+    beq groups 0 done
+    lit count 200
+    jmp emit
+done: halt

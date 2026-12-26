@@ -1,0 +1,8 @@
+.input 1 "8.88023                                                     "
+.input 61 "                                                            "
+.input 121 "                                                            "
+.input 181 "                                                            "
+.input 241 "                                                        3"
+.input 298 eof
+out "700.28148"
+halt

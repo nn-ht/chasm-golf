@@ -1,0 +1,18 @@
+.input 1 eof
+lit i 0
+number:
+    lit p 128
+digit:
+    div b i p
+    mod b b 2
+    add b b '0'
+    write b
+    div p p 2
+    beq p 0 next
+    jmp digit
+next:
+    add i i 1
+    beq i 0 done
+    newline
+    jmp number
+done: halt

@@ -1,0 +1,35 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n" "North\nNorth by East\nNorth NorthEast\nNorthEast by North\nNorth" "GolfScript\nJ\nPerl\nRuby\nPython\nvi\nFlogScript\nJavaScript\nAWK\nG"
+.input 61 "" "East\nNorthEast by East\nEast NorthEast\nEast by North\nEast\nEas" "roovy\nC\ngoruby\nPHP\nz80\nHaskell\nK\nBash\nsed\nBASIC\nCommon LISP\n"
+.input 121 "" "t by South\nEast SouthEast\nSouthEast by East\nSouthEast\nSouthE" "Lua\nMaxima\nIo\nArc\nR\nPostscript\nScheme\nBurlesque\nOCaml\nFortra"
+.input 181 "" "ast by South\nSouth SouthEast\nSouth by East\nSouth\nSouth by We" "n\ndc\nPascal\nZsh\nXtal\nLogo\nPARI/GP\nScala\nREXX\nAsymptote\nOctav"
+.input 241 "" "st\nSouth SouthWest\nSouthWest by South\nSouthWest\nSouthWest by" "e\nProlog\nSmalltalk\nbc\nBefunge\nfish\nD\nwake\nTcl\nxgawk\nClojure\n"
+.input 301 "" " West\nWest SouthWest\nWest by South\nWest\nWest by North\nWest N" "A+\nPerl6\nIcon\nREBOL\nJava\nm4\nForth\nCyan\nDOS\nErlang\nUniversal "
+.input 361 "" "orthWest\nNorthWest by West\nNorthWest\nNorthWest by North\nNort" "Lambda\nC++\nC#\nBrainfuck\nQCL\nKite\nSNOBOL\nLilyPond\nGo\nCurry\nCO"
+.input 421 "" "h NorthWest\nNorth by West\n" "BOL\nNemerle\nMinus\nUnlambda\nAda\nMind\ngnuplot\nLMNtal\nRust\nEuph"
+.input 481 "" "" "oria\nD-compile-time\nWhitespace\nObjC\nPython3\nFerNANDo\nLazy-K\n"
+.input 541 "" "" "Pefunge\ngas\nMalbolge\nGrass\nJVM\nx86\nPiet\nWhirl\nVHDL\nCLC-INTER"
+.input 601 "" "" "CAL\n"
+.input 605 eof eof eof
+read x
+beq x 49 result0
+beq x 78 result1
+out "Minus\nxgawk\nR\nGolfScript\nUnlambda\nClojure\nPostscript\nJ\nAda\nA+\nScheme\nPerl\nMind\nPerl6\nBur"
+out "lesque\nRuby\ngnuplot\nIcon\nOCaml\nPython\nLMNtal\nREBOL\nFortran\nvi\nRust\nJava\ndc\nFlogScript\nEu"
+out "phoria\nm4\nPascal\nJavaScript\nD-compile-time\nForth\nZsh\nAWK\nWhitespace\nCyan\nXtal\nGroovy\nObj"
+out "C\nDOS\nLogo\nC\nPython3\nErlang\nPARI/GP\ngoruby\nFerNANDo\nUniversal Lambda\nScala\nPHP\nLazy-K\nC+"
+out "+\nREXX\nz80\nPefunge\nC#\nAsymptote\nHaskell\ngas\nBrainfuck\nOctave\nK\nMalbolge\nQCL\nProlog\nBash\n"
+out "Grass\nKite\nSmalltalk\nsed\nJVM\nSNOBOL\nbc\nBASIC\nx86\nLilyPond\nBefunge\nCommon LISP\nPiet\nGo\nfi"
+out "sh\nLua\nWhirl\nCurry\nD\nMaxima\nVHDL\nCOBOL\nwake\nIo\nCLC-INTERCAL\nNemerle\nTcl\nArc"
+halt
+result0:
+out "13\n9\n5\n1\n14\n10\n6\n2\n15\n11\n7\n3\n16\n12\n8\n4"
+halt
+result1:
+out "West\nSouth\nEast\nNorth\nWest by North\nSouth by West\nEast by South\nNorth by East\nWest North"
+out "West\nSouth SouthWest\nEast SouthEast\nNorth NorthEast\nNorthWest by West\nSouthWest by South"
+out "\nSouthEast by East\nNorthEast by North\nNorthWest\nSouthWest\nSouthEast\nNorthEast\nNorthWest "
+out "by North\nSouthWest by West\nSouthEast by South\nNorthEast by East\nNorth NorthWest\nWest Sou"
+out "thWest\nSouth SouthEast\nEast NorthEast\nNorth by West\nWest by South\nSouth by East\nEast by "
+out "North"
+halt

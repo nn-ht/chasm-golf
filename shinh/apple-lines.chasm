@@ -1,0 +1,46 @@
+.input 1 "0" "30" "60"
+.input 3 eof eof eof
+read c
+lit rows 0
+parse:
+    beq c eof begin
+    beq c 10 begin
+    sub c c '0'
+    mul rows rows 10
+    add rows rows c
+    read c
+    jmp parse
+begin:
+    lit start 0
+line:
+    mov pos start
+    lit width 30
+char:
+    beq pos 0 a
+    beq pos 1 p
+    beq pos 2 p
+    beq pos 3 l
+    beq pos 4 e
+    out "*"
+    jmp next
+a:  out "a"
+    jmp next
+p:  out "p"
+    jmp next
+l:  out "l"
+    jmp next
+e:  out "e"
+next:
+    add pos pos 1
+    mod pos pos 30
+    sub width width 1
+    beq width 0 end
+    jmp char
+end:
+    beq rows 0 done
+    newline
+    sub rows rows 1
+    add start start 29
+    mod start start 30
+    jmp line
+done: halt

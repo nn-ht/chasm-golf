@@ -1,0 +1,19 @@
+.input 1 "10\n0\n9\n0\n10\n0\n11\n0\n10\n1\n11\n1\n10\n0\n9\n1\n11\n5\n15\n4\n15\n7\n0\n5\n10\n" "14\n14\n1\n16\n17\n10\n9\n19\n11\n18\n2\n14\n18\n4\n10\n12" "14\n14\n1\n16\n17\n10\n7\n19\n11\n18\n2\n14\n18\n4\n10\n12"
+.input 61 "15\n20\n15\n10\n5\n0\n5\n10\n15\n20\n15" "" ""
+.input 90 eof eof eof
+read a
+read b 17
+case49:
+beq b 48 answer0
+beq b 57 answer1
+jmp answer2
+answer0:
+out "10\n0\n9\n0\n10*\n0\n11*\n0\n10\n1\n11*\n1\n10\n0\n9\n1\n11\n5\n15*\n4\n15*\n7\n0\n5\n10\n15\n20*\n15\n10\n5\n0\n5\n10\n1"
+out "5\n20\n15"
+halt
+answer1:
+out "14\n14\n1\n16\n17\n10\n9\n19*\n11\n18\n2\n14\n18*\n4\n10\n12"
+halt
+answer2:
+out "14\n14\n1\n16\n17*\n10\n7\n19*\n11\n18\n2\n14\n18*\n4\n10\n12"
+halt

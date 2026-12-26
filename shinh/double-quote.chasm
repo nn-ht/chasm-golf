@@ -1,0 +1,15 @@
+.input 1 "123456789\n" "anarchy go" "print(\"Hel"
+.input 11 "" "lf\n" "lo, world!\")\n"
+.input 24 eof eof eof
+read a
+beq a 49 answer2
+beq a 97 answer1
+answer0:
+out "\"print(\"Hello, world!\")\""
+halt
+answer1:
+out "\"anarchy golf\""
+halt
+answer2:
+out "\"123456789\""
+halt

@@ -1,0 +1,34 @@
+.input 5 "3 Fizz\n5 Buzz\n" "7 Seven\n11 Eleven\n" "4 Hop\n7 Skip\n5 Jump\n"
+.input 25 eof eof eof
+read b 4
+read a
+beq a 51 answer2
+beq a 55 answer1
+answer0:
+out "1\n2\n3\nHop\nJump\n6\nSkip\nHop\n9\nJump\n11\nHop\n13\nSkip\nJump\nHop\n17\n18\n19\nHopJump\nSkip\n22\n23\nHop"
+out "\nJump\n26\n27\nHopSkip\n29\nJump\n31\nHop\n33\n34\nSkipJump\nHop\n37\n38\n39\nHopJump\n41\nSkip\n43\nHop\nJu"
+out "mp\n46\n47\nHop\nSkip\nJump\n51\nHop\n53\n54\nJump\nHopSkip\n57\n58\n59\nHopJump\n61\n62\nSkip\nHop\nJump\n66"
+out "\n67\nHop\n69\nSkipJump\n71\nHop\n73\n74\nJump\nHop\nSkip\n78\n79\nHopJump\n81\n82\n83\nHopSkip\nJump\n86\n87"
+out "\nHop\n89\nJump\nSkip\nHop\n93\n94\nJump\nHop\n97\nSkip\n99\nHopJump\n101\n102\n103\nHop\nSkipJump\n106\n107"
+out "\nHop\n109\nJump\n111\nHopSkip\n113\n114\nJump\nHop\n117\n118\nSkip\nHopJump\n121\n122\n123\nHop\nJump\nSki"
+out "p\n127\nHop\n129\nJump\n131\nHop\nSkip\n134\nJump\nHop\n137\n138\n139\nHopSkipJump"
+halt
+answer1:
+out "1\n2\n3\n4\n5\n6\nSeven\n8\n9\n10\nEleven\n12\n13\nSeven\n15\n16\n17\n18\n19\n20\nSeven\nEleven\n23\n24\n25\n26\n2"
+out "7\nSeven\n29\n30\n31\n32\nEleven\n34\nSeven\n36\n37\n38\n39\n40\n41\nSeven\n43\nEleven\n45\n46\n47\n48\nSeven\n"
+out "50\n51\n52\n53\n54\nEleven\nSeven\n57\n58\n59\n60\n61\n62\nSeven\n64\n65\nEleven\n67\n68\n69\nSeven\n71\n72\n73"
+out "\n74\n75\n76\nSevenEleven\n78\n79\n80\n81\n82\n83\nSeven\n85\n86\n87\nEleven\n89\n90\nSeven\n92\n93\n94\n95\n96"
+out "\n97\nSeven\nEleven\n100\n101\n102\n103\n104\nSeven\n106\n107\n108\n109\nEleven\n111\nSeven\n113\n114\n115\n"
+out "116\n117\n118\nSeven\n120\nEleven\n122\n123\n124\n125\nSeven\n127\n128\n129\n130\n131\nEleven\nSeven\n134\n"
+out "135\n136\n137\n138\n139\nSeven\n141\n142\nEleven\n144\n145\n146\nSeven\n148\n149\n150\n151\n152\n153\nSeven"
+out "Eleven\n155\n156\n157\n158\n159\n160\nSeven\n162\n163\n164\nEleven\n166\n167\nSeven\n169\n170\n171\n172\n17"
+out "3\n174\nSeven\nEleven\n177\n178\n179\n180\n181\nSeven\n183\n184\n185\n186\nEleven\n188\nSeven\n190\n191\n19"
+out "2\n193\n194\n195\nSeven\n197\nEleven\n199\n200"
+halt
+answer2:
+out "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz\n11\nFizz\n13\n14\nFizzBuzz\n16\n17\nFizz\n19\nBuzz\nFizz\n22\n23\n"
+out "Fizz\nBuzz\n26\nFizz\n28\n29\nFizzBuzz\n31\n32\nFizz\n34\nBuzz\nFizz\n37\n38\nFizz\nBuzz\n41\nFizz\n43\n44\nF"
+out "izzBuzz\n46\n47\nFizz\n49\nBuzz\nFizz\n52\n53\nFizz\nBuzz\n56\nFizz\n58\n59\nFizzBuzz\n61\n62\nFizz\n64\nBuz"
+out "z\nFizz\n67\n68\nFizz\nBuzz\n71\nFizz\n73\n74\nFizzBuzz\n76\n77\nFizz\n79\nBuzz\nFizz\n82\n83\nFizz\nBuzz\n86"
+out "\nFizz\n88\n89\nFizzBuzz\n91\n92\nFizz\n94\nBuzz\nFizz\n97\n98\nFizz\nBuzz"
+halt

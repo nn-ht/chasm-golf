@@ -1,0 +1,5 @@
+read tmp eof eof
+out "FFFFF     IIIII     EEEEE     L         DDDD\nF           I       E         L         D  "
+out " D\nFFFF        I       EEEE      L         D   D\nF           I       E         L        "
+out " D   D\nF         IIIII     EEEEE     LLLLL     DDDD"
+halt

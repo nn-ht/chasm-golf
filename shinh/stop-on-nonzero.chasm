@@ -1,0 +1,23 @@
+.input 3 "0\n0\n0\n0\n0\n0\n11\n0\n0\n0\n3\n0\n0\n142\n0\n" "9\n0\n0\n0\n0\n0\n0\n0\n11\n0\n0\n0\n0\n123\n56\n0\n0\n0\n0\n0\n4\n" "0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n"
+.input 1 "0\n" "0\n" "0\n"
+.input 61 "" "" "0\n0\n0\n19\n3\n11\n0\n0\n0\n0\n146\n0\n0\n0\n33\n1\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0"
+.input 121 "" "" "\n0\n0\n0\n"
+.input 128 eof eof eof
+read b
+read b
+read a
+read b 12
+beq a 48 case48
+jmp answer0
+case48:
+beq b 49 answer1
+jmp answer2
+answer0:
+out "0"
+halt
+answer1:
+out "0\n0\n0\n0\n0\n0\n0"
+halt
+answer2:
+out "0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0\n0"
+halt

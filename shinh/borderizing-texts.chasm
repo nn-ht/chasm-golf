@@ -1,0 +1,25 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "test test test" "Jackdaws love my big sphinx of quartz." "Lorem ipsum dolor sit amet, consectetur adipisici elit, sed "
+.input 61 "" "" "eiusmod tempor incidunt ut labore et dolore magna aliqua."
+.input 118 eof eof eof
+read x
+beq x 116 result0
+beq x 74 result1
+out " _______________________________________________________________________________________"
+out "__________________________________________________________________\n| | | | | | | | | | |"
+out " | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |  | | | | |  |"
+out " |  | | | |  | |  | | | |  | | | | | | | | | |\n| Lorem | ipsum | dolor | sit | amet, | c"
+out "onsectetur | adipisici | elit, | sed | eiusmod | tempor | incidunt | ut | labore | et | "
+out "dolore | magna | aliqua. |\n|__|_|__|__|_|__|__|_|__|__|__|__|_|__|__|_|_|_|_|__|__|_|_|_"
+out "|__|__|_|__|__|__|__|_|_|__|__|_|_|_|__|_|_|_|_|__|_|__|_|_|_|__|_|__|_|_|_|__|_|__|__|_"
+out "|_|__|"
+halt
+result0:
+out " ____________________\n| | |  | | |  | | |  |\n| test | test | test |\n|__|_|_|__|_|_|__|_|"
+out "_|"
+halt
+result1:
+out " ____________________________________________________\n| | | | |  | | |  | |  | | | | | |"
+out " |  | |  | | | | | |\n| Jackdaws | love | my | big | sphinx | of | quartz. |\n|__|_|_|_|_|"
+out "__|_|_|__|_|__|__|__|_|_|_|__|_|__|_|_|__|"
+halt

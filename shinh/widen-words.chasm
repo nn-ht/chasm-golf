@@ -1,0 +1,12 @@
+.input 1 "Tree\nPower\nGun\nNoob\nHello\nWorld\nBye\nGood\nHouse\nLine\nSplit\nSu"
+.input 61 "bmit\nCode\nStatistics\nProblem\nLanguage\nSelected\nExtension\nFil"
+.input 121 "e\nThe\nNever\nGonna\nLet\nYou\nDown\nNever\nNever\nNever\nAre\nYou\nRea"
+.input 181 "ding\nThis\nOr\nWhat\nHello\nWikipedia\nPython\nPHP\nPerl\nHaskell\nJa"
+.input 241 "va"
+.input 243 eof
+out "T r e e\nP o w e r\nG u n\nN o o b\nH e l l o\nW o r l d\nB y e\nG o o d\nH o u s e\nL i n e\nS p "
+out "l i t\nS u b m i t\nC o d e\nS t a t i s t i c s\nP r o b l e m\nL a n g u a g e\nS e l e c t "
+out "e d\nE x t e n s i o n\nF i l e\nT h e\nN e v e r\nG o n n a\nL e t\nY o u\nD o w n\nN e v e r\nN "
+out "e v e r\nN e v e r\nA r e\nY o u\nR e a d i n g\nT h i s\nO r\nW h a t\nH e l l o\nW i k i p e d "
+out "i a\nP y t h o n\nP H P\nP e r l\nH a s k e l l\nJ a v a"
+halt

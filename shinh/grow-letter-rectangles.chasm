@@ -1,0 +1,22 @@
+.input 1 ">>>>>vvvvv>>>>>vvv" "vv>v>>>>>>>>v>>>>>" ">v>>v>vv>v>>>vvv>>"
+.input 19 "vv" "" "v>vvvv>"
+.input 26 eof eof eof
+read a
+read b
+beq a 62 case62
+jmp answer0
+case62:
+beq b 62 answer1
+jmp answer2
+answer0:
+out "adfghijklmopqrs\nbdfghijklmopqrs\ncdfghijklmopqrs\neefghijklmopqrs\nnnnnnnnnnnopqrs"
+halt
+answer1:
+out "abcdeflmnop\ngggggglmnop\nhhhhhhlmnop\niiiiiilmnop\njjjjjjlmnop\nkkkkkklmnop\nqqqqqqqqqqq\nrrrr"
+out "rrrrrrr\nsssssssssss\nttttttttttt\nuuuuuuuuuuu"
+halt
+answer2:
+out "abdegjlmnrsuz\nccdegjlmnrsuz\nffffgjlmnrsuz\nhhhhhjlmnrsuz\niiiiijlmnrsuz\nkkkkkklmnrsuz\noooo"
+out "ooooorsuz\nppppppppprsuz\nqqqqqqqqqrsuz\ntttttttttttuz\nvvvvvvvvvvvvz\nwwwwwwwwwwwwz\nxxxxxxxx"
+out "xxxxz\nyyyyyyyyyyyyz"
+halt

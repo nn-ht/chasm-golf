@@ -1,0 +1,22 @@
+.input 1 "1" "6" "6"
+.input 2 "3072 to little endian\n1033 to decimal\n256 to little endian\n0" "01024381 to little endian\n94098989 to little endian\n55923405" "1f92a28 to decimal\n90c32810 to decimal\n47084c0a to decimal\n1"
+.input 62 " to little endian\n1 to little endian\n65534 to little endian\n" "4 to little endian\n297872928 to little endian\n1000525858 to " "2c94714 to decimal\nb0176d29 to decimal\na452411a to decimal\n2"
+.input 122 "00 to decimal\nff to decimal\n0001 to decimal\n" "little endian\n953025071 to little endian\n978787690 to little" "cbc2914 to decimal\nd847c01c to decimal\n727bf91d to decimal\nc"
+.input 182 "" " endian\n563004692 to little endian\n327728398 to little endia" "14dc42a to decimal\n"
+.input 242 "" "n\n303494195 to little endian\n" ""
+.input 271 eof eof eof
+read b
+read a
+beq a 51 answer2
+beq a 48 answer1
+answer0:
+out "673904993\n271106960\n172755015\n340248850\n695015344\n440488612\n338279468\n482363352\n50288933"
+out "0\n717508033"
+halt
+answer1:
+out "7de7d223\n2dd69b05\n063c5521\n202ec111\n22d0a23b\n2f02ce38\n6a1d573a\n14c58e21\n0ebd8813\n33f4161"
+out "2"
+halt
+answer2:
+out "1033\n13072\n0001\n00\n01\nfeff\n0\n255\n256"
+halt

@@ -1,0 +1,23 @@
+; Published examples. Each column gives one allowed input.
+.input 1 "1234321987" "0123456789" "2781357717"
+.input 11 eof eof eof
+read x
+beq x 49 result0
+beq x 48 result1
+out "                  /\\\n                    \\\n                 \\   \n                  \\\n   "
+out "           /\\   \n                \\\n            /\\   \n              \\\n          /    \n   "
+out "       \\/\\\n        /\\  /\n         /\\\n       \\  /\n        \\\n    /\\   \n    \\/\\\n  /\\ \\/\n   "
+out " \\\n/\\   \n / \n \\/"
+halt
+result0:
+out "                  /\\\n                    \\\n                /\\   \n                \\/\\\n   "
+out "           /\\ \\/\n              \\/\\\n             \\   \n              \\\n          /\\   \n   "
+out "        / \n        /\\ \\/\n         /\\\n       \\  /\n      \\/\\\n    /\\   \n     /\\\n  /\\  /\n   "
+out "/ \n \\ \\/\n  \\"
+halt
+result1:
+out "                  /\\\n                  \\/\\\n                /\\   \n                \\/\\\n   "
+out "           /\\ \\/\n                \\\n            /    \n            \\/\\\n          /  \\/\n   "
+out "       \\/\\\n         \\  /\n        \\/\\\n      /\\   \n       /\\\n    /\\  /\n     / \n   \\ \\/\n   "
+out " \\\n/\\   \n\\ \\\n \\/"
+halt

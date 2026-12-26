@@ -1,0 +1,11 @@
+.input 1 "8745" "2" "3483"
+.input 5 eof eof eof
+read a
+beq a 56 answer1
+beq a 50 answer1
+answer0:
+out "xsot\nteebee\nprimo\nclock\nsean\nmitch"
+halt
+answer1:
+out "Fleur"
+halt

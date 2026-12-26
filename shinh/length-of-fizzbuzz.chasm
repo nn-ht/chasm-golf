@@ -1,0 +1,5 @@
+read unused eof eof
+out "1\n1\n4\n1\n4\n4\n1\n1\n4\n4\n2\n4\n2\n2\n8\n2\n2\n4\n2\n4\n4\n2\n2\n4\n4\n2\n4\n2\n2\n8\n2\n2\n4\n2\n4\n4\n2\n2\n4\n4\n2\n4\n2\n2\n"
+out "8\n2\n2\n4\n2\n4\n4\n2\n2\n4\n4\n2\n4\n2\n2\n8\n2\n2\n4\n2\n4\n4\n2\n2\n4\n4\n2\n4\n2\n2\n8\n2\n2\n4\n2\n4\n4\n2\n2\n4\n4\n2\n4\n2\n"
+out "2\n8\n2\n2\n4\n2\n4\n4\n2\n2\n4\n4"
+halt

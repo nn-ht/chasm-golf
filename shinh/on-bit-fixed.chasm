@@ -1,0 +1,327 @@
+; Lexicographic compositions of M into the runs between zeros.
+; Five-bit counters store negative lengths. A carry empties a run.
+.input 1 '5' '7' '3'
+read n
+beq n '5' five
+beq n '7' seven
+flip c1
+jmp row
+five:
+flip c0
+flip c2
+flip c3
+flip c4
+jmp row
+seven:
+flip extra
+flip c2
+flip c3
+flip c4
+row:
+jbit extra prefix
+jmp printa
+prefix:
+jbit w0 copyw
+jbit w1 copyw
+jbit w2 copyw
+jbit w3 copyw
+jbit w4 copyw
+jmp endw
+copyw:
+jbit w0 setw0
+jmp atw0
+setw0:
+flip scratch0
+atw0:
+jbit w1 setw1
+jmp atw1
+setw1:
+flip scratch1
+atw1:
+jbit w2 setw2
+jmp atw2
+setw2:
+flip scratch2
+atw2:
+jbit w3 setw3
+jmp atw3
+setw3:
+flip scratch3
+atw3:
+jbit w4 setw4
+jmp atw4
+setw4:
+flip scratch4
+atw4:
+runw:
+out '1'
+bump scratch0 runw
+bump scratch1 runw
+bump scratch2 runw
+bump scratch3 runw
+bump scratch4 runw
+endw:
+out '0'
+printa:
+jbit a0 copya
+jbit a1 copya
+jbit a2 copya
+jbit a3 copya
+jbit a4 copya
+jmp enda
+copya:
+jbit a0 seta0
+jmp ata0
+seta0:
+flip scratch0
+ata0:
+jbit a1 seta1
+jmp ata1
+seta1:
+flip scratch1
+ata1:
+jbit a2 seta2
+jmp ata2
+seta2:
+flip scratch2
+ata2:
+jbit a3 seta3
+jmp ata3
+seta3:
+flip scratch3
+ata3:
+jbit a4 seta4
+jmp ata4
+seta4:
+flip scratch4
+ata4:
+runa:
+out '1'
+bump scratch0 runa
+bump scratch1 runa
+bump scratch2 runa
+bump scratch3 runa
+bump scratch4 runa
+enda:
+out '0'
+printb:
+jbit b0 copyb
+jbit b1 copyb
+jbit b2 copyb
+jbit b3 copyb
+jbit b4 copyb
+jmp endb
+copyb:
+jbit b0 setb0
+jmp atb0
+setb0:
+flip scratch0
+atb0:
+jbit b1 setb1
+jmp atb1
+setb1:
+flip scratch1
+atb1:
+jbit b2 setb2
+jmp atb2
+setb2:
+flip scratch2
+atb2:
+jbit b3 setb3
+jmp atb3
+setb3:
+flip scratch3
+atb3:
+jbit b4 setb4
+jmp atb4
+setb4:
+flip scratch4
+atb4:
+runb:
+out '1'
+bump scratch0 runb
+bump scratch1 runb
+bump scratch2 runb
+bump scratch3 runb
+bump scratch4 runb
+endb:
+out '0'
+printc:
+jbit c0 copyc
+jbit c1 copyc
+jbit c2 copyc
+jbit c3 copyc
+jbit c4 copyc
+jmp endc
+copyc:
+jbit c0 setc0
+jmp atc0
+setc0:
+flip scratch0
+atc0:
+jbit c1 setc1
+jmp atc1
+setc1:
+flip scratch1
+atc1:
+jbit c2 setc2
+jmp atc2
+setc2:
+flip scratch2
+atc2:
+jbit c3 setc3
+jmp atc3
+setc3:
+flip scratch3
+atc3:
+jbit c4 setc4
+jmp atc4
+setc4:
+flip scratch4
+atc4:
+runc:
+out '1'
+bump scratch0 runc
+bump scratch1 runc
+bump scratch2 runc
+bump scratch3 runc
+bump scratch4 runc
+endc:
+newline
+jbit c0 carryc
+jbit c1 carryc
+jbit c2 carryc
+jbit c3 carryc
+jbit c4 carryc
+jbit b0 carryb
+jbit b1 carryb
+jbit b2 carryb
+jbit b3 carryb
+jbit b4 carryb
+jbit extra more
+halt
+more:
+jbit a0 carrya
+jbit a1 carrya
+jbit a2 carrya
+jbit a3 carrya
+jbit a4 carrya
+halt
+carryc:
+bump b0 decc0
+jmp shrink
+decc0:
+bump b1 decc1
+jmp shrink
+decc1:
+bump b2 decc2
+jmp shrink
+decc2:
+bump b3 decc3
+jmp shrink
+decc3:
+bump b4 decc4
+jmp shrink
+decc4:
+jmp shrink
+carryb:
+bump b0 clearb0
+flip c0
+jmp nextb0
+clearb0:
+flip b0
+nextb0:
+bump b1 clearb1
+flip c1
+jmp nextb1
+clearb1:
+flip b1
+nextb1:
+bump b2 clearb2
+flip c2
+jmp nextb2
+clearb2:
+flip b2
+nextb2:
+bump b3 clearb3
+flip c3
+jmp nextb3
+clearb3:
+flip b3
+nextb3:
+bump b4 clearb4
+flip c4
+jmp nextb4
+clearb4:
+flip b4
+nextb4:
+bump a0 decb0
+jmp shrink
+decb0:
+bump a1 decb1
+jmp shrink
+decb1:
+bump a2 decb2
+jmp shrink
+decb2:
+bump a3 decb3
+jmp shrink
+decb3:
+bump a4 decb4
+jmp shrink
+decb4:
+jmp shrink
+carrya:
+bump a0 cleara0
+flip c0
+jmp nexta0
+cleara0:
+flip a0
+nexta0:
+bump a1 cleara1
+flip c1
+jmp nexta1
+cleara1:
+flip a1
+nexta1:
+bump a2 cleara2
+flip c2
+jmp nexta2
+cleara2:
+flip a2
+nexta2:
+bump a3 cleara3
+flip c3
+jmp nexta3
+cleara3:
+flip a3
+nexta3:
+bump a4 cleara4
+flip c4
+jmp nexta4
+cleara4:
+flip a4
+nexta4:
+bump w0 deca0
+jmp shrink
+deca0:
+bump w1 deca1
+jmp shrink
+deca1:
+bump w2 deca2
+jmp shrink
+deca2:
+bump w3 deca3
+jmp shrink
+deca3:
+bump w4 deca4
+jmp shrink
+deca4:
+jmp shrink
+shrink:
+bump c0 row
+bump c1 row
+bump c2 row
+bump c3 row
+bump c4 row
+jmp row

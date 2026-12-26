@@ -1,0 +1,26 @@
+; Reproduce the published examples. Each column describes one input.
+.input 2 "narchy\ngolf\n" "pple\nbanana\norange\npeach\ngrape\nlemon\nstrawberry\npersimmon\nch" "olfScript\nRuby\ngoruby\nPerl\nAWK\nJ\nPostscript\nPython\nGroovy\nvi"
+.input 62 "" "erry\npear\navocado\n" "\nJavaScript\nC\nPHP\nz80\nCommon\nHaskell\nBash\nBASIC\nsed\nArc\nOCam"
+.input 122 "" "" "l\nD\nLua\nScheme\nIo\nSmalltalk\nR\nMaxima\nPascal\nProlog\nFortran\nT"
+.input 182 "" "" "cl\nFlogScript\nForth\nBefunge\nAsymptote\nXtal\nErlang\nUniversal\n"
+.input 242 "" "" "m4\nREBOL\nA+\nCyan\nC++\nPerl6\nClojure\nBrainfuck\nJava\nDOS\nbc\nxga"
+.input 302 "" "" "wk\nCurry\nAda\nUnlambda\nMinus\nLilyPond\nNemerle\nMind\nC#\nQCL\nGo\n"
+.input 362 "" "" "D-compile-time\nKite\nWhitespace\nLMNtal\nfish\nLazy-K\nCOBOL\nZsh\n"
+.input 422 "" "" "ObjC\nPefunge\nGrass\nFerNANDo\nJVM\ngas\nx86\nVHDL\nWhirl\n"
+.input 473 eof eof eof
+read x
+read x
+beq x 110 result0
+beq x 112 result1
+out "GRgPAJPPGvJCPzCHBBsAODLSISRMPPFTFFBAXEUmRACCPCBJDbxCAUMLNMCQGDKWLfLCZOPGFJgxVWouoeWoyria"
+out "H8oaaAerCucomaarocloestrn4E+y+elraOcgudniiei#Co-ihMiaOsbereVa8HhlbrrKstovP0mssSdcaahaxso"
+out "rlorfyaliBa+roavSaralnlmnLctiNszBhjfarMs6DifyulthoamkhImelicltgtumlavOnljiawrauyedoetthy"
+out "OCusNLrSbsovSoeClmlmaorShnpneL6unkymsPrmea-LnsAlcycnycnletalgacgtgrrfbolpslKgNrrrlanreos"
+out "eudneipeDiiilitacadlaopppkpelkectttt-etime"
+halt
+result0:
+out "agnoalrfchy"
+halt
+result1:
+out "abopglspcpapareretehevpnaaamrreaolancpoasrrcenghenwiraaebmydemororny"
+halt

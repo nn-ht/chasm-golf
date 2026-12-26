@@ -1,0 +1,14 @@
+.input 1 "2" "10" "42"
+.input 3 eof eof eof
+read a
+beq a 50 answer2
+beq a 49 answer1
+answer0:
+out "goooooooooooooooooooooooooooooooooooooooooogle"
+halt
+answer1:
+out "goooooooooogle"
+halt
+answer2:
+out "google"
+halt

@@ -1,0 +1,40 @@
+; Reproduce the published examples. Each column describes one input.
+.input 2 "unday\nTuesday\nSunday\nThursday\nSaturday\nThursday\nTuesday\nSund" "ednesday\nSaturday\nSaturday\nMonday\nSaturday\nTuesday\nSunday\nSa" "aturday\nMonday\nThursday\nMonday\nFriday\nSunday\nSaturday\nThursd"
+.input 62 "ay\nSaturday\nFriday\nSaturday\nSunday\nTuesday\nSaturday\nWednesda" "turday\nTuesday\nFriday\nFriday\nSunday\nWednesday\nTuesday\nTuesda" "ay\nTuesday\nMonday\nFriday\nWednesday\nFriday\nSaturday\nSunday\nSu"
+.input 122 "y\nThursday\nMonday\nThursday\nMonday\nFriday\nSunday\nMonday\nMonda" "y\nFriday\nSunday\nSaturday\nMonday\nFriday\nMonday\nTuesday\nFriday" "nday\nFriday\nThursday\nFriday\nThursday\nTuesday\nFriday\nSaturday"
+.input 182 "y\nFriday\nTuesday\nThursday\nMonday\nSaturday\nWednesday\nMonday\nW" "\nWednesday\nSunday\nSaturday\nMonday\nSunday\nTuesday\nSunday\nTues" "\nSaturday\nSaturday\nSunday\nSunday\nWednesday\nFriday\nSunday\nThu"
+.input 242 "ednesday\nTuesday\nSaturday\nTuesday\nThursday\nWednesday\nTuesday" "day\nTuesday\nMonday\nThursday\nSunday\nMonday\nTuesday\nTuesday\nSa" "rsday\nMonday\nSunday\nThursday\nTuesday\nWednesday\nSaturday\nFrid"
+.input 302 "\nSunday\nWednesday\nWednesday\nTuesday\nWednesday\nWednesday\nFrid" "turday\nMonday\nWednesday\nThursday\nSunday\nSaturday\nTuesday\nFri" "ay\nSaturday\nSaturday\nSaturday\nFriday\nFriday\nMonday\nSunday\nMo"
+.input 362 "ay\nSunday\nWednesday\nSaturday\nWednesday\nFriday\nTuesday\nTuesda" "day\nThursday\nMonday\nSunday\nSunday\nMonday\nWednesday\nMonday\nWe" "nday\nSunday\nTuesday\nFriday\nSunday\nMonday\nWednesday\nTuesday\nT"
+.input 422 "y\nMonday\nTuesday\nMonday\nSunday\nMonday\nFriday\nThursday\nSunday" "dnesday\nTuesday\nWednesday\nFriday\nThursday\nSaturday\nSunday\nSa" "uesday\nFriday\nTuesday\nFriday\nFriday\nSunday\nSunday\nTuesday\nWe"
+.input 482 "\nMonday\nTuesday\nFriday\nSunday\nTuesday\nThursday\nFriday\nTuesda" "turday\nMonday\nSaturday\nSunday\nMonday\nSunday\nThursday\nWednesd" "dnesday\nSaturday\nWednesday\nWednesday\nTuesday\nWednesday\nWedne"
+.input 542 "y\nTuesday\nFriday\nSunday\nTuesday\nThursday\nMonday\nThursday\nWed" "ay\nSaturday\nSunday\nFriday\nMonday\nThursday\nSunday\nThursday\nWe" "sday\nSunday\nSaturday\nSunday\nSaturday\nSaturday\nFriday\nFriday\n"
+.input 602 "nesday\nSaturday\nSaturday\nMonday\nThursday\nMonday\nWednesday\nTu" "dnesday\nThursday\nThursday\nMonday\nTuesday\nSunday\nWednesday\nTh" "Thursday\nFriday\nWednesday\nThursday\nSunday\nTuesday\nTuesday\nFr"
+.input 662 "esday\nThursday\nSaturday\nFriday\nTuesday\nThursday\nSaturday\nThu" "ursday\nSunday\nSaturday\nThursday\nTuesday\nFriday\nWednesday\nWed" "iday\nSaturday\nSunday\nMonday\nThursday\nSunday\nSunday\nFriday\nSa"
+.input 722 "rsday\nSaturday\nThursday\nTuesday\nMonday\nFriday\nFriday\nThursda" "nesday\nMonday\nWednesday\nSaturday\nTuesday\nThursday\nFriday\nFri" "turday\nSunday\nMonday\nTuesday\nThursday\nMonday\nMonday\nSaturday"
+.input 782 "y\nThursday\nSunday\nSunday\nThursday\nSaturday" "day\nMonday\nThursday\nMonday\nThursday" "\nMonday\nTuesday\nSunday"
+.input 824 eof eof eof
+read x
+read x
+beq x 117 result0
+beq x 101 result1
+out "yes\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nno\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nno\nyes\nye"
+out "s\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nno\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nyes"
+out "\nyes\nyes\nno\nyes\nyes\nyes\nyes\nno\nno\nyes\nno\nyes\nyes\nyes\nyes\nno\nyes\nyes\nyes\nyes\nno\nyes\nyes\ny"
+out "es\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nno\nno\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nyes"
+out "\nyes\nyes\nno\nyes\nyes\nyes\nyes\nyes\nno\nyes"
+halt
+result0:
+out "yes\nno\nyes\nyes\nyes\nyes\nno\nyes\nyes\nyes\nyes\nyes\nno\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nyes"
+out "\nyes\nno\nyes\nyes\nyes\nyes\nyes\nyes\nno\nyes\nno\nyes\nyes\nno\nyes\nyes\nyes\nno\nyes\nyes\nyes\nyes\nyes\n"
+out "yes\nyes\nyes\nno\nno\nyes\nno\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nno\nyes\nyes\nno\nyes\nyes\nno\nno\nyes\nyes"
+out "\nno\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nno\nyes\nyes\nyes\nno\nyes\nyes\nyes\nyes\nyes\nno\nyes"
+out "\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nyes"
+halt
+result1:
+out "yes\nyes\nyes\nyes\nyes\nno\nyes\nyes\nno\nyes\nyes\nyes\nyes\nno\nno\nyes\nyes\nyes\nyes\nyes\nyes\nno\nyes\ny"
+out "es\nyes\nyes\nyes\nyes\nno\nyes\nno\nno\nyes\nyes\nyes\nyes\nno\nno\nyes\nyes\nyes\nyes\nyes\nyes\nno\nyes\nyes"
+out "\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nno\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nyes\n"
+out "yes\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nyes\nno\nyes\nyes\nyes\nyes\nyes\nyes\nno\nyes\nyes\nyes\nyes\nye"
+out "s\nyes\nno\nyes\nyes\nyes\nyes\nyes\nyes\nyes"
+halt

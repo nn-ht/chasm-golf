@@ -1,0 +1,44 @@
+.input 1 "1234567890ABCDEF" "<`)))>< <`)))>< <`)))><" "31415926535897932384626433832795028841971693993751058209749445"
+.input 63 "" "" "92307816406286"
+.input 77 eof eof eof
+
+; At each pivot output the suffix, the pivot, then the prefix.
+pair head N N
+mov p head
+collect:
+    read c
+    beq c eof start
+    pair next c N
+    setright p next
+    mov p next
+    jmp collect
+start:
+    cdr first head
+    mov pivot first
+    lit limit 0
+turn:
+    null pivot done
+    cdr p pivot
+suffix:
+    null p middle
+    car c p
+    write c
+    cdr p p
+    jmp suffix
+middle:
+    car c pivot
+    write c
+    mov p first
+    mov i limit
+prefix:
+    beq i 0 advance
+    sub i i 1
+    car c p
+    write c
+    cdr p p
+    jmp prefix
+advance:
+    add limit limit 1
+    cdr pivot pivot
+    jmp turn
+done: halt

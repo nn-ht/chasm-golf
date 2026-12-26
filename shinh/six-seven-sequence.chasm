@@ -1,0 +1,119 @@
+.input 1 eof
+; A k-digit solution modulo 2^k has quotient q. Prepending d adds
+; d times 5^k to q. Exactly one of 6 and 7 makes that sum even.
+lit zero 0
+lit one 1
+mov front N
+mov back N
+mov digits N
+lit n 0
+lit k 0
+lit count 72
+allocate:
+    pair data zero zero
+    pair cell data zero
+    pair front cell front
+    pair link cell N
+    null back first
+    setright last link
+    jmp linked
+first:
+    mov back link
+linked:
+    mov last link
+    sub count count 1
+    beq count 0 init
+    jmp allocate
+init:
+    car unit back
+    car data unit
+    setright data one
+    lit first 1
+level:
+    car data unit
+    car x data
+    mod d x 2
+    add d d 6
+    add code d '0'
+    pair digits code digits
+    mov p back
+    lit c 0
+    lit r 0
+grow:
+    car cell p
+    car data cell
+    car a data
+    cdr b data
+    mul x d b
+    add x x a
+    add x x c
+    div c x 10
+    mod x x 10
+    setleft data x
+    mul b b 5
+    add b b r
+    div r b 10
+    mod b b 10
+    setright data b
+    cdr p p
+    null p divide
+    jmp grow
+divide:
+    mov p front
+    lit c 0
+halve:
+    car cell p
+    car data cell
+    car a data
+    add a a c
+    mod c a 2
+    mul c c 10
+    div a a 2
+    setleft data a
+    setright cell a
+    cdr p p
+    null p check
+    jmp halve
+check:
+    add k k 1
+    mov t k
+; A shorter suffix may already work for higher powers of two.
+test:
+    blt t n extra
+    beq first 1 show
+    newline
+show:
+    lit first 0
+    mov p digits
+write:
+    car x p
+    write x
+    cdr p p
+    null p complete
+    jmp write
+complete:
+    add n n 1
+    beq n 100 done
+    blt t n extra
+    jmp test
+extra:
+    cdr a unit
+    mod a a 2
+    beq a 1 level
+    mov p front
+    lit c 0
+again:
+    car cell p
+    cdr a cell
+    add a a c
+    mod c a 2
+    mul c c 10
+    div a a 2
+    setright cell a
+    cdr p p
+    null p next
+    jmp again
+next:
+    add t t 1
+    jmp test
+done: halt

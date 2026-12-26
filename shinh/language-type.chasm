@@ -1,0 +1,22 @@
+.input 1 "Python\nHaskell\nBrainfuck\nIogii\nGolfScript\nJavaScript\nRuby\nPe" "GolfScript\nPerl\nJavaScript\nPython\nHaskell\nBrainfuck\nIogii\nRu" "Python\nHaskell\nBrainfuck\nIogii\nGolfScript\nPerl\nJavaScript\nRu"
+.input 61 "rl" "by" "by"
+.input 63 eof eof eof
+read a
+read b 42
+beq a 80 case80
+jmp answer0
+case80:
+beq b 74 answer1
+jmp answer2
+answer0:
+out "Golfing\nMulti-Paradigm\nMulti-Paradigm\nMulti-Paradigm\nFunctional\nEsotric\nGolfing\nMulti-Pa"
+out "radigm"
+halt
+answer1:
+out "Multi-Paradigm\nFunction\nEsotric\nGolfing\nGolfing\nMulti-Paradigm\nMulti-Paradigm\nMulti-Para"
+out "digm"
+halt
+answer2:
+out "Multi-Paradigm\nFunctional\nEsotric\nGolfing\nGolfing\nMulti-Paradigm\nMulti-Paradigm\nMulti-Pa"
+out "radigm"
+halt

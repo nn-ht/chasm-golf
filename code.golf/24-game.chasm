@@ -1,0 +1,254 @@
+; Split a solution at a pair of cards. The other side contains 24
+; and the two remaining cards. Moving an operation across equality
+; gives one of the same six operations, except for division by zero.
+read tmp eof eof
+mov table N
+lit i 13
+row:
+    mov cells N
+    lit j 13
+cell:
+    mov short N
+    mov long N
+    lit phase 0
+shape:
+    mov x i
+    mov y j
+    lit k 24
+    blt phase 2 begin
+    lit x 24
+    mov k i
+    beq phase 2 begin
+    mov y i
+    mov k j
+begin:
+    lit inner 0
+firstOp:
+    lit outer 0
+secondOp:
+    ; Compare reduced values by three residues. No nonzero divisor
+    ; has a prime factor above 37. The cross-products differ by at
+    ; most 169*312 + 13*4056, below 43*47*53.
+    lit p 43
+residue:
+    mov a x
+    mov b y
+    mov op inner
+    lit depth 0
+apply:
+    beq op 0 sum
+    beq op 1 minus
+    beq op 2 reverse
+    beq op 3 product
+    beq op 4 divide
+    mov t a
+    mov a b
+    mov b t
+divide:
+    ; Find a/b by counting additions of b modulo p.
+    lit r 0
+    lit s 0
+quotient:
+    beq s a value
+    add s s b
+    mod s s p
+    add r r 1
+    jmp quotient
+product:
+    lit r 0
+times:
+    beq b 0 value
+    add r r a
+    mod r r p
+    sub b b 1
+    jmp times
+sum:
+    add r a b
+    jmp reduce
+minus:
+    add r a p
+    sub r r b
+    jmp reduce
+reverse:
+    add r b p
+    sub r r a
+reduce:
+    mod r r p
+value:
+    beq phase 0 store
+    beq depth 1 store
+    ; With equal cards the inner difference is zero. Only sums
+    ; and differences can still give 24.
+    beq r 0 zero
+combine:
+    mov a k
+    mov b r
+    mov op outer
+    lit depth 1
+    jmp apply
+zero:
+    blt outer 3 combine
+    jmp advance
+store:
+    beq p 47 middle
+    beq p 53 last
+    mov u r
+    lit p 47
+    jmp residue
+middle:
+    mov v r
+    lit p 53
+    jmp residue
+last:
+    pair t v r
+    pair t u t
+    beq phase 0 pushShort
+    pair long t long
+    add outer outer 1
+    blt outer 6 secondOp
+    jmp advance
+pushShort:
+    pair short t short
+advance:
+    add inner inner 1
+    blt inner 6 firstOp
+    add phase phase 1
+    blt phase 4 shape
+    pair t short long
+    pair cells t cells
+    sub j j 1
+    blt j i close
+    jmp cell
+close:
+    pair table cells table
+    sub i i 1
+    beq i 0 hands
+    jmp row
+
+hands:
+    lit a 1
+    lit first 1
+second:
+    mov b a
+third:
+    mov c b
+fourth:
+    mov d c
+hand:
+    lit split 0
+    mov x a
+    mov y b
+    mov z c
+    mov w d
+partition:
+    ; For each matching try both placements of the target.
+    lit side 0
+lookup:
+    mov t table
+    mov i x
+rowIndex:
+    beq i 1 column
+    cdr t t
+    sub i i 1
+    jmp rowIndex
+column:
+    car t t
+    sub i y x
+colIndex:
+    beq i 0 found
+    cdr t t
+    sub i i 1
+    jmp colIndex
+found:
+    car t t
+    beq side 1 compare
+    mov left t
+    mov x z
+    mov y w
+    lit side 1
+    jmp lookup
+compare:
+    mov right t
+    lit swapped 0
+match:
+    car small left
+    cdr large right
+probe:
+    car item small
+    car key item
+    mov q large
+scan:
+    car e q
+    car f e
+    beq f key check
+resume:
+    cdr q q
+    null q next
+    jmp scan
+check:
+    cdr g e
+    cdr h item
+    car f g
+    car o h
+    beq f o test
+    jmp resume
+test:
+    cdr f g
+    cdr o h
+    beq f o print
+    jmp resume
+next:
+    cdr small small
+    null small exchange
+    jmp probe
+exchange:
+    beq swapped 1 another
+    lit swapped 1
+    mov t left
+    mov left right
+    mov right t
+    jmp match
+another:
+    add split split 1
+    beq split 3 step
+    mov x a
+    mov z b
+    mov y c
+    mov w d
+    beq split 1 partition
+    mov y d
+    mov w c
+    jmp partition
+print:
+    beq first 1 start
+    newline
+start:
+    lit first 0
+    lit n 0
+    mov t a
+number:
+    blt t 10 units
+    out 49
+    sub t t 10
+units:
+    add t t 48
+    write t
+    add n n 1
+    beq n 4 step
+    out 32
+    mov t b
+    beq n 1 number
+    mov t c
+    beq n 2 number
+    mov t d
+    jmp number
+step:
+    add d d 1
+    blt d 14 hand
+    add c c 1
+    blt c 14 fourth
+    add b b 1
+    blt b 14 third
+    add a a 1
+    blt a 14 second
+    halt

@@ -1,0 +1,129 @@
+.input 1 "6\n65537\n" "360\n" "141421356\n"
+.input 11 eof eof eof
+; Decimal long division by byte-sized trial factors. The last
+; cofactor in the supplied domain is either one or prime.
+read c
+line:
+    beq c eof end
+    mov rev N
+    lit first 1
+parse:
+    write c
+    sub c c '0'
+    pair rev c rev
+    read c
+    beq c 10 start
+    beq c eof start
+    jmp parse
+start:
+    out " = "
+    lit p 2
+    lit exponent 0
+restore:
+    mov number N
+reverse:
+    null rev divide
+    car d rev
+    cdr rev rev
+    pair number d number
+    jmp reverse
+divide:
+    mov rest number
+    mov rev N
+    lit r 0
+digit:
+    null rest result
+    car d rest
+    cdr rest rest
+    lit q 0
+    lit t 10
+    sub gap p r
+    mov old r
+    lit r 0
+scale:
+    blt r gap small
+    sub r r gap
+    add q q 1
+    jmp step
+small:
+    add r r old
+step:
+    sub t t 1
+    beq t 0 plus
+    jmp scale
+plus:
+    sub gap p r
+    blt d gap finish
+    sub d d gap
+    add q q 1
+    lit r 0
+    jmp plus
+finish:
+    add r r d
+    beq q 0 zero
+save:
+    pair rev q rev
+    jmp digit
+zero:
+    null rev digit
+    jmp save
+result:
+    beq r 0 factor
+    beq exponent 0 check
+    beq first 1 print
+    out " * "
+print:
+    lit first 0
+    mov t p
+    blt t 100 tens
+    div a t 100
+    add a a '0'
+    write a
+    mod t t 100
+    jmp two
+tens:
+    blt t 10 units
+two:
+    div a t 10
+    add a a '0'
+    write a
+    mod t t 10
+units:
+    add t t '0'
+    write t
+    beq exponent 1 check
+    out '^'
+    add exponent exponent '0'
+    write exponent
+check:
+    lit exponent 0
+    cdr tail number
+    null tail single
+    jmp advance
+single:
+    car d number
+    beq d 1 done
+advance:
+    beq p 255 cofactor
+    add p p 1
+    jmp divide
+factor:
+    add exponent exponent 1
+    jmp restore
+cofactor:
+    beq first 1 output
+    out " * "
+output:
+    null number done
+    car d number
+    add d d '0'
+    write d
+    cdr number number
+    jmp output
+done:
+    beq c eof end
+    read c
+    beq c eof end
+    newline
+    jmp line
+end: halt

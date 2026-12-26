@@ -1,0 +1,4 @@
+.input 1 "aesthetic"
+.input 10 eof
+out "a               c\n  e           i\n    s       t\n      t   e\n        h"
+halt

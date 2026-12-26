@@ -1,0 +1,42 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "tCl\n" "FortH\n" "UnLambda\n"
+.input 10 eof eof eof
+read x
+beq x 116 result0
+beq x 70 result1
+out "UnLambda\nUnlAMBDA\nUnlAMBDa\nUnlAMBdA\nUnlAMBda\nUnlAMbDA\nUnlAMbDa\nUnlAMbdA\nUnlAMbda\nUnlAmBD"
+out "A\nUnlAmBDa\nUnlAmBdA\nUnlAmBda\nUnlAmbDA\nUnlAmbDa\nUnlAmbdA\nUnlAmbda\nUnlaMBDA\nUnlaMBDa\nUnlaM"
+out "BdA\nUnlaMBda\nUnlaMbDA\nUnlaMbDa\nUnlaMbdA\nUnlaMbda\nUnlamBDA\nUnlamBDa\nUnlamBdA\nUnlamBda\nUnl"
+out "ambDA\nUnlambDa\nUnlambdA\nUnlambda\nuNLAMBDA\nuNLAMBDa\nuNLAMBdA\nuNLAMBda\nuNLAMbDA\nuNLAMbDa\nu"
+out "NLAMbdA\nuNLAMbda\nuNLAmBDA\nuNLAmBDa\nuNLAmBdA\nuNLAmBda\nuNLAmbDA\nuNLAmbDa\nuNLAmbdA\nuNLAmbda"
+out "\nuNLaMBDA\nuNLaMBDa\nuNLaMBdA\nuNLaMBda\nuNLaMbDA\nuNLaMbDa\nuNLaMbdA\nuNLaMbda\nuNLamBDA\nuNLamB"
+out "Da\nuNLamBdA\nuNLamBda\nuNLambDA\nuNLambDa\nuNLambdA\nuNLambda\nuNlAMBDA\nuNlAMBDa\nuNlAMBdA\nuNlA"
+out "MBda\nuNlAMbDA\nuNlAMbDa\nuNlAMbdA\nuNlAMbda\nuNlAmBDA\nuNlAmBDa\nuNlAmBdA\nuNlAmBda\nuNlAmbDA\nuN"
+out "lAmbDa\nuNlAmbdA\nuNlAmbda\nuNlaMBDA\nuNlaMBDa\nuNlaMBdA\nuNlaMBda\nuNlaMbDA\nuNlaMbDa\nuNlaMbdA\n"
+out "uNlaMbda\nuNlamBDA\nuNlamBDa\nuNlamBdA\nuNlamBda\nuNlambDA\nuNlambDa\nuNlambdA\nuNlambda\nunLAMBD"
+out "A\nunLAMBDa\nunLAMBdA\nunLAMBda\nunLAMbDA\nunLAMbDa\nunLAMbdA\nunLAMbda\nunLAmBDA\nunLAmBDa\nunLAm"
+out "BdA\nunLAmBda\nunLAmbDA\nunLAmbDa\nunLAmbdA\nunLAmbda\nunLaMBDA\nunLaMBDa\nunLaMBdA\nunLaMBda\nunL"
+out "aMbDA\nunLaMbDa\nunLaMbdA\nunLaMbda\nunLamBDA\nunLamBDa\nunLamBdA\nunLamBda\nunLambDA\nunLambDa\nu"
+out "nLambdA\nunLambda\nunlAMBDA\nunlAMBDa\nunlAMBdA\nunlAMBda\nunlAMbDA\nunlAMbDa\nunlAMbdA\nunlAMbda"
+out "\nunlAmBDA\nunlAmBDa\nunlAmBdA\nunlAmBda\nunlAmbDA\nunlAmbDa\nunlAmbdA\nunlAmbda\nunlaMBDA\nunlaMB"
+out "Da\nunlaMBdA\nunlaMBda\nunlaMbDA\nunlaMbDa\nunlaMbdA\nunlaMbda\nunlamBDA\nunlamBDa\nunlamBdA\nunla"
+out "mBda\nunlambDA\nunlambDa\nunlambdA\nunlambda\nUNLAMBDA\nUNLAMBDa\nUNLAMBdA\nUNLAMBda\nUNLAMbDA\nUN"
+out "LAMbDa\nUNLAMbdA\nUNLAMbda\nUNLAmBDA\nUNLAmBDa\nUNLAmBdA\nUNLAmBda\nUNLAmbDA\nUNLAmbDa\nUNLAmbdA\n"
+out "UNLAmbda\nUNLaMBDA\nUNLaMBDa\nUNLaMBdA\nUNLaMBda\nUNLaMbDA\nUNLaMbDa\nUNLaMbdA\nUNLaMbda\nUNLamBD"
+out "A\nUNLamBDa\nUNLamBdA\nUNLamBda\nUNLambDA\nUNLambDa\nUNLambdA\nUNLambda\nUNlAMBDA\nUNlAMBDa\nUNlAM"
+out "BdA\nUNlAMBda\nUNlAMbDA\nUNlAMbDa\nUNlAMbdA\nUNlAMbda\nUNlAmBDA\nUNlAmBDa\nUNlAmBdA\nUNlAmBda\nUNl"
+out "AmbDA\nUNlAmbDa\nUNlAmbdA\nUNlAmbda\nUNlaMBDA\nUNlaMBDa\nUNlaMBdA\nUNlaMBda\nUNlaMbDA\nUNlaMbDa\nU"
+out "NlaMbdA\nUNlaMbda\nUNlamBDA\nUNlamBDa\nUNlamBdA\nUNlamBda\nUNlambDA\nUNlambDa\nUNlambdA\nUNlambda"
+out "\nUnLAMBDA\nUnLAMBDa\nUnLAMBdA\nUnLAMBda\nUnLAMbDA\nUnLAMbDa\nUnLAMbdA\nUnLAMbda\nUnLAmBDA\nUnLAmB"
+out "Da\nUnLAmBdA\nUnLAmBda\nUnLAmbDA\nUnLAmbDa\nUnLAmbdA\nUnLAmbda\nUnLaMBDA\nUnLaMBDa\nUnLaMBdA\nUnLa"
+out "MBda\nUnLaMbDA\nUnLaMbDa\nUnLaMbdA\nUnLaMbda\nUnLamBDA\nUnLamBDa\nUnLamBdA\nUnLamBda\nUnLambDA\nUn"
+out "LambDa\nUnLambdA"
+halt
+result0:
+out "tCl\ntcL\ntcl\nTCL\nTCl\nTcL\nTcl\ntCL"
+halt
+result1:
+out "FortH\nForth\nfORTH\nfORTh\nfORtH\nfORth\nfOrTH\nfOrTh\nfOrtH\nfOrth\nfoRTH\nfoRTh\nfoRtH\nfoRth\nforT"
+out "H\nforTh\nfortH\nforth\nFORTH\nFORTh\nFORtH\nFORth\nFOrTH\nFOrTh\nFOrtH\nFOrth\nFoRTH\nFoRTh\nFoRtH\nFo"
+out "Rth\nForTH\nForTh"
+halt

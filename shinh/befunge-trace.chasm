@@ -1,0 +1,80 @@
+; Reproduce the published examples. Each column describes one input.
+.input 2 94 32 32
+.input 6 "          \n               \n               \n    <    v     \n " "v         \n v        <    \n               \n     >    ^    \n " "   v      \n               \n    v   <      \n               \nv"
+.input 66 "              \n               \n               \n             " "              \n               \n   ^    >      \n             " "   <   >    v \n               \n               \n>       ^    "
+.input 126 "  \n    ^    >     \n               \n               \n         " "  \n               \n               \n >      ^      \n         " "  \n               \n    v        < \n@              \n    >   v"
+.input 186 32 32 32
+.input 187 32 32 32
+.input 188 32 32 32
+.input 189 32 32 32
+.input 190 32 32 32
+.input 191 32 32 32
+.input 192 10 10 10
+.input 193 32 32 32
+.input 194 32 32 32
+.input 195 32 32 32
+.input 196 32 32 32
+.input 197 32 32 32
+.input 198 32 32 32
+.input 199 32 32 32
+.input 200 32 32 32
+.input 201 32 32 32
+.input 202 32 32 32
+.input 203 32 32 32
+.input 204 32 32 32
+.input 205 32 32 32
+.input 206 32 32 32
+.input 207 32 32 32
+.input 208 10 10 10
+.input 209 32 32 32
+.input 210 60 32 32
+.input 211 32 32 32
+.input 212 32 60 32
+.input 213 32 32 32
+.input 214 32 32 32
+.input 215 32 64 32
+.input 216 32 32 32
+.input 217 32 32 32
+.input 218 94 32 32
+.input 219 32 32 32
+.input 220 32 32 32
+.input 221 32 32 32
+.input 222 32 32 32
+.input 223 32 32 32
+.input 224 10 10 10
+.input 225 32 32 94
+.input 226 32 32 32
+.input 227 32 32 32
+.input 228 32 32 32
+.input 229 32 32 32
+.input 230 32 32 32
+.input 231 32 32 32
+.input 232 32 32 32
+.input 233 32 32 60
+.input 234 32 32 32
+.input 235 32 32 32
+.input 236 32 32 32
+.input 237 32 32 32
+.input 238 32 32 32
+.input 239 32 32 32
+.input 240 10 10 10
+.input 241 eof eof eof
+read x
+read x
+read y 4
+beq x 94 single
+beq y 118 left
+out "........v      \n        .      \n    v...<      \n    .          \nv...<   >....v \n.       "
+out ".    . \n.       .    . \n>.......^    . \n             . \n    v........< \n@   .          \n"
+out ".   >...v      \n.       .      \n.       .      \n^.......<"
+halt
+single:
+out ".^             \n               \n               \n....<    v.....\n    .    .     \n    .   "
+out " .     \n    .    .     \n    .    .     \n....^    >.....\n         .     \n         .     \n"
+out "         .     \n         .     \n.<       ^.....\n ."
+halt
+left:
+out ".....v         \n v........<    \n . . .    .    \n . . >....^    \n . .           \n . .    "
+out "       \n...^    >......\n .      .      \n .      .      \n .      .      \n >......^      \n"
+out "               \n               \n...<  @........\n   ."
+halt

@@ -1,0 +1,79 @@
+read tmp eof eof
+; After part k, ways[n] counts partitions using parts at most k.
+; Store the counts as linked lists of nine decimal digits.
+lit zero 0
+lit one 1
+lit n 100
+mov ways N
+number:
+    lit i 9
+    mov digits N
+digit:
+    pair digits zero digits
+    sub i i 1
+    beq i 0 store
+    jmp digit
+store:
+    pair ways digits ways
+    sub n n 1
+    beq n 0 start
+    jmp number
+start:
+    setleft digits one
+    cdr part ways
+pass:
+    mov src ways
+    mov dst part
+accumulate:
+    car a src
+    car b dst
+    lit carry 0
+sum:
+    car x a
+    car y b
+    add x x y
+    add x x carry
+    div carry x 10
+    mod x x 10
+    setleft b x
+    cdr a a
+    cdr b b
+    null a advance
+    jmp sum
+advance:
+    cdr src src
+    cdr dst dst
+    null dst next
+    jmp accumulate
+next:
+    cdr part part
+    null part output
+    jmp pass
+output:
+    car a ways
+    mov digits N
+reverse:
+    car x a
+    pair digits x digits
+    cdr a a
+    null a skip
+    jmp reverse
+skip:
+    car x digits
+    beq x 0 leading
+print:
+    add x x '0'
+    write x
+    cdr digits digits
+    null digits end
+    car x digits
+    jmp print
+leading:
+    cdr digits digits
+    jmp skip
+end:
+    cdr ways ways
+    null ways done
+    newline
+    jmp output
+done: halt

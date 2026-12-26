@@ -1,0 +1,14 @@
+.input 1 50 51 52
+.input 2 eof eof eof
+read a
+beq a 50 answer2
+beq a 51 answer1
+answer0:
+out "....\n...#\n..#.\n..##\n.#..\n.#.#\n.##.\n.###\n#...\n#..#\n#.#.\n#.##\n##..\n##.#\n###.\n####"
+halt
+answer1:
+out "...\n..#\n.#.\n.##\n#..\n#.#\n##.\n###"
+halt
+answer2:
+out "..\n.#\n#.\n##"
+halt

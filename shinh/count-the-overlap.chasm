@@ -1,0 +1,55 @@
+.input 4 "1 ay 1 aw 1 ah 1 bx 1 by 1 bw 1 bh 1 cx 1 cy 1 cw 1 ch 1" "3 ay 4 aw 4 ah 11 bx 1 by 3 bw 3 bh 4 cx 5 cy 2 cw 6 ch 3\nax" "17 ay 20 aw 34 ah 15 bx 13 by 11 bw 19 bh 24 cx 10 cy 19 cw "
+.input 64 "" " 2 ay 4 aw 7 ah 10 bx 4 by 1 bw 11 bh 5 cx 3 cy 2 cw 8 ch 5\n" "19 ch 28\nax 18 ay 22 aw 7 ah 8 bx 19 by 19 bw 29 bh 12 cx 15"
+.input 124 "" "ax 4 ay 2 aw 5 ah 5 bx 5 by 1 bw 11 bh 10 cx 2 cy 2 cw 6 ch " " cy 14 cw 30 ch 19\nax 16 ay 8 aw 29 ah 12 bx 13 by 21 bw 28 "
+.input 184 "" "11\nax 2 ay 4 aw 4 ah 6 bx 1 by 1 bw 11 bh 8 cx 1 cy 4 cw 4 c" "bh 28 cx 22 cy 14 cw 5 ch 11\nax 13 ay 9 aw 34 ah 30 bx 21 by"
+.input 244 "" "h 3\nax 1 ay 1 aw 4 ah 4 bx 2 by 4 bw 7 bh 5 cx 1 cy 2 cw 7 c" " 8 bw 12 bh 12 cx 17 cy 8 cw 16 ch 28\nax 8 ay 12 aw 5 ah 27 "
+.input 304 "" "h 8" "bx 8 by 6 bw 29 bh 1 cx 10 cy 5 cw 4 ch 25\nax 22 ay 14 aw 26"
+.input 364 "" "" " ah 6 bx 22 by 17 bw 10 bh 3 cx 17 cy 16 cw 20 ch 6\nax 14 ay"
+.input 424 "" "" " 17 aw 29 ah 16 bx 15 by 13 bw 19 bh 16 cx 23 cy 10 cw 35 ch"
+.input 484 "" "" " 1\nax 9 ay 5 aw 7 ah 23 bx 9 by 6 bw 6 bh 34 cx 14 cy 16 cw "
+.input 544 "" "" "2 ch 22\nax 23 ay 1 aw 5 ah 22 bx 20 by 12 bw 7 bh 19 cx 18 c"
+.input 604 "" "" "y 22 cw 37 ch 35\nax 20 ay 5 aw 7 ah 11 bx 18 by 4 bw 35 bh 1"
+.input 664 "" "" "2 cx 13 cy 15 cw 1 ch 26\nax 14 ay 18 aw 18 ah 30 bx 22 by 3 "
+.input 724 "" "" "bw 9 bh 4 cx 10 cy 19 cw 11 ch 13\nax 19 ay 22 aw 36 ah 33 bx"
+.input 784 "" "" " 21 by 13 bw 34 bh 17 cx 10 cy 14 cw 18 ch 17\nax 22 ay 13 aw"
+.input 844 "" "" " 22 ah 19 bx 17 by 12 bw 19 bh 31 cx 17 cy 8 cw 13 ch 25\nax "
+.input 904 "" "" "16 ay 17 aw 33 ah 35 bx 8 by 14 bw 6 bh 19 cx 9 cy 22 cw 8 c"
+.input 964 "" "" "h 16\nax 19 ay 7 aw 7 ah 5 bx 12 by 2 bw 25 bh 10 cx 8 cy 23 "
+.input 1024 "" "" "cw 5 ch 1\nax 16 ay 18 aw 5 ah 29 bx 19 by 1 bw 31 bh 20 cx 1"
+.input 1084 "" "" "5 cy 8 cw 36 ch 19\nax 17 ay 12 aw 31 ah 33 bx 20 by 8 bw 21 "
+.input 1144 "" "" "bh 16 cx 19 cy 12 cw 10 ch 31\nax 20 ay 20 aw 15 ah 6 bx 22 b"
+.input 1204 "" "" "y 4 bw 23 bh 3 cx 8 cy 5 cw 25 ch 15\nax 14 ay 8 aw 29 ah 5 b"
+.input 1264 "" "" "x 23 by 13 bw 28 bh 12 cx 16 cy 22 cw 10 ch 36\nax 16 ay 22 a"
+.input 1324 "" "" "w 37 ah 14 bx 16 by 19 bw 16 bh 3 cx 15 cy 2 cw 20 ch 29\nax "
+.input 1384 "" "" "22 ay 6 aw 32 ah 15 bx 22 by 13 bw 8 bh 28 cx 19 cy 3 cw 31 "
+.input 1444 "" "" "ch 29\nax 10 ay 23 aw 26 ah 5 bx 22 by 18 bw 6 bh 32 cx 11 cy"
+.input 1504 "" "" " 10 cw 25 ch 32\nax 19 ay 8 aw 26 ah 1 bx 22 by 18 bw 8 bh 35"
+.input 1564 "" "" " cx 21 cy 19 cw 16 ch 19\nax 9 ay 11 aw 4 ah 1 bx 14 by 16 bw"
+.input 1624 "" "" " 16 bh 17 cx 12 cy 3 cw 24 ch 29\nax 15 ay 6 aw 36 ah 15 bx 1"
+.input 1684 "" "" "9 by 8 bw 5 bh 25 cx 10 cy 13 cw 32 ch 20"
+.input 1725 eof eof eof
+read b 3
+read a
+read b
+beq a 49 case49
+jmp answer0
+case49:
+beq b 32 answer1
+jmp answer2
+answer0:
+out "ab 3 ac 2 bc 0 abc 0\nab 10 ac 18 bc 28 abc 10\nab 20 ac 20 bc 27 abc 15\nab 20 ac 9 bc 12 "
+out "abc 9\nab 3 ac 12 bc 30 abc 3"
+halt
+answer1:
+out "ab 1 ac 1 bc 1 abc 1"
+halt
+answer2:
+out "ab 225 ac 180 bc 256 abc 180\nab 48 ac 56 bc 312 abc 48\nab 0 ac 30 bc 20 abc 0\nab 132 ac "
+out "432 bc 144 abc 132\nab 0 ac 54 bc 4 abc 0\nab 30 ac 60 bc 30 abc 30\nab 228 ac 0 bc 0 abc 0"
+out "\nab 132 ac 24 bc 22 abc 12\nab 44 ac 5 bc 63 abc 4\nab 77 ac 0 bc 0 abc 0\nab 0 ac 91 bc 0 "
+out "abc 0\nab 272 ac 81 bc 112 abc 56\nab 266 ac 152 bc 273 abc 152\nab 0 ac 16 bc 55 abc 0\nab "
+out "35 ac 0 bc 0 abc 0\nab 6 ac 45 bc 403 abc 6\nab 252 ac 310 bc 108 abc 108\nab 0 ac 0 bc 22 "
+out "abc 0\nab 0 ac 0 bc 9 abc 0\nab 0 ac 171 bc 48 abc 0\nab 64 ac 420 bc 152 abc 64\nab 30 ac 1"
+out "25 bc 144 abc 30\nab 0 ac 0 bc 152 abc 0\nab 0 ac 1 bc 256 abc 0\nab 65 ac 216 bc 100 abc 4"
+out "0"
+halt

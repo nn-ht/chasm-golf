@@ -1,0 +1,20 @@
+; Published examples. Each column gives one allowed input.
+.input 1 "1000/9" "4000000/9" "200000000/9"
+.input 12 eof eof eof
+read x
+beq x 49 result0
+beq x 52 result1
+out "     22222222\n  ___________\n9 | 200000000\n    20\n  - 18\n    __\n     20\n   - 18\n     __\n "
+out "     20\n    - 18\n      __\n       20\n     - 18\n       __\n        20\n      - 18\n        __"
+out "\n         20\n       - 18\n         __\n          20\n        - 18\n          __\n           2"
+out "0\n         - 18\n           __\n            2"
+halt
+result0:
+out "     111\n  ______\n9 | 1000\n    10\n  -  9\n    __\n     10\n   -  9\n     __\n      10\n    -  "
+out "9\n      __\n       1"
+halt
+result1:
+out "     444444\n  _________\n9 | 4000000\n    40\n  - 36\n    __\n     40\n   - 36\n     __\n      4"
+out "0\n    - 36\n      __\n       40\n     - 36\n       __\n        40\n      - 36\n        __\n     "
+out "    40\n       - 36\n         __\n          4"
+halt

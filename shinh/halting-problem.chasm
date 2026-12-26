@@ -1,0 +1,12 @@
+.input 1 "print(\"Obviously doesn't halt\")" "while True:\n    print(\"Never ha" "def f():\n    yield 0\n    f()\n\nf"
+.input 32 "" "lts\")" "or _ in f(): pass"
+.input 49 eof eof eof
+read a
+beq a 112 answer1
+beq a 119 answer0
+answer0:
+out "False"
+halt
+answer1:
+out "True"
+halt

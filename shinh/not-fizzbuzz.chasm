@@ -1,0 +1,9 @@
+read unused eof eof
+out "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz0\nFizz1\n1FizzBuzz\n13\nFizz4\nBuzzFizz\n16\nFizzBuzz\n1Fizz\n"
+out "19\nFizzBuzz0\n2Fizz\n2Buzz\nFizz3\n2Fizz\nBuzz5\nFizz6\n2FizzBuzz\n28\nFizz9\nBuzzFizz\n31\nFizzBuzz"
+out "\n3Fizz\n34\nFizzBuzz5\n3Fizz\n3Buzz\nFizz8\n3Fizz\nBuzz0\nFizz1\n4FizzBuzz\n43\nFizz4\nBuzzFizz\n46\nF"
+out "izzBuzz\n4Fizz\n49\nFizzBuzz0\n5Fizz\n5Buzz\nFizz3\n5Fizz\nBuzz5\nFizz6\n5FizzBuzz\n58\nFizz9\nBuzzFi"
+out "zz\n61\nFizzBuzz\n6Fizz\n64\nFizzBuzz5\n6Fizz\n6Buzz\nFizz8\n6Fizz\nBuzz0\nFizz1\n7FizzBuzz\n73\nFizz4"
+out "\nBuzzFizz\n76\nFizzBuzz\n7Fizz\n79\nFizzBuzz0\n8Fizz\n8Buzz\nFizz3\n8Fizz\nBuzz5\nFizz6\n8FizzBuzz\n8"
+out "8\nFizz9\nBuzzFizz\n91\nFizzBuzz\n9Fizz\n94\nFizzBuzz5\n9Fizz\n9Buzz\nFizz8\n9Fizz\nBuzz0Fizz"
+halt

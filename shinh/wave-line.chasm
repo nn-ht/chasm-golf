@@ -1,0 +1,40 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "1234567890qwertyuiopasdfghjklzxcvbnm\n" "99 shinichiroes of hamaji on the wall, 99 shinichiroes of ha" "314159265358979323846264338327950288419716939937510582097494"
+.input 61 "" "maji.\n" "459230781640628620899862803482534211706798214808651328230664"
+.input 121 "" "" "709384460955058223172535940812848111745028410270193852110555"
+.input 181 "" "" "964462294895493038196\n"
+.input 203 eof eof eof
+read x
+beq x 49 result0
+beq x 57 result1
+out "            9 9   8 6 6\n     9 6   8 7 3 3 4 2 4  8   9   88\n3 4 5 2 5 5     2       33 "
+out "3 7 5 2  4 9   9 99 7\n 1 1     3                  2   0    1 7 6 3  3 5   8             "
+out " 8 6\n                                        1        1 5 2 9      9 3 7 1 4 6 8        "
+out "                 9\n                                                  0   0 7 9  5 2 0   "
+out "  0 2 6   99       8 5 4      7 8   8 8                                                 "
+out "    8       9 8\n                                                         4 44           "
+out "    2 8  8     4 2 3 2  7 6   2 4 0 6                                   9     8 8   7 5 "
+out "2 4   7 1 3 5\n                                                                          "
+out "   0    6 8 3       11 0     1     5 3 8 3 66 7 9 8  6 9    8  3 7 5 5 4 8 2 4 111 4 0  "
+out " 1 2 0     2      9         9\n                                                          "
+out "                         2 0                        1 2 2 0  4 0 3 44 0 55 5 22 1 2 3   "
+out "0 1               0         11 555 6  6  9 8 5 9   8 9\n                                 "
+out "                                                                                        "
+out "           0                                           0     44 22 4   4 3 3 1 6\n       "
+out "                                                                                        "
+out "                                                                                        "
+out "            0"
+halt
+result0:
+out "                             z\n                            l x v n\n                     "
+out "      k   c b m\n                          j\n                         h\n                 "
+out "       g\n               y   p s f\n              t u o a d\n           w r   i\n        9 q"
+out " e\n       8 0\n      7\n     6\n    5\n   4\n  3\n 2\n1"
+halt
+result1:
+out "           r\n      n   i o s o\n99 s i i h   e   f h m j\n    h   c           a a i o\n    "
+out "                       n t\n                              h                   r\n         "
+out "                      e w ll        n   i o s o\n                                  a  , 9"
+out "9 s i i h   e   f h m j\n                                           h   c           a a i"
+out "\n                                                                ."
+halt

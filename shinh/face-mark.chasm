@@ -1,0 +1,27 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "^'\n-_\n" "QCDG\n,.ec\n" "+-*;~=\n|LuAx\n"
+.input 14 eof eof eof
+read x
+beq x 94 result0
+beq x 81 result1
+out "(+|+)(+|-)(+|*)(+|;)(+|~)(+|=)\n(-|+)(-|-)(-|*)(-|;)(-|~)(-|=)\n(*|+)(*|-)(*|*)(*|;)(*|~)("
+out "*|=)\n(;|+)(;|-)(;|*)(;|;)(;|~)(;|=)\n(~|+)(~|-)(~|*)(~|;)(~|~)(~|=)\n(=|+)(=|-)(=|*)(=|;)("
+out "=|~)(=|=)\n(+L+)(+L-)(+L*)(+L;)(+L~)(+L=)\n(-L+)(-L-)(-L*)(-L;)(-L~)(-L=)\n(*L+)(*L-)(*L*)("
+out "*L;)(*L~)(*L=)\n(;L+)(;L-)(;L*)(;L;)(;L~)(;L=)\n(~L+)(~L-)(~L*)(~L;)(~L~)(~L=)\n(=L+)(=L-)("
+out "=L*)(=L;)(=L~)(=L=)\n(+u+)(+u-)(+u*)(+u;)(+u~)(+u=)\n(-u+)(-u-)(-u*)(-u;)(-u~)(-u=)\n(*u+)("
+out "*u-)(*u*)(*u;)(*u~)(*u=)\n(;u+)(;u-)(;u*)(;u;)(;u~)(;u=)\n(~u+)(~u-)(~u*)(~u;)(~u~)(~u=)\n("
+out "=u+)(=u-)(=u*)(=u;)(=u~)(=u=)\n(+A+)(+A-)(+A*)(+A;)(+A~)(+A=)\n(-A+)(-A-)(-A*)(-A;)(-A~)(-"
+out "A=)\n(*A+)(*A-)(*A*)(*A;)(*A~)(*A=)\n(;A+)(;A-)(;A*)(;A;)(;A~)(;A=)\n(~A+)(~A-)(~A*)(~A;)(~"
+out "A~)(~A=)\n(=A+)(=A-)(=A*)(=A;)(=A~)(=A=)\n(+x+)(+x-)(+x*)(+x;)(+x~)(+x=)\n(-x+)(-x-)(-x*)(-"
+out "x;)(-x~)(-x=)\n(*x+)(*x-)(*x*)(*x;)(*x~)(*x=)\n(;x+)(;x-)(;x*)(;x;)(;x~)(;x=)\n(~x+)(~x-)(~"
+out "x*)(~x;)(~x~)(~x=)\n(=x+)(=x-)(=x*)(=x;)(=x~)(=x=)"
+halt
+result0:
+out "(^-^)(^-')\n('-^)('-')\n(^_^)(^_')\n('_^)('_')"
+halt
+result1:
+out "(Q,Q)(Q,C)(Q,D)(Q,G)\n(C,Q)(C,C)(C,D)(C,G)\n(D,Q)(D,C)(D,D)(D,G)\n(G,Q)(G,C)(G,D)(G,G)\n(Q.Q"
+out ")(Q.C)(Q.D)(Q.G)\n(C.Q)(C.C)(C.D)(C.G)\n(D.Q)(D.C)(D.D)(D.G)\n(G.Q)(G.C)(G.D)(G.G)\n(QeQ)(Qe"
+out "C)(QeD)(QeG)\n(CeQ)(CeC)(CeD)(CeG)\n(DeQ)(DeC)(DeD)(DeG)\n(GeQ)(GeC)(GeD)(GeG)\n(QcQ)(QcC)(Q"
+out "cD)(QcG)\n(CcQ)(CcC)(CcD)(CcG)\n(DcQ)(DcC)(DcD)(DcG)\n(GcQ)(GcC)(GcD)(GcG)"
+halt

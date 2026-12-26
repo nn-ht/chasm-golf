@@ -1,0 +1,10 @@
+.input 1 "28\n87\n69\n91\n0x59\n0x17\n0x1\nwasp\n0x7\noctopus\n4\nfly\n5\n27\n0x5b\ns"
+.input 61 "hark\nmosquito\n51\n82\n74\nstork\n0x23\npigeon\n23\n0x60\nhyena\n62\n0x"
+.input 121 "4a\n0x1a\ncub\nowl\n20\nquelea\nlemur\nlocust\npenguin\ndragonfly\nlla"
+.input 181 "ma\n46\n44\n65\n13\npeafowl\n22\n38\n48\nalpaca\nfinch\nsquid\n0x51\n"
+.input 237 eof
+out "2800\n8700\n6900\n9100\n23010\n6114\n482\nwaspe2\n2018\noctopuse2\n400\nflye2\n500\n2700\n23522\nsharke"
+out "2\nmosquitoe2\n5100\n8200\n7400\nstorke2\n9186\npigeone2\n2300\n24802\nhyenae2\n6200\n19170\n6882\n8\no"
+out "wle2\n2000\nqueleae2\nlemure2\nlocuste2\npenguine2\ndragonflye2\nllamae2\n4600\n4400\n6500\n1300\npe"
+out "afowle2\n2200\n3800\n4800\nalpacae2\nfinche2\nsquide2\n20962"
+halt

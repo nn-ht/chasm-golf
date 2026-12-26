@@ -1,0 +1,9 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "abhor\nabort\nadept\nadopt\naside\nbegin\nbelow\ncarol\nchart\nchimp\n"
+.input 61 "chins\nchips\ncourt\ndeity\ndemos\ndirty\nempty\nfilms\nfirst\nflops\n"
+.input 121 "forty\nghost\nglory\nidyls\nimbue\nkicks\nknave\nknown\nlipid\nmeant\n"
+.input 181 "scrap\nyowls"
+.input 192 eof
+out "abhor\nabort\nadept\nadopt\nbegin\nbelow\nchimp\nchins\nchips\ndeity\ndemos\ndirty\nempty\nfilms\nfirs"
+out "t\nflops\nforty\nghost\nglory"
+halt

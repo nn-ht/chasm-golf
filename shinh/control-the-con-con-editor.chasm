@@ -1,0 +1,14 @@
+.input 1 "new yes.wart\nclin 1 Yes! Finally you got a war" "open yes.wart\nsas no.wang\nUnknown command\nquit"
+.input 47 "t on your face!!!\nsave\nnew asdfasdf adsfasdf\nquit" ""
+.input 96 eof eof
+read a
+beq a 110 answer1
+answer0:
+out "File 'yes.wart' ready\n'yes.wart' saved as 'no.wang'\nUnknown command for 'Unknown command"
+out "'\nThank you for using the con-con editor"
+halt
+answer1:
+out "New file 'yes.wart' created\nLine 1 changed into 'Yes! Finally you got a wart on your fac"
+out "e!!!'\n'yes.wart' saved\nIllegal parameters for 'new asdfasdf adsfasdf'\nThank you for usin"
+out "g the con-con editor"
+halt

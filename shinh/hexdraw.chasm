@@ -1,0 +1,12 @@
+.input 1 "5965c90638962d8a275415" "aaaaae9416ba505ada55a7"
+.input 23 "" "5a5a5c5aa535a5a5da55a7a505ae9416baaaaa"
+.input 61 eof eof
+read a
+beq a 53 answer1
+answer0:
+out "##########\n##..  ..##\n##..  ..##\n.##....##.\n..##..##..\n ..####.. \n..##..##..\n.##....##.\n"
+out "##..  ..##\n##..  ..##\n##########"
+halt
+answer1:
+out "..#..#..\n #.  .# \n# #..# #\n.# ## #.\n...  ..."
+halt

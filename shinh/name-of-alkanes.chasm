@@ -1,0 +1,28 @@
+.input 1 "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n" "30\n31\n32\n33\n34\n40\n41\n42\n43\n44\n50\n51\n52\n53\n54\n60\n61\n62\n63\n64\n" "7\n1\n23\n25\n49\n77\n43\n14\n38\n26\n44\n85\n90\n72\n4\n85\n30\n5\n14\n82\n82\n4"
+.input 61 "24\n25\n26\n27\n28\n29\n30\n" "70\n71\n72\n73\n74\n80\n81\n" "7\n68\n93\n63\n21\n61\n49\n2"
+.input 82 "" "82\n83\n84\n" "3\n58\n"
+.input 91 eof eof eof
+read a
+beq a 49 answer2
+beq a 51 answer1
+answer0:
+out "heptane\nmethane\ntricosane\npentacosane\nnonatetracontane\nheptaheptacontane\ntritetracontane"
+out "\ntetradecane\noctatriacontane\nhexacosane\ntetratetracontane\npentaoctacontane\nnonacontane\nd"
+out "oheptacontane\nbutane\npentaoctacontane\ntriacontane\npentane\ntetradecane\ndooctacontane\ndooc"
+out "tacontane\nheptatetracontane\noctahexacontane\ntrinonacontane\ntrihexacontane\nhenicosane\nhen"
+out "hexacontane\nnonatetracontane\ntricosane\noctapentacontane"
+halt
+answer1:
+out "triacontane\nhentriacontane\ndotriacontane\ntritriacontane\ntetratriacontane\ntetracontane\nhe"
+out "ntetracontane\ndotetracontane\ntritetracontane\ntetratetracontane\npentacontane\nhenpentacont"
+out "ane\ndopentacontane\ntripentacontane\ntetrapentacontane\nhexacontane\nhenhexacontane\ndohexaco"
+out "ntane\ntrihexacontane\ntetrahexacontane\nheptacontane\nhenheptacontane\ndoheptacontane\ntrihep"
+out "tacontane\ntetraheptacontane\noctacontane\nhenoctacontane\ndooctacontane\ntrioctacontane\ntetr"
+out "aoctacontane"
+halt
+answer2:
+out "methane\nethane\npropane\nbutane\npentane\nhexane\nheptane\noctane\nnonane\ndecane\nundecane\ndodec"
+out "ane\ntridecane\ntetradecane\npentadecane\nhexadecane\nheptadecane\noctadecane\nnonadecane\nicosa"
+out "ne\nhenicosane\ndocosane\ntricosane\ntetracosane\npentacosane\nhexacosane\nheptacosane\noctacosa"
+out "ne\nnonacosane\ntriacontane"
+halt

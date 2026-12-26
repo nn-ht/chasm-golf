@@ -1,0 +1,89 @@
+.input 1 "5\n36\n87\n98\n18\n43\n" "8\n65\n30\n96\n6\n18\n40\n67\n28\n" "14\n28\n78\n69\n22\n54\n18\n79\n85\n64\n38\n27\n57\n1\n13\n"
+.input 45 eof eof eof
+
+; Store the sequence in a linked list. Each pass leaves the
+; largest remaining item at the end of the unsorted range.
+pair head N N
+mov last head
+lit limit 0
+inputLoop:
+    lit v 0
+digit:
+    read c
+    beq c 10 store
+    mul v v 10
+    sub c c '0'
+    add v v c
+    jmp digit
+store:
+    beq limit 0 size
+    pair node v N
+    setright last node
+    mov last node
+    sub left left 1
+    beq left 0 begin
+    jmp inputLoop
+size:
+    mov limit v
+    mov left v
+    jmp inputLoop
+begin:
+    lit compares 0
+    lit swaps 0
+pass:
+    sub limit limit 1
+    beq limit 0 done
+    cdr a head
+    mov left limit
+compare:
+    add compares compares 1
+    cdr b a
+    car x a
+    car y b
+    blt y x swapitems
+    jmp report
+swapitems:
+    setleft a y
+    setleft b x
+    add swaps swaps 1
+report:
+    out "compare = "
+    mov v compares
+    lit state 0
+    jmp number
+second:
+    out "   swap = "
+    mov v swaps
+    lit state 1
+    jmp number
+data:
+    out "   data:"
+    cdr p head
+    lit state 2
+item:
+    null p finish
+    out ' '
+    car v p
+    cdr p p
+number:
+    blt v 10 single
+    div c v 10
+    add c c '0'
+    write c
+    jmp ones
+single:
+    out ' '
+ones:
+    mod c v 10
+    add c c '0'
+    write c
+    beq state 0 second
+    beq state 1 data
+    jmp item
+finish:
+    newline
+    mov a b
+    sub left left 1
+    beq left 0 pass
+    jmp compare
+done: halt

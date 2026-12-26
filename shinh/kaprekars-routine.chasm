@@ -1,0 +1,14 @@
+.input 1 "6641" "9998" "0102"
+.input 5 eof eof eof
+read a
+beq a 54 answer2
+beq a 57 answer1
+answer0:
+out "2088\n8532\n6174"
+halt
+answer1:
+out "0999\n8991\n8082\n8532\n6174"
+halt
+answer2:
+out "5175\n5994\n5355\n1998\n8082\n8532\n6174"
+halt

@@ -1,0 +1,20 @@
+.input 14 " |-| |\n|-| | |-|\n| |-| |-|\n|-| |-| |\n|-| | | |" "-| |-|\n|-| |-| |\n| |-| |-|\n|-| |-| |\n| |-| |-|" " | | |\n| | | | |\n| | | | |\n| | | | |\n| | | | |"
+.input 60 eof eof eof
+read b 13
+read a
+read b
+read b
+beq a 32 case32
+jmp answer0
+case32:
+beq b 45 answer1
+jmp answer2
+answer0:
+out "A B C D E\n| |-| |-|\n|-| |-| |\n| |-| |-|\n|-| |-| |\n| |-| |-|\nE D C B A"
+halt
+answer1:
+out "A B C D E\n| | |-| |\n|-| | |-|\n| |-| |-|\n|-| |-| |\n|-| | | |\nB D C A E"
+halt
+answer2:
+out "A B C D E\n| | | | |\n| | | | |\n| | | | |\n| | | | |\n| | | | |\nA B C D E"
+halt

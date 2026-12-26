@@ -1,0 +1,83 @@
+.input 1 eof
+; !n = n !(n-1) + (-1)^n.
+out "1"
+lit zero 0
+lit one 1
+pair digits one N
+lit n 1
+number:
+    mov p digits
+    lit carry 0
+multiply:
+    car a p
+    ; Split large multipliers by decimal place.
+    div a1 n 10
+    mod a2 n 10
+    mul d a a2
+    add d d carry
+    div carry d 10
+    mul x a a1
+    add carry carry x
+    mod d d 10
+    setleft p d
+    mov tail p
+    cdr p p
+    null p extend
+    jmp multiply
+extend:
+    beq carry 0 adjust
+    mod d carry 10
+    div carry carry 10
+    pair node d N
+    setright tail node
+    mov tail node
+    jmp extend
+adjust:
+    mod t n 2
+    mul t t 2
+    sub carry 1 t
+    mov p digits
+add:
+    car d p
+    add d d carry
+    lit carry 1
+    beq d 255 borrow
+    blt d 10 save
+    lit d 0
+    jmp next
+borrow:
+    lit d 9
+    lit carry 255
+next:
+    setleft p d
+    mov tail p
+    cdr p p
+    null p grow
+    jmp add
+grow:
+    pair p zero N
+    setright tail p
+    jmp add
+save:
+    setleft p d
+    mov p digits
+    mov stack N
+reverse:
+    car d p
+    pair stack d stack
+    cdr p p
+    null p start
+    jmp reverse
+start:
+    newline
+print:
+    car d stack
+    add d d '0'
+    write d
+    cdr stack stack
+    null stack more
+    jmp print
+more:
+    add n n 1
+    blt n 51 number
+    halt

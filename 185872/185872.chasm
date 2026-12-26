@@ -1,0 +1,10 @@
+read c 4
+out "Hi "
+loop:
+    read c
+    beq c eof suffix
+    write c
+    jmp loop
+suffix:
+out ", I'm Malbolge!"
+    halt

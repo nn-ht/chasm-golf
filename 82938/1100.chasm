@@ -1,0 +1,14 @@
+input right
+input left_true
+out "1"
+halt
+left_true:
+out "1"
+halt
+right:
+input both
+out "0"
+halt
+both:
+out "0"
+halt

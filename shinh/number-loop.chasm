@@ -1,0 +1,34 @@
+.input 1 "6" "9" "10"
+.input 3 eof eof eof
+lit size 0
+parse:
+    read c
+    beq c eof start
+    beq c 10 start
+    mul size size 10
+    sub c c '0'
+    add size size c
+    jmp parse
+start:
+    lit row 1
+newrow:
+    lit col 1
+cell:
+    blt col 10 units
+    div d col 10
+    add d d '0'
+    write d
+units:
+    mod d col 10
+    add d d '0'
+    write d
+    beq col row eol
+    out " "
+    add col col 1
+    jmp cell
+eol:
+    beq row size end
+    newline
+    add row row 1
+    jmp newrow
+end: halt

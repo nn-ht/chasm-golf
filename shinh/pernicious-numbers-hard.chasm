@@ -1,0 +1,372 @@
+; Count in binary and decimal together. A carry through k low
+; ones changes the population count by 1 - k. Print on prime weights.
+jmp step
+show:
+bump seen3 hidden3
+flip seen3
+flip emit3
+bump d3b0 zero3_0
+flip b0
+zero3_0: flip d3b0
+bump d3b1 zero3_1
+flip b1
+zero3_1: flip d3b1
+bump d3b2 zero3_2
+flip b2
+zero3_2: flip d3b2
+bump d3b3 zero3_3
+flip b3
+zero3_3: flip d3b3
+jmp print
+hidden3: flip seen3
+next3:
+bump seen2 hidden2
+flip seen2
+flip emit2
+bump d2b0 zero2_0
+flip b0
+zero2_0: flip d2b0
+bump d2b1 zero2_1
+flip b1
+zero2_1: flip d2b1
+bump d2b2 zero2_2
+flip b2
+zero2_2: flip d2b2
+bump d2b3 zero2_3
+flip b3
+zero2_3: flip d2b3
+jmp print
+hidden2: flip seen2
+next2:
+bump seen1 hidden1
+flip seen1
+flip emit1
+bump d1b0 zero1_0
+flip b0
+zero1_0: flip d1b0
+bump d1b1 zero1_1
+flip b1
+zero1_1: flip d1b1
+bump d1b2 zero1_2
+flip b2
+zero1_2: flip d1b2
+bump d1b3 zero1_3
+flip b3
+zero1_3: flip d1b3
+jmp print
+hidden1: flip seen1
+next1:
+bump d0b0 zero0_0
+flip b0
+zero0_0: flip d0b0
+bump d0b1 zero0_1
+flip b1
+zero0_1: flip d0b1
+bump d0b2 zero0_2
+flip b2
+zero0_2: flip d0b2
+bump d0b3 zero0_3
+flip b3
+zero0_3: flip d0b3
+print:
+bump b3 is8
+bump b0 is9
+out '9'
+jmp digit
+is9: flip b0
+out '8'
+jmp digit
+is8: flip b3
+bump b2 is4
+bump b1 is6
+bump b0 is7
+out '7'
+jmp digit
+is7: flip b0
+out '6'
+jmp digit
+is6: flip b1
+bump b0 is5
+out '5'
+jmp digit
+is5: flip b0
+out '4'
+jmp digit
+is4: flip b2
+bump b1 is2
+bump b0 is3
+out '3'
+jmp digit
+is3: flip b0
+out '2'
+jmp digit
+is2: flip b1
+bump b0 is1
+out '1'
+jmp digit
+is1: flip b0
+out '0'
+digit:
+bump emit3 inactive3
+jmp next3
+inactive3: flip emit3
+bump emit2 inactive2
+jmp next2
+inactive2: flip emit2
+bump emit1 inactive1
+jmp next1
+inactive1: flip emit1
+out "\n"
+step:
+bump d0b0 update
+jbit d0b3 carry0
+bump d0b1 update
+bump d0b2 update
+bump d0b3 update
+carry0:
+flip d0b3
+jbit seen1 inc1
+flip seen1
+inc1:
+bump d1b0 update
+jbit d1b3 carry1
+bump d1b1 update
+bump d1b2 update
+bump d1b3 update
+carry1:
+flip d1b3
+jbit seen2 inc2
+flip seen2
+inc2:
+bump d2b0 update
+jbit d2b3 carry2
+bump d2b1 update
+bump d2b2 update
+bump d2b3 update
+carry2:
+flip d2b3
+jbit seen3 inc3
+flip seen3
+inc3:
+bump d3b0 update
+jbit d3b3 carry3
+bump d3b1 update
+bump d3b2 update
+bump d3b3 update
+carry3:
+flip d3b3
+out "10000"
+halt
+update:
+bump x0 plus
+bump x1 test
+bump x2 minus1
+bump x3 minus2
+bump x4 minus3
+bump x5 minus4
+bump x6 minus5
+bump x7 minus6
+bump x8 minus7
+bump x9 minus8
+bump x10 minus9
+bump x11 minus10
+bump x12 minus11
+bump x13 minus12
+halt
+plus:
+bump p0 test
+bump p1 test
+bump p2 test
+bump p3 test
+jmp test
+minus12:
+bump p0 borrow12_0
+jmp minus11
+borrow12_0:
+bump p1 borrow12_1
+jmp minus11
+borrow12_1:
+bump p2 borrow12_2
+jmp minus11
+borrow12_2:
+bump p3 borrow12_3
+jmp minus11
+borrow12_3:
+minus11:
+bump p0 borrow11_0
+jmp minus10
+borrow11_0:
+bump p1 borrow11_1
+jmp minus10
+borrow11_1:
+bump p2 borrow11_2
+jmp minus10
+borrow11_2:
+bump p3 borrow11_3
+jmp minus10
+borrow11_3:
+minus10:
+bump p0 borrow10_0
+jmp minus9
+borrow10_0:
+bump p1 borrow10_1
+jmp minus9
+borrow10_1:
+bump p2 borrow10_2
+jmp minus9
+borrow10_2:
+bump p3 borrow10_3
+jmp minus9
+borrow10_3:
+minus9:
+bump p0 borrow9_0
+jmp minus8
+borrow9_0:
+bump p1 borrow9_1
+jmp minus8
+borrow9_1:
+bump p2 borrow9_2
+jmp minus8
+borrow9_2:
+bump p3 borrow9_3
+jmp minus8
+borrow9_3:
+minus8:
+bump p0 borrow8_0
+jmp minus7
+borrow8_0:
+bump p1 borrow8_1
+jmp minus7
+borrow8_1:
+bump p2 borrow8_2
+jmp minus7
+borrow8_2:
+bump p3 borrow8_3
+jmp minus7
+borrow8_3:
+minus7:
+bump p0 borrow7_0
+jmp minus6
+borrow7_0:
+bump p1 borrow7_1
+jmp minus6
+borrow7_1:
+bump p2 borrow7_2
+jmp minus6
+borrow7_2:
+bump p3 borrow7_3
+jmp minus6
+borrow7_3:
+minus6:
+bump p0 borrow6_0
+jmp minus5
+borrow6_0:
+bump p1 borrow6_1
+jmp minus5
+borrow6_1:
+bump p2 borrow6_2
+jmp minus5
+borrow6_2:
+bump p3 borrow6_3
+jmp minus5
+borrow6_3:
+minus5:
+bump p0 borrow5_0
+jmp minus4
+borrow5_0:
+bump p1 borrow5_1
+jmp minus4
+borrow5_1:
+bump p2 borrow5_2
+jmp minus4
+borrow5_2:
+bump p3 borrow5_3
+jmp minus4
+borrow5_3:
+minus4:
+bump p0 borrow4_0
+jmp minus3
+borrow4_0:
+bump p1 borrow4_1
+jmp minus3
+borrow4_1:
+bump p2 borrow4_2
+jmp minus3
+borrow4_2:
+bump p3 borrow4_3
+jmp minus3
+borrow4_3:
+minus3:
+bump p0 borrow3_0
+jmp minus2
+borrow3_0:
+bump p1 borrow3_1
+jmp minus2
+borrow3_1:
+bump p2 borrow3_2
+jmp minus2
+borrow3_2:
+bump p3 borrow3_3
+jmp minus2
+borrow3_3:
+minus2:
+bump p0 borrow2_0
+jmp minus1
+borrow2_0:
+bump p1 borrow2_1
+jmp minus1
+borrow2_1:
+bump p2 borrow2_2
+jmp minus1
+borrow2_2:
+bump p3 borrow2_3
+jmp minus1
+borrow2_3:
+minus1:
+bump p0 borrow1_0
+jmp test
+borrow1_0:
+bump p1 borrow1_1
+jmp test
+borrow1_1:
+bump p2 borrow1_2
+jmp test
+borrow1_2:
+bump p3 borrow1_3
+jmp test
+borrow1_3:
+test:
+jbit p3 prime3_0
+jbit p2 prime2_0
+jbit p1 prime1_0
+jmp step
+prime1_0:
+jmp show
+prime2_0:
+jbit p1 prime1_4
+jbit p0 prime0_4
+jmp step
+prime0_4:
+jmp show
+prime1_4:
+jbit p0 prime0_6
+jmp step
+prime0_6:
+jmp show
+prime3_0:
+jbit p2 prime2_8
+jbit p1 prime1_8
+jmp step
+prime1_8:
+jbit p0 prime0_10
+jmp step
+prime0_10:
+jmp show
+prime2_8:
+jbit p1 prime1_12
+jbit p0 prime0_12
+jmp step
+prime0_12:
+jmp show
+prime1_12:
+jmp step

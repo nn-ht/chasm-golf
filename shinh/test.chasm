@@ -1,0 +1,5 @@
+; Published examples. Each column gives one allowed input.
+.input 1 "test"
+.input 5 eof
+out "test"
+halt

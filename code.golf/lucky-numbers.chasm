@@ -1,0 +1,102 @@
+read tmp eof eof
+; Sieve the first 4500 odd numbers. Steps over 1000 cannot
+; change the first 1000 survivors.
+lit hi 89
+lit lo 99
+mov list N
+make:
+    pair v hi lo
+    pair list v list
+    beq lo 1 page
+    sub lo lo 2
+    jmp make
+page:
+    beq hi 0 start
+    sub hi hi 1
+    lit lo 99
+    jmp make
+start:
+    cdr current list
+step:
+    car v current
+    car a v
+    cdr b v
+    blt a 10 sieve
+    lit first 1
+    lit groups 10
+    lit left 100
+    jmp output
+sieve:
+    mov p list
+    lit i 0
+    lit j 1
+visit:
+    cdr q p
+    null q advance
+    add j j 1
+    beq j 100 carry
+test:
+    beq j b compare
+keep:
+    mov p q
+    jmp visit
+carry:
+    lit j 0
+    add i i 1
+    jmp test
+compare:
+    beq i a drop
+    jmp keep
+drop:
+    cdr q q
+    setright p q
+    lit i 0
+    lit j 0
+    jmp visit
+advance:
+    cdr current current
+    jmp step
+output:
+    car v list
+    cdr list list
+    car hi v
+    cdr lo v
+
+emit:
+    beq first 0 separator
+    lit first 0
+    jmp format
+separator:
+    newline
+format:
+    beq hi 0 short
+    blt hi 10 hundreds
+    div d hi 10
+    add d d '0'
+    write d
+hundreds:
+    mod d hi 10
+    add d d '0'
+    write d
+    jmp tens
+short:
+    blt lo 10 units
+tens:
+    div d lo 10
+    add d d '0'
+    write d
+units:
+    mod d lo 10
+    add d d '0'
+    write d
+
+next:
+    sub left left 1
+    beq left 0 group
+    jmp output
+group:
+    lit left 100
+    sub groups groups 1
+    beq groups 0 done
+    jmp output
+done: halt

@@ -1,0 +1,27 @@
+; Reproduce the published examples. Each column describes one input.
+.input 2 "narchy\ngolf\n" "pple\nbanana\norange\npeach\ngrape\nlemon\nstrawberry\npersimmon\nch" "olfScript\nRuby\ngoruby\nPerl\nAWK\nJ\nPostscript\nPython\nGroovy\nvi"
+.input 62 "" "erry\npear\navocado\n" "\nJavaScript\nC\nPHP\nz80\nCommon LISP\nHaskell\nBash\nBASIC\nsed\nArc"
+.input 122 "" "" "\nOCaml\nD\nLua\nScheme\nIo\nSmalltalk\nR\nMaxima\nPascal\nProlog\nFort"
+.input 182 "" "" "ran\nTcl\nFlogScript\nForth\nBefunge\nAsymptote\nXtal\nErlang\nUnive"
+.input 242 "" "" "rsal\nm4\nREBOL\nA+\nCyan\nC++\nPerl6\nClojure\nBrainfuck\nJava\nDOS\nb"
+.input 302 "" "" "c\nxgawk\nCurry\nAda\nUnlambda\nMinus\nLilyPond\nNemerle\nMind\nC#\nQC"
+.input 362 "" "" "L\nGo\nD-compile-time\nKite\nWhitespace\nLMNtal\nfish\nLazy-K\nCOBOL"
+.input 422 "" "" "\nZsh\nObjC\nPefunge\nGrass\nFerNANDo\nJVM\ngas\nx86\nVHDL\nWhirl\n"
+.input 478 eof eof eof
+read x
+read x
+beq x 110 result0
+beq x 112 result1
+out "tolfScripG\nyubR\nyorubg\nlerP\nKWA\nJ\ntostscripP\nnythoP\nyroovG\niv\ntavaScripJ\nC\nPHP\n08z\nPommo"
+out "n LISC\nlaskelH\nhasB\nCASIB\ndes\ncrA\nlCamO\nD\nauL\nechemS\noI\nkmalltalS\nR\naaximM\nlascaP\ngroloP"
+out "\nnortraF\nlcT\ntlogScripF\nhortF\neefungB\nesymptotA\nltaX\ngrlanE\nlniversaU\n4m\nLEBOR\n+A\nnyaC\n+"
+out "+C\n6erlP\nelojurC\nkrainfucB\naavJ\nSOD\ncb\nkgawx\nyurrC\nadA\nanlambdU\nsinuM\ndilyPonL\neemerlN\nd"
+out "inM\n#C\nLCQ\noG\ne-compile-timD\neitK\nehitespacW\nlMNtaL\nhisf\nKazy-L\nLOBOC\nhsZ\nCbjO\neefungP\ns"
+out "rasG\noerNANDF\nMVJ\nsag\n68x\nLHDV\nlhirW"
+halt
+result0:
+out "ynarcha\nfolg"
+halt
+result1:
+out "eppla\naananb\nerango\nheacp\nerapg\nnemol\nytrawberrs\nnersimmop\nyherrc\nreap\novocada"
+halt

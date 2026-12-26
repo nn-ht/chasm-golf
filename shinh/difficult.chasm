@@ -1,0 +1,3 @@
+read unused eof eof
+out "\xc3\xbe~>\x1e\x0e\x06\x02"
+halt

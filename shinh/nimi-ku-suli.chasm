@@ -1,0 +1,10 @@
+read x eof eof
+out "a\nakesi\nala\nalasa\nale\nanpa\nante\nanu\nawen\ne\nen\nepiku\nesun\nijo\nike\nilo\ninsa\njaki\njan\njasim"
+out "a\njelo\njo\nkala\nkalama\nkama\nkasi\nken\nkepeken\nkijetesantakalu\nkili\nkin\nkipisi\nkiwen\nko\nkok"
+out "osila\nkon\nku\nkule\nkulupu\nkute\nla\nlanpan\nlape\nlaso\nlawa\nleko\nlen\nlete\nli\nlili\nlinja\nlipu\n"
+out "loje\nlon\nluka\nlukin\nlupa\nma\nmama\nmani\nmeli\nmeso\nmi\nmije\nmisikeke\nmoku\nmoli\nmonsi\nmonsuta"
+out "\nmu\nmun\nmusi\nmute\nn\nnamako\nnanpa\nnasa\nnasin\nnena\nni\nnimi\nnoka\no\noko\nolin\nona\nopen\npakala"
+out "\npali\npalisa\npan\npana\npi\npilin\npimeja\npini\npipi\npoka\npoki\npona\npu\nsama\nseli\nselo\nseme\nse"
+out "wi\nsijelo\nsike\nsin\nsina\nsinpin\nsitelen\nsoko\nsona\nsoweli\nsuli\nsuno\nsupa\nsuwi\ntan\ntaso\ntaw"
+out "a\ntelo\ntenpo\ntoki\ntomo\ntonsi\ntu\nunpa\nuta\nutala\nwalo\nwan\nwaso\nwawa\nweka\nwile"
+halt

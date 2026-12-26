@@ -1,0 +1,13 @@
+read x eof eof
+out "Five little ducks\nWent out one day\nOver the hill and far away\nMother duck said\n\"Quack, q"
+out "uack, quack, quack.\"\nBut only four little ducks came back.\n\nFour little ducks\nWent out o"
+out "ne day\nOver the hill and far away\nMother duck said\n\"Quack, quack, quack, quack.\"\nBut onl"
+out "y three little ducks came back.\n\nThree little ducks\nWent out one day\nOver the hill and f"
+out "ar away\nMother duck said\n\"Quack, quack, quack, quack.\"\nBut only two little ducks came ba"
+out "ck.\n\nTwo little ducks\nWent out one day\nOver the hill and far away\nMother duck said\n\"Quac"
+out "k, quack, quack, quack.\"\nBut only one little duck came back.\n\nOne little duck\nWent out o"
+out "ne day\nOver the hill and far away\nMother duck said\n\"Quack, quack, quack, quack.\"\nBut non"
+out "e of the five little ducks came back.\n\nSad mother duck\nWent out one day\nOver the hill an"
+out "d far away\nThe sad mother duck said\n\"Quack, quack, quack.\"\nAnd all of the five little du"
+out "cks came back."
+halt

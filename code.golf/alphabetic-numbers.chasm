@@ -1,0 +1,127 @@
+read ignored eof eof
+; The basic English number words in dictionary order.
+; Expand each multiple of ten with units and each single digit
+; with the hundred names that start with that digit.
+mov words N
+mov units N
+lit word 2
+pair words word words
+pair units word units
+lit word 20
+pair words word words
+lit word 12
+pair words word words
+lit word 3
+pair words word words
+pair units word units
+lit word 30
+pair words word words
+lit word 13
+pair words word words
+lit word 10
+pair words word words
+lit word 60
+pair words word words
+lit word 16
+pair words word words
+lit word 6
+pair words word words
+pair units word units
+lit word 70
+pair words word words
+lit word 17
+pair words word words
+lit word 7
+pair words word words
+pair units word units
+lit word 1
+pair words word words
+pair units word units
+lit word 90
+pair words word words
+lit word 19
+pair words word words
+lit word 9
+pair words word words
+pair units word units
+lit word 14
+pair words word words
+lit word 4
+pair words word words
+pair units word units
+lit word 40
+pair words word words
+lit word 5
+pair words word words
+pair units word units
+lit word 50
+pair words word words
+lit word 15
+pair words word words
+lit word 11
+pair words word words
+lit word 80
+pair words word words
+lit word 18
+pair words word words
+lit word 8
+pair words word words
+pair units word units
+mov row words
+lit high 0
+next:
+    car base row
+    mov rest units
+    mov low base
+print:
+    beq high 0 short
+    add d high '0'
+    write d
+    jmp tens
+short:
+    blt low 10 ones
+tens:
+    div d low 10
+    add d d '0'
+    write d
+ones:
+    mod d low 10
+    add d d '0'
+    write d
+    newline
+    blt base 20 leaf
+    null rest advance
+    car digit rest
+    cdr rest rest
+    add low base digit
+    jmp print
+leaf:
+    blt base 10 single
+    jmp advance
+single:
+    beq high 0 hundreds
+advance:
+    cdr row row
+    null row endRow
+    jmp next
+hundreds:
+    mov parent row
+    mov high base
+    add d high '0'
+    write d
+    out "00\n"
+    mov row words
+    jmp next
+endRow:
+    beq high 0 finish
+    beq high 1 thousand
+resume:
+    lit high 0
+    mov row parent
+    jmp advance
+thousand:
+    out "1000\n"
+    jmp resume
+finish:
+    out "0"
+    halt

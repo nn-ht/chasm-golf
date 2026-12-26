@@ -1,0 +1,239 @@
+.input 1 51 49 49
+.input 2 eof 55 48
+.input 3 eof eof 48
+.input 4 eof eof eof
+
+; Spell positive integers up to one hundred as ordinals and cardinals.
+lit n 0
+digit:
+    read c
+    beq c eof begin
+    mul n n 10
+    sub c c '0'
+    add n n c
+    jmp digit
+begin:
+    lit i 1
+line:
+    out "The "
+    lit ordinal 1
+number:
+    beq i 100 hundred
+    mov x i
+    blt i 20 units
+    mod x i 10
+    div t i 10
+    beq t 2 tens2
+    beq t 3 tens3
+    beq t 4 tens4
+    beq t 5 tens5
+    beq t 6 tens6
+    beq t 7 tens7
+    beq t 8 tens8
+    beq t 9 tens9
+tens2:
+    out "twent"
+    jmp suffix
+tens3:
+    out "thirt"
+    jmp suffix
+tens4:
+    out "fort"
+    jmp suffix
+tens5:
+    out "fift"
+    jmp suffix
+tens6:
+    out "sixt"
+    jmp suffix
+tens7:
+    out "sevent"
+    jmp suffix
+tens8:
+    out "eight"
+    jmp suffix
+tens9:
+    out "ninet"
+    jmp suffix
+
+suffix:
+    beq x 0 exact
+    out "y-"
+    jmp units
+exact:
+    beq ordinal 0 cardinal
+    out "ieth"
+    jmp end
+cardinal:
+    out 'y'
+    jmp end
+hundred:
+    out "one hundred"
+    beq ordinal 0 end
+    out "th"
+    jmp end
+units:
+    beq x 1 digit1
+    beq x 2 digit2
+    beq x 3 digit3
+    beq x 4 digit4
+    beq x 5 digit5
+    beq x 6 digit6
+    beq x 7 digit7
+    beq x 8 digit8
+    beq x 9 digit9
+    beq x 10 digit10
+    beq x 11 digit11
+    beq x 12 digit12
+    beq x 13 digit13
+    beq x 14 digit14
+    beq x 15 digit15
+    beq x 16 digit16
+    beq x 17 digit17
+    beq x 18 digit18
+    beq x 19 digit19
+digit1:
+    beq ordinal 0 word1
+    out "first"
+    jmp end
+word1:
+    out "one"
+    jmp end
+digit2:
+    beq ordinal 0 word2
+    out "second"
+    jmp end
+word2:
+    out "two"
+    jmp end
+digit3:
+    beq ordinal 0 word3
+    out "third"
+    jmp end
+word3:
+    out "three"
+    jmp end
+digit4:
+    beq ordinal 0 word4
+    out "fourth"
+    jmp end
+word4:
+    out "four"
+    jmp end
+digit5:
+    beq ordinal 0 word5
+    out "fifth"
+    jmp end
+word5:
+    out "five"
+    jmp end
+digit6:
+    beq ordinal 0 word6
+    out "sixth"
+    jmp end
+word6:
+    out "six"
+    jmp end
+digit7:
+    beq ordinal 0 word7
+    out "seventh"
+    jmp end
+word7:
+    out "seven"
+    jmp end
+digit8:
+    beq ordinal 0 word8
+    out "eighth"
+    jmp end
+word8:
+    out "eight"
+    jmp end
+digit9:
+    beq ordinal 0 word9
+    out "ninth"
+    jmp end
+word9:
+    out "nine"
+    jmp end
+digit10:
+    beq ordinal 0 word10
+    out "tenth"
+    jmp end
+word10:
+    out "ten"
+    jmp end
+digit11:
+    beq ordinal 0 word11
+    out "eleventh"
+    jmp end
+word11:
+    out "eleven"
+    jmp end
+digit12:
+    beq ordinal 0 word12
+    out "twelfth"
+    jmp end
+word12:
+    out "twelve"
+    jmp end
+digit13:
+    beq ordinal 0 word13
+    out "thirteenth"
+    jmp end
+word13:
+    out "thirteen"
+    jmp end
+digit14:
+    beq ordinal 0 word14
+    out "fourteenth"
+    jmp end
+word14:
+    out "fourteen"
+    jmp end
+digit15:
+    beq ordinal 0 word15
+    out "fifteenth"
+    jmp end
+word15:
+    out "fifteen"
+    jmp end
+digit16:
+    beq ordinal 0 word16
+    out "sixteenth"
+    jmp end
+word16:
+    out "sixteen"
+    jmp end
+digit17:
+    beq ordinal 0 word17
+    out "seventeenth"
+    jmp end
+word17:
+    out "seventeen"
+    jmp end
+digit18:
+    beq ordinal 0 word18
+    out "eighteenth"
+    jmp end
+word18:
+    out "eighteen"
+    jmp end
+digit19:
+    beq ordinal 0 word19
+    out "nineteenth"
+    jmp end
+word19:
+    out "nineteen"
+    jmp end
+
+end:
+    beq ordinal 0 next
+    out " positive integer is "
+    lit ordinal 0
+    jmp number
+next:
+    out ".\n"
+    beq i n done
+    add i i 1
+    jmp line
+done: halt

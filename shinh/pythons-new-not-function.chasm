@@ -1,0 +1,6 @@
+.input 1 "\xe0\xb6\x9e\n\xc7\xb0\n\xd1\xa8\nT\n0\n4"
+.input 16 eof
+out "chr(sum(range(ord(min(min(str(not())))))))\nchr(sum(range(ord(min(str(range(not())))))))\n"
+out "chr(sum(range(ord(str(sum(range(not())))))))\nchr(ord(min(min(min(min(str(not())))))))\nch"
+out "r(ord(min(min(str(sum(range(not())))))))\nchr(ord(min(str(ord(min(str(not())))))))"
+halt

@@ -1,0 +1,4 @@
+; Published examples. Each column gives one allowed input.
+.input 1 "18+2"
+out "20\n13\n10\n17\n18\n12\n25\n23\n32\n28\n12\n26\n10\n21\n24\n23\n20\n30\n13\n3\n0\n20\n\xcf\x80/2\n4\n34"
+halt

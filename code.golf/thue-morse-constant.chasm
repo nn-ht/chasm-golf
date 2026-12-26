@@ -1,0 +1,73 @@
+read tmp eof eof
+; The bit at position i is the parity of the population count of i.
+mov bits N
+lit hi 0
+page:
+    lit lo 0
+index:
+    mov x lo
+    mov y hi
+    lit sum 0
+parity:
+    mod a x 2
+    mod b y 2
+    add sum sum a
+    add sum sum b
+    div x x 2
+    div y y 2
+    beq x 0 upper
+    jmp parity
+upper:
+    beq y 0 save
+    jmp parity
+save:
+    mod value sum 2
+    pair bits value bits
+    add lo lo 1
+    beq lo 0 nextPage
+    jmp index
+nextPage:
+    add hi hi 1
+    blt hi 14 page
+
+; Horner's rule on the reversed bits. Keep 500 base-100 digits.
+mov digits N
+lit zero 0
+lit count 250
+allocate:
+    pair digits zero digits
+    pair digits zero digits
+    sub count count 1
+    beq count 0 fraction
+    jmp allocate
+fraction:
+    car carry bits
+    cdr bits bits
+    mov cur digits
+halve:
+    car a cur
+    mul carry carry 100
+    add a a carry
+    mod carry a 2
+    div a a 2
+    setleft cur a
+    cdr cur cur
+    null cur nextBit
+    jmp halve
+nextBit:
+    null bits print
+    jmp fraction
+print:
+    out "0."
+emit:
+    car a digits
+    div b a 10
+    mod a a 10
+    add b b '0'
+    add a a '0'
+    write b
+    write a
+    cdr digits digits
+    null digits done
+    jmp emit
+done: halt

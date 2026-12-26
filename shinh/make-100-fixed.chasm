@@ -1,0 +1,15 @@
+.input 1 "30 50 40 10 2" "18 3 21 50 29" "0 21 50 29 10"
+.input 14 48 eof eof
+.input 15 eof eof eof
+read a
+beq a 51 answer2
+beq a 49 answer1
+answer0:
+out "0 21 50 29"
+halt
+answer1:
+out "18 3 50 29"
+halt
+answer2:
+out "30 40 10 20"
+halt

@@ -1,0 +1,17 @@
+; Reproduce the published examples. Each column describes one input.
+.input 6 "" "\n" "00\n"
+.input 9 eof eof eof
+read x 6
+beq x eof result0
+beq x 10 result1
+out "1000000\n900000\n800000\n700000\n600000\n500000\n400000\n300000\n200000\n100000\n90000\n80000\n70000"
+out "\n60000\n50000\n40000\n30000\n20000\n10000\n9000\n8000\n7000\n6000\n5000\n4000\n3000\n2000\n1000\n900\n80"
+out "0\n700\n600\n500\n400\n300\n200\n100\n90\n80\n70\n60\n50\n40\n30\n20\n10\n9\n8\n7\n6\n5\n4\n3\n2\n1\n0"
+halt
+result0:
+out "10\n9\n8\n7\n6\n5\n4\n3\n2\n1\n0"
+halt
+result1:
+out "30000\n20000\n10000\n9000\n8000\n7000\n6000\n5000\n4000\n3000\n2000\n1000\n900\n800\n700\n600\n500\n400\n3"
+out "00\n200\n100\n90\n80\n70\n60\n50\n40\n30\n20\n10\n9\n8\n7\n6\n5\n4\n3\n2\n1\n0"
+halt

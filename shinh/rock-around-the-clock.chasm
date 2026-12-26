@@ -1,0 +1,8 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "One, two, three, four, Five, six, seven, eight, Nine, ten, e"
+.input 61 "leven, twelve\nWe're gonna rock around the clock tonight"
+.input 116 eof
+out "One, two, three o'clock, four o'clock, rock\nFive, six, seven o'clock, eight o'clock, roc"
+out "k\nNine, ten, eleven o'clock, twelve o'clock, rock\nWe're gonna rock around the clock toni"
+out "ght"
+halt

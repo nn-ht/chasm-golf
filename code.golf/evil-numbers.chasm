@@ -1,0 +1,29 @@
+read tmp eof eof
+lit n 0
+next:
+    mov v n
+    lit count 0
+bits:
+    mod bit v 2
+    add count count bit
+    div v v 2
+    beq v 0 test
+    jmp bits
+test:
+    mod count count 2
+    beq count 1 skip
+emit:
+    blt n 10 units
+    div digit n 10
+    add digit digit '0'
+    write digit
+units:
+    mod digit n 10
+    add digit digit '0'
+    write digit
+    beq n 48 done
+    newline
+skip:
+    add n n 1
+    jmp next
+done: halt

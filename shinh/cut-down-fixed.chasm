@@ -1,0 +1,18 @@
+.input 1 "isUpperCase\nfirstCodePoint\ngetSimpleName\nattributeChangeNoti"
+.input 61 "fication\nremoveNotificationListener\nsetInitialResultLogConfi"
+.input 121 "g\nqueueStateChangedNotification\ncancelSessionTask\ndelayBefor"
+.input 181 "eNext\napplyConfiguration\naudioSampleRat\nopenForReadingAndWri"
+.input 241 "ting\nobjectWithUniqueId\npauseCurrentAndResumeSelf\ndnsQueryPa"
+.input 301 "cketForHostName\nunionWithScreenRect\nsetDataWidthHeightCompon"
+.input 361 "entCount\ninstanceVariableNames\nvalueWithArguments\nreverseFin"
+.input 421 "dSeq\ncontainsAnyCaseSeq\nlastPathComponent\ninterpolateInPlace"
+.input 481 10
+.input 482 eof
+out "is upper case\nfirst code point\nget simple name\nattribute change notification\nremove noti"
+out "fication listener\nset initial result log config\nqueue state changed notification\ncancel "
+out "session task\ndelay before next\napply configuration\naudio sample rat\nopen for reading and"
+out " writing\nobject with unique id\npause current and resume self\ndns query packet for host n"
+out "ame\nunion with screen rect\nset data width height component count\ninstance variable names"
+out "\nvalue with arguments\nreverse find seq\ncontains any case seq\nlast path component\ninterpo"
+out "late in place"
+halt

@@ -1,0 +1,62 @@
+.input 1 "1 2\n" "3 3\n4 2\n5 9\n" "7171 489\n3145 147\n4213 30\n9963 5996\n5292 2689\n9584 8841\n3506"
+.input 61 "" "" " 3524\n8639 8851\n6096 1846\n9859 4094\n8902 4790\n3752 6553\n5640"
+.input 121 "" "" " 5050\n712 5354\n3603 7651\n9212 809\n1166 8753\n1550 3599\n9216 8"
+.input 181 "" "" "206\n2915 2380\n3488 7389\n2828 4413\n4289 3617\n799 4408\n2088 20"
+.input 241 "" "" "88\n7647 6626\n6800 5548\n8829 5483\n9419 2579\n1436 7556\n2643 46"
+.input 301 "" "" "48\n9554 9555\n1143 8945\n46 46\n7818 2201\n898 898\n409 9223\n4949"
+.input 361 "" "" " 4872\n2444 9557\n6560 4018\n974 3660\n7351 6336\n3376 3885\n4642 "
+.input 421 "" "" "5486\n6978 9128\n2706 8748\n5254 1733\n899 9703\n218 218\n2256 336"
+.input 481 "" "" "3\n2553 5509\n3419 3463\n5772 3002\n1056 6097\n3171 6543\n149 7091"
+.input 541 "" "" "\n7285 2961\n6405 9334\n6256 3242\n8514 1810\n823 8403\n3241 4340\n"
+.input 601 "" "" "5164 4209\n6145 9215\n8270 5629\n4680 5885\n8081 8176\n4857 4174\n"
+.input 661 "" "" "3323 9526\n6205 3585\n4024 4024\n2665 8163\n4420 7821\n573 3080\n5"
+.input 721 "" "" "477 2090\n5513 5376\n5079 4670\n9664 1235\n7062 4468\n9313 8478\n7"
+.input 781 "" "" "147 1434\n4715 2839\n8084 34\n4062 4732\n8186 4030\n695 2066\n3161"
+.input 841 "" "" " 1882\n5366 2417\n2507 4255\n5343 7723\n6338 3292\n4184 1939\n4015"
+.input 901 "" "" " 2528\n4594 8653\n8312 3714\n2180 2764\n3640 683\n8632 3191\n5413 "
+.input 961 "" "" "2705\n2060 6188\n"
+.input 976 eof eof eof
+read x
+line: beq x eof done
+    mov left N
+    mov right N
+a: write x
+    pair left x left
+    read x
+    beq x ' ' b
+    jmp a
+b: read x
+    beq x eof compare
+    beq x 10 compare
+    pair right x right
+    jmp b
+compare: mov digits N
+    lit sign '='
+next: null right end
+    car y right
+    cdr right right
+    pair digits y digits
+    null left less
+    car x left
+    cdr left left
+    beq x y next
+    blt x y less
+    lit sign '>'
+    jmp next
+less: lit sign '<'
+    jmp next
+end: null left emit
+    lit sign '>'
+emit: out " "
+    write sign
+    out " "
+output: null digits finish
+    car x digits
+    cdr digits digits
+    write x
+    jmp output
+finish: read x
+    beq x eof done
+    newline
+    jmp line
+done: halt

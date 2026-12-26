@@ -1,0 +1,47 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "aa\nbaab\nfaaebcbdcefd\nABBA\n12345678900987654321" "BOTYDUNYQTUIXLEGWQDWXINOBLGE\nQIBKQXDNNDKGIGXB\nGIBAVWGMXTLTFR" "cjbbjici\nevjftsnmqsxkrwnxvqzmppkjtzrefw\nciaobmjyhgonhbdsnyai"
+.input 61 "" "IFJMDXARVJBLWD\nZTHUKETAVUYPPELZQLHAYVKQ\nUYONYZTSAEGNVXGOELSL" "gxckxkmsdjuu\nrpzmkgmohdkozpdrghww\nmlehdfczqrphqvruadzajulfmp"
+.input 121 "" "ZVAXTU\nAEKCJBNEJNBZKZCA\nNWWLIZKBRFYXYAREALKXZIFPOBEPNO\nMQCMZ" "bvijiecb\nwaigecxhvpdlkxtrchwbbivtaplrekgd\necdfbpsibfcgurymto"
+.input 181 "" "DCTTZKDKQ\nXEXKQQUTJFRDIUEDJBFKBTRI\nINLONVBKSDBOKAUIEVEPLUADS" "diorjteupjsmzgzy\ngiisegwews\nrgzhofoghrpxfpzx\nqspwzinutbnoqrz"
+.input 241 "" "P\nBGHYGZUTPXYFHFXUZAABPT\nWIULGTFZISPPGYSJUDTLDRYRZWFJ\nKVBQID" "ltcrsulokapbayywcki\nnftjwekrejaankqmqtzhfwzrhm\nxqgthrdtxeieq"
+.input 301 "" "BWORZKDSOQPCHHIPSZVLWCLR\nDRHRXSOMCHKMXCSDKO\nGXPCJSYQNFYGVCPA" "hgidwwr\nyaccay\nowkiwyszikgtejsolzrahmmeyadtdhlrgj\ntgpbcagefy"
+.input 361 "" "ZVZXSQFJAN\nHKJTMYZLJHVLWKZYTBBWMV\nUHIRSKQLPSQHZDZLKAIDAPUR\nL" "twrmxfdicuwnaidnexrpumllyb\ndfmrfzdzrmxx\nhehombwrfcjtxbfnvrky"
+.input 421 "" "HQGDNJICYVGPQVTFITNXXDFPLYCHJ\nXBKVCROATTGBGRNFXONWFLVJCAJLWK" "cvwejmykoxnt\ndqkjiwwvcglkesqoasfndfyvelohyhicjnga\nszjwgrgdkv"
+.input 481 "" "\nQXJWGNKSAZAHJQBLZNLHXKGBSW" "bpsdumtjyztkpmbeeyiwuvri\nkgdkpuadgcciaptitu\nrivmjkkbabmnviap"
+.input 541 "" "" "rjpn\nqpbkltjwvibddvpsqwilusutkj\nofrlflor\nlqsakbftvxvmixhieel"
+.input 601 "" "" "zoktcjbshozmjafcq\ndpiiugmszmudzhvhsgpv\nlvajjkumopfipegsmslhk"
+.input 661 "" "" "exuhigoxavf\nfnfavyyvna\ncbyextykedwzwlptkfxbdlmzfmcp\nklfzfxwt"
+.input 721 "" "" "rjbowhtuuhvkgnsbngloxjrsvz\nrstlmlgrtmgs\najzifdrczahgjrmgmxhd"
+.input 781 "" "" "cixf\nfemwtldbfcoiqwbqrgyverictvmdogklky\neiixnszphozsotuqpnxc"
+.input 841 "" "" "bubtheqc\nkxhpadlgdepjnjazgcklezfxnchf\newqithwlamksexxsmtfiqk"
+.input 901 "" "" "arhrfl\nrkyzdnfyjmpxogsminulglsftzoutjxidpkr\ncyzzjcjy\nrayksda"
+.input 961 "" "" "rmixjplldbhshvzwkjxmbwzoivoyp\nuwgchxrzpmvnnkmxcgzvhkpwqurq\nw"
+.input 1021 "" "" "pxxywyp"
+.input 1028 eof eof eof
+read x
+beq x 97 result0
+beq x 66 result1
+out "bbiijjcc\nppssxxzznnqqkkmmrrvvwwttjjffee\nuukkxxhhnnoobbyyggssddaaiimmccjj\nwwmmooddkkhhzzg"
+out "gpprr\niiaaqqrruubbhhjjzzddvvppffllmmccee\nbbxxtthhccrrvvllppkkwwiiddaaeegg\nzzoobbjjffttrr"
+out "cciiuummddyyggppssee\niiwweeggss\nooppxxhhggffrrzz\nyyaannrrllttkkzzooqquuccbbssppwwii\naaqq"
+out "eezzhhjjkkmmnnttrrwwff\nwweettiixxhhddqqggrr\nccaayy\nmmddwwiiaakksshhzzeerrlloottyyjjgg\nll"
+out "nnggiiffddwwttuuxxccrraammeeyyppbb\nxxzzffrrddmm\nhhvvffyybbkkrrccjjnnwwxxttmmeeoo\nwwhhffs"
+out "syykkooeeqqnnllvvaaddccggiijj\neeggttiiddmmyyppsskkbbjjuuzzvvwwrr\nccttkkiiddaaggppuu\nkkbb"
+out "ppaammnnvviijjrr\ndduuvvssbbiiwwppllqqttjjkk\nllffrroo\neevviixxjjoozzcchhttkkllmmbbssffaaq"
+out "q\niihhmmzzvvuussddggpp\njjsspphhxxeemmggiikkuullooffaavv\nyyffvvaann\nwwmmyyeeffllkkttddzzp"
+out "pxxbbcc\nuuffnnhhggwwttssbbvvookkjjrrxxllzz\nllggmmttrrss\nmmggxxzzrrhhaajjccddiiff\nkkqqrrv"
+out "vbbffwwiiggccyyooeettddmmll\niibboozzssuuccppttqqnnxxhhee\njjddffzzppccggaaeennllkkxxhh\nxx"
+out "rrsswwmmffkkeettaaiiqqhhll\nllttyymmggssuunnooiiffxxjjzzppddkkrr\nzzjjccyy\nllhhooaawwrrzzd"
+out "dbbvvjjssxxmmkkiippyy\nnnqqmmkkvvxxzzccppgghhrrwwuu\nxxyywwpp"
+halt
+result0:
+out "aa\naabb\naabbccddeeff\nBBAA\n00998877665544332211"
+halt
+result1:
+out "WWYYUUTTXXQQIIGGLLEEDDNNOOBB\nNNGGDDQQKKXXIIBB\nTTFFGGJJRRDDMMXXIILLAAVVWWBB\nPPLLTTUUQQEEY"
+out "YAAVVZZHHKK\nLLYYGGEENNVVXXSSOOAAZZTTUU\nZZNNJJBBEEKKCCAA\nWWYYAAPPOORRXXEEKKFFLLZZIIBBNN\nT"
+out "TKKMMCCZZDDQQ\nQQXXBBDDUUJJFFIIRREETTKK\nEENNBBKKPPUUOOAAVVDDIISSLL\nAAFFGGXXYYUUHHZZPPTTBB"
+out "\nPPRRDDSSIIGGYYJJTTUULLZZFFWW\nHHLLBBPPOODDSSCCKKQQZZIIWWRRVV\nRRMMCCKKHHXXSSOODD\nZZYYVVAA"
+out "CCGGPPFFQQSSNNXXJJ\nBBLLJJWWZZHHYYVVKKTTMM\nZZAAQQSSDDLLHHKKPPIIRRUU\nXXTTVVFFGGIIQQPPNNYYD"
+out "DCCJJLLHH\nTTGGJJNNFFLLRRWWBBOOXXAAVVCCKK\nAALLZZHHBBJJNNQQKKSSGGXXWW"
+halt

@@ -1,0 +1,12 @@
+.input 1 "C31\nA19\nA20\nC23\nC90\nB8\nB3\nA15\nA7\nC23\nA29\nC76\nA21\nB5\nB28\nB1\nB"
+.input 61 "24\nC1\nC89\nB25\nC1\nC5\nB10\nB8\nC94\nC11\nA4\nC85\nA12\nC7\nC17\nC7\nC9\nC"
+.input 121 "23\nC91\nA21\nA30\nC3\nA15\nA28\nC70\nB17\nC21\nC38\nB14\nC7\nB23\nC24\nC27"
+.input 181 "\nB2\nC30\nC29\nA10\nC24\nB22\nB7\nB9\nC5\nC6\nB18\nC6\nA23\nA13\nB8\nA24\nC1"
+.input 241 "0\nC22\nA1\nB14\nB17\nC2\nC75\nC10\nC88\nC88\nC23\nA29\nC9\nC13\nC23\nB13\nC"
+.input 301 "8\nC70\nA14\nB4\nB12\nA12\nA24\nC23\nB28\nC10\nC24\nC31\nC17\nC6\nA15\nA22\n"
+.input 361 "A10\nB1\nB2\n"
+.input 371 eof
+out "7\n2\n2\n6\n7\n3\n3\n1\n1\n6\n2\n7\n2\n3\n4\n3\n4\n5\n7\n4\n5\n5\n3\n3\n7\n5\n1\n7\n1\n5\n6\n5\n5\n6\n7\n2\n2\n5\n1\n2\n7\n4\n6\n7\n"
+out "3\n5\n4\n6\n6\n3\n6\n6\n1\n6\n4\n3\n3\n5\n5\n4\n5\n2\n1\n3\n2\n5\n6\n1\n3\n4\n5\n7\n5\n7\n7\n6\n2\n5\n5\n6\n3\n5\n7\n1\n3\n3\n1\n2\n"
+out "6\n4\n5\n6\n7\n6\n5\n1\n2\n1\n3\n3"
+halt

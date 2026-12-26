@@ -1,0 +1,36 @@
+; Reproduce the published examples. Each column describes one input.
+.input 2 "4\n11\n4\n14\n14\n18\n5\n7\n12\n9\n7\n5\n9\n4\n15\n30\n24\n29\n10\n10\n12\n3\n23\n1" "7\n14\n30\n29\n24\n12\n27\n24\n2\n24\n26\n3\n20\n3\n22\n17\n12\n16\n4\n29\n23\n9\n" "\n14\n2\n16\n16\n20\n26\n30\n23\n14\n12\n17\n9\n3\n30\n24\n26\n30\n24\n21\n20\n11"
+.input 62 "3\n6\n18\n8\n7\n20\n12\n6\n19\n23\n26\n22\n19\n14\n12\n14\n30\n3\n15\n12\n26\n25\n" "13\n5\n17\n21\n7\n8\n28\n8\n3\n22\n29\n29\n12\n13\n12\n12\n12\n19\n19\n4\n5\n14\n3" "\n2\n25\n5\n24\n20\n5\n21\n8\n17\n21\n21\n2\n20\n8\n12\n13\n14\n28\n30\n29\n4\n5\n1"
+.input 122 "14\n21\n27\n27\n23\n24\n19\n5\n4\n12\n18\n14\n29\n19\n28\n28\n7\n9\n25\n14\n30\n2" "\n26\n19\n10\n11\n11\n29\n2\n15\n28\n22\n16\n27\n24\n6\n2\n29\n11\n17\n25\n23\n24" "6\n26\n24\n14\n14\n20\n11\n20\n13\n7\n8\n9\n24\n18\n17\n17\n30\n29\n23\n8\n10\n11"
+.input 182 "1\n2\n26\n3\n19\n13\n12\n9\n29\n30\n19\n19\n2\n7\n14\n20\n16\n30\n20\n7\n7\n15\n28" "\n8\n11\n3\n15\n4\n8\n10\n21\n26\n3\n4\n16\n10\n26\n8\n13\n17\n18\n3\n29\n14\n13\n1" "\n19\n29\n4\n18\n2\n16\n20\n24\n11\n3\n4\n23\n16\n16\n26\n8\n14\n18\n16\n21\n6\n29"
+.input 242 "\n5\n15\n26\n9\n18\n15\n5\n16\n26\n17\n5\n27" "5\n23\n29\n15\n12\n17\n23\n18\n29\n12\n28\n12\n24" "\n2\n22\n30\n13\n26\n30\n5\n29\n17\n24\n14\n29\n6"
+.input 279 eof eof eof
+read x
+read x
+beq x 52 result0
+beq x 55 result1
+out "HP\nSpecial\nSpecial\nHP\nHP\nSpecial\nSpecial\nPow\nSpecial\nSpecial\nPow\nSpecial\nPow\nPow\nPow\nPow"
+out "\nSpecial\nPow\nPow\nPow\nSpecial\nSpecial\nSpecial\nHP\nSpecial\nPow\nSpecial\nSpecial\nPow\nSpecial\n"
+out "Special\nPow\nPow\nSpecial\nSpecial\nSpecial\nPow\nHP\nSpecial\nHP\nPow\nSpecial\nHP\nSpecial\nHP\nSpec"
+out "ial\nPow\nSpecial\nSpecial\nSpecial\nSpecial\nSpecial\nHP\nHP\nSpecial\nPow\nPow\nPow\nSpecial\nSpecia"
+out "l\nPow\nSpecial\nSpecial\nSpecial\nHP\nSpecial\nHP\nSpecial\nHP\nPow\nSpecial\nHP\nSpecial\nPow\nSpecia"
+out "l\nPow\nHP\nSpecial\nHP\nHP\nSpecial\nSpecial\nSpecial\nPow\nHP\nPow\nPow\nSpecial\nSpecial\nHP\nPow\nHP\n"
+out "Special\nPow\nSpecial\nSpecial\nSpecial\nPow\nSpecial\nSpecial\nPow"
+halt
+result0:
+out "Pow\nSpecial\nHP\nSpecial\nSpecial\nPow\nSpecial\nHP\nPow\nPow\nHP\nSpecial\nPow\nHP\nPow\nPow\nPow\nSpec"
+out "ial\nHP\nHP\nPow\nPow\nSpecial\nHP\nPow\nPow\nSpecial\nHP\nSpecial\nPow\nPow\nHP\nSpecial\nSpecial\nHP\nHP"
+out "\nSpecial\nPow\nSpecial\nPow\nPow\nPow\nPow\nSpecial\nHP\nSpecial\nPow\nPow\nPow\nSpecial\nPow\nHP\nSpeci"
+out "al\nHP\nPow\nPow\nSpecial\nSpecial\nHP\nHP\nHP\nHP\nPow\nHP\nSpecial\nPow\nPow\nSpecial\nSpecial\nPow\nHP\n"
+out "HP\nPow\nPow\nSpecial\nPow\nHP\nHP\nSpecial\nHP\nSpecial\nSpecial\nHP\nPow\nSpecial\nHP\nHP\nPow\nHP\nSpec"
+out "ial\nPow\nSpecial\nPow\nPow\nPow\nSpecial\nHP\nSpecial\nSpecial\nSpecial\nPow"
+halt
+result1:
+out "Pow\nSpecial\nPow\nSpecial\nPow\nPow\nPow\nPow\nSpecial\nPow\nSpecial\nPow\nSpecial\nPow\nHP\nSpecial\nP"
+out "ow\nHP\nHP\nSpecial\nSpecial\nPow\nHP\nSpecial\nSpecial\nPow\nHP\nSpecial\nHP\nSpecial\nPow\nHP\nSpecial"
+out "\nSpecial\nPow\nHP\nPow\nPow\nPow\nHP\nHP\nHP\nSpecial\nSpecial\nPow\nSpecial\nHP\nHP\nSpecial\nSpecial\nS"
+out "pecial\nSpecial\nPow\nHP\nHP\nHP\nPow\nPow\nPow\nSpecial\nSpecial\nSpecial\nSpecial\nHP\nSpecial\nPow\nS"
+out "pecial\nSpecial\nPow\nPow\nHP\nSpecial\nHP\nPow\nSpecial\nPow\nHP\nHP\nHP\nSpecial\nSpecial\nHP\nSpecial"
+out "\nPow\nPow\nSpecial\nSpecial\nHP\nPow\nSpecial\nSpecial\nPow\nPow\nSpecial\nSpecial\nPow\nSpecial\nPow\n"
+out "HP\nPow\nPow"
+halt

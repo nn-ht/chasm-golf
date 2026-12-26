@@ -1,0 +1,10 @@
+; Published examples. Each column gives one allowed input.
+.input 1 "00 ff" "ae f3 27 4a 19 85"
+.input 18 eof eof
+read x
+beq x 48 result0
+out "OwO owO owo Uwo Uwu uwo uwU OwO Uwu Owu OwU uwU"
+halt
+result0:
+out "UwU UwU owo owo"
+halt

@@ -1,0 +1,24 @@
+.input 1 "one two three for five seven eight ten eleven twelve hundred" "scrabble better destroy execute electric test sample immorta" "english french waterfall snowman nowhere active easy yesterd"
+.input 61 " thousand million billion" "l psychology essay nearby" "ay rewrite trilogy god al"
+.input 86 "" " natural counter alphabet serial killer labeled" "titude user restaurant error realise special initial bargain"
+.input 146 "" "" " keylog"
+.input 153 eof eof eof
+read a
+beq a 111 answer2
+beq a 115 answer1
+answer0:
+out "          l\n      y t l\n     rewrite\n      s i i\n      t l t r\n      e o user\n      r go"
+out "d s\n      d y e t\n      a     a\n   easy     u\n    c      error\n    t       a  e\n    i   "
+out "    n  a\ns   v       t  l\nnowhere        i k\no              special\nwaterfall      e y n"
+out "\nm    r           l i\na    english     o t\nn    n        bargain\n     c             a\n  "
+out "   h             l"
+halt
+answer1:
+out "    scrabble\n        e\n     destroy\n      x t\n      electric\n      c r e m\n k    u   sam"
+out "ple\n i    t   t o\n laleled    r\n l          t\nserial e    a\n r  l psychology\n    p  s\n  "
+out "  h  a\n  nearby\n  a b\n  t e\ncounter\n  r\n  a\n  l"
+halt
+answer2:
+out "     s     t\n     eight w\n     v   eleven\n  five   n l\n  o  n     v\nthree hundred\nw\none\n"
+out "\n/* error with thousand */"
+halt

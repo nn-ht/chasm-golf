@@ -1,0 +1,98 @@
+; An edge stores one bit. Flip it, turn left or right, then
+; show the bit at the new edge. Index the undirected lattice by
+; doubled midpoints, using a sparse list of columns.
+.input 1 eof
+lit tag 1
+lit flag 1
+pair startEdge tag N
+lit yy 0
+pair entry yy flag
+pair links entry N
+setright startEdge links
+pair columns startEdge N
+lit x 0
+lit y 0
+lit direction 0
+lit dx 1
+lit dy 0
+lit state 0
+lit outer 250
+lit inner 200
+walk:
+    add x x dx
+    add y y dy
+    beq state 0 right
+    add direction direction 5
+    jmp turn
+right:
+    add direction direction 1
+turn:
+    mod direction direction 6
+    lit dx 0
+    lit dy 0
+    beq direction 0 east
+    beq direction 1 south
+    beq direction 2 southwest
+    beq direction 3 west
+    beq direction 4 north
+    lit dx 1
+north:
+    lit dy 255
+    jmp seek
+east:
+    lit dx 1
+    jmp seek
+west:
+    lit dx 255
+    jmp seek
+southwest:
+    lit dx 255
+south:
+    lit dy 1
+seek:
+    add u x x
+    add u u dx
+    add v y y
+    add v v dy
+    mov node columns
+column:
+    null node create
+    car bucket node
+    car key bucket
+    jeq u key found
+    cdr node node
+    jmp column
+create:
+    pair bucket u N
+    pair columns bucket columns
+found:
+    cdr node bucket
+row:
+    null node fresh
+    car entry node
+    car key entry
+    jeq v key touch
+    cdr node node
+    jmp row
+fresh:
+    lit state 0
+    pair entry v state
+    cdr tail bucket
+    pair node entry tail
+    setright bucket node
+touch:
+    cdr state entry
+    sub bit 1 state
+    setright entry bit
+    add c state '0'
+    write c
+    sub inner inner 1
+    beq inner 0 more
+    jmp walk
+more:
+    lit inner 200
+    sub outer outer 1
+    beq outer 0 done
+    jmp walk
+done:
+    halt

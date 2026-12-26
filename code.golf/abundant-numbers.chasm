@@ -1,0 +1,41 @@
+read tmp eof eof
+lit n 12
+next:
+    lit sum 0
+    lit d 1
+divisor:
+    mod r n d
+    beq r 0 addend
+    jmp advance
+addend:
+    sub r n sum
+    blt r d emit
+    add sum sum d
+
+advance:
+    add d d 1
+    blt d n divisor
+    jmp skip
+emit:
+    blt n 100 tens
+    div digit n 100
+    add digit digit '0'
+    write digit
+    jmp middle
+tens:
+    blt n 10 units
+middle:
+    div digit n 10
+    mod digit digit 10
+    add digit digit '0'
+    write digit
+units:
+    mod digit n 10
+    add digit digit '0'
+    write digit
+    beq n 200 done
+    newline
+skip:
+    add n n 1
+    jmp next
+done: halt

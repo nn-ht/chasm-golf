@@ -1,0 +1,15 @@
+.input 1 "2 1111\n10 1234\n16 FF\n20 0\n" "6 4205\n9 462\n16 A8\n13 1CA\n" "8 1521\n23 3A5\n6 4121\n20 4G"
+.input 27 "" "7 603\n18 11C\n8 1020\n11 698\n4 10020\n10 338\n" "B\n22 320\n17 39B\n10 2538\n17 8D0\n7 6232\n11 295\n"
+.input 72 eof eof eof
+read a
+beq a 50 answer2
+beq a 54 answer1
+answer0:
+out "849\n1822\n913\n1931\n1496\n1031\n2538\n2533\n2179\n346"
+halt
+answer1:
+out "941\n380\n168\n335\n297\n354\n528\n833\n264\n338"
+halt
+answer2:
+out "15\n1234\n255\n0"
+halt

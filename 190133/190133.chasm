@@ -1,0 +1,35 @@
+; Alternate masks for eleven bytes. EOF supplies missing digits.
+read c
+mix c c 29542
+write c
+read c
+mix c c 76
+write c
+read c
+mix c c 29542
+write c
+read c
+mix c c 76
+write c
+read c
+mix c c 29542
+write c
+read c
+mix c c 76
+write c
+read c
+mix c c 29542
+write c
+read c
+mix c c 76
+write c
+read c
+mix c c 29542
+write c
+read c
+mix c c 76
+write c
+read c
+mix c c 29542
+write c
+halt

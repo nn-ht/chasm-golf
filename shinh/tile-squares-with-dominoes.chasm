@@ -1,0 +1,85 @@
+.input 1 "8\n4\n10\n16\n" "2\n6\n14\n12\n"
+.input 11 eof eof
+; Peel a ring of horizontal top and bottom dominoes and vertical
+; sides. Row depth gives the number of verticals on each side.
+read c
+square:
+    beq c eof end
+    lit size 0
+parse:
+    sub c c '0'
+    mul size size 10
+    add size size c
+    read c
+    beq c eof top
+    beq c 10 top
+    jmp parse
+top:
+    out ' '
+    mul k size 4
+    sub k k 1
+cap:
+    out '_'
+    sub k k 1
+    beq k 0 init
+    jmp cap
+init:
+    lit y 0
+row:
+    newline
+    mov depth y
+    sub rest size y
+    sub rest rest 1
+    blt y rest upper
+    mov depth rest
+upper:
+    sub right size depth
+    lit bottom 0
+line:
+    lit x 0
+cell:
+    out '|'
+    jeq x size edge
+    blt x depth west
+    blt x right horizontal
+    sub offset size x
+    sub offset offset 1
+    jmp vertical
+west:
+    mov offset x
+vertical:
+    add x x 1
+    beq bottom 0 empty
+    sub t y offset
+    mod t t 2
+    beq t 1 empty
+    out "___"
+    jmp cell
+empty:
+    out "   "
+    jmp cell
+horizontal:
+    add x x 2
+    beq bottom 0 open
+    out "_______"
+    jmp cell
+open:
+    out "       "
+    jmp cell
+edge:
+    beq bottom 1 advance
+    lit bottom 1
+    newline
+    jmp line
+advance:
+    add y y 1
+    jeq y size next
+    jmp row
+next:
+    beq c eof end
+    read c
+    beq c eof end
+    newline
+    newline
+    jmp square
+end: halt

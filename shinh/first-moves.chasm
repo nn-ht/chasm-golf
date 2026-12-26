@@ -1,0 +1,3 @@
+read unused eof eof
+out "a3\na4\nb3\nb4\nc3\nc4\nd3\nd4\ne3\ne4\nf3\nf4\ng3\ng4\nh3\nh4\nNa3\nNc3\nNf3\nNh3"
+halt

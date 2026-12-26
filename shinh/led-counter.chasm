@@ -1,0 +1,97 @@
+; Seven-segment glyphs. The top bar is bit 0, followed by
+; the left, middle and right segments of each remaining row.
+read unused eof eof
+mov table N
+lit mask 23
+pair table mask table
+lit mask 55
+pair table mask table
+lit mask 124
+pair table mask table
+lit mask 51
+pair table mask table
+lit mask 118
+pair table mask table
+lit mask 95
+pair table mask table
+lit mask 79
+pair table mask table
+lit mask 127
+pair table mask table
+lit mask 73
+pair table mask table
+lit mask 119
+pair table mask table
+lit mask 103
+pair table mask table
+lit mask 78
+pair table mask table
+lit mask 109
+pair table mask table
+lit mask 61
+pair table mask table
+lit mask 72
+pair table mask table
+lit mask 123
+pair table mask table
+mov outer table
+high:
+    mov inner table
+low:
+    car a outer
+    car b inner
+    lit row 0
+line:
+    lit digit 0
+    mov v a
+draw:
+    beq row 0 top
+    mod m v 2
+    beq m 0 leftSpace
+    out '|'
+    jmp middle
+leftSpace:
+    out ' '
+middle:
+    div v v 2
+    jmp center
+top:
+    out ' '
+center:
+    mod m v 2
+    beq m 0 blank
+    out '_'
+    jmp right
+blank:
+    out ' '
+right:
+    div v v 2
+    beq row 0 topRight
+    mod m v 2
+    div v v 2
+    beq m 0 topRight
+    out '|'
+    jmp advance
+topRight:
+    out ' '
+advance:
+    beq digit 1 eol
+    mov a v
+    mov v b
+    lit digit 1
+    jmp draw
+eol:
+    mov b v
+    add row row 1
+    newline
+    beq row 3 next
+    jmp line
+next:
+    cdr inner inner
+    null inner carry
+    jmp low
+carry:
+    cdr outer outer
+    null outer done
+    jmp high
+done: halt

@@ -1,0 +1,67 @@
+read tmp eof eof
+; Count the set bits by halving a two-place base-100 number.
+
+lit first 1
+lit hi 0
+lit lo 0
+test:
+    mov a hi
+    mov b lo
+    lit bits 0
+halve:
+    mod rem b 2
+    add bits bits rem
+    div b b 2
+    mod carry a 2
+    mul carry carry 50
+    add b b carry
+    div a a 2
+    beq a 0 last
+    jmp halve
+last:
+    beq b 0 decide
+    jmp halve
+decide:
+    mod odd bits 2
+    beq odd 0 emit
+    jmp next
+
+emit:
+    beq first 0 separator
+    lit first 0
+    jmp format
+separator:
+    newline
+format:
+    beq hi 0 short
+    blt hi 100 four
+    out "10000"
+    jmp next
+four:
+    blt hi 10 hundreds
+    div d hi 10
+    add d d '0'
+    write d
+hundreds:
+    mod d hi 10
+    add d d '0'
+    write d
+    jmp tens
+short:
+    blt lo 10 units
+tens:
+    div d lo 10
+    add d d '0'
+    write d
+units:
+    mod d lo 10
+    add d d '0'
+    write d
+next:
+    beq hi 10 done
+    add lo lo 1
+    blt lo 100 test
+    lit lo 0
+    add hi hi 1
+    jmp test
+done: halt

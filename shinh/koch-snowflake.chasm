@@ -1,0 +1,38 @@
+; Published examples. Each column gives one allowed input.
+.input 1 50 51 52
+.input 2 eof eof eof
+read x
+beq x 50 result0
+beq x 51 result1
+out "                        __/\\__                        \n                        \\    /   "
+out "                     \n                  __/\\__/    \\__/\\__                  \n           "
+out "       \\                /                  \n                  /_              _\\        "
+out "          \n                    \\            /                    \n      __/\\__      __/ "
+out "           \\__      __/\\__      \n      \\    /      \\                /      \\    /      \n"
+out "__/\\__/    \\__/\\__/                \\__/\\__/    \\__/\\__\n\\                                "
+out "                    /\n/_                                                  _\\\n  \\        "
+out "                                        /  \n__/                                         "
+out "       \\__\n\\                                                    /\n/_  __                "
+out "                          __  _\\\n  \\/  \\                                        /  \\/  \n"
+out "      /_                                      _\\      \n        \\                        "
+out "            /        \n      __/                                    \\__      \n      \\    "
+out "                                    /      \n__/\\__/                                     "
+out "   \\__/\\__\n\\                                                    /\n/_                    "
+out "                              _\\\n  \\                                                /  \n"
+out "__/                                                \\__\n\\                                "
+out "                    /\n/_  __      __  __                  __  __      __  _\\\n  \\/  \\    "
+out "/  \\/  \\                /  \\/  \\    /  \\/  \n      /_  _\\      /_              _\\      /_"
+out "  _\\      \n        \\/          \\            /          \\/        \n                  __/ "
+out "           \\__                  \n                  \\                /                  \n"
+out "                  /_  __      __  _\\                  \n                    \\/  \\    /  \\"
+out "/                    \n                        /_  _\\                        \n           "
+out "               \\/"
+halt
+result0:
+out "__/\\__\n\\    /\n/_  _\\\n  \\/"
+halt
+result1:
+out "      __/\\__\n      \\    /\n__/\\__/    \\__/\\__\n\\                /\n/_              _\\\n  \\  "
+out "          /\n__/            \\__\n\\                /\n/_  __      __  _\\\n  \\/  \\    /  \\/\n  "
+out "    /_  _\\\n        \\/"
+halt

@@ -1,0 +1,14 @@
+.input 1 "1" "44" "99999"
+.input 6 eof eof eof
+read a
+beq a 49 answer2
+beq a 52 answer1
+answer0:
+out "11000011010011111"
+halt
+answer1:
+out "101100"
+halt
+answer2:
+out "1"
+halt

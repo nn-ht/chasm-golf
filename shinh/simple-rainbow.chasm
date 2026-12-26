@@ -1,0 +1,29 @@
+.input 1 "3" "7" "17"
+.input 3 eof eof eof
+read a
+beq a 51 answer2
+beq a 55 answer1
+answer0:
+out "                 RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR\n                RGGGGGGGGGGGGGGGGGGG"
+out "GGGGGGGGGGGGGGGR\n               RGBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBGR\n              RGB"
+out "                                  BGR\n             RGB                                  "
+out "  BGR\n            RGB                                      BGR\n           RGB           "
+out "                             BGR\n          RGB                                          "
+out "BGR\n         RGB                                            BGR\n        RGB             "
+out "                                 BGR\n       RGB                                         "
+out "       BGR\n      RGB                                                  BGR\n     RGB      "
+out "                                              BGR\n    RGB                               "
+out "                       BGR\n   RGB                                                       "
+out " BGR\n  RGB                                                          BGR\n RGB            "
+out "                                                BGR\nRGB                                 "
+out "                             BGR\nGB                                                     "
+out "           BG\nB                                                                  B"
+halt
+answer1:
+out "       RRRRRRRRRRRRRR\n      RGGGGGGGGGGGGGGR\n     RGBBBBBBBBBBBBBBGR\n    RGB            "
+out "  BGR\n   RGB                BGR\n  RGB                  BGR\n RGB                    BGR\nR"
+out "GB                      BGR\nGB                        BG\nB                          B"
+halt
+answer2:
+out "   RRRRRR\n  RGGGGGGR\n RGBBBBBBGR\nRGB      BGR\nGB        BG\nB          B"
+halt

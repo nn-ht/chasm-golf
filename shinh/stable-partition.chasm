@@ -1,0 +1,21 @@
+; Published examples. Each column gives one allowed input.
+.input 2 "ello, world!" "314159265358979323846" "ttp://thelongestlistofthelongeststuffatthelongestdomainnamea"
+.input 62 "" "" "tlonglast.com/wearejustdoingthistobestupidnowsincethiscangoo"
+.input 122 "" "" "nforeverandeverandeverbutitstilllookskindaneatinthebrowserev"
+.input 182 "" "" "enthoughitsabigwasteoftimeandenergyandhasnorealpointbutwehad"
+.input 242 "" "" "todoitanyways.html"
+.input 260 eof eof eof
+read x
+read x
+beq x 101 result0
+beq x 51 result1
+out "://egefegeffaegedaaeaga.c/eaedgbedcecagfeeadeeadeebdaeaebeeegabgaefeadeegadaeabeaddaa.hh"
+out "hhhhhhhhhhttptlonstlistotlonststuttlonstominnmtlonlstomwrjustointistostupinowsintisnoono"
+out "rvrnvrnvrutitstilllookskinntintrowsrvntouitsiwstotimnnrynsnorlpointutwtooitnywystml"
+halt
+result0:
+out "e, d!hlloworl"
+halt
+result1:
+out "3141233234555596897986"
+halt

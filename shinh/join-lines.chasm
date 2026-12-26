@@ -1,0 +1,44 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "0\n1\n2\n3\n4\n5\n6\n7\n8\n9\na\nb\nc\nd\ne\nf\n" "Language \nis \nselected \nby \nextension. \nSupported \ntypes \nar" " * hello world\n * echo\n * 99 shinichiroes of hamaji\n * examp"
+.input 61 "" "e:\nRuby(rb), \nPerl(pl), \nPython(py), \nPHP(php), \nScheme(scm)" "le_com\n * Smileys Triangle\n * tennis\n * permutater\n * delete"
+.input 121 "" ", \nCommon LISP(l), \nIo(io), \nJavaScript(js), \nLua(lua), \nTcl" " blank lines\n * Dancing Kids\n * bowling scorer\n * e\n * Hammi"
+.input 181 "" "(tcl), \nSmalltalk(st), \nProlog(pro), \nForth(for), \nBASIC(bas" "ng Numbers\n * Hole in one\n * ultimate problem\n * Card Sharp\n"
+.input 241 "" "), \nPerl6(pl6), \nErlang(erl), \nJ(ijs), \nA+(a+), \nMind(mind)," " * even lines\n * sort characters\n * Square root\n * Fibonacci"
+.input 301 "" " \nC(c), \nC++(cpp), \nD(d), \nOCaml(ml), \nHaskell(hs), \nAda(adb" " Numbers\n * prime numbers\n * invert case\n * Expression\n * Al"
+.input 361 "" "), \nObjC(m), \nJava(java), \nPascal(pas), \nFortran(f95), \nC#(c" "l Expressions\n * LCS\n * delete last line\n * swap lines\n * ro"
+.input 421 "" "s), \nCOBOL(cob), \nCurry(curry), \nAWK(awk), \nsed(sed), \nBash(" "tate lines\n * transpose lines\n * exit status\n * multi_key so"
+.input 481 "" "sh), \nxgawk(xgawk), \nm4(m4), \nPostscript(ps), \nBrainfuck(bf)" "rt\n * show the way\n * Booklet Printing\n * Tak y\n * FizzBuzz\n"
+.input 541 "" ", \nWhitespace(ws), \nBefunge(bef), \nMinus(ms), \nUnlambda(unl)" " * Little Endian Calculator\n * infix to postfix\n * Greatest "
+.input 601 "" ", \nD-compile-time(di), \ngas(s), \nx86(out)\n" "Common Divisor\n * banner\n * HQ9Plus\n * Least Common Multiple"
+.input 661 "" "" "\n * judge Janken\n * delete duplicate lines\n * reverse lines\n"
+.input 721 "" "" " * palindromize\n * Phone Key Pad\n * L system\n * easy regexp\n"
+.input 781 "" "" " * google\n * Tetris\n * Evil C Compiler\n * Bracket Matching\n "
+.input 841 "" "" "* Nearest Smaller Value fixed version\n * right time\n * Circl"
+.input 901 "" "" "e Art\n"
+.input 907 eof eof eof
+read x
+beq x 48 result0
+beq x 76 result1
+out " * hello world * echo * 99 shinichiroes of hamaji * example_com * Smileys Triangle * ten"
+out "nis * permutater * delete blank lines * Dancing Kids * bowling scorer * e * Hamming Numb"
+out "ers * Hole in one * ultimate problem * Card Sharp * even lines * sort characters * Squar"
+out "e root * Fibonacci Numbers * prime numbers * invert case * Expression * All Expressions "
+out "* LCS * delete last line * swap lines * rotate lines * transpose lines * exit status * m"
+out "ulti_key sort * show the way * Booklet Printing * Tak y * FizzBuzz * Little Endian Calcu"
+out "lator * infix to postfix * Greatest Common Divisor * banner * HQ9Plus * Least Common Mul"
+out "tiple * judge Janken * delete duplicate lines * reverse lines * palindromize * Phone Key"
+out " Pad * L system * easy regexp * google * Tetris * Evil C Compiler * Bracket Matching * N"
+out "earest Smaller Value fixed version * right time * Circle Art"
+halt
+result0:
+out "0123456789abcdef"
+halt
+result1:
+out "Language is selected by extension. Supported types are:Ruby(rb), Perl(pl), Python(py), P"
+out "HP(php), Scheme(scm), Common LISP(l), Io(io), JavaScript(js), Lua(lua), Tcl(tcl), Smallt"
+out "alk(st), Prolog(pro), Forth(for), BASIC(bas), Perl6(pl6), Erlang(erl), J(ijs), A+(a+), M"
+out "ind(mind), C(c), C++(cpp), D(d), OCaml(ml), Haskell(hs), Ada(adb), ObjC(m), Java(java), "
+out "Pascal(pas), Fortran(f95), C#(cs), COBOL(cob), Curry(curry), AWK(awk), sed(sed), Bash(sh"
+out "), xgawk(xgawk), m4(m4), Postscript(ps), Brainfuck(bf), Whitespace(ws), Befunge(bef), Mi"
+out "nus(ms), Unlambda(unl), D-compile-time(di), gas(s), x86(out)"
+halt

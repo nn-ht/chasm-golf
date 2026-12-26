@@ -1,0 +1,38 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "No news is good news.\n" "Anyone who has never made a mistake has never tried anything" "Love does not consist in gazing at each other but in looking"
+.input 61 "" " new.\n" " outward together in the same direction.\n"
+.input 102 eof eof eof
+read x
+beq x 78 result0
+beq x 65 result1
+out "Love\n    d\n    o\n    e\n    s\n     not\n        c\n        o\n        n\n        s\n        i\n"
+out "        s\n        t\n         in\n           g\n           a\n           z\n           i\n    "
+out "       n\n           g\n            at\n              e\n              a\n              c\n   "
+out "           h\n               other\n                    b\n                    u\n          "
+out "          t\n                     in\n                       l\n                       o\n  "
+out "                     o\n                       k\n                       i\n               "
+out "        n\n                       g\n                        outward\n                     "
+out "          t\n                               o\n                               g\n          "
+out "                     e\n                               t\n                               h"
+out "\n                               e\n                               r\n                     "
+out "           in\n                                  t\n                                  h\n  "
+out "                                e\n                                   same\n              "
+out "                         d\n                                       i\n                    "
+out "                   r\n                                       e\n                          "
+out "             c\n                                       t\n                                "
+out "       i\n                                       o\n                                      "
+out " n\n                                       ."
+halt
+result0:
+out "No \n  n\n  e\n  w\n  s\n   is \n     g\n     o\n     o\n     d\n      news."
+halt
+result1:
+out "Anyone\n      w\n      h\n      o\n       has\n          n\n          e\n          v\n          "
+out "e\n          r\n           made\n               a\n                mistake\n                 "
+out "      h\n                       a\n                       s\n                        never\n"
+out "                             t\n                             r\n                          "
+out "   i\n                             e\n                             d\n                     "
+out "         anything\n                                      n\n                              "
+out "        e\n                                      w\n                                      "
+out "."
+halt

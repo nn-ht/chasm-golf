@@ -1,0 +1,18 @@
+.input 1 "2, 1, 2, 5, 149\n" "2, 1, 2, 137, 2\n" "3, 37, 73\n"
+.input 17 eof eof eof
+read a
+read b 9
+beq a 50 case50
+jmp answer0
+case50:
+beq b 53 answer1
+jmp answer2
+answer0:
+out "8103"
+halt
+answer1:
+out "2980"
+halt
+answer2:
+out "1096"
+halt

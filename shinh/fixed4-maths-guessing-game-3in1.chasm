@@ -1,0 +1,20 @@
+.input 4 "1\nb: 6\nc: 3\n\nrule a: b-c\nrule b: c-a\nrule c: a-b\n\n?a" "5\nb: 2\nc: 8\nd: 10\n\nrule a: c*3-b*2\nrule b: c*2-a/5-b\nrule c:" "3141\n\nrule a: 0*(a-3009)/10\nrule b: -3140+a\nrule c: (a-141)/"
+.input 64 "" " b+d/2-b/a-3/d\n\n?b" "1000-2\n\n?c"
+.input 82 eof eof eof
+read b 3
+read a
+beq a 49 answer2
+beq a 53 answer1
+answer0:
+out "value of a is now 3141\n\nset rule of a to a=0*(a-3009)/10\nset rule of b to b=-3140+a\nset "
+out "rule of c to c=(a-141)/1000-2\n\nc = 1\ntie!"
+halt
+answer1:
+out "value of a is now 5\nvalue of b is now 2\nvalue of c is now 8\nvalue of d is now 10\n\nset ru"
+out "le of a to a=c*3-b*2\nset rule of b to b=c*2-a/5-b\nset rule of c to c=b+d/2-b/a-3/d\nrule "
+out "d not set\n\nb = 13\nyou lose!\na wins!"
+halt
+answer2:
+out "value of a is now 1\nvalue of b is now 6\nvalue of c is now 3\n\nset rule of a to a=b-c\nset "
+out "rule of b to b=c-a\nset rule of c to c=a-b\n\na = 3\nyou win!"
+halt

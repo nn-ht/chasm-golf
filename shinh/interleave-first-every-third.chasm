@@ -1,0 +1,19 @@
+.input 1 "abcdefg\n" "Hello, W" "The Grea"
+.input 9 "" "orld!\n" "t Pyramid of Giza is the largest Egyptian pyramid. It served"
+.input 69 "" "" " as the tomb of pharaoh Khufu, who ruled during the Fourth D"
+.input 129 "" "" "ynasty of the Old Kingdom\n"
+.input 155 eof eof eof
+read a
+beq a 97 answer2
+beq a 72 answer1
+answer0:
+out "TheT GTreTatT PTyrTamTidT oTf TGiTzaT iTs TthTe TlaTrgTesTt TEgTypTtiTanT pTyrTamTidT. T"
+out "ItT sTerTveTd TasT tTheT tTomTb TofT pThaTraTohT KThuTfuT, TwhTo TruTleTd TduTriTngT tTh"
+out "eT FTouTrtTh TDyTnaTstTy TofT tTheT OTldT KTinTgdTomT"
+halt
+answer1:
+out "HelHloH, HWoHrlHd!H"
+halt
+answer2:
+out "abcadeafga"
+halt

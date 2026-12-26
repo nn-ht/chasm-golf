@@ -1,0 +1,63 @@
+; A post ends in the first third in which it falls in the middle.
+; Eight rows per subdivision, with two rails in every four rows.
+read unused eof eof
+lit y 0
+row:
+    lit x 0
+    lit last 0
+column:
+    lit width 9
+    lit height 8
+split:
+    div q x width
+    mod q q 3
+    beq q 1 post
+    div width width 3
+    add height height 8
+    beq width 0 post
+    jmp split
+post:
+    beq x 0 draw
+    lit gap ' '
+    blt y last active
+    jmp rail
+active:
+    blt y height reach
+    jmp rail
+reach:
+    mod m y 4
+    beq m 0 rail
+    beq m 3 rail
+    lit gap '_'
+rail:
+    lit i 12
+line:
+    write gap
+    sub i i 1
+    beq i 0 draw
+    jmp line
+draw:
+    beq y 0 roof
+    jeq y height foot
+    blt y height sides
+    out "   "
+    jmp next
+sides:
+    out "| |"
+    jmp next
+roof:
+    out " _ "
+    jmp next
+foot:
+    out "'''"
+next:
+    mov last height
+    add x x 1
+    beq x 27 endrow
+    jmp column
+endrow:
+    beq y 32 done
+    newline
+    add y y 1
+    jmp row
+done: halt

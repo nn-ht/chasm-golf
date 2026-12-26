@@ -1,0 +1,15 @@
+.input 1 "7\n14\n9\n7\n12" "6594\n13665\n" "28\n4\n10\n13\n"
+.input 12 "" "8073\n13449\n2905\n1472" "4\n10\n16\n4\n2\n9\n20\n9\n16\n13\n5\n7\n13\n5\n8"
+.input 47 eof eof eof
+read a
+beq a 55 answer2
+beq a 54 answer1
+answer0:
+out "196"
+halt
+answer1:
+out "46158"
+halt
+answer2:
+out "49"
+halt

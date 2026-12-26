@@ -1,0 +1,24 @@
+; Count 8,000 nines twice with a newline between the runs.
+setup:
+flip loop6
+flip loop7
+loop:
+out "9"
+bump loop0 loop
+bump loop1 loop
+bump loop2 loop
+bump loop3 loop
+bump loop4 loop
+bump loop5 loop
+bump loop6 loop
+bump loop7 loop
+bump loop8 loop
+bump loop9 loop
+bump loop10 loop
+bump loop11 loop
+bump loop12 loop
+bump done more
+halt
+more:
+out "\n"
+jmp setup

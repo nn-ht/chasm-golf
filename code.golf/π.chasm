@@ -1,0 +1,189 @@
+read ignored eof eof
+; Machin series for π using arctan(1/5) and arctan(1/239).
+; Each slot holds a power digit, an answer digit and a temporary quotient.
+; Divide forwards, then add or subtract backwards with eight guard places.
+mov digits N
+mov back N
+lit zero 0
+lit groups 5
+lit count 209
+allocate:
+    pair data zero zero
+    pair slot data zero
+    pair digits slot digits
+    pair prev slot N
+    null back first
+    setright last prev
+    jmp linked
+first:
+    mov back prev
+linked:
+    mov last prev
+    sub count count 1
+    beq count 0 group
+    jmp allocate
+group:
+    sub groups groups 1
+    beq groups 0 start
+    lit count 200
+    jmp allocate
+start:
+    lit scale 16
+    lit base 5
+    lit sign 0
+series:
+    mov head digits
+    car slot head
+    car data slot
+    setleft data scale
+    lit h 0
+    lit l 1
+    lit passes 1
+factor:
+    mov p head
+    lit a 0
+    lit b 0
+    beq base 239 large
+    beq passes 1 small
+    lit base 25
+small:
+    car slot p
+    car data slot
+    car d data
+    mul b b 10
+    add b b d
+    div q b base
+    mod b b base
+    setleft data q
+    cdr p p
+    null p ready
+    jmp small
+ready:
+    lit passes 0
+    jmp skip
+large:
+    lit hi 2
+    lit lo 39
+    jmp divide
+term:
+    mov hi h
+    mov lo l
+    mov p head
+    lit a 0
+    lit b 0
+; Long division with a two-byte base-100 remainder.
+divide:
+    car slot p
+    car data slot
+    car d data
+    div t b 10
+    mod b b 10
+    mul a a 10
+    add a a t
+    mul b b 10
+    add b b d
+    lit q 0
+compare:
+    blt a hi save
+    blt hi a take
+    blt b lo save
+take:
+    sub a a hi
+    blt b lo borrow
+reduce:
+    sub b b lo
+    add q q 1
+    jmp compare
+borrow:
+    sub a a 1
+    add b b 100
+    jmp reduce
+save:
+    beq passes 0 quotient
+    setleft data q
+    jmp next
+quotient:
+    setright slot q
+next:
+    cdr p p
+    null p finish
+    jmp divide
+finish:
+    beq passes 0 sum
+    sub passes passes 1
+    beq passes 0 skip
+    jmp factor
+sum:
+    mov p back
+    lit carry 0
+accumulate:
+    car slot p
+    car data slot
+    cdr d data
+    cdr q slot
+    add q q carry
+    beq sign 0 positive
+    add d d 10
+    sub d d q
+    lit carry 1
+    blt d 10 store
+    sub d d 10
+    lit carry 0
+    jmp store
+positive:
+    add d d q
+    div carry d 10
+    mod d d 10
+store:
+    setright data d
+    setright slot zero
+    cdr p p
+    null p advance
+    jmp accumulate
+advance:
+    add l l 2
+    blt l 100 odd
+    sub l l 100
+    add h h 1
+odd:
+    sub sign 1 sign
+    lit passes 2
+    jmp factor
+skip:
+    car slot head
+    car data slot
+    car a data
+    blt zero a term
+    cdr head head
+    null head complete
+    jmp skip
+complete:
+    beq base 239 print
+    lit base 239
+    lit sign 1
+    lit scale 4
+    jmp series
+print:
+    lit groups 5
+    lit count 201
+emit:
+    car slot digits
+    car data slot
+    cdr d data
+    add d d '0'
+    write d
+    cdr digits digits
+    beq count 201 point
+more:
+    sub count count 1
+    beq count 0 block
+    jmp emit
+point:
+    out "."
+    jmp more
+block:
+    sub groups groups 1
+    beq groups 0 done
+    lit count 200
+    jmp emit
+done: halt

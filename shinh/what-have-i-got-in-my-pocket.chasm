@@ -1,0 +1,19 @@
+.input 2 "hOCanKdsEesT" "kOniCfKEeT\nPstOCrinKgET\nPOCnKotEhingT" "OthCKeET\nPOriCnKgET\nPoOCfKET\nPpOoCKwEerT\nPbOCutKET\nPOoCthKer"
+.input 62 "" "" "ET\nPOthCKEanT\nPthOCKEatT\nPfiOnCgeKrEsT\nPOhCoKleEsT\nPaOnCKdET"
+.input 122 "" "" "\nPOanaCrKcEhyT\nPgOColKEfT\nPhOCKellEoT\nPwOCorKlEdT\nPO9C9KET\nP"
+.input 182 "" "" "sOhiCnicKhirEoesT\nPOoCfKET\nPhaOmCKajEiT"
+.input 221 eof eof eof
+read b
+read a
+beq a 104 answer2
+beq a 107 answer1
+answer0:
+out "the\nring\nof\npower\nbut\nother\nthan\nthat\nfingers\nholes\nand\nanarchy\ngolf\nhello\nworld\n99\nshin"
+out "ichiroes\nof\nhamaji"
+halt
+answer1:
+out "knife\nstring\nnothing"
+halt
+answer2:
+out "handses"
+halt

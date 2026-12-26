@@ -1,0 +1,8 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "Plateau de Herve\nBeauvoorde\nLajta\nKernhem\nCream Cheese\nShelb"
+.input 61 "urne Cheddar\nTomme de Chevre\nStinking Bishop\nColby-Jack\nGeit"
+.input 121 "ost\n"
+.input 125 eof
+out "Hello, World!\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\nPlateau de Herve\nBeauvoorde\nLajta\nKernhem\nCream Cheese"
+out "\nShelburne Cheddar\nTomme de Chevre\nStinking Bishop\nColby-Jack\nGeitost"
+halt

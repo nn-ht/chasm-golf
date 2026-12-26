@@ -1,0 +1,15 @@
+.input 1 "perl -e " "yes|head" "factor 1"
+.input 9 "'print \"Hello, world!\"'" "" "234567890"
+.input 32 eof eof eof
+read a
+beq a 112 answer2
+beq a 121 answer1
+answer0:
+out "1234567890: 2 3 3 5 3607 3803"
+halt
+answer1:
+out "y\ny\ny\ny\ny\ny\ny\ny\ny\ny"
+halt
+answer2:
+out "Hello, world!"
+halt

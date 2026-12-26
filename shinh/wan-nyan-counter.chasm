@@ -1,0 +1,19 @@
+; Published examples. Each column gives one allowed input.
+.input 1 eof
+out "wan\nnyan\nwan nyan\nwan nyan wan\nnyan wan nyan\nwan nyan wan nyan\nwan nyan wan nyan wan\nnya"
+out "n wan nyan wan nyan\nwan nyan wan nyan wan nyan\nwan nyan wan nyan wan nyan wan\nnyan wan n"
+out "yan wan nyan wan nyan\nwan nyan wan nyan wan nyan wan nyan\nwan nyan wan nyan wan nyan wan"
+out " nyan wan\nnyan wan nyan wan nyan wan nyan wan nyan\nwan nyan wan nyan wan nyan wan nyan w"
+out "an nyan\nwan nyan wan nyan wan nyan wan nyan wan nyan wan\nnyan wan nyan wan nyan wan nyan"
+out " wan nyan wan nyan\nwan nyan wan nyan wan nyan wan nyan wan nyan wan nyan\nwan nyan wan ny"
+out "an wan nyan wan nyan wan nyan wan nyan wan\nnyan wan nyan wan nyan wan nyan wan nyan wan "
+out "nyan wan nyan\nwan nyan wan nyan wan nyan wan nyan wan nyan wan nyan wan nyan\nwan nyan wa"
+out "n nyan wan nyan wan nyan wan nyan wan nyan wan nyan wan\nnyan wan nyan wan nyan wan nyan "
+out "wan nyan wan nyan wan nyan wan nyan\nwan nyan wan nyan wan nyan wan nyan wan nyan wan nya"
+out "n wan nyan wan nyan\nwan nyan wan nyan wan nyan wan nyan wan nyan wan nyan wan nyan wan n"
+out "yan wan\nnyan wan nyan wan nyan wan nyan wan nyan wan nyan wan nyan wan nyan wan nyan\nwan"
+out " nyan wan nyan wan nyan wan nyan wan nyan wan nyan wan nyan wan nyan wan nyan\nwan nyan w"
+out "an nyan wan nyan wan nyan wan nyan wan nyan wan nyan wan nyan wan nyan wan\nnyan wan nyan"
+out " wan nyan wan nyan wan nyan wan nyan wan nyan wan nyan wan nyan wan nyan\nwan nyan wan ny"
+out "an wan nyan wan nyan wan nyan wan nyan wan nyan wan nyan wan nyan wan nyan"
+halt

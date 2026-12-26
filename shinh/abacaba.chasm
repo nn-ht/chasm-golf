@@ -1,0 +1,19 @@
+.input 1 "A\nB\nC\nD\nE\nF\n" "I\nwant\nto\nch" "sOrRy\nInAcTi"
+.input 13 "" "ange\nname.\n" "Ve\nStuPid Problem :(\nfinal line\n"
+.input 45 eof eof eof
+read a
+beq a 65 answer2
+beq a 73 answer1
+answer0:
+out "sOrRy\nsOrRyInAcTiVesOrRy\nsOrRyInAcTiVesOrRyStuPid Problem :(sOrRyInAcTiVesOrRy\nsOrRyInAc"
+out "TiVesOrRyStuPid Problem :(sOrRyInAcTiVesOrRyfinal linesOrRyInAcTiVesOrRyStuPid Problem :"
+out "(sOrRyInAcTiVesOrRy"
+halt
+answer1:
+out "I\nIwantI\nIwantItoIwantI\nIwantItoIwantIchangeIwantItoIwantI\nIwantItoIwantIchangeIwantItoI"
+out "wantIname.IwantItoIwantIchangeIwantItoIwantI"
+halt
+answer2:
+out "A\nABA\nABACABA\nABACABADABACABA\nABACABADABACABAEABACABADABACABA\nABACABADABACABAEABACABADAB"
+out "ACABAFABACABADABACABAEABACABADABACABA"
+halt

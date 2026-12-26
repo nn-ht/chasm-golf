@@ -1,0 +1,9 @@
+read unused eof eof
+out "         ;M\";::;;\n        ,':;: \"\"'.\n       ,M;. ;MM;;M:\n       ;MMM::MMMMM\n      ;MMMMM"
+out " MMMMMM\n      MMMMM::MMMMMM:\n      :MM:',;MMMMMM'\n      ':: 'MMMMMMM:\n        '; :MMMMM\""
+out "\n           ''\"\"\"'\n            .\n            M\n            M\n.           M           .\n'"
+out "M..        M        ,;M'\n 'MM;.      M       ;MM:\n  :MMM.     M      ;MM:\n  'MMM;     M "
+out "    :MMM:\n   MMMM.    M     MMMM:\n  :MMMM:    M     MMMM:\n  :MMMM:    M    :MMMM:\n  :MMM"
+out "MM    M    ;MMMM:\n  'MMMMM;   M   ,MMMMM:\n   :MMMMM.  M   ;MMMMM'\n    :MMMM;  M  :MMMMM\""
+out "\n     'MMMM  M  :MMMM\"\n      ':MM  M ,MMM:'\n        \"\": M :\"\"'"
+halt

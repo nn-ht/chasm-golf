@@ -1,0 +1,92 @@
+read tmp eof eof
+; Store a three-digit number as two base-100 digits.
+lit hi 0
+lit lo 13
+lit first 1
+test:
+    div a hi 10
+    mod b hi 10
+    div c lo 10
+    mod d lo 10
+    mul x d 10
+    add x x c
+    beq hi 0 two
+    beq a 0 three
+    mul y b 10
+    add y y a
+    jmp check
+three:
+    mov x d
+    mul y c 10
+    add y y b
+    jmp check
+two:
+    mov y x
+    lit x 0
+check:
+    beq x hi palindrome
+    jmp begin
+palindrome:
+    beq y lo next
+begin:
+    mov u hi
+    mov v lo
+    lit reversed 0
+prime:
+    lit divisor 2
+trial:
+    beq u 0 small
+    mod r u divisor
+    lit times 2
+    ; Multiply by ten modulo divisor without overflowing a byte.
+shift:
+    add t r r
+    mod t t divisor
+    add t t t
+    mod t t divisor
+    add t t r
+    mod t t divisor
+    add t t t
+    mod r t divisor
+    sub times times 1
+    beq times 0 reduce
+    jmp shift
+small:
+    beq v divisor passed
+    lit r 0
+reduce:
+    add r r v
+    mod r r divisor
+    beq r 0 next
+    add divisor divisor 1
+    blt divisor 32 trial
+passed:
+    beq reversed 1 emit
+    mov u x
+    mov v y
+    lit reversed 1
+    jmp prime
+emit:
+    beq first 1 digits
+    newline
+digits:
+    lit first 0
+    beq hi 0 tens
+    beq a 0 hundreds
+    add ch a '0'
+    write ch
+hundreds:
+    add ch b '0'
+    write ch
+tens:
+    add ch c '0'
+    write ch
+    add ch d '0'
+    write ch
+next:
+    add lo lo 2
+    blt lo 100 test
+    lit lo 1
+    add hi hi 1
+    blt hi 10 test
+    halt

@@ -1,0 +1,43 @@
+.input 1 "0\n1\n2\n3\n4\n5\n6\n7\n8\n9\na\nb\nc\nd\ne\nf\n" "Language \nis \nselected \nby \nextension. \nSupported \ntypes \nar" " * hello world\n * echo\n * 99 shinichiroes of hamaji\n * examp"
+.input 61 "" "e:\nRuby(rb), \nPerl(pl), \nPython(py), \nPHP(php), \nScheme(scm)" "le_com\n * Smileys Triangle\n * tennis\n * permutater\n * delete"
+.input 121 "" ", \nCommon LISP(l), \nIo(io), \nJavaScript(js), \nLua(lua), \nTcl" " blank lines\n * Dancing Kids\n * bowling scorer\n * e\n * Hammi"
+.input 181 "" "(tcl), \nSmalltalk(st), \nProlog(pro), \nForth(for), \nBASIC(bas" "ng Numbers\n * Hole in one\n * ultimate problem\n * Card Sharp\n"
+.input 241 "" "), \nPerl6(pl6), \nErlang(erl), \nJ(ijs), \nA+(a+), \nMind(mind)," " * even lines\n * sort characters\n * Square root\n * Fibonacci"
+.input 301 "" " \nC(c), \nC++(cpp), \nD(d), \nOCaml(ml), \nHaskell(hs), \nAda(adb" " Numbers\n * prime numbers\n * invert case\n * Expression\n * Al"
+.input 361 "" "), \nObjC(m), \nJava(java), \nPascal(pas), \nFortran(f95), \nC#(c" "l Expressions\n * LCS\n * delete last line\n * swap lines\n * ro"
+.input 421 "" "s), \nCOBOL(cob), \nCurry(curry), \nAWK(awk), \nsed(sed), \nBash(" "tate lines\n * transpose lines\n * exit status\n * multi_key so"
+.input 481 "" "sh), \nxgawk(xgawk), \nm4(m4), \nPostscript(ps), \nBrainfuck(bf)" "rt\n * show the way\n * Booklet Printing\n * Tak y\n * FizzBuzz\n"
+.input 541 "" ", \nWhitespace(ws), \nBefunge(bef), \nMinus(ms), \nUnlambda(unl)" " * Little Endian Calculator\n * infix to postfix\n * Greatest "
+.input 601 "" ", \nD-compile-time(di), \ngas(s), \nx86(out)\n" "Common Divisor\n * banner\n * HQ9Plus\n * Least Common Multiple"
+.input 661 "" "" "\n * judge Janken\n * delete duplicate lines\n * reverse lines\n"
+.input 721 "" "" " * palindromize\n * Phone Key Pad\n * L system\n * easy regexp\n"
+.input 781 "" "" " * google\n * Tetris\n * Evil C Compiler\n * Bracket Matching\n "
+.input 841 "" "" "* Nearest Smaller Value fixed version\n * right time\n * Circl"
+.input 901 "" "" "e Art\n * join lines\n"
+.input 921 eof eof eof
+read x
+line: beq x eof done
+    mov list N
+copy: beq x 10 end
+    write x
+    pair list x list
+    read x
+    beq x eof end
+    jmp copy
+end: newline
+    mov stack N
+reverse: null list emit
+    car a list
+    pair stack a stack
+    cdr list list
+    jmp reverse
+emit: null stack next
+    car a stack
+    write a
+    cdr stack stack
+    jmp emit
+next: read x
+    beq x eof done
+    newline
+    jmp line
+done: halt

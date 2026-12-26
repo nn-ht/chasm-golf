@@ -1,0 +1,159 @@
+; Count in octal, then read each bit as a permission.
+show:
+    out '0'
+    jbit d2b2 value2_4
+    jbit d2b1 value2_2
+    jbit d2b0 value2_1
+    out '0'
+    jmp end2
+value2_1:
+    out '1'
+    jmp end2
+value2_2:
+    jbit d2b0 value2_3
+    out '2'
+    jmp end2
+value2_3:
+    out '3'
+    jmp end2
+value2_4:
+    jbit d2b1 value2_6
+    jbit d2b0 value2_5
+    out '4'
+    jmp end2
+value2_5:
+    out '5'
+    jmp end2
+value2_6:
+    jbit d2b0 value2_7
+    out '6'
+    jmp end2
+value2_7:
+    out '7'
+end2:
+    jbit d1b2 value1_4
+    jbit d1b1 value1_2
+    jbit d1b0 value1_1
+    out '0'
+    jmp end1
+value1_1:
+    out '1'
+    jmp end1
+value1_2:
+    jbit d1b0 value1_3
+    out '2'
+    jmp end1
+value1_3:
+    out '3'
+    jmp end1
+value1_4:
+    jbit d1b1 value1_6
+    jbit d1b0 value1_5
+    out '4'
+    jmp end1
+value1_5:
+    out '5'
+    jmp end1
+value1_6:
+    jbit d1b0 value1_7
+    out '6'
+    jmp end1
+value1_7:
+    out '7'
+end1:
+    jbit d0b2 value0_4
+    jbit d0b1 value0_2
+    jbit d0b0 value0_1
+    out '0'
+    jmp end0
+value0_1:
+    out '1'
+    jmp end0
+value0_2:
+    jbit d0b0 value0_3
+    out '2'
+    jmp end0
+value0_3:
+    out '3'
+    jmp end0
+value0_4:
+    jbit d0b1 value0_6
+    jbit d0b0 value0_5
+    out '4'
+    jmp end0
+value0_5:
+    out '5'
+    jmp end0
+value0_6:
+    jbit d0b0 value0_7
+    out '6'
+    jmp end0
+value0_7:
+    out '7'
+end0:
+    out " is -"
+    jbit d2b2 yes2_2
+    out '-'
+    jmp next2_2
+yes2_2:
+    out 'r'
+next2_2:
+    jbit d2b1 yes2_1
+    out '-'
+    jmp next2_1
+yes2_1:
+    out 'w'
+next2_1:
+    jbit d2b0 yes2_0
+    out '-'
+    jmp next2_0
+yes2_0:
+    out 'x'
+next2_0:
+    jbit d1b2 yes1_2
+    out '-'
+    jmp next1_2
+yes1_2:
+    out 'r'
+next1_2:
+    jbit d1b1 yes1_1
+    out '-'
+    jmp next1_1
+yes1_1:
+    out 'w'
+next1_1:
+    jbit d1b0 yes1_0
+    out '-'
+    jmp next1_0
+yes1_0:
+    out 'x'
+next1_0:
+    jbit d0b2 yes0_2
+    out '-'
+    jmp next0_2
+yes0_2:
+    out 'r'
+next0_2:
+    jbit d0b1 yes0_1
+    out '-'
+    jmp next0_1
+yes0_1:
+    out 'w'
+next0_1:
+    jbit d0b0 yes0_0
+    out '-'
+    jmp next0_0
+yes0_0:
+    out 'x'
+next0_0:
+    newline
+    bump d0b0 show
+    bump d0b1 show
+    bump d0b2 show
+    bump d1b0 show
+    bump d1b1 show
+    bump d1b2 show
+    bump d2b0 show
+    bump d2b1 show
+    bump d2b2 show
+    halt

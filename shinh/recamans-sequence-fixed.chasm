@@ -1,0 +1,79 @@
+read tmp eof eof
+; Use a subtraction only when it gives a new nonnegative term.
+lit first 1
+lit hi 0
+lit lo 0
+lit n 0
+mov seen N
+
+emit:
+    beq first 0 separator
+    lit first 0
+    jmp format
+separator:
+    newline
+format:
+    beq hi 0 short
+    blt hi 10 hundreds
+    div d hi 10
+    add d d '0'
+    write d
+hundreds:
+    mod d hi 10
+    add d d '0'
+    write d
+    jmp tens
+short:
+    blt lo 10 units
+tens:
+    div d lo 10
+    add d d '0'
+    write d
+units:
+    mod d lo 10
+    add d d '0'
+    write d
+
+next:
+    beq n 70 done
+    pair value hi lo
+    pair seen value seen
+    add n n 1
+    div a n 100
+    mod b n 100
+    sub x hi a
+    add y lo 100
+    sub y y b
+    blt y 100 borrow
+    sub y y 100
+    jmp find
+borrow:
+    sub x x 1
+find:
+    blt x 10 scan
+    jmp plus
+scan:
+    mov p seen
+loop:
+    null p take
+    car value p
+    cdr p p
+    car t value
+    beq t x test
+    jmp loop
+test:
+    cdr t value
+    beq t y plus
+    jmp loop
+take:
+    mov hi x
+    mov lo y
+    jmp emit
+plus:
+    add hi hi a
+    add lo lo b
+    blt lo 100 emit
+    sub lo lo 100
+    add hi hi 1
+    jmp emit
+done: halt

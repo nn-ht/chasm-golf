@@ -1,0 +1,42 @@
+; Published examples. Each column gives one allowed input.
+.input 1 "Anarchy Golf" "Now That's What I Call Aesthetic" "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed"
+.input 61 "" "" " do eiusmod tempor incididunt ut labore et dolore magna aliq"
+.input 121 "" "" "ua. Ut enim ad minim veniam, quis nostrud exercitation ullam"
+.input 181 "" "" "co laboris nisi ut aliquip ex ea commodo consequat. Duis aut"
+.input 241 "" "" "e irure dolor in reprehenderit in voluptate velit esse cillu"
+.input 301 "" "" "m dolore eu fugiat nulla pariatur. Excepteur sint occaecat c"
+.input 361 "" "" "upidatat non proident, sunt in culpa qui officia deserunt mo"
+.input 421 "" "" "llit anim id est laborum."
+.input 446 eof eof eof
+read x
+beq x 65 result0
+beq x 78 result1
+out "L O R E M   I P S U M   D O L O R   S I T   A M E T ,   C O N S E C T E T U R   A D I P "
+out "I S C I N G   E L I T ,   S E D   D O   E I U S M O D   T E M P O R   I N C I D I D U N "
+out "T   U T   L A B O R E   E T   D O L O R E   M A G N A   A L I Q U A .   U T   E N I M   "
+out "A D   M I N I M   V E N I A M ,   Q U I S   N O S T R U D   E X E R C I T A T I O N   U "
+out "L L A M C O   L A B O R I S   N I S I   U T   A L I Q U I P   E X   E A   C O M M O D O "
+out "  C O N S E Q U A T .   D U I S   A U T E   I R U R E   D O L O R   I N   R E P R E H E "
+out "N D E R I T   I N   V O L U P T A T E   V E L I T   E S S E   C I L L U M   D O L O R E "
+out "  E U   F U G I A T   N U L L A   P A R I A T U R .   E X C E P T E U R   S I N T   O C "
+out "C A E C A T   C U P I D A T A T   N O N   P R O I D E N T ,   S U N T   I N   C U L P A "
+out "  Q U I   O F F I C I A   D E S E R U N T   M O L L I T   A N I M   I D   E S T   L A B "
+out "O R U M .\nO\nR\nE\nM\n \nI\nP\nS\nU\nM\n \nD\nO\nL\nO\nR\n \nS\nI\nT\n \nA\nM\nE\nT\n,\n \nC\nO\nN\nS\nE\nC\nT\nE\nT\nU\nR\n \n"
+out "A\nD\nI\nP\nI\nS\nC\nI\nN\nG\n \nE\nL\nI\nT\n,\n \nS\nE\nD\n \nD\nO\n \nE\nI\nU\nS\nM\nO\nD\n \nT\nE\nM\nP\nO\nR\n \nI\nN\nC\nI\nD\n"
+out "I\nD\nU\nN\nT\n \nU\nT\n \nL\nA\nB\nO\nR\nE\n \nE\nT\n \nD\nO\nL\nO\nR\nE\n \nM\nA\nG\nN\nA\n \nA\nL\nI\nQ\nU\nA\n.\n \nU\nT\n \nE\n"
+out "N\nI\nM\n \nA\nD\n \nM\nI\nN\nI\nM\n \nV\nE\nN\nI\nA\nM\n,\n \nQ\nU\nI\nS\n \nN\nO\nS\nT\nR\nU\nD\n \nE\nX\nE\nR\nC\nI\nT\nA\nT\nI\n"
+out "O\nN\n \nU\nL\nL\nA\nM\nC\nO\n \nL\nA\nB\nO\nR\nI\nS\n \nN\nI\nS\nI\n \nU\nT\n \nA\nL\nI\nQ\nU\nI\nP\n \nE\nX\n \nE\nA\n \nC\nO\nM\n"
+out "M\nO\nD\nO\n \nC\nO\nN\nS\nE\nQ\nU\nA\nT\n.\n \nD\nU\nI\nS\n \nA\nU\nT\nE\n \nI\nR\nU\nR\nE\n \nD\nO\nL\nO\nR\n \nI\nN\n \nR\nE\nP\n"
+out "R\nE\nH\nE\nN\nD\nE\nR\nI\nT\n \nI\nN\n \nV\nO\nL\nU\nP\nT\nA\nT\nE\n \nV\nE\nL\nI\nT\n \nE\nS\nS\nE\n \nC\nI\nL\nL\nU\nM\n \nD\nO\n"
+out "L\nO\nR\nE\n \nE\nU\n \nF\nU\nG\nI\nA\nT\n \nN\nU\nL\nL\nA\n \nP\nA\nR\nI\nA\nT\nU\nR\n.\n \nE\nX\nC\nE\nP\nT\nE\nU\nR\n \nS\nI\nN\n"
+out "T\n \nO\nC\nC\nA\nE\nC\nA\nT\n \nC\nU\nP\nI\nD\nA\nT\nA\nT\n \nN\nO\nN\n \nP\nR\nO\nI\nD\nE\nN\nT\n,\n \nS\nU\nN\nT\n \nI\nN\n \nC\n"
+out "U\nL\nP\nA\n \nQ\nU\nI\n \nO\nF\nF\nI\nC\nI\nA\n \nD\nE\nS\nE\nR\nU\nN\nT\n \nM\nO\nL\nL\nI\nT\n \nA\nN\nI\nM\n \nI\nD\n \nE\nS\nT\n"
+out " \nL\nA\nB\nO\nR\nU\nM\n."
+halt
+result0:
+out "A N A R C H Y   G O L F\nN\nA\nR\nC\nH\nY\n \nG\nO\nL\nF"
+halt
+result1:
+out "N O W   T H A T ' S   W H A T   I   C A L L   A E S T H E T I C\nO\nW\n \nT\nH\nA\nT\n'\nS\n \nW\nH\n"
+out "A\nT\n \nI\n \nC\nA\nL\nL\n \nA\nE\nS\nT\nH\nE\nT\nI\nC"
+halt

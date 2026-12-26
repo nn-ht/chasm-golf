@@ -1,0 +1,53 @@
+; Reproduce the published examples. Each column describes one input.
+.input 1 "0123456789\n" "ABCDEFGHIJKLMNOPQRSTUVWXYZ\nBCDEFGHIJKLMNOPQRSTUVWXYZA\nCDEFGH" "SWAB(3)\t\t\t   Linux Programmer's Manual\t\t       SWAB(3)\n\n\n\nNA"
+.input 61 "" "IJKLMNOPQRSTUVWXYZAB\nDEFGHIJKLMNOPQRSTUVWXYZABC\nEFGHIJKLMNOP" "ME\n       swab - swap adjacent bytes\n\nSYNOPSIS\n       #defin"
+.input 121 "" "QRSTUVWXYZABCD\nFGHIJKLMNOPQRSTUVWXYZABCDE\nGHIJKLMNOPQRSTUVWX" "e _XOPEN_SOURCE\n       #include <unistd.h>\n\n       void swab"
+.input 181 "" "YZABCDEF\nHIJKLMNOPQRSTUVWXYZABCDEFG\nIJKLMNOPQRSTUVWXYZABCDEF" "(const void *from, void *to, ssize_t n);\n\nDESCRIPTION\n      "
+.input 241 "" "GH\nJKLMNOPQRSTUVWXYZABCDEFGHI\nKLMNOPQRSTUVWXYZABCDEFGHIJ\nLMN" " The swab() function copies n bytes from the array pointed t"
+.input 301 "" "OPQRSTUVWXYZABCDEFGHIJK\nMNOPQRSTUVWXYZABCDEFGHIJKL\nNOPQRSTUV" "o by from to\n       the array pointed to by to, exchanging a"
+.input 361 "" "WXYZABCDEFGHIJKLM\nOPQRSTUVWXYZABCDEFGHIJKLMN\nPQRSTUVWXYZABCD" "djacent\teven  and  odd\tbytes.\n       This  function is used "
+.input 421 "" "EFGHIJKLMNO\nQRSTUVWXYZABCDEFGHIJKLMNOP\nRSTUVWXYZABCDEFGHIJKL" "to exchange data between machines that have dif-\n       fere"
+.input 481 "" "MNOPQ\nSTUVWXYZABCDEFGHIJKLMNOPQR\nTUVWXYZABCDEFGHIJKLMNOPQRS\n" "nt low/high byte ordering.\n\n       This function does nothin"
+.input 541 "" "UVWXYZABCDEFGHIJKLMNOPQRST\nVWXYZABCDEFGHIJKLMNOPQRSTU\nWXYZAB" "g when n is negative.  When n is positive  and\n       odd, i"
+.input 601 "" "CDEFGHIJKLMNOPQRSTUV\nXYZABCDEFGHIJKLMNOPQRSTUVW\nYZABCDEFGHIJ" "t handles n-1 bytes as above, and does something unspecified"
+.input 661 "" "KLMNOPQRSTUVWX\nZABCDEFGHIJKLMNOPQRSTUVWXY\n" " with\n       the last byte.  (In other words, n should be ev"
+.input 721 "" "" "en.)\n\nRETURN VALUE\n       The swab() function returns no val"
+.input 781 "" "" "ue.\n\nCONFORMING TO\n       SVr4, 4.3BSD, POSIX.1-2001\n\nSEE AL"
+.input 841 "" "" "SO\n       bstring(3), feature_test_macros(7)\n\nCOLOPHON\n     "
+.input 901 "" "" "  This page is part of release 2.78 of the Linux  man-pages "
+.input 961 "" "" " project.   A\n       description  of\tthe project, and inform"
+.input 1021 "" "" "ation about reporting bugs, can\n       be found at http://ww"
+.input 1081 "" "" "w.kernel.org/doc/man-pages/.\n\n\n\n\t\t\t\t  2001-12-15\t\t\t       SW"
+.input 1141 "" "" "AB(3)\n"
+.input 1147 eof eof eof
+read x
+beq x 48 result0
+beq x 65 result1
+out "WSBA3(\t)\t\t  L nixuP orrgmaem'r saMunla\t\t      S AW(B)3\n\n\n\nANEM \n      wsba- s aw pdaajec"
+out "tnb tyse\n\nYSONSPSI \n      d#feni eX_PONES_UOCR\nE      # nilcdu eu<ints.d>h\n\n      v io d"
+out "wsbac(notsv io df*or,mv io dt*,os isezt_n ;)\n\nEDCSIRTPOI\nN      T ehs aw(b )ufcnitnoc po"
+out "ei s nybet srfmot eha rryap iotndet  oybf or mot \n      ht eraar yopniet dotb  yot ,xehc"
+out "naiggna jdcane\ttvene  na do ddb\ttyse\n.      T ih sf nutcoi nsiu es dote cxahgn eadatb te"
+out "ewnem caihen shttah va eid-f \n      efertnl woh/gi hybeto drreni.g\n\n      T ih sufcnitno"
+out "d eo sonhtni ghwnen i  senagitev .W eh n nsip sotivi ea dn \n      do,di  tahdnel s-n 1yb"
+out "et ssaa obev ,na dodses moteihgnu snepicifdew ti\nh      t ehl sa tybet .( nIo htrew rosd"
+out " , nhsuodlb  evene).\n\nERUTNRV LAEU \n      hT ewsba)(f nutcoi nerutnr sonv laeu\n.C\nNOOFMR"
+out "NI GOT \n      VS4r ,.4B3DS ,OPIS.X-10210\n\nES ELAOS \n      sbrtni(g)3 ,eftaru_eettsm_caor"
+out "(s)7\n\nOCOLHPNO \n      hTsip ga esip ra tfor leaees2 7. 8fot ehL nixu  am-napeg sp orejtc"
+out " .  \nA      d sercpiitno  fot\tehp orejtc ,na dniofmrtaoi nbauo teroptrni gubsg ,ac\nn    "
+out "  b  eofnu dtah tt:p//ww.weknrleo.grd/com/nap-gase./\n\n\n\n\t\t\t\t  02101--251\t\t \t      WSBA3("
+out "\n)"
+halt
+result0:
+out "1032547698"
+halt
+result1:
+out "BADCFEHGJILKNMPORQTSVUXWZYB\nDCFEHGJILKNMPORQTSVUXWZY\nADCFEHGJILKNMPORQTSVUXWZYBAD\nFEHGJI"
+out "LKNMPORQTSVUXWZYBA\nCFEHGJILKNMPORQTSVUXWZYBADCF\nHGJILKNMPORQTSVUXWZYBADC\nEHGJILKNMPORQTS"
+out "VUXWZYBADCFEH\nJILKNMPORQTSVUXWZYBADCFE\nGJILKNMPORQTSVUXWZYBADCFEHGJ\nLKNMPORQTSVUXWZYBADC"
+out "FEHG\nILKNMPORQTSVUXWZYBADCFEHGJIL\nNMPORQTSVUXWZYBADCFEHGJI\nKNMPORQTSVUXWZYBADCFEHGJILKN\n"
+out "PORQTSVUXWZYBADCFEHGJILK\nMPORQTSVUXWZYBADCFEHGJILKNMP\nRQTSVUXWZYBADCFEHGJILKNM\nORQTSVUXW"
+out "ZYBADCFEHGJILKNMPOR\nTSVUXWZYBADCFEHGJILKNMPO\nQTSVUXWZYBADCFEHGJILKNMPORQT\nVUXWZYBADCFEHG"
+out "JILKNMPORQ\nSVUXWZYBADCFEHGJILKNMPORQTSV\nXWZYBADCFEHGJILKNMPORQTS\nUXWZYBADCFEHGJILKNMPORQ"
+out "TSVUX\nZYBADCFEHGJILKNMPORQTSVU\nWZYBADCFEHGJILKNMPORQTSVUXWZ\nBADCFEHGJILKNMPORQTSVUXW\nY"
+halt

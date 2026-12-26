@@ -1,0 +1,4 @@
+read unused eof eof
+out "C\no\nz\ny\n \nl\nu\nm\nm\no\nx\n \ng\ni\nv\ne\ns\n \ns\nm\na\nr\nt\n \ns\nq\nu\ni\nd\n \nw\nh\no\n \na\ns\nk\ns\n \nf\no\nr\n \nj\n"
+out "o\nb\n \np\ne\nn\n."
+halt

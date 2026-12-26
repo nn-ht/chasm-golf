@@ -1,0 +1,32 @@
+.input 7 103 47 97
+read b 6
+read a
+beq a 103 answer1
+beq a 47 answer1
+answer0:
+out "http://arclanguage.org/\nhttp://asymptote.sourceforge.net/\nhttp://catseye.tc/projects/bef"
+out "/\nhttp://en.wikipedia.org/wiki/Brainfuck\nhttp://www.mono-project.com/\nhttp://code.google"
+out ".com/p/clojure/downloads/list\nhttp://www.opencobol.org/\nhttp://www.clisp.org/\nhttp://www"
+out ".curry-language.org/\nhttp://www.geocities.jp/takt0_h/cyan/index.html\nhttp://www.digitalm"
+out "ars.com/d/\nhttp://www.digitalmars.com/d/\nhttp://www.dosemu.org/\nhttp://www.erlang.org/\nh"
+out "ttp://esolangs.org/wiki/FerNANDo\nhttp://fishshell.org/\nhttp://esolangs.org/wiki/FlogScri"
+out "pt\nhttp://www.complang.tuwien.ac.at/projects/forth.html\nhttp://golang.org/\nhttp://www.go"
+out "lfscript.com/golfscript/\nhttp://ruby-lang.org/\nhttp://www.blue.sky.or.jp/grass/\nhttp://g"
+out "roovy.codehaus.org/\nhttp://iolanguage.com/\nhttp://www.jsoftware.com/\nhttp://java.sun.com"
+out "/javase/\nhttp://www.mozilla.org/js/\nhttp://java.sun.com/javase/\nhttp://www.kite-language"
+out ".org/\nhttp://homepages.cwi.nl/~tromp/cl/lazy-k.html\nhttp://lilypond.org/\nhttp://www.ueda"
+out ".info.waseda.ac.jp/lmntal/pukiwiki.php?LMNtal\nhttp://www.lua.org\nhttp://www.scripts-lab."
+out "co.jp/mind/whatsmind.html\nhttp://www.golfscript.com/minus/\nhttp://nemerle.org\nhttp://cam"
+out "l.inria.fr/\nhttp://www.octave.org/\nhttp://d.hatena.ne.jp/ku-ma-me/searchdiary?word=pefun"
+out "ge\nhttp://rakudo.org/\nhttp://www.php.net/\nhttp://www.ghostscript.com/\nhttp://www.swi-pro"
+out "log.org\nhttp://tph.tuwien.ac.at/~oemer/qcl.html\nhttp://www.r-project.org/\nhttp://www.reb"
+out "ol.com/\nhttp://www.ruby-lang.org/\nhttp://www.scala-lang.org/\nhttp://practical-scheme.net"
+out "/gauche/\nhttp://www.gnu.org/software/sed/\nhttp://smalltalk.gnu.org\nhttp://www.tcl.tk/\nht"
+out "tp://www.golfscript.com/lam/\nhttp://www.madore.org/~david/programs/unlambda/\nhttp://ghdl"
+out ".free.fr\nhttp://www.vim.org/\nhttp://shinh.skr.jp/wake/\nhttp://bigzaphod.org/whirl/\nhttp:"
+out "//compsoc.dur.ac.uk/whitespace/\nhttp://sourceforge.net/projects/xmlgawk\nhttp://code.goog"
+out "le.com/p/xtal-language/\nhttp://www.mokehehe.com/z80golf/\nhttp://www.zsh.org/"
+halt
+answer1:
+out "http://golf.shinh.org/"
+halt

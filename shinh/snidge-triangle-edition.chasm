@@ -1,0 +1,4 @@
+read unused eof eof
+out "s\nni\ndge\nsnid\ngesni\ndgesni\ndgesnid\ngesnidge\nsnidgesni\ndgesnidges\nnidgesnidge\nsnidgesnidg"
+out "e\nsnidgesnidges\nnidgesnidgesni\ndgesnidgesnidge"
+halt

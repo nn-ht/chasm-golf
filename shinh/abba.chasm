@@ -1,0 +1,4 @@
+.input 1 "A\nAA\nAAA\nB\nBB\nBBB\nABAB\nAAAABBBB\nABBAABAABABABABBAAB\n"
+.input 53 eof
+out "A\nAA\nB\nB\nBB\nA\nAAB\nBAAB\nA"
+halt

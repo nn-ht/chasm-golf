@@ -1,0 +1,5 @@
+; The first character is either ASCII zero or ASCII one.
+read digit '0' '1'
+again: write digit
+    beq digit, '1', again
+    halt

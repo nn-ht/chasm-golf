@@ -1,0 +1,47 @@
+; Strip prime factors in increasing order. The last one is largest.
+read unused eof eof
+lit n 1
+row:
+    lit largest 1
+    lit p 2
+    mov rest n
+factor:
+    beq rest 1 groups
+    mod r rest p
+    beq r 0 divide
+    add p p 1
+    jmp factor
+divide:
+    mov largest p
+    div rest rest p
+    jmp factor
+groups:
+    div count n largest
+group:
+    mov i largest
+    mov j largest
+mark:
+    out "_/"
+    sub i i 1
+    beq i 0 space
+    jmp mark
+space:
+    beq n 100 last
+    jmp blank
+last:
+    beq count 1 done
+blank:
+    out ' '
+    sub j j 1
+    beq j 0 next
+    jmp blank
+next:
+    sub count count 1
+    beq count 0 endrow
+    jmp group
+endrow:
+    newline
+    add n n 1
+    beq n 101 done
+    jmp row
+done: halt

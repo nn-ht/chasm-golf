@@ -1,0 +1,4 @@
+read unused eof eof
+out "C\nCH\nCHR\nCHRI\nCHRIS\nCHRIST\nCHRISTM\nCHRISTMA\nCHRISTMAS\n HRISTMAS\n  RISTMAS\n   ISTMAS\n    "
+out "STMAS\n     TMAS\n      MAS\n       AS\n        S"
+halt

@@ -1,0 +1,30 @@
+.input 1 "fgijtA-JM-OX\na-ejp-zA-DIJMN\nabe-xzHV-Y\nd-oqv-zA-SV-XZ\nc-jzA-" "a-in-vzA-FV-Z\na-lt-zCDHV-Z\nacg-mo-qu-xzA-DN\nf-vB-EH-JNZ\na-kN"
+.input 61 "FN-TW-Z\na-cijnrB-JL-V\nn-vE-GM-RX-Z\nd-fmnp-yDEO-Y\nm-pt-wL-U\np" "-Z\ng-pBCJV-Z\naq-zA-INP-RX-Z\nabgl-xzA-DH-KPZ\na-di-kn-zA-S\nlqu"
+.input 121 "-rwxCDF-IO-QYZ\nabx-zA-CE-LOT-Z\nad-fh-np-rv-zA-CTUZ\nag-mrsu-w" "vMNPR-Z\nace-qyzA-DKLP-V\nbchvDF-TV-Z\nabelmv-zA-FIS\nk-sDES-W\nd"
+.input 181 "E-LQ-V\nvwyD-WYZ\nanuvyzAE-JQU-Z\nabdl-ruvTU\ntN-X\na-nDER-Z\na-ns" "-zA-QW-Y\nb-zA-IS-U\nb-jnov-zA-EG-U\na-rzAI-OW-Z\nbci-lo-sv-zA-D"
+.input 241 "-vyzG-MQ-SX-Z\nabg-nt-wA-HK-NZ\na-jt-vE-HK-TV-Z\na-di-mu-zA-HRS" "M-Z\na-zJKP-T\nb-flmq-sB-FL-P\nm-oxI-QXY\nghj-ozA-LOPS-U\ntuzA-FK"
+.input 301 "V-Z\na-eyzA-IVWYZ\n" "-NPQS-Y\ncdh-sQ-S\n"
+.input 318 "a-fk-qW-Y\nadeh-yH-P\n" ""
+.input 338 eof eof
+read a
+beq a 102 answer1
+answer0:
+out "abcdefghinopqrstuvzABCDEFVWXYZ\nabcdefghijkltuvwxyzCDHVWXYZ\nacghijklmopquvwxzABCDN\nfghijk"
+out "lmnopqrstuvBCDEHIJNZ\nabcdefghijkNOPQRSTUVWXYZ\nghijklmnopBCJVWXYZ\naqrstuvwxyzABCDEFGHINPQ"
+out "RXYZ\nabglmnopqrstuvwxzABCDHIJKPZ\nabcdijknopqrstuvwxyzABCDEFGHIJKLMNOPQRS\nlquvMNPRSTUVWXY"
+out "Z\nacefghijklmnopqyzABCDKLPQRSTUV\nbchvDFGHIJKLMNOPQRSTVWXYZ\nabelmvwxyzABCDEFIS\nklmnopqrsD"
+out "ESTUVW\ndefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQWXY\nbcdefghijklmnopqrstuvwxyzABCDEFGHISTU"
+out "\nbcdefghijnovwxyzABCDEGHIJKLMNOPQRSTU\nabcdefghijklmnopqrzAIJKLMNOWXYZ\nbcijklopqrsvwxyzAB"
+out "CDMNOPQRSTUVWXYZ\nabcdefghijklmnopqrstuvwxyzJKPQRST\nbcdeflmqrsBCDEFLMNOP\nmnoxIJKLMNOPQXY\n"
+out "ghjklmnozABCDEFGHIJKLOPSTU\ntuzABCDEFKLMNPQSTUVWXY\ncdhijklmnopqrsQRS"
+halt
+answer1:
+out "fgijtABCDEFGHIJMNOX\nabcdejpqrstuvwxyzABCDIJMN\nabefghijklmnopqrstuvwxzHVWXY\ndefghijklmnoq"
+out "vwxyzABCDEFGHIJKLMNOPQRSVWXZ\ncdefghijzABCDEFNOPQRSTWXYZ\nabcijnrBCDEFGHIJLMNOPQRSTUV\nnopq"
+out "rstuvEFGMNOPQRXYZ\ndefmnpqrstuvwxyDEOPQRSTUVWXY\nmnoptuvwLMNOPQRSTU\npqrwxCDFGHIOPQYZ\nabxyz"
+out "ABCEFGHIJKLOTUVWXYZ\nadefhijklmnpqrvwxyzABCTUZ\naghijklmrsuvwEFGHIJKLQRSTUV\nvwyDEFGHIJKLMN"
+out "OPQRSTUVWYZ\nanuvyzAEFGHIJQUVWXYZ\nabdlmnopqruvTU\ntNOPQRSTUVWX\nabcdefghijklmnDERSTUVWXYZ\na"
+out "bcdefghijklmnstuvyzGHIJKLMQRSXYZ\nabghijklmntuvwABCDEFGHKLMNZ\nabcdefghijtuvEFGHKLMNOPQRST"
+out "VWXYZ\nabcdijklmuvwxyzABCDEFGHRSVWXYZ\nabcdeyzABCDEFGHIVWYZ\nabcdefklmnopqWXY\nadehijklmnopq"
+out "rstuvwxyHIJKLMNOP"
+halt

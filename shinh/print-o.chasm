@@ -1,0 +1,3 @@
+read unused eof eof
+out "\xc3\x98"
+halt

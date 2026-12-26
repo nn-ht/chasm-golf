@@ -1,0 +1,23 @@
+.input 1 "ittr" "deca" "decr"
+.input 5 "ia trait\noxwort wroot\nramoon ramon\nfacilitate factitial\nvoly" "rboniser decarbonise\nundetermination antimoniureted\nbelat ba" "eement decrement\ncraniometer aerometric\ninmate etiam\nequestr"
+.input 65 "er lover\nennoblment bonnetmen\ncoppersmith prophetism\noverarc" "el\nritely tyler\ncosmogenic neocosmic\nphonetician napthionic\n" "ial squirelet\nreanimating maintainer\nphenate hapten\nbremely "
+.input 125 "hing overcaring\nvelicate cavelet\nnagual lagan\nlacquey calque" "perdurant depurant\nblowzily billowy\ntushing tunish\nicaco coc" "berley\nfolate flote\ncudgelling cudgeling\nbenaming meaning\nid"
+.input 185 "\nlassoing glassin\nintracosmic sciomantic\ndonned donne\novertr" "a\nhilled heild\ntonguing tonging\nmoet toe\nconsolidate desolat" "iotcy diotic\nthunk knut\nimprecatory imperatory\nfrigate tairg"
+.input 245 "eat overtare\nendocrinotherapy nondepreciatory\nartou tour\nwee" "ion\nsalian sinal\nmawseed dasewe\norpiment promine\nunassessed " "e\nunskin unkin\ncacothelin chelation\ncrannoger crannoge\ncascr"
+.input 305 "villed weeviled\nabhorred deborah\nperiscii spicier\nacrylate a" "danseusse\nnonremovable nonmoveable\nobsequeence obsequence\nme" "om corsac\npoisonable polonaise\njackpot pajock\nisocyanin soci"
+.input 365 "catery\nsoulcake soulack\nunadornable nondurable\nsporeforming " "adowwort waterwood\nplayacted playdate\nloadage gelada\nhairy h" "nian\nelabrate trabeae\nmulsify flimsy\nalkahestica alkahestic\n"
+.input 425 "pronegroism\nbedread barded\n" "air\nenphytotic neophytic\n" "opacity typica\n"
+.input 452 eof eof eof
+read b 4
+read a
+beq a 105 answer2
+beq a 114 answer1
+answer0:
+out "e\nn\nn\na\ng\ne\nm\na\nl\nb\ny\nh\nc\nf\ns\nc\nr\nm\nb\nt\ny\nl\nu\na\no"
+halt
+answer1:
+out "r\nn\nt\ni\ng\ne\nr\nz\ng\ni\nl\nu\nm\nc\na\nm\nt\ns\nr\ne\nm\nc\no\ny\nt"
+halt
+answer2:
+out "i\nx\no\ne\ny\nl\nc\nh\ni\nu\ny\no\nr\nd\nt\nh\na\nl\nr\ni\nl\ne\na\nf\ne"
+halt

@@ -1,0 +1,29 @@
+read tmp eof eof
+lit n 1
+next:
+    mod r n 3
+    beq r 0 fizz
+    mod r n 5
+    beq r 0 buzz
+    blt n 10 units
+    div d n 10
+    add d d '0'
+    write d
+units:
+    mod d n 10
+    add d d '0'
+    write d
+    jmp end
+fizz:
+    out "Fizz"
+    mod r n 5
+    beq r 0 buzz
+    jmp end
+buzz:
+    out "Buzz"
+end:
+    beq n 100 done
+    newline
+    add n n 1
+    jmp next
+done: halt

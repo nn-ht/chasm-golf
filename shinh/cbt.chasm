@@ -1,0 +1,5 @@
+read unused eof eof
+out "Cognitive Behavioral Therapy\nCognitive Behavioral Torture\nCognitive Ball Therapy\nCogniti"
+out "ve Ball Torture\nCock and Behavioral Therapy\nCock and Behavioral Torture\nCock and Ball Th"
+out "erapy\nCock and Ball Torture"
+halt

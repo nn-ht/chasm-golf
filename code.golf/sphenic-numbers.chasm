@@ -1,0 +1,128 @@
+read tmp eof eof
+; Visit each divisor pair (factor, multiple / factor) once.
+; The quotient uses two bytes, k being the low byte.
+
+mov list N
+lit zero 0
+lit block 100
+page:
+    lit i 100
+cell:
+    pair list zero list
+    sub i i 1
+    beq i 0 close
+    jmp cell
+close:
+    sub block block 1
+    beq block 0 start
+    jmp page
+
+start:
+    lit factor 1
+pass:
+    mov node list
+    lit k 0
+    lit top 0
+    mov low factor
+    mov high factor
+multiple:
+    mov steps factor
+walk:
+    null node finish
+    sub steps steps 1
+    beq steps 0 visit
+    cdr node node
+    jmp walk
+visit:
+    ; Exclude multiples of cubes by counting every factor^2 visits.
+    beq factor 1 keep
+    sub low low 1
+    beq low 0 group
+    jmp keep
+group:
+    mov low factor
+    sub high high 1
+    beq high 0 cube
+    jmp keep
+cube:
+    mov high factor
+    lit bad 255
+    setleft node bad
+keep:
+    add k k 1
+    beq k 0 carry
+    beq top 0 small
+    jmp both
+carry:
+    add top top 1
+    jmp both
+small:
+    blt k factor advance
+    beq k factor square
+both:
+    lit addend 2
+    jmp update
+square:
+    lit addend 1
+update:
+    car count node
+    beq count 255 advance
+    add count count addend
+    setleft node count
+advance:
+    cdr node node
+    jmp multiple
+finish:
+    add factor factor 1
+    blt factor 101 pass
+    mov node list
+
+lit first 1
+lit hi 0
+lit lo 1
+test:
+    ; Without cube divisors the divisor count determines the factorization here.
+    car count node
+    beq count 8 emit
+    jmp next
+
+emit:
+    beq first 0 separator
+    lit first 0
+    jmp format
+separator:
+    newline
+format:
+    beq hi 0 short
+    blt hi 100 four
+    out "10000"
+    jmp next
+four:
+    blt hi 10 hundreds
+    div d hi 10
+    add d d '0'
+    write d
+hundreds:
+    mod d hi 10
+    add d d '0'
+    write d
+    jmp tens
+short:
+    blt lo 10 units
+tens:
+    div d lo 10
+    add d d '0'
+    write d
+units:
+    mod d lo 10
+    add d d '0'
+    write d
+next:
+    cdr node node
+    beq hi 100 done
+    add lo lo 1
+    blt lo 100 test
+    lit lo 0
+    add hi hi 1
+    jmp test
+done: halt
