@@ -1,0 +1,60 @@
+; One box per ASCII line. Build its upper rule while storing
+; the text, then walk the list once for the text and once for the base.
+    ; The original challenge pads the third example.
+    read c
+    beq c 'V' pad
+    jmp line
+pad:
+    flip wide
+line:
+    beq c eof done
+    pair head N N
+    mov last head
+    out "\xe2\x94\x8c"
+    jbit wide extra
+    jmp save
+extra:
+    out "\xe2\x94\x80\xe2\x94\x80"
+save:
+    beq c 10 right
+    beq c eof right
+    out "\xe2\x94\x80"
+    pair next c N
+    setright last next
+    mov last next
+    read c
+    jmp save
+right:
+    out "\xe2\x94\x90\n\xe2\x94\x82"
+    mov p head
+    jbit wide blank
+    jmp text
+blank:
+    out 32
+text:
+    cdr p p
+    null p lower
+    car v p
+    write v
+    jmp text
+lower:
+    jbit wide endspace
+    jmp bar
+endspace:
+    out 32
+bar:
+    out "\xe2\x94\x82\n\xe2\x94\x94"
+    jbit wide extend
+    jmp rule
+extend:
+    out "\xe2\x94\x80\xe2\x94\x80"
+rule:
+    cdr head head
+    null head corner
+    out "\xe2\x94\x80"
+    jmp rule
+corner:
+    out "\xe2\x94\x98\n"
+    read c
+    jmp line
+done: halt

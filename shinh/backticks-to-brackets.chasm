@@ -1,0 +1,60 @@
+.input 1 "``abc\n`a`bc\n``skk\n``s`k``s``s`kskk`k``s``s`kskk\n```s``skski\n``" "``e`````k```k``bmk```b`pb``rm`k```k`eeprppr`p`e``emmpem\n`y``y`"
+.input 63 "````abcdefg\n`a`b`c`d`e`fg\n``ab``cd``efg\n```abc```defg\n`ab\n``m`" "y```yy`yy``yy``y```yyy```y``y`y``y`yyyy`yyyy`yy\n````kz`ntk````"
+.input 125 "`qk``m`sr`dt``lt```q`t`vk`c`s`q`ct``q```t``d`glsm``v``rlmvs\n``" "y``i```````n`o`````z``nk`y`ui``s`ii`k`toa`on`fydnof`sazuazs\n``"
+.input 187 "``s``my`ko`tdre\n````yvy`x`e`````dgfb`yz``egdy\n````l`e`evy`nzz\n" "```v`vtx```cn`l``n`nqfp```e`p`e```ipv`f`fx``cntox\n`````j`ib`it"
+.input 249 "````lx`po``pm`poh\n````hzkr`t``oo``t``y```mmdw`nf`v``````yzfge`" "j``b``kgiu``ugt\n``m````bo`ov``kb````f``````myff``beo``rye`fvv`"
+.input 311 "g`vyf\n``qh``v`v```w`a`tln`p`uth\n````cv`iv``v`v``i``imf`qm`vqm\n" "t`bvto```e````hgh`o`fker`r`x`ox\n```p`w``````s`z`br```coo``dcz`"
+.input 373 "````xd```w`oo`````q`bip`dxx`qvid``vdd\n`````b`nno`n``j`j`m```jb" "oo`d`uxke``ze`yo``c`gkg\n````yy````y```ee`hb``xxfyr`x```n````v`"
+.input 435 "v`omo`vo`o`j`m`fn\n```r`h````orm`rmhrr\n`x`g`n`````g``hx`h`x`xng" "fjx``r````ul``cur`v``vgu``b``f`q`vj`nycf``jv`u``ecqynv```lyve\n"
+.input 497 "`hng``xxn\n``e`r`y`ie`s```m`s`sv````qpi`x``wopm``c`nc`pm\n``k```" "`````ams`g`o``i`d`eqd``qgd`ia\n``````v````k`vwwvfwfk`wvv\n````hv"
+.input 559 "``zg`k`zg`zz``g``kzg``ggkkz\n``````bx`pn``vo`x`b`a`b`ba`v`eeas\n" "```f`n`h```fpo``n``kwhnpf`xwk\n`c``dcd\n```q`by`i``tdpj\n``````bw"
+.input 621 "`t```ur`````k`u``vu`tu`vu`ttt`tk``rr`v``tr``ut`ru\n```gta`xh\n``" "ij`hm`b`be`tm\n`q````z`zl`d``llv````v``u`f`xagx`g``zcvo`d``l`h`"
+.input 683 "```b``e``di`b`bggdiqn\n`c`p`````l``pkb`a``bpb``kh`d`dbuh\n`d`g`o" "```c`c`cl`m``g``om```naq``p``mlaai`pmz```zao``pvg\n```h`n``n``t"
+.input 745 "````h``ib`y``````njddo`i```xsk````z`lz`y`kzznl``e``xqmcc`eh\n``" "`f`f`cp`i`o`up`t``ru````f`pn`l`eaq`g``iuc``hyav\n````k``````u``"
+.input 807 "j`````uduj``a`ua`````djaj`u`d`daj````````u``bbudaua``aa`bj`ddj" "auuil``y``ay``l`g`i``pz``gzx````k``ylav```t`u`n`dv`d`axxn`unun"
+.input 869 "a\n````suf`im``rmr\n`n``uc````oua``vm`s`s`k``ll``wo````ozd`q``by" "ag`g``knu\n`z`y``y`t```m```wwt`ym`ww`y``ywwt\n```oi``x``l````q``"
+.input 931 "`iabc\n``b`av`f`m````pgt`gtg\n````g`ng`gn````n``kn`kkk````k`nngk" "nsxmy````x``su`n`s````sq`oxg`q``noxyimu````m``gl```o`sxql`x`mg"
+.input 993 "gg```g`ggk``nkk\n`t```````e`op``ryigkka`w``e``l`tm`n`k``ki``lus" "xnx\n``x````v```nmi`qv`bn``ua`uk`m````o```zelbatl```nk``rw`l`k`"
+.input 1055 "`va\n````z`g`sq`t````jgr`h`tm`tsoq\n`c``xe`e```y`pq`x`c````ar``p" "```wiu````w```txkblqf`u`t`a`o``rqi``enn\n`g`s``in`c`f``bh````n`"
+.input 1117 "```mo`yqkx`ksn`k````vqbw`i`cw\n`u```k`u`ml``a`o`cpn`bd\n```ji`n`" "j``fimus``i``d`vjb````x``fg`i`fxd```d`c``b`js``ux```d`u`ns`puh"
+.input 1179 "z``c`bde```saz`fx\n```o`bv```ov`taa````zv`oz``ggal\n`l``al`````l" "hvn\n`t```iix`j```ijtx\n`f``````p```qc``tq`````xnd`x``v``y`d`ofn"
+.input 1241 "``la`laa`ll``a`aa`lal\n`v`k`va\n```````l`tck```````m``b`vpmplwz`" "fjm`yn`pa``b`z`cmu`r`klea\n```````w`````wdw``t``````s`w``t`t`t`"
+.input 1303 "`vta`t`yasv`kcp\n``i`````v`e``ylfs`zct`r```g``i``kybw`nv`y`u```" "gssd`t`w```sw`ss`gd`d`wstt`gs`wsw`gt``tdt`w`d`wg`w`ddw```t`gwg"
+.input 1365 "vu`j`d`trub\n```g```gy`ggy`g``d````y```g`yd`dd`ggdyyyd\n```drk``" "g\n```t```w`pd``xur``x```fuzerr``s````p```bb`r```b``vydrf`aeop`"
+.input 1427 "```f`ujz`u`pf```zd```l```g``v``yxfffsn``xip`o`fn```v`ykps\n``x`" "u`i`o```xudzw\n`u````f`pp``v`p``u``p`fy`yypfu``y`v`f`v``uyu```p"
+.input 1489 "ac````n`j`s`h``````nd`drz````d`yy`ijn`lk``d`msnl`wxwd\n````p`c`" "lly\n``r``ep`re`ee\n`f`````p``p`f`w```k```jp```opk`fx`m`````kmkm"
+.input 1551 "`hg`n`h`hh```ci`n`hcn`q``r`````nrgp`i`rg`g`gn`xgi\n````yy`cc``t" "`j```jf```k`px`ofjm```wjp`kwm`pk```j`joj`mfjwo`jp\n````u`u``j``"
+.input 1613 "`i````rubm`mh`i`brh\n`k``k``kkk``````k``k`k`kk````kkkkkk`kkk`kk" "y```gj``u`nuqyj`h`h`b`kg`a`ju``gu`w``````nbb`jgrnx``n`uy```wr`"
+.input 1675 "`kk\n``f```i```iif`````ffi`f``f`ffif`ii`ff```fi`if`i`fi`f`ff\n`g" "r``q```jfgq```xf`u`qrr`qx\n``t`tt``ktq\n`````g`l`h`oq``h`o`gmqi`"
+.input 1737 "``m`m``u`m`u```f`go``nno`o```eun`mey`eu\n`````owy`e`jncy\n```p`p" "o`i`h`omf\n``cr``zrc\n``k```b``h``k`kj`dcf`cjfb\n```ggg```k```gk`"
+.input 1799 "``y```hh``y```hh`h```h`hp`ph`pp```yyhhhyp`pp`p`hy\n``````xo`lzy" "``kkl````kgl`kk`kg`l``kl`l``gkl`k`ll``k``kgl`lg\n`````y```r``er"
+.input 1861 "xx``bl```b`l````to`b```bz``l`vz``l```vz`xtooe`ee`zlev\n`g``l`n`" "``ac```zx`xh`````gw`fe`w`w`yg`qaera``cv``kvj`g`rk`````crvd`of`"
+.input 1923 "o``k`k````uw``jfozxuv\n````ss``f````dxz`pfdbx``t``fs`atf\n``````" "```fa```chc`dmx`yos\n`f``j```qv`i`i``ku```vu`xdq```x`n```afox`o"
+.input 1985 "pfc````ewm`mo`e``v`qskw```t`w`````s`e`ey`tww`jo`okmt`s``qzo\n``" "w`g````````zk`q`aw`imbfargw\n```q`wy`y```qiihq\n```c``q``qccqq``"
+.input 2047 "`nhp```e`e`h``kcydq\n``ou```k```dl`````k`n``u``u`rnlyvrydnss\n`d" "`qqc`cc\n``k````kk````k``kkkkkk``k```kk``k````kkkkkkkk```kkkkk\n"
+.input 2109 "```dd```bo``bd`bo`ii`````db`dodo````b``d``odbd`bidi\n``wh`d`ww\n" "``r```i````r`r``r`ir`i``iiiir`i`r``rir``i`iiir`r`i`i`ri\n`````b"
+.input 2171 "``y``y```j```h``h``fj`jf`f``r``y`r`perjf`jee```fhhjrp\n" "m``ypyb````my`v``b``ip`mtiiy`b`p`ti\n```r```yjr``rc`t`yz`c`u```"
+.input 2233 "" "`w``nfdirfo\n"
+.input 2245 eof eof
+; Stack entries say whether the right argument has begun.
+lit left 0
+lit right 1
+next:
+    read c
+    beq c eof end
+    beq c 96 apply
+    write c
+finish:
+    null K next
+    pop side
+    beq side 0 second
+    out ')'
+    jmp finish
+second:
+    push right
+    jmp next
+apply:
+    out '('
+    push left
+    jmp next
+end: halt

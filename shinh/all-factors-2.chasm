@@ -1,0 +1,102 @@
+; Print the divisors of each integer up to 400, with a decimal
+; hundreds digit kept separately from the low two digits.
+read tmp eof eof
+lit h 0
+lit l 1
+row:
+    beq h 0 twoDigits
+    add z h '0'
+    write z
+    jmp tens
+twoDigits:
+    blt l 10 units
+tens:
+    div z l 10
+    add z z '0'
+    write z
+units:
+    mod z l 10
+    add z z '0'
+    write z
+    out ':'
+    out '1'
+    lit d 2
+factor:
+    beq h 0 short
+    mul x h 10
+    div t l 10
+    add x x t
+    mod x x d
+    mod t l 10
+    ; Append one decimal digit to the remainder without overflow.
+    lit r 0
+    lit i 10
+times:
+    sub gap d x
+    blt r gap plus
+    sub r r gap
+    jmp counted
+plus:
+    add r r x
+counted:
+    sub i i 1
+    beq i 0 digit
+    jmp times
+digit:
+    add r r t
+    mod r r d
+    jmp check
+short:
+    blt l d end
+    mod r l d
+check:
+    beq r 0 show
+    jmp more
+show:
+    out ','
+    blt d 100 below
+    div z d 100
+    add z z '0'
+    write z
+below:
+    mod x d 100
+    blt d 10 low
+    div z x 10
+    add z z '0'
+    write z
+low:
+    mod z x 10
+    add z z '0'
+    write z
+more:
+    beq d 200 large
+    add d d 1
+    jmp factor
+large:
+    blt h 2 end
+    beq h 2 try
+print:
+    out ','
+    add z h '0'
+    write z
+    div z l 10
+    add z z '0'
+    write z
+    mod z l 10
+    add z z '0'
+    write z
+    jmp end
+try:
+    beq l 0 end
+    jmp print
+end:
+    beq h 4 done
+    newline
+    add l l 1
+    beq l 100 carry
+    jmp row
+carry:
+    lit l 0
+    add h h 1
+    jmp row
+done: halt

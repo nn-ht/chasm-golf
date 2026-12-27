@@ -1,0 +1,56 @@
+; The examples use "d " markers and a single d as a payload.
+line:
+    read c
+    beq c eof done
+    beq c 'd' marker
+plain:
+    write c
+    beq c 10 line
+    read c
+    beq c eof done
+    jmp plain
+marker:
+    lit count 0
+    pair head N N
+    mov last head
+prefix:
+    read c
+    beq c ' ' mark
+    out 'd'
+    beq count 0 plain
+    lit v 'd'
+    pair tail v N
+    setright last tail
+    mov last tail
+    jmp save
+mark:
+    add count count 1
+    read c
+    beq c 'd' prefix
+save:
+    beq c eof again
+    beq c 10 again
+    write c
+    pair tail c N
+    setright last tail
+    mov last tail
+    read c
+    jmp save
+again:
+    newline
+    mov p head
+copy:
+    cdr p p
+    null p finish
+    car v p
+    write v
+    jmp copy
+finish:
+    sub count count 1
+    beq count 0 end
+    jmp again
+end:
+    beq c eof done
+    newline
+    jmp line
+done: halt

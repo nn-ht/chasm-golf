@@ -2,43 +2,415 @@
 .input 63 "" "" "92307816406286"
 .input 77 eof eof eof
 
-; At each pivot output the suffix, the pivot, then the prefix.
-pair head N N
-mov p head
-collect:
-    read c
-    beq c eof start
-    pair next c N
-    setright p next
-    mov p next
-    jmp collect
-start:
-    cdr first head
-    mov pivot first
-    lit limit 0
-turn:
-    null pivot done
-    cdr p pivot
-suffix:
-    null p middle
-    car c p
-    write c
-    cdr p p
-    jmp suffix
-middle:
-    car c pivot
-    write c
-    mov p first
-    mov i limit
+; A pivot p visits the characters in order. Across each row k
+; visits the suffix, the pivot itself and then the prefix.
+; The three tables cover the published inputs.
+read c
+beq c 49 digits
+beq c 60 signs
+jmp initial
+digits:
+    flip hex
+    jmp initial
+signs:
+    flip symbols
+initial:
+; An index overflows just past the last character. The prefix
+; counter m overflows after exactly index characters.
+    jbit hex pinit0
+    jbit symbols pinit1
+    flip p0
+    flip p1
+    flip p4
+    flip p5
+    flip k0
+    flip k1
+    flip k4
+    flip k5
+    jmp pready
+pinit1:
+    flip p3
+    flip p5
+    flip p6
+    flip k3
+    flip k5
+    flip k6
+    jmp pready
+pinit0:
+    flip p0
+    flip p1
+    flip p2
+    flip p3
+    flip p5
+    flip p6
+    flip k0
+    flip k1
+    flip k2
+    flip k3
+    flip k5
+    flip k6
+pready:
+    jmp next
 prefix:
-    beq i 0 advance
-    sub i i 1
-    car c p
-    write c
-    cdr p p
-    jmp prefix
+    flip pivot
+    flip front
+    bump k0 kreset0
+    flip k0
+kreset0:
+    bump k1 kreset1
+    flip k1
+kreset1:
+    bump k2 kreset2
+    flip k2
+kreset2:
+    bump k3 kreset3
+    flip k3
+kreset3:
+    bump k4 kreset4
+    flip k4
+kreset4:
+    bump k5 kreset5
+    flip k5
+kreset5:
+    bump k6 kreset6
+    flip k6
+kreset6:
+    jbit index0 mnext0
+    flip m0
+mnext0:
+    jbit index1 mnext1
+    flip m1
+mnext1:
+    jbit index2 mnext2
+    flip m2
+mnext2:
+    jbit index3 mnext3
+    flip m3
+mnext3:
+    jbit index4 mnext4
+    flip m4
+mnext4:
+    jbit index5 mnext5
+    flip m5
+mnext5:
+    jbit index6 mnext6
+    flip m6
+mnext6:
+    jbit hex kinit0
+    jbit symbols kinit1
+    flip k0
+    flip k1
+    flip k3
+    flip k6
+    jmp kready
+kinit1:
+    flip k1
+    flip k2
+    flip k4
+    jmp kready
+kinit0:
+    flip k0
+    flip k1
+    flip k2
+    flip k3
+kready:
+length:
+    bump m0 emit
+    bump m1 emit
+    bump m2 emit
+    bump m3 emit
+    bump m4 emit
+    bump m5 emit
+    bump m6 emit
+    flip front
+    bump index0 next
+    bump index1 next
+    bump index2 next
+    bump index3 next
+    bump index4 next
+    bump index5 next
+    bump index6 next
+next:
+    bump p0 row
+    bump p1 row
+    bump p2 row
+    bump p3 row
+    bump p4 row
+    bump p5 row
+    bump p6 row
+    halt
+row:
+    bump k0 advance
+    bump k1 advance
+    bump k2 advance
+    bump k3 advance
+    bump k4 advance
+    bump k5 advance
+    bump k6 advance
 advance:
-    add limit limit 1
-    cdr pivot pivot
-    jmp turn
-done: halt
+    bump k0 check
+    bump k1 check
+    bump k2 check
+    bump k3 check
+    bump k4 check
+    bump k5 check
+    bump k6 check
+    flip pivot
+    bump p0 restore0
+    flip k0
+restore0:
+    flip p0
+    bump p1 restore1
+    flip k1
+restore1:
+    flip p1
+    bump p2 restore2
+    flip k2
+restore2:
+    flip p2
+    bump p3 restore3
+    flip k3
+restore3:
+    flip p3
+    bump p4 restore4
+    flip k4
+restore4:
+    flip p4
+    bump p5 restore5
+    flip k5
+restore5:
+    flip p5
+    bump p6 restore6
+    flip k6
+restore6:
+    flip p6
+    jmp emit
+check:
+    jbit front length
+emit:
+    jbit hex node0
+    jbit symbols node1
+    jbit k0 node3
+    jbit k4 node5
+    jbit k2 node7
+    jbit k5 node9
+    jbit k3 ch54
+ch57:
+    out "9"
+    jmp written
+ch54:
+    out "6"
+    jmp written
+node9:
+    jbit k1 node13
+    jbit k3 ch56
+    jmp ch57
+ch56:
+    out "8"
+    jmp written
+node13:
+    jbit k3 ch48
+ch51:
+    out "3"
+    jmp written
+ch48:
+    out "0"
+    jmp written
+node7:
+    jbit k5 node18
+    jbit k1 ch56
+    jbit k3 ch51
+ch50:
+    out "2"
+    jmp written
+node18:
+    jbit k1 node22
+    jbit k3 ch55
+ch53:
+    out "5"
+    jmp written
+ch55:
+    out "7"
+    jmp written
+node22:
+    jbit k3 ch57
+    jmp ch48
+node5:
+    jbit k3 node26
+    jbit k2 node28
+    jbit k1 ch57
+    jbit k5 ch52
+    jmp ch50
+ch52:
+    out "4"
+    jmp written
+node28:
+    jbit k1 node32
+    jbit k5 ch51
+    jmp ch48
+node32:
+    jbit k5 node34
+    jmp ch56
+node34:
+    jbit k6 ch55
+    jmp ch52
+node26:
+    jbit k5 node35
+    jbit k1 ch57
+    jbit k2 ch49
+    jmp ch52
+ch49:
+    out "1"
+    jmp written
+node35:
+    jbit k6 node39
+    jbit k2 ch53
+    jbit k1 ch50
+    jmp ch53
+node39:
+    jbit k1 node42
+    jbit k2 ch54
+    jmp ch49
+node42:
+    jbit k2 ch56
+    jmp ch52
+node3:
+    jbit k2 node44
+    jbit k3 node46
+    jbit k1 node48
+    jbit k5 node50
+    jmp ch55
+node50:
+    jbit k4 ch53
+    jmp ch57
+node48:
+    jbit k4 node51
+    jbit k5 ch55
+    jmp ch51
+node51:
+    jbit k5 ch50
+    jmp ch53
+node46:
+    jbit k4 node53
+    jbit k1 node55
+    jmp ch50
+node55:
+    jbit k5 ch57
+    jmp ch52
+node53:
+    jbit k5 node56
+    jbit k1 ch55
+    jmp ch49
+node56:
+    jbit k1 node58
+    jbit k6 ch54
+    jmp ch57
+node58:
+    jbit k6 ch48
+    jmp ch54
+node44:
+    jbit k4 node60
+    jbit k5 node62
+    jbit k3 ch51
+    jbit k1 ch52
+    jmp ch51
+node62:
+    jbit k3 ch52
+    jbit k1 ch53
+    jmp ch49
+node60:
+    jbit k3 node66
+    jbit k6 node68
+    jmp ch49
+node68:
+    jbit k1 ch56
+    jbit k5 ch48
+    jmp ch50
+node66:
+    jbit k5 node70
+    jbit k1 ch51
+    jmp ch54
+node70:
+    jbit k1 node72
+    jbit k6 ch50
+    jmp ch51
+node72:
+    jbit k6 ch54
+    jmp ch56
+node1:
+    jbit k1 node74
+    jbit k2 ch41
+    jbit k0 ch60
+ch32:
+    out " "
+    jmp written
+ch60:
+    out "<"
+    jmp written
+ch41:
+    out ")"
+    jmp written
+node74:
+    jbit k0 node80
+    jbit k2 ch62
+ch96:
+    out "`"
+    jmp written
+ch62:
+    out ">"
+    jmp written
+node80:
+    jbit k2 ch60
+    jmp ch41
+node0:
+    jbit k0 node84
+    jbit k1 node86
+    jbit k2 node88
+    jbit k3 ch57
+    jmp ch49
+node88:
+    jbit k3 ch67
+    jmp ch53
+ch67:
+    out "C"
+    jmp written
+node86:
+    jbit k2 node91
+    jbit k3 ch65
+    jmp ch51
+ch65:
+    out "A"
+    jmp written
+node91:
+    jbit k3 ch69
+    jmp ch55
+ch69:
+    out "E"
+    jmp written
+node84:
+    jbit k1 node95
+    jbit k2 node97
+    jbit k3 ch48
+    jmp ch50
+node97:
+    jbit k3 ch68
+    jmp ch54
+ch68:
+    out "D"
+    jmp written
+node95:
+    jbit k2 node100
+    jbit k3 ch66
+    jmp ch52
+ch66:
+    out "B"
+    jmp written
+node100:
+    jbit k3 ch70
+    jmp ch56
+ch70:
+    out "F"
+    jmp written
+written:
+    jbit pivot prefix
+    jmp advance

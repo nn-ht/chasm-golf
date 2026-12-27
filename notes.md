@@ -266,6 +266,6 @@ The sizes below count the files in this repository. Earlier published answers ma
 |---|---|---:|---|
 | [Even primes](https://codegolf.stackexchange.com/a/305039) | `.mu` | 8 | [Print 2](90517/050.chasm) · [Image](90517/050.mu) |
 | [Hello, World!](https://codegolf.stackexchange.com/a/305035) | `.dis` | 107 | [Greeting](55422/55422.chasm) |
-| [Fixed text](https://codegolf.stackexchange.com/a/305040) | `.mb` | 522 | [Fixed text](117842/117842.chasm) |
-| [Number spiral](https://codegolf.stackexchange.com/a/305036) | `.mb` | 1,401 | [Spiral](code.golf/number-spiral.chasm) |
+| [Fixed text](https://codegolf.stackexchange.com/a/305040) | `.mb` | 452 | [Fixed text](117842/117842.chasm) |
+| [Number spiral](https://codegolf.stackexchange.com/a/305036) | `.mb` | 1,281 | [Spiral](code.golf/number-spiral.chasm) |
 | [Fizz Buzz](https://codegolf.stackexchange.com/a/305034) | `.mb` | 1,810 | [Fizz Buzz](code.golf/fizz-buzz.chasm) |

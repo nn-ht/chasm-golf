@@ -1,0 +1,119 @@
+; Count the bottles taken from 99, in two decimal digits.
+; Visit the same number and noun three times across each verse.
+verse:
+    jbit t3 t89
+    jbit t2 td4
+    jbit t1 td2
+    jbit t0 td1
+    out '9'
+    jmp ones
+td1:
+    out '8'
+    jmp ones
+td2:
+    jbit t0 td3
+    out '7'
+    jmp ones
+td3:
+    out '6'
+    jmp ones
+td4:
+    jbit t1 td6
+    jbit t0 td5
+    out '5'
+    jmp ones
+td5:
+    out '4'
+    jmp ones
+td6:
+    jbit t0 td7
+    out '3'
+    jmp ones
+td7:
+    out '2'
+    jmp ones
+t89:
+    jbit t0 td9
+    out '1'
+    jmp ones
+td9:
+ones:
+    jbit u3 u89
+    jbit u2 ud4
+    jbit u1 ud2
+    jbit u0 ud1
+    out '9'
+    jmp noun
+ud1:
+    out '8'
+    jmp noun
+ud2:
+    jbit u0 ud3
+    out '7'
+    jmp noun
+ud3:
+    out '6'
+    jmp noun
+ud4:
+    jbit u1 ud6
+    jbit u0 ud5
+    out '5'
+    jmp noun
+ud5:
+    out '4'
+    jmp noun
+ud6:
+    jbit u0 ud7
+    out '3'
+    jmp noun
+ud7:
+    out '2'
+    jmp noun
+u89:
+    jbit u0 ud9
+    out '1'
+    jmp noun
+ud9:
+    out '0'
+noun:
+    out " bottles of beer"
+    jbit second take
+    out " on the wall"
+    jbit last close
+    out ", "
+    flip second
+    jmp verse
+close:
+    flip last
+    out ".\n\n"
+    jmp verse
+take:
+    flip second
+    out ".\nTake one down and pass it around, "
+    flip last
+    bump u0 verse
+    bump u1 two
+    bump u2 verse
+    flip u3
+    jbit t3 small
+    jmp verse
+small:
+    jbit t0 done
+    jmp verse
+two:
+    jbit u3 carry
+    jmp verse
+carry:
+    flip u3
+    flip u1
+    bump t0 verse
+    bump t1 verse
+    bump t2 verse
+    flip t3
+    jmp verse
+done:
+out "1 bottle of beer on the wall.\n\n1 bottle of beer on the wall, 1 bottle of beer.\nTak"
+out "e one down and pass it around, no more bottles of beer on the wall.\n\nNo more bottl"
+out "es of beer on the wall, no more bottles of beer.\nGo to the store and buy some more"
+out ". 99 bottles of beer on the wall."
+    halt

@@ -1,0 +1,70 @@
+; Input records have length, text and a signed repeat count.
+; The text is newline-terminated. Reuse its cells on the next record.
+    pair head N N
+    mov free N
+record:
+    read c
+    beq c eof done
+    beq c 10 start
+    jmp record
+start:
+    mov last head
+save:
+    read c
+    beq c 10 count
+    null free allocate
+    mov cell free
+    cdr free free
+    setleft cell c
+    jmp link
+allocate:
+    pair cell c N
+link:
+    setright last cell
+    mov last cell
+    jmp save
+count:
+    setright last N
+    cdr first head
+    read c
+    beq c '-' reverse
+    jmp tens
+reverse:
+    mov last first
+    mov prev N
+turn:
+    cdr next first
+    setright first prev
+    mov prev first
+    mov first next
+    null first negative
+    jmp turn
+negative:
+    mov first prev
+    read c
+tens:
+    sub n c '0'
+    read c
+    beq c 10 again
+    beq c eof again
+    ; The magnitudes range from 1 through 19.
+    sub n c 38
+    read c
+again:
+    mov word first
+show:
+    car v word
+    write v
+    cdr word word
+    null word finish
+    jmp show
+finish:
+    sub n n 1
+    beq n 0 recycle
+    jmp again
+recycle:
+    newline
+    setright last free
+    mov free first
+    jmp record
+done: halt

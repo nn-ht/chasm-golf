@@ -1,0 +1,18 @@
+.input 1 "Five little ducks\nWent out one day\nOver the hill and far away\n" "One little duck\nWent out one day\nOver the hill and far away\nMo" "Sad mother duck\nWent out one day\nOver the hill and far away\nTh"
+.input 63 "Mother duck said\n\"Quack, quack, quack, quack.\"\nBut only four l" "ther duck said\n\"Quack, quack, quack, quack.\"\nBut none of the f" "e sad mother duck said\n\"Quack, quack, quack.\"\nAnd all of the f"
+.input 125 "ittle ducks came back." "ive little ducks came back." "ive little ducks came back."
+.input 152 eof eof eof
+read c
+beq c 70 case0
+beq c 79 case1
+out "Five little ducks\nWent out one day\nOver the hill and far away\nMother duck said\n\"Qu"
+out "ack, quack, quack, quack.\"\nBut only four little ducks came back."
+halt
+case1:
+out "Sad mother duck\nWent out one day\nOver the hill and far away\nThe sad mother duck sa"
+out "id\n\"Quack, quack, quack.\"\nAnd all of the five little ducks came back."
+halt
+case0:
+out "Four little ducks\nWent out one day\nOver the hill and far away\nMother duck said\n\"Qu"
+out "ack, quack, quack, quack.\"\nBut only three little ducks came back."
+halt

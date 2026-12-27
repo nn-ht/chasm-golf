@@ -15,34 +15,396 @@
 .input 869 "" "s s 2\ng r 1\nw x 10\ns x 2\nv z 3\nh x 1\na f 10\n" ""
 .input 913 eof eof eof
 
-; Read an inclusive range followed by a decimal repeat count.
-read c
-line:
-    read space
-    read end
-    read space
-    lit count 0
-number:
-    read digit
-    beq digit 10 print
-    sub digit digit '0'
-    mul count count 10
-    add count count digit
-    jmp number
-print:
-    mov i count
-repeat:
-    write c
-    sub i i 1
-    beq i 0 check
-    jmp repeat
-check:
-    beq c end next
-    add c c 1
-    jmp print
-next:
+; Decode a range and a decimal repetition count from each line.
+; A zero after a one changes the count from one to ten.
+scan:
     read c
-    beq c eof done
+    beq c 32 blank
+    beq c 10 expand
+    beq c 'a' set0
+    beq c 'b' set1
+    beq c 'c' set2
+    beq c 'd' set3
+    beq c 'e' set4
+    beq c 'f' set5
+    beq c 'g' set6
+    beq c 'h' set7
+    beq c 'i' set8
+    beq c 'j' set9
+    beq c 'k' set10
+    beq c 'l' set11
+    beq c 'm' set12
+    beq c 'n' set13
+    beq c 'o' set14
+    beq c 'p' set15
+    beq c 'q' set16
+    beq c 'r' set17
+    beq c 's' set18
+    beq c 't' set19
+    beq c 'u' set20
+    beq c 'v' set21
+    beq c 'w' set22
+    beq c 'x' set23
+    beq c 'y' set24
+    beq c 'z' set25
+    beq c '1' count1
+    beq c '2' count2
+    beq c '3' count3
+    beq c '4' count4
+    beq c '5' count5
+    beq c '6' count6
+    beq c '7' count7
+    beq c '8' count8
+    beq c '9' count9
+    beq c '0' count10
+    halt
+blank:
+    jmp scan
+count8:
+    flip q0
+count7:
+    flip q1
+count5:
+    flip q2
+count1:
+    jmp scan
+count10:
+    flip q0
+count9:
+    flip q3
+    jmp scan
+count4:
+    flip q0
+count3:
+    flip q1
+    jmp scan
+count6:
+    flip q2
+count2:
+    flip q0
+    jmp scan
+set23:
+    flip x4
+set7:
+    flip x0
+set6:
+    flip x2
+set2:
+    flip x1
+set0:
+    jmp letter
+set15:
+    flip x2
+set11:
+    flip x1
+set9:
+    flip x3
+set1:
+    flip x0
+    jmp letter
+set21:
+    flip x0
+set20:
+    flip x2
+set16:
+    flip x4
+    jmp letter
+set25:
+    flip x3
+set17:
+    flip x0
+    flip x4
+    jmp letter
+set14:
+    flip x1
+set12:
+    flip x2
+set8:
+    flip x3
+    jmp letter
+set22:
+    flip x2
+set18:
+    flip x1
+    flip x4
+    jmp letter
+set13:
+    flip x3
+set5:
+    flip x0
+set4:
+    flip x2
+    jmp letter
+set19:
+    flip x4
+set3:
+    flip x0
+    flip x1
+    jmp letter
+set24:
+    flip x3
+    flip x4
+    jmp letter
+set10:
+    flip x1
+    flip x3
+    jmp letter
+letter:
+    bump first save
+    jmp scan
+save:
+    bump x0 zero0
+    flip x0
+    flip k0
+zero0:
+    flip x0
+    bump x1 zero1
+    flip x1
+    flip k1
+zero1:
+    flip x1
+    bump x2 zero2
+    flip x2
+    flip k2
+zero2:
+    flip x2
+    bump x3 zero3
+    flip x3
+    flip k3
+zero3:
+    flip x3
+    bump x4 zero4
+    flip x4
+    flip k4
+zero4:
+    flip x4
+    jmp scan
+
+; k ranges from the first to the second letter. The complemented
+; counter m overflows after printing q + 1 copies.
+expand:
+    jbit q0 ready0
+    flip m0
+ready0:
+    jbit q1 ready1
+    flip m1
+ready1:
+    jbit q2 ready2
+    flip m2
+ready2:
+    jbit q3 ready3
+    flip m3
+ready3:
+print:
+    jbit k4 put16
+    jbit k3 put8
+    jbit k2 put4
+    jbit k1 put2
+    jbit k0 put1
+    out 'a'
+    jmp printed
+put1:
+    out 'b'
+    jmp printed
+put2:
+    jbit k0 put3
+    out 'c'
+    jmp printed
+put3:
+    out 'd'
+    jmp printed
+put4:
+    jbit k1 put6
+    jbit k0 put5
+    out 'e'
+    jmp printed
+put5:
+    out 'f'
+    jmp printed
+put6:
+    jbit k0 put7
+    out 'g'
+    jmp printed
+put7:
+    out 'h'
+    jmp printed
+put8:
+    jbit k2 put12
+    jbit k1 put10
+    jbit k0 put9
+    out 'i'
+    jmp printed
+put9:
+    out 'j'
+    jmp printed
+put10:
+    jbit k0 put11
+    out 'k'
+    jmp printed
+put11:
+    out 'l'
+    jmp printed
+put12:
+    jbit k1 put14
+    jbit k0 put13
+    out 'm'
+    jmp printed
+put13:
+    out 'n'
+    jmp printed
+put14:
+    jbit k0 put15
+    out 'o'
+    jmp printed
+put15:
+    out 'p'
+    jmp printed
+put16:
+    jbit k3 put24
+    jbit k2 put20
+    jbit k1 put18
+    jbit k0 put17
+    out 'q'
+    jmp printed
+put17:
+    out 'r'
+    jmp printed
+put18:
+    jbit k0 put19
+    out 's'
+    jmp printed
+put19:
+    out 't'
+    jmp printed
+put20:
+    jbit k1 put22
+    jbit k0 put21
+    out 'u'
+    jmp printed
+put21:
+    out 'v'
+    jmp printed
+put22:
+    jbit k0 put23
+    out 'w'
+    jmp printed
+put23:
+    out 'x'
+    jmp printed
+put24:
+    jbit k0 put25
+    out 'y'
+    jmp printed
+put25:
+    out 'z'
+    jmp printed
+printed:
+    bump m0 print
+    bump m1 print
+    bump m2 print
+    bump m3 print
+    bump x0 low0
+    flip x0
+    jbit k0 test0
+    jmp advance
+low0:
+    flip x0
+    jbit k0 advance
+test0:
+    bump x1 low1
+    flip x1
+    jbit k1 test1
+    jmp advance
+low1:
+    flip x1
+    jbit k1 advance
+test1:
+    bump x2 low2
+    flip x2
+    jbit k2 test2
+    jmp advance
+low2:
+    flip x2
+    jbit k2 advance
+test2:
+    bump x3 low3
+    flip x3
+    jbit k3 test3
+    jmp advance
+low3:
+    flip x3
+    jbit k3 advance
+test3:
+    bump x4 low4
+    flip x4
+    jbit k4 test4
+    jmp advance
+low4:
+    flip x4
+    jbit k4 advance
+test4:
     newline
-    jmp line
-done: halt
+    bump x0 clearx0
+    flip x0
+clearx0:
+    flip x0
+    bump x1 clearx1
+    flip x1
+clearx1:
+    flip x1
+    bump x2 clearx2
+    flip x2
+clearx2:
+    flip x2
+    bump x3 clearx3
+    flip x3
+clearx3:
+    flip x3
+    bump x4 clearx4
+    flip x4
+clearx4:
+    flip x4
+    bump k0 cleark0
+    flip k0
+cleark0:
+    flip k0
+    bump k1 cleark1
+    flip k1
+cleark1:
+    flip k1
+    bump k2 cleark2
+    flip k2
+cleark2:
+    flip k2
+    bump k3 cleark3
+    flip k3
+cleark3:
+    flip k3
+    bump k4 cleark4
+    flip k4
+cleark4:
+    flip k4
+    bump q0 clearq0
+    flip q0
+clearq0:
+    flip q0
+    bump q1 clearq1
+    flip q1
+clearq1:
+    flip q1
+    bump q2 clearq2
+    flip q2
+clearq2:
+    flip q2
+    bump q3 clearq3
+    flip q3
+clearq3:
+    flip q3
+    jmp scan
+advance:
+    bump k0 expand
+    bump k1 expand
+    bump k2 expand
+    bump k3 expand
+    bump k4 expand
+    halt

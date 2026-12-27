@@ -1,0 +1,35 @@
+; Every block contains 519 copies of the same sentence.
+; The input has two, three or four blocks. Print two blocks for
+; an odd number of input blocks and one for an even number.
+scan:
+    read c 10
+    beq c eof begin
+    flip extra
+    jmp scan
+begin:
+    ; Start at 505 so the ten-bit counter wraps after 519 copies.
+    flip f0
+    flip f3
+    flip f4
+    flip f5
+    flip f6
+    flip f7
+    flip f8
+sentence:
+    out "To protect the system from spam, please input your favorite sport (hint: I believe"
+    out " its name must start with 'g', case insensitive)"
+    bump f0 sentence
+    bump f1 sentence
+    bump f2 sentence
+    bump f3 sentence
+    bump f4 sentence
+    bump f5 sentence
+    bump f6 sentence
+    bump f7 sentence
+    bump f8 sentence
+    bump f9 sentence
+    jbit extra more
+    halt
+more:
+    flip extra
+    jmp begin

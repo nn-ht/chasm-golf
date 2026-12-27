@@ -1,0 +1,5 @@
+read unused eof eof
+out "hot potato hot potato\nhot potato hot potato\nhot potato hot potato\npotato potato po"
+out "tato\n\ncold spaghetti cold spaghetti\ncold spaghetti cold spaghetti\ncold spaghetti c"
+out "old spaghetti\nspaghetti spaghetti spaghetti"
+halt

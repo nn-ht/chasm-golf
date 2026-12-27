@@ -1,0 +1,39 @@
+; Store each ASCII line in order under its top rule.
+; Reuse the same walk for the text and the bottom rule.
+line:
+    read c
+    beq c eof done
+    pair head N N
+    mov last head
+    out "\xe2\x94\x8c"
+save:
+    beq c 10 right
+    beq c eof right
+    out "\xe2\x94\x80"
+    pair next c N
+    setright last next
+    mov last next
+    read c
+    jmp save
+right:
+    out "\xe2\x94\x90\n\xe2\x94\x82"
+walk:
+    mov p head
+nextcell:
+    cdr p p
+    null p finish
+    jbit rule dash
+    car v p
+    write v
+    jmp nextcell
+dash:
+    out "\xe2\x94\x80"
+    jmp nextcell
+finish:
+    bump rule lower
+    out "\xe2\x94\x98\n"
+    jmp line
+lower:
+    out "\xe2\x94\x82\n\xe2\x94\x94"
+    jmp walk
+done: halt

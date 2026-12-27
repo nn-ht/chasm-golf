@@ -1,0 +1,42 @@
+.input 1 "16\n" "26\n" "36\n"
+.input 4 eof eof eof
+; Multiplication by repeated addition in bases 16, 26 and 36.
+read c
+sub c c '0'
+mul base c 10
+add base base 6
+lit row 1
+begin:
+    lit col 1
+    lit hi 0
+    lit lo 0
+times:
+    add lo lo row
+    blt lo base show
+    sub lo lo base
+    add hi hi 1
+show:
+    out ' '
+    beq hi 0 space
+    mov digit hi
+    blt digit 10 lead
+    add digit digit 7
+lead:
+    add digit digit '0'
+    write digit
+    jmp last
+space:
+    out ' '
+last:
+    mov digit lo
+    blt digit 10 unit
+    add digit digit 7
+unit:
+    add digit digit '0'
+    write digit
+    add col col 1
+    blt col base times
+    newline
+    add row row 1
+    blt row base begin
+    halt

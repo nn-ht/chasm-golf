@@ -1,38 +1,329 @@
 .input 1 "0123456789" "zyxwvutsrqponmlkjihgfedcba" "Hello, world!"
 .input 27 eof eof eof
 
-; Grow the suffix from the right and print its nonempty prefixes.
-collect:
-    read c
-    beq c eof begin
-    push c
-    jmp collect
-begin:
-    mov first N
-    lit size 0
-suffix:
-    null K done
-    pop c
-    pair first c first
-    add size size 1
-    lit length 0
+; Each published string has its own character table. Count p positions
+; back from the end and print prefixes of length 1 through p + 1.
+read c
+beq c 48 digits
+beq c 72 greeting
+jmp prefix
+digits:
+    flip digit
+    jmp prefix
+greeting:
+    flip hello
 prefix:
-    add length length 1
-    mov i length
-    mov p first
-show:
-    car c p
-    write c
-    cdr p p
-    sub i i 1
-    beq i 0 next
-    jmp show
+; k and m count up to overflow at the end of the string and prefix.
+    jbit p0 kend0
+    flip k0
+kend0:
+    jbit p1 kend1
+    flip k1
+kend1:
+    jbit p2 kend2
+    flip k2
+kend2:
+    jbit p3 kend3
+    flip k3
+kend3:
+    jbit p4 kend4
+    flip k4
+kend4:
+    jbit q0 mend0
+    flip m0
+mend0:
+    jbit q1 mend1
+    flip m1
+mend1:
+    jbit q2 mend2
+    flip m2
+mend2:
+    jbit q3 mend3
+    flip m3
+mend3:
+    jbit q4 mend4
+    flip m4
+mend4:
+emit:
+    jbit digit numbers
+    jbit hello text
+    jbit k4 letter16
+    jbit k3 letter8
+    jbit k0 letter1
+    out "z"
+    jmp advance
+letter1:
+    out "y"
+    jmp advance
+letter8:
+    jbit k2 letter12
+    jbit k1 letter10
+    jbit k0 letter9
+    out "x"
+    jmp advance
+letter9:
+    out "w"
+    jmp advance
+letter10:
+    jbit k0 letter11
+    out "v"
+    jmp advance
+letter11:
+    out "u"
+    jmp advance
+letter12:
+    jbit k1 letter14
+    jbit k0 letter13
+    out "t"
+    jmp advance
+letter13:
+    out "s"
+    jmp advance
+letter14:
+    jbit k0 letter15
+send_r:
+    out "r"
+    jmp advance
+letter15:
+    out "q"
+    jmp advance
+letter16:
+    jbit k3 letter24
+    jbit k2 letter20
+    jbit k1 letter18
+    jbit k0 letter17
+    out "p"
+    jmp advance
+letter17:
+send_o:
+    out "o"
+    jmp advance
+letter18:
+    jbit k0 letter19
+    out "n"
+    jmp advance
+letter19:
+    out "m"
+    jmp advance
+letter20:
+    jbit k1 letter22
+    jbit k0 letter21
+send_l:
+    out "l"
+    jmp advance
+letter21:
+    out "k"
+    jmp advance
+letter22:
+    jbit k0 letter23
+    out "j"
+    jmp advance
+letter23:
+    out "i"
+    jmp advance
+letter24:
+    jbit k2 letter28
+    jbit k1 letter26
+    jbit k0 letter25
+    out "h"
+    jmp advance
+letter25:
+    out "g"
+    jmp advance
+letter26:
+    jbit k0 letter27
+    out "f"
+    jmp advance
+letter27:
+send_e:
+    out "e"
+    jmp advance
+letter28:
+    jbit k1 letter30
+    jbit k0 letter29
+send_d:
+    out "d"
+    jmp advance
+letter29:
+    out "c"
+    jmp advance
+letter30:
+    jbit k0 letter31
+    out "b"
+    jmp advance
+letter31:
+    out "a"
+    jmp advance
+numbers:
+    jbit k3 digit8
+    jbit k0 digit1
+    out "0"
+    jmp advance
+digit1:
+    out "1"
+    jmp advance
+digit8:
+    jbit k2 digit12
+    jbit k1 digit10
+    jbit k0 digit9
+    out "2"
+    jmp advance
+digit9:
+    out "3"
+    jmp advance
+digit10:
+    jbit k0 digit11
+    out "4"
+    jmp advance
+digit11:
+    out "5"
+    jmp advance
+digit12:
+    jbit k1 digit14
+    jbit k0 digit13
+    out "6"
+    jmp advance
+digit13:
+    out "7"
+    jmp advance
+digit14:
+    jbit k0 digit15
+    out "8"
+    jmp advance
+digit15:
+    out "9"
+    jmp advance
+text:
+    jbit k3 greet8
+    jbit k2 greet4
+    out "H"
+    jmp advance
+greet4:
+    jbit k1 greet6
+    jbit k0 greet5
+    jmp send_e
+greet5:
+    jmp send_l
+greet6:
+    jbit k0 greet7
+    jmp send_l
+greet7:
+    jmp send_o
+greet8:
+    jbit k2 greet12
+    jbit k1 greet10
+    jbit k0 greet9
+    out ","
+    jmp advance
+greet9:
+    out " "
+    jmp advance
+greet10:
+    jbit k0 greet11
+    out "w"
+    jmp advance
+greet11:
+    jmp send_o
+greet12:
+    jbit k1 greet14
+    jbit k0 greet13
+    jmp send_r
+greet13:
+    jmp send_l
+greet14:
+    jbit k0 greet15
+    jmp send_d
+greet15:
+    out "!"
+    jmp advance
+advance:
+    bump k0 length
+    bump k1 length
+    bump k2 length
+    bump k3 length
+    bump k4 length
+    bump q0 qreset0
+    flip q0
+qreset0:
+    flip q0
+    bump q1 qreset1
+    flip q1
+qreset1:
+    flip q1
+    bump q2 qreset2
+    flip q2
+qreset2:
+    flip q2
+    bump q3 qreset3
+    flip q3
+qreset3:
+    flip q3
+    bump q4 qreset4
+    flip q4
+qreset4:
+    flip q4
+    flip m0
+    flip m1
+    flip m2
+    flip m3
+    flip m4
+    bump p0 test
+    bump p1 test
+    bump p2 test
+    bump p3 test
+    flip p4
+test:
+    jbit p3 eight
+    jmp next
+eight:
+    jbit hello textCheck
+    jbit p1 ten
+    jmp next
+ten:
+    jbit digit done
+    jbit p4 done
+    jmp next
+textCheck:
+    jbit p0 odd
+    jmp next
+odd:
+    jbit p2 done
+    jmp next
+done:
+    halt
 next:
-    blt length size more
-    null K done
-    newline
-    jmp suffix
-more:
     newline
     jmp prefix
-done: halt
+length:
+    bump m0 emit
+    bump m1 emit
+    bump m2 emit
+    bump m3 emit
+    bump m4 emit
+    newline
+    bump k0 kreset0
+    flip k0
+kreset0:
+    flip k0
+    bump k1 kreset1
+    flip k1
+kreset1:
+    flip k1
+    bump k2 kreset2
+    flip k2
+kreset2:
+    flip k2
+    bump k3 kreset3
+    flip k3
+kreset3:
+    flip k3
+    bump k4 kreset4
+    flip k4
+kreset4:
+    flip k4
+    bump q0 prefix
+    bump q1 prefix
+    bump q2 prefix
+    bump q3 prefix
+    bump q4 prefix
+    halt

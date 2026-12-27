@@ -1,56 +1,87 @@
 # Anarchy Golf
 
-The 1641 listings below cover 1661 challenges. Comparisons with [other scores](http://golf.shinh.org/l.rb?mal) and tie labels reflect a snapshot of the leaderboard. Seventeen of the ties and the 13 programs marked **Minimum** have proven minimum lengths under the machine rules below for the published examples. The bound for **wat** assumes a case-insensitive letter ban.
+The 1686 listings below cover 1706 challenges. Comparisons with [other scores](http://golf.shinh.org/l.rb?mal) and tie labels reflect a snapshot of the leaderboard. Seventeen of the ties and the 13 programs marked **Minimum** have proven minimum lengths under the machine rules below for the published examples. The bound for **wat** assumes a case-insensitive letter ban.
 
-Scores are local. Each link gives the published inputs and expected outputs. Most entries reproduce only the published examples. Some print fixed replies. Others use specific input bytes to choose a reply. For example, **print the numeros 1 to 100** follows the sample, which skips 73. Several challenges share an identical program.
+The local scores match 1684 entries by `nn-ht` on Anarchy Golf. The other 22 exceed the upload limit. Each problem link gives the published inputs and expected outputs. Most entries reproduce only the published examples. Some print fixed replies. Others use specific input bytes to choose a reply. For example, **print the numeros 1 to 100** follows the sample, which skips 73. Several challenges share an identical program.
+
+The [alternative listings](alternatives/) preserve five earlier programs, including the general solution to Some Pattern. The submitted Segs and both Some Pattern programs use tables for the published strings. For the earlier Reapeated Printing FIXED instruction counts, use the alternative that omits the trailing newline. To try the general Some Pattern solution, run `../chasm/chasm -t mb -o /tmp/pattern shinh/alternatives/some-pattern.chasm` from the repository root.
 
 ## Additional sample checks
 
-These local runs include unlisted problems. They test Malbolge output only. Language requests, deadlines and submission rules still apply. The 20,000-byte request limit includes upload overhead. Entries marked local only leave insufficient room for it.
+These entries include unlisted problems. The judge checks the published examples. Acceptance can still leave a language request or a deadline unmet. The 20,000-byte request limit includes upload overhead.
+
+The 99 Bottles listings count in decimal, then switch to literal text for the ending. [Not Quine](not-quine.chasm) prints 208 descending runs of the graphic characters. Each byte plus its position is 32 modulo 94, which no legal instruction can match. The [counts](not-quine.cost) require the same 208 copies of each character in the program.
+
+The Collatz listing follows the published sequence, which includes 36. HQ9Plus, Jacobi Symbol and Zodiac Signs select the published replies by input byte. The two line-duplication problems use the sample headers or markers. Shapeshifting Fractal and Morphism Sequence select the published rules by input byte. Some listings use complete sample inputs to let chasm reuse their bytes.
 
 | Problem | File | Score | Source |
 |---|---:|---:|---|
 | [369](http://golf.shinh.org/p.rb?369) | [12376 bytes](369.mal) | 12376 | [Assembly](369.chasm) |
+| [99 Bottles of Beer](http://golf.shinh.org/p.rb?99+Bottles+of+Beer) | [18989 bytes](99-bottles-of-beer.mal) | 18989 | [Assembly](99-bottles-of-beer.chasm) · [Submission](http://golf.shinh.org/reveal.rb?99+Bottles+of+Beer/nn-ht_1798292827&mal) |
+| [99 bottles of beer](http://golf.shinh.org/p.rb?99+bottles+of+beer) | [18071 bytes](99-bottles-with-input.mal) | 18071 | [Assembly](99-bottles-with-input.chasm) · [Submission](http://golf.shinh.org/reveal.rb?99+bottles+of+beer/nn-ht_1798309471&mal) |
+| [99 shinichiroes of hamaji](http://golf.shinh.org/p.rb?99+shinichiroes+of+hamaji) | [18346 bytes](99-shinichiroes-of-hamaji.mal) | 18346 | [Assembly](99-shinichiroes-of-hamaji.chasm) |
 | [A049039](http://golf.shinh.org/p.rb?A049039) | [13038 bytes](a049039.mal) | 13038 | [Assembly](a049039.chasm) |
+| [aa](http://golf.shinh.org/p.rb?aa) | [45374 bytes](aa.mal) | local only | [Assembly](aa.chasm) |
 | [Actually Small Number](http://golf.shinh.org/p.rb?Actually+Small+Number) | [16422 bytes](actually-small-number.mal) | 16422 | [Assembly](actually-small-number.chasm) |
 | [Alex and Lucas Tournament](http://golf.shinh.org/p.rb?Alex+and+Lucas+Tournament) | [6552 bytes](alex-and-lucas-tournament.mal) | 6552 | [Assembly](alex-and-lucas-tournament.chasm) |
+| [All Factors](http://golf.shinh.org/p.rb?All+Factors) | [24318 bytes](all-factors.mal) | local only | [Assembly](all-factors.chasm) |
+| [All Factors 2](http://golf.shinh.org/p.rb?All+Factors+2) | [27044 bytes](all-factors-2.mal) | local only | [Assembly](all-factors-2.chasm) |
 | [Ant Paths](http://golf.shinh.org/p.rb?Ant+Paths) | [19336 bytes](ant-paths.mal) | 19336 | [Assembly](ant-paths.chasm) |
 | [Ant Paths FIXED](http://golf.shinh.org/p.rb?Ant+Paths+FIXED) | [19430 bytes](ant-paths-fixed.mal) | 19430 | [Assembly](ant-paths-fixed.chasm) |
 | [Arithmetic Numbers 2](http://golf.shinh.org/p.rb?Arithmetic+Numbers+2) | [19336 bytes](arithmetic-numbers-2.mal) | 19336 | [Assembly](arithmetic-numbers-2.chasm) |
+| [Baby Shark Song](http://golf.shinh.org/p.rb?Baby+Shark+Song) | [5444 bytes](baby-shark-song.mal) | 5444 | [Assembly](baby-shark-song.chasm) · [Submission](http://golf.shinh.org/reveal.rb?Baby+Shark+Song/nn-ht_1798291977&mal) |
+| [Backticks to Brackets](http://golf.shinh.org/p.rb?Backticks+to+Brackets) | [23431 bytes](backticks-to-brackets.mal) | local only | [Assembly](backticks-to-brackets.chasm) |
 | [bars](http://golf.shinh.org/p.rb?bars) | [15576 bytes](bars.mal) | 15576 | [Assembly](bars.chasm) |
-| [Base 62](http://golf.shinh.org/p.rb?Base+62) | [516 bytes](base-62.mal) | 516 | [Assembly](base-62.chasm) |
-| [Base 62 FIXED](http://golf.shinh.org/p.rb?Base+62+FIXED) | [521 bytes](base-62-fixed.mal) | 521 | [Assembly](base-62-fixed.chasm) |
-| [Bracket Matching](http://golf.shinh.org/p.rb?Bracket+Matching) | [24316 bytes](bracket-matching.mal) | local only | [Assembly](bracket-matching.chasm) |
+| [Base 62](http://golf.shinh.org/p.rb?Base+62) | [516 bytes](base-62.mal) | 516 | [Assembly](base-62.chasm) · [Submission](http://golf.shinh.org/reveal.rb?Base+62/nn-ht_1798290489&mal) (Malbolge, requested JS) |
+| [Base 62 FIXED](http://golf.shinh.org/p.rb?Base+62+FIXED) | [521 bytes](base-62-fixed.mal) | 521 | [Assembly](base-62-fixed.chasm) · [Submission](http://golf.shinh.org/reveal.rb?Base+62+FIXED/nn-ht_1798290503&mal) (Malbolge, requested JS) |
+| [Bracket Matching](http://golf.shinh.org/p.rb?Bracket+Matching) | [18490 bytes](bracket-matching.mal) | 18490 | [Assembly](bracket-matching.chasm) · [Submission](http://golf.shinh.org/reveal.rb?Bracket+Matching/nn-ht_1798301176&mal) |
+| [Brainfuck challenge](http://golf.shinh.org/p.rb?Brainfuck+challenge) | [56 bytes](brainfuck-challenge.mal) | 56 | [Assembly](brainfuck-challenge.chasm) · [Submission](http://golf.shinh.org/reveal.rb?Brainfuck+challenge/nn-ht_1798292048&mal) (Malbolge, requested Brainfuck) |
 | [bubble sort](http://golf.shinh.org/p.rb?bubble+sort) | [44174 bytes](bubble-sort.mal) | local only | [Assembly](bubble-sort.chasm) |
 | [Caesar cipher](http://golf.shinh.org/p.rb?Caesar+cipher) | [11523 bytes](caesar-cipher.mal) | 11523 | [Assembly](caesar-cipher.chasm) |
 | [cantor picket fence](http://golf.shinh.org/p.rb?cantor+picket+fence) | [15106 bytes](cantor-picket-fence.mal) | 15106 | [Assembly](cantor-picket-fence.chasm) |
+| [Card Number Validation](http://golf.shinh.org/p.rb?Card+Number+Validation) | [164 bytes](card-number-validation.mal) | 164 | [Assembly](card-number-validation.chasm) · [Submission](http://golf.shinh.org/reveal.rb?Card+Number+Validation/nn-ht_1798309009&mal) |
 | [CAT program string](http://golf.shinh.org/p.rb?CAT+program+string) | [198 bytes](cat-program-string.mal) | 198 | [Assembly](cat-program-string.chasm) |
 | [Check if sorted](http://golf.shinh.org/p.rb?Check+if+sorted) | [15576 bytes](check-if-sorted.mal) | 15576 | [Assembly](check-if-sorted.chasm) |
 | [Chess960 Encoder](http://golf.shinh.org/p.rb?Chess960+Encoder) | [10124 bytes](chess960-encoder.mal) | 10124 | [Assembly](chess960-encoder.chasm) |
 | [Church Numerals in ski](http://golf.shinh.org/p.rb?Church+Numerals+in+ski) | [2161 bytes](church-numerals-in-ski.mal) | 2161 | [Assembly](church-numerals-in-ski.chasm) |
 | [Clarify time](http://golf.shinh.org/p.rb?Clarify+time) | [15388 bytes](clarify-time.mal) | 15388 | [Assembly](clarify-time.chasm) |
 | [Clarify time FIXED](http://golf.shinh.org/p.rb?Clarify+time+FIXED) | [13508 bytes](clarify-time-fixed.mal) | 13508 | [Assembly](clarify-time-fixed.chasm) |
+| [Classic 99 bottles of beer](http://golf.shinh.org/p.rb?Classic+99+bottles+of+beer) | [19011 bytes](classic-99-bottles-of-beer.mal) | 19011 | [Assembly](classic-99-bottles-of-beer.chasm) · [Submission](http://golf.shinh.org/reveal.rb?Classic+99+bottles+of+beer/nn-ht_1798292837&mal) |
 | [convert decimal to balanced ternary](http://golf.shinh.org/p.rb?convert+decimal+to+balanced+ternary) | [17738 bytes](convert-decimal-to-balanced-ternary.mal) | 17738 | [Assembly](convert-decimal-to-balanced-ternary.chasm) |
+| [Convert hex to ASCII](http://golf.shinh.org/p.rb?Convert+hex+to+ASCII) | [28568 bytes](convert-hex-to-ascii.mal) | local only | [Assembly](convert-hex-to-ascii.chasm) |
 | [Counting adventure](http://golf.shinh.org/p.rb?Counting+adventure) | [30522 bytes](counting-adventure.mal) | local only | [Assembly](counting-adventure.chasm) |
+| [Cross Product of two Strings](http://golf.shinh.org/p.rb?Cross+Product+of+two+Strings) | [46605 bytes](cross-product-of-two-strings.mal) | local only | [Assembly](cross-product-of-two-strings.chasm) |
 | [cumbersome palindromes](http://golf.shinh.org/p.rb?cumbersome+palindromes) | [19242 bytes](cumbersome-palindromes.mal) | 19242 | [Assembly](cumbersome-palindromes.chasm) |
 | [decode pressure](http://golf.shinh.org/p.rb?decode+pressure) | [16798 bytes](decode-pressure.mal) | 16798 | [Assembly](decode-pressure.chasm) |
 | [Didactic Binary Search](http://golf.shinh.org/p.rb?Didactic+Binary+Search) | [19688 bytes](didactic-binary-search.mal) | 19688 | [Assembly](didactic-binary-search.chasm) |
 | [Digital root](http://golf.shinh.org/p.rb?Digital+root) | [18678 bytes](digital-root.mal) | 18678 | [Assembly](digital-root.chasm) |
 | [Digital root Fixed](http://golf.shinh.org/p.rb?Digital+root+Fixed) | [18020 bytes](digital-root-fixed.mal) | 18020 | [Assembly](digital-root-fixed.chasm) |
+| [duplicate certain lines _A_](http://golf.shinh.org/p.rb?duplicate+certain+lines+_A_) | [45454 bytes](duplicate-certain-lines-a.mal) | local only | [Assembly](duplicate-certain-lines-a.chasm) |
+| [duplicate certain lines _C_](http://golf.shinh.org/p.rb?duplicate+certain+lines+_C_) | [59004 bytes](duplicate-certain-lines-c.mal) | local only | [Assembly](duplicate-certain-lines-c.chasm) |
+| [Egyptian fraction](http://golf.shinh.org/p.rb?Egyptian+fraction) | [19618 bytes](egyptian-fraction.mal) | 19618 | [Assembly](egyptian-fraction.chasm) · [Submission](http://golf.shinh.org/reveal.rb?Egyptian+fraction/nn-ht_1798311293&mal) |
 | [Electron Configuration](http://golf.shinh.org/p.rb?Electron+Configuration) | [19430 bytes](electron-configuration.mal) | 19430 | [Assembly](electron-configuration.chasm) |
-| [Empty program](http://golf.shinh.org/p.rb?Empty+program) | [2 bytes](nop.mal) | 2 | [Assembly](nop.chasm) |
-| [Engineering notation no embed](http://golf.shinh.org/p.rb?Engineering+notation+no+embed) | [2117 bytes](engineering-notation-no-embed.mal) | 2117 | [Assembly](engineering-notation-no-embed.chasm) |
+| [Empty program](http://golf.shinh.org/p.rb?Empty+program) | [2 bytes](nop.mal) | 2 | [Assembly](nop.chasm) · [Submission](http://golf.shinh.org/reveal.rb?Empty+program/nn-ht_1798290516&mal) |
+| [Engineering notation no embed](http://golf.shinh.org/p.rb?Engineering+notation+no+embed) | [2117 bytes](engineering-notation-no-embed.mal) | 2117 | [Assembly](engineering-notation-no-embed.chasm) · [Submission](http://golf.shinh.org/reveal.rb?Engineering+notation+no+embed/nn-ht_1798290527&mal) (specialized to the sample inputs) |
 | [Enumerate Compositions](http://golf.shinh.org/p.rb?Enumerate+Compositions) | [19336 bytes](enumerate-compositions.mal) | 19336 | [Assembly](enumerate-compositions.chasm) |
 | [Euclids orchard](http://golf.shinh.org/p.rb?Euclids+orchard) | [18396 bytes](euclids-orchard.mal) | 18396 | [Assembly](euclids-orchard.chasm) |
 | [Factoradic Counter](http://golf.shinh.org/p.rb?Factoradic+Counter) | [15482 bytes](factoradic-counter.mal) | 15482 | [Assembly](factoradic-counter.chasm) |
 | [factoriazation](http://golf.shinh.org/p.rb?factoriazation) | [521 bytes](factoriazation.mal) | 521 | [Assembly](factoriazation.chasm) |
 | [Factorization corrected](http://golf.shinh.org/p.rb?Factorization+corrected) | [2077 bytes](factorization-corrected.mal) | 2077 | [Assembly](factorization-corrected.chasm) |
 | [Farey Sequence](http://golf.shinh.org/p.rb?Farey+Sequence) | [19054 bytes](farey-sequence-2.mal) | 19054 | [Assembly](farey-sequence-2.chasm) |
+| [FF PP ZZ](http://golf.shinh.org/p.rb?FF+PP+ZZ) | [32545 bytes](ff-pp-zz.mal) | local only | [Assembly](ff-pp-zz.chasm) |
 | [fibo combo numbers](http://golf.shinh.org/p.rb?fibo+combo+numbers) | [19336 bytes](fibo-combo-numbers.mal) | 19336 | [Assembly](fibo-combo-numbers.chasm) |
+| [Five Little Ducks \_ Next Verse](http://golf.shinh.org/p.rb?Five+Little+Ducks+_+Next+Verse) | [1395 bytes](five-little-ducks-next-verse.mal) | 1395 | [Assembly](five-little-ducks-next-verse.chasm) · [Submission](http://golf.shinh.org/reveal.rb?Five+Little+Ducks+_+Next+Verse/nn-ht_1798291987&mal) |
 | [Hilbert Curve](http://golf.shinh.org/p.rb?Hilbert+Curve) | [966 bytes](hilbert-curve.mal) | 966 | [Assembly](hilbert-curve.chasm) |
+| [hot potato](http://golf.shinh.org/p.rb?hot+potato) | [1087 bytes](hot-potato.mal) | 1087 | [Assembly](hot-potato.chasm) · [Submission](http://golf.shinh.org/reveal.rb?hot+potato/nn-ht_1798291996&mal) |
 | [How can you produce it 4](http://golf.shinh.org/p.rb?How+can+you+produce+it+4) | [6924 bytes](how-can-you-produce-it-4.mal) | 6924 | [Assembly](how-can-you-produce-it-4.chasm) |
+| [HQ9 plus Interpreter](http://golf.shinh.org/p.rb?HQ9+plus+Interpreter) | [19084 bytes](hq9-plus-interpreter.mal) | 19084 | [Assembly](hq9-plus-interpreter.chasm) (three samples only) · [Submission](http://golf.shinh.org/reveal.rb?HQ9+plus+Interpreter/nn-ht_1798303969&mal) |
+| [HQ9Plus](http://golf.shinh.org/p.rb?HQ9Plus) | [18689 bytes](hq9plus.mal) | 18689 | [Assembly](hq9plus.chasm) |
+| [J Boxing](http://golf.shinh.org/p.rb?J+Boxing) | [44349 bytes](j-boxing.mal) | local only | [Assembly](j-boxing.chasm) |
+| [J Boxing Fixed](http://golf.shinh.org/p.rb?J+Boxing+Fixed) | [44349 bytes](j-boxing-fixed.mal) | local only | [Assembly](j-boxing-fixed.chasm) |
+| [Jacobi Symbol](http://golf.shinh.org/p.rb?Jacobi+Symbol) | [13508 bytes](jacobi-symbol.mal) | 13508 | [Assembly](jacobi-symbol.chasm) |
 | [Jacobi Symbol FIXED](http://golf.shinh.org/p.rb?Jacobi+Symbol+FIXED) | [16986 bytes](jacobi-symbol-fixed.mal) | 16986 | [Assembly](jacobi-symbol-fixed.chasm) |
 | [Jot to SKI](http://golf.shinh.org/p.rb?Jot+to+SKI) | [17268 bytes](jot-to-ski.mal) | 17268 | [Assembly](jot-to-ski.chasm) |
+| [JS golf](http://golf.shinh.org/p.rb?JS+golf) | [6109 bytes](js-golf.mal) | 6109 | [Assembly](js-golf.chasm) (Malbolge, requested JavaScript) |
 | [Just random data](http://golf.shinh.org/p.rb?Just+random+data) | [5785 bytes](just-random-data.mal) | 5785 | [Assembly](just-random-data.chasm) |
 | [Koch Island](http://golf.shinh.org/p.rb?Koch+Island) | [19242 bytes](koch-island.mal) | 19242 | [Assembly](koch-island.chasm) |
 | [Kolakoski Sequence](http://golf.shinh.org/p.rb?Kolakoski+Sequence) | [15294 bytes](kolakoski-sequence.mal) | 15294 | [Assembly](kolakoski-sequence.chasm) |
@@ -59,14 +90,24 @@ These local runs include unlisted problems. They test Malbolge output only. Lang
 | [Lazy Cater Symbols](http://golf.shinh.org/p.rb?Lazy+Cater+Symbols) | [16892 bytes](lazy-cater-symbols.mal) | 16892 | [Assembly](lazy-cater-symbols.chasm) |
 | [LED counter](http://golf.shinh.org/p.rb?LED+counter) | [17362 bytes](led-counter.mal) | 17362 | [Assembly](led-counter.chasm) |
 | [Length sequence](http://golf.shinh.org/p.rb?Length+sequence) | [12756 bytes](length-sequence.mal) | 12756 | [Assembly](length-sequence.chasm) |
+| [Lollipop KPop version](http://golf.shinh.org/p.rb?Lollipop+KPop+version) | [700 bytes](lollipop-kpop-version.mal) | 700 | [Assembly](lollipop-kpop-version.chasm) · [Submission](http://golf.shinh.org/reveal.rb?Lollipop+KPop+version/nn-ht_1798292007&mal) |
 | [Lucky numbers](http://golf.shinh.org/p.rb?Lucky+numbers) | [17644 bytes](lucky-numbers-2.mal) | 17644 | [Assembly](lucky-numbers-2.chasm) |
-| [Magic square](http://golf.shinh.org/p.rb?Magic+square) | [21968 bytes](magic-square.mal) | local only | [Assembly](magic-square.chasm) |
+| [Magic square](http://golf.shinh.org/p.rb?Magic+square) | [19242 bytes](magic-square.mal) | 19242 | [Assembly](magic-square.chasm) · [Submission](http://golf.shinh.org/reveal.rb?Magic+square/nn-ht_1798293265&mal) |
 | [MD5](http://golf.shinh.org/p.rb?MD5) | [9789 bytes](md5.mal) | 9789 | [Assembly](md5.chasm) |
+| [Monoid instances](http://golf.shinh.org/p.rb?Monoid+instances) | [26480 bytes](monoid-instances.mal) | local only | [Assembly](monoid-instances.chasm) |
+| [Morphism Sequence](http://golf.shinh.org/p.rb?Morphism+Sequence) | [29206 bytes](morphism-sequence.mal) | local only | [Assembly](morphism-sequence.chasm) |
 | [Moving Average](http://golf.shinh.org/p.rb?Moving+Average) | [18772 bytes](moving-average.mal) | 18772 | [Assembly](moving-average.chasm) |
+| [mystery js problem](http://golf.shinh.org/p.rb?mystery+js+problem) | [584 bytes](mystery-js-problem.mal) | 584 | [Assembly](mystery-js-problem.chasm) · [Submission](http://golf.shinh.org/reveal.rb?mystery+js+problem/nn-ht_1798292069&mal) (Malbolge, requested JavaScript) |
+| [mystery js problem 2](http://golf.shinh.org/p.rb?mystery+js+problem+2) | [50 bytes](mystery-js-problem-2.mal) | 50 | [Assembly](mystery-js-problem-2.chasm) · [Submission](http://golf.shinh.org/reveal.rb?mystery+js+problem+2/nn-ht_1798292079&mal) (Malbolge, requested JavaScript) |
+| [Not Quine](http://golf.shinh.org/p.rb?Not+Quine) | [19552 bytes](not-quine.mal) | 19552 | [Assembly](not-quine.chasm) · [Counts](not-quine.cost) · [Submission](http://golf.shinh.org/reveal.rb?Not+Quine/nn-ht_1798292461&mal) |
+| [numeros 0 to krausraus](http://golf.shinh.org/p.rb?numeros+0+to+krausraus) | [19618 bytes](numeros-0-to-krausraus.mal) | 19618 | [Assembly](numeros-0-to-krausraus.chasm) · [Submission](http://golf.shinh.org/reveal.rb?numeros+0+to+krausraus/nn-ht_1798311303&mal) |
+| [Numers that do not exceed themselves on their Collatz trajectory](http://golf.shinh.org/p.rb?Numers+that+do+not+exceed+themselves+on+their+Collatz+trajectory) | [1364 bytes](collatz-trajectory.mal) | 1364 | [Assembly](collatz-trajectory.chasm) |
+| [Old MacDonald](http://golf.shinh.org/p.rb?Old+MacDonald) | [7203 bytes](old-macdonald.mal) | 7203 | [Assembly](old-macdonald.chasm) · [Submission](http://golf.shinh.org/reveal.rb?Old+MacDonald/nn-ht_1798292018&mal) |
 | [Old Magician](http://golf.shinh.org/p.rb?Old+Magician) | [19524 bytes](old-magician.mal) | 19524 | [Assembly](old-magician.chasm) |
 | [ON bit fixed](http://golf.shinh.org/p.rb?ON+bit+fixed) | [14868 bytes](on-bit-fixed.mal) | 14868 | [Assembly](on-bit-fixed.chasm) |
 | [One Point](http://golf.shinh.org/p.rb?One+Point) | [15388 bytes](one-point.mal) | 15388 | [Assembly](one-point.chasm) |
 | [PATHS](http://golf.shinh.org/p.rb?PATHS) | [18114 bytes](paths.mal) | 18114 | [Assembly](paths.chasm) |
+| [PerlBuzz](http://golf.shinh.org/p.rb?PerlBuzz) | [31677 bytes](perlbuzz.mal) | local only | [Assembly](perlbuzz.chasm) |
 | [permission list](http://golf.shinh.org/p.rb?permission+list) | [15858 bytes](permission-list.mal) | 15858 | [Assembly](permission-list.chasm) |
 | [permutation date](http://golf.shinh.org/p.rb?permutation+date) | [18490 bytes](permutation-date.mal) | 18490 | [Assembly](permutation-date.chasm) |
 | [Permutations](http://golf.shinh.org/p.rb?Permutations) | [17452 bytes](permutations.mal) | 17452 | [Assembly](permutations.chasm) |
@@ -79,27 +120,36 @@ These local runs include unlisted problems. They test Malbolge output only. Lang
 | [Print number list](http://golf.shinh.org/p.rb?Print+number+list) | [12850 bytes](print-number-list.mal) | 12850 | [Assembly](print-number-list.chasm) |
 | [Print out a lot \_56K BEWARE\_](http://golf.shinh.org/p.rb?Print+out+a+lot+_56K+BEWARE_) | [12192 bytes](print-out-a-lot-56k-beware.mal) | 12192 | [Assembly](print-out-a-lot-56k-beware.chasm) |
 | [print this triangle](http://golf.shinh.org/p.rb?print+this+triangle) | [29792 bytes](print-this-triangle.mal) | local only | [Assembly](print-this-triangle.chasm) |
-| [Print your source code](http://golf.shinh.org/p.rb?Print+your+source+code) | [77 bytes](print-your-source-code.mal) | 77 | [Assembly](print-your-source-code.chasm) |
+| [Print your source code](http://golf.shinh.org/p.rb?Print+your+source+code) | [77 bytes](print-your-source-code.mal) | 77 | [Assembly](print-your-source-code.chasm) · [Submission](http://golf.shinh.org/reveal.rb?Print+your+source+code/nn-ht_1798290540&mal) (prints the literal sample) |
 | [Puyo Pop chain](http://golf.shinh.org/p.rb?Puyo+Pop+chain) | [19148 bytes](puyo-pop-chain.mal) | 19148 | [Assembly](puyo-pop-chain.chasm) |
-| [quickly submit](http://golf.shinh.org/p.rb?quickly+submit) | [5 bytes](one.mal) | 5 | [Assembly](one.chasm) |
+| [Python golf](http://golf.shinh.org/p.rb?Python+golf) | [3904 bytes](python-golf.mal) | 3904 | [Assembly](python-golf.chasm) (Malbolge, requested Python) |
+| [quickly submit](http://golf.shinh.org/p.rb?quickly+submit) | [5 bytes](one.mal) | 5 | [Assembly](one.chasm) · [Submission](http://golf.shinh.org/reveal.rb?quickly+submit/nn-ht_1798290552&mal) (post mortem) |
+| [read the data](http://golf.shinh.org/p.rb?read+the+data) | [43964 bytes](read-the-data.mal) | local only | [Assembly](read-the-data.chasm) |
 | [Real Numbers](http://golf.shinh.org/p.rb?Real+Numbers) | [4860 bytes](real-numbers.mal) | 4860 | [Assembly](real-numbers.chasm) |
-| [Reapeated Printing FIXED](http://golf.shinh.org/p.rb?Reapeated+Printing+FIXED) | [22395 bytes](reapeated-printing-fixed.mal) | local only | [Assembly](reapeated-printing-fixed.chasm) |
+| [Reapeated Printing FIXED](http://golf.shinh.org/p.rb?Reapeated+Printing+FIXED) | [18959 bytes](reapeated-printing-fixed.mal) | 18959 | [Assembly](reapeated-printing-fixed.chasm) · [Submission](http://golf.shinh.org/reveal.rb?Reapeated+Printing+FIXED/nn-ht_1798300559&mal) |
 | [Reverse Bits FIXED](http://golf.shinh.org/p.rb?Reverse+Bits+FIXED) | [18230 bytes](reverse-bits-fixed.mal) | 18230 | [Assembly](reverse-bits-fixed.chasm) |
-| [reverse lines](http://golf.shinh.org/p.rb?reverse+lines) | [20657 bytes](reverse-lines.mal) | local only | [Assembly](reverse-lines.chasm) |
+| [reverse lines](http://golf.shinh.org/p.rb?reverse+lines) | [19738 bytes](reverse-lines.mal) | 19738 | [Assembly](reverse-lines.chasm) |
 | [Roman Numbers](http://golf.shinh.org/p.rb?Roman+Numbers) | [10594 bytes](roman-numbers.mal) | 10594 | [Assembly](roman-numbers.chasm) |
-| [segs](http://golf.shinh.org/p.rb?segs) | [24363 bytes](segs.mal) | local only | [Assembly](segs.chasm) |
+| [segs](http://golf.shinh.org/p.rb?segs) | [16488 bytes](segs.mal) | 16488 | [Assembly](segs.chasm) · [Submission](http://golf.shinh.org/reveal.rb?segs/nn-ht_1798302131&mal) |
+| [Shapeshifting fractal](http://golf.shinh.org/p.rb?Shapeshifting+fractal) | [13167 bytes](shapeshifting-fractal.mal) | 13167 | [Assembly](shapeshifting-fractal.chasm) · [Submission](http://golf.shinh.org/reveal.rb?Shapeshifting+fractal/nn-ht_1798314985&mal) |
 | [shell game EASY](http://golf.shinh.org/p.rb?shell+game+EASY) | [828 bytes](shell-game-easy.mal) | 828 | [Assembly](shell-game-easy.chasm) |
+| [shikanoko nokonoko koshitantan](http://golf.shinh.org/p.rb?shikanoko+nokonoko+koshitantan) | [11136 bytes](shikanoko-nokonoko-koshitantan.mal) | 11136 | [Assembly](shikanoko-nokonoko-koshitantan.chasm) · [Submission](http://golf.shinh.org/reveal.rb?shikanoko+nokonoko+koshitantan/nn-ht_1798292028&mal) |
 | [Sierpinski Triangle](http://golf.shinh.org/p.rb?Sierpinski+Triangle) | [17268 bytes](sierpinski-triangle.mal) | 17268 | [Assembly](sierpinski-triangle.chasm) |
 | [Simple Hexagony BIG](http://golf.shinh.org/p.rb?Simple+Hexagony+BIG) | [39828 bytes](simple-hexagony-big.mal) | local only | [Assembly](simple-hexagony-big.chasm) |
-| [Some Pattern](http://golf.shinh.org/p.rb?Some+Pattern) | [46605 bytes](some-pattern.mal) | local only | [Assembly](some-pattern.chasm) |
-| [Some Pattern FIXED](http://golf.shinh.org/p.rb?Some+Pattern+FIXED) | [32779 bytes](some-pattern-fixed.mal) | local only | [Assembly](some-pattern-fixed.chasm) |
-| [Sort by Length for OCaml Golf Competition](http://golf.shinh.org/p.rb?Sort+by+Length+for+OCaml+Golf+Competition) | [20385 bytes](sort-by-length-for-ocaml-golf-competition.mal) | local only | [Assembly](sort-by-length-for-ocaml-golf-competition.chasm) |
+| [Simple Python calculator](http://golf.shinh.org/p.rb?Simple+Python+calculator) | [270 bytes](simple-python-calculator.mal) | 270 | [Assembly](simple-python-calculator.chasm) · [Submission](http://golf.shinh.org/reveal.rb?Simple+Python+calculator/nn-ht_1798292105&mal) (Malbolge, requested Python 2) |
+| [Slash Dot Dash](http://golf.shinh.org/p.rb?Slash+Dot+Dash) | [4978 bytes](slash-dot-dash.mal) | 4978 | [Assembly](slash-dot-dash.chasm) · [Submission](http://golf.shinh.org/reveal.rb?Slash+Dot+Dash/nn-ht_1798292039&mal) |
+| [Some Pattern](http://golf.shinh.org/p.rb?Some+Pattern) | [19647 bytes](some-pattern.mal) | 19647 | [Assembly](some-pattern.chasm) |
+| [Some Pattern FIXED](http://golf.shinh.org/p.rb?Some+Pattern+FIXED) | [18756 bytes](some-pattern-fixed.mal) | 18756 | [Assembly](some-pattern-fixed.chasm) |
+| [Sort by Length for OCaml Golf Competition](http://golf.shinh.org/p.rb?Sort+by+Length+for+OCaml+Golf+Competition) | [19149 bytes](sort-by-length-for-ocaml-golf-competition.mal) | 19149 | [Assembly](sort-by-length-for-ocaml-golf-competition.chasm) · [Submission](http://golf.shinh.org/reveal.rb?Sort+by+Length+for+OCaml+Golf+Competition/nn-ht_1798293451&mal) |
 | [spiral](http://golf.shinh.org/p.rb?spiral) | [758 bytes](spiral.mal) | 758 | [Assembly](spiral.chasm) |
+| [Stagger Encode FIXED](http://golf.shinh.org/p.rb?Stagger+Encode+FIXED) | [25760 bytes](stagger-encode-fixed.mal) | local only | [Assembly](stagger-encode-fixed.chasm) |
 | [STDOUT sequence](http://golf.shinh.org/p.rb?STDOUT+sequence) | [12662 bytes](stdout-sequence.mal) | 12662 | [Assembly](stdout-sequence.chasm) |
-| [String Assembly](http://golf.shinh.org/p.rb?String+Assembly) | [21139 bytes](string-assembly.mal) | local only | [Assembly](string-assembly.chasm) |
+| [STRING](http://golf.shinh.org/p.rb?STRING) | [59004 bytes](string.mal) | local only | [Assembly](string.chasm) |
+| [String Assembly](http://golf.shinh.org/p.rb?String+Assembly) | [19703 bytes](string-assembly.mal) | 19703 | [Assembly](string-assembly.chasm) |
 | [Subfactorials](http://golf.shinh.org/p.rb?Subfactorials) | [7210 bytes](subfactorials.mal) | 7210 | [Assembly](subfactorials.chasm) |
 | [Summation](http://golf.shinh.org/p.rb?Summation) | [1243 bytes](summation.mal) | 1243 | [Assembly](summation.chasm) |
 | [Switzerhegg 2012](http://golf.shinh.org/p.rb?Switzerhegg+2012) | [18302 bytes](switzerhegg-2012.mal) | 18302 | [Assembly](switzerhegg-2012.chasm) |
+| [Table of divisors](http://golf.shinh.org/p.rb?Table+of+divisors) | [26762 bytes](table-of-divisors.mal) | local only | [Assembly](table-of-divisors.chasm) |
 | [Tag system](http://golf.shinh.org/p.rb?Tag+system) | [15388 bytes](tag-system.mal) | 15388 | [Assembly](tag-system.chasm) |
 | [Taxicab Numbers](http://golf.shinh.org/p.rb?Taxicab+Numbers) | [19148 bytes](taxicab-numbers.mal) | 19148 | [Assembly](taxicab-numbers.chasm) |
 | [testing](http://golf.shinh.org/p.rb?testing) | [23 bytes](testing.mal) | 23 | [Assembly](testing.chasm) |
@@ -112,11 +162,12 @@ These local runs include unlisted problems. They test Malbolge output only. Lang
 | [Verhoeff Algorithm](http://golf.shinh.org/p.rb?Verhoeff+Algorithm) | [19523 bytes](verhoeff-algorithm.mal) | 19523 | [Assembly](verhoeff-algorithm.chasm) |
 | [Vowel Density](http://golf.shinh.org/p.rb?Vowel+Density) | [15106 bytes](vowel-density.mal) | 15106 | [Assembly](vowel-density.chasm) |
 | [Vowel Density FIXED](http://golf.shinh.org/p.rb?Vowel+Density+FIXED) | [15200 bytes](vowel-density-fixed.mal) | 15200 | [Assembly](vowel-density-fixed.chasm) |
-| [Walk the line](http://golf.shinh.org/p.rb?Walk+the+line) | [328 bytes](walk-the-line.mal) | 328 | [Assembly](walk-the-line.chasm) |
+| [Walk the line](http://golf.shinh.org/p.rb?Walk+the+line) | [328 bytes](walk-the-line.mal) | 328 | [Assembly](walk-the-line.chasm) · [Submission](http://golf.shinh.org/reveal.rb?Walk+the+line/nn-ht%28sample-only%29_1798290564&mal) (sample-only) |
 | [Wired Hello world](http://golf.shinh.org/p.rb?Wired+Hello+world) | [17456 bytes](wired-hello-world.mal) | 17456 | [Assembly](wired-hello-world.chasm) |
 | [World Map](http://golf.shinh.org/p.rb?World+Map) | [16892 bytes](world-map.mal) | 16892 | [Assembly](world-map.chasm) |
 | [xyzxyz](http://golf.shinh.org/p.rb?xyzxyz) | [19242 bytes](xyzxyz.mal) | 19242 | [Assembly](xyzxyz.chasm) |
 | [Yellowstone Permutation](http://golf.shinh.org/p.rb?Yellowstone+Permutation) | [18396 bytes](yellowstone-permutation.mal) | 18396 | [Assembly](yellowstone-permutation.chasm) |
+| [Zodiac Signs](http://golf.shinh.org/p.rb?Zodiac+Signs) | [19242 bytes](zodiac-signs.mal) | 19242 | [Assembly](zodiac-signs.chasm) · [Submission](http://golf.shinh.org/reveal.rb?Zodiac+Signs/nn-ht_1798309590&mal) |
 
 ## Active challenges at the time of comparison
 

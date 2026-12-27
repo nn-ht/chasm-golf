@@ -1,0 +1,203 @@
+; Each map contributes one digit to the row and column coordinates.
+; A pixel is ink only if every map allows the corresponding digit pair.
+; The three published stacks start with different map heights.
+.input 1 51 53 50
+    read h
+    beq h '2' binary
+    beq h '3' draw
+    flip wide
+draw:
+    jbit wide number
+    ; A ternary digit is 00, 11 or 01. Its a flag means one.
+    jbit a0 test0
+    jmp ok0
+test0:
+    jbit a4 white
+ok0:
+    jbit a1 test1
+    jmp ok1
+test1:
+    jbit a5 white
+ok1:
+    jbit a2 test2
+    jmp ok2
+test2:
+    jbit a6 white
+ok2:
+    jbit a3 test3
+    jmp ok3
+test3:
+    jbit a7 white
+ok3:
+    jmp ink
+    ; A five-way digit is 000, 110, 010, 101 or 001.
+number:
+    jbit a0 middle
+    jmp white
+middle:
+    jbit a6 odd2
+    jmp open2
+odd2:
+    jbit a2 white
+    jbit b2 open2
+    jmp white
+open2:
+    jbit a5 odd1
+    jmp open1
+odd1:
+    jbit c5 left1
+    jbit a1 white
+    jbit b1 open1
+    jmp white
+left1:
+    jbit b1 white
+open1:
+    jbit c7 right
+    jbit a7 edges
+    jbit b7 ink
+edges:
+    jbit a3 white
+    jmp ink
+right:
+    jbit a3 white
+    jbit b3 ink
+white:
+    out 32
+    jmp column
+ink:
+    out '#'
+column:
+    bump a0 step0
+    jmp draw
+step0:
+    bump b0 draw
+    flip a0
+    bump a1 step1
+    jmp draw
+step1:
+    bump b1 draw
+    flip a1
+    bump a2 step2
+    jmp draw
+step2:
+    bump b2 draw
+    flip a2
+    bump a3 step3
+    jmp draw
+step3:
+    bump b3 draw
+    flip a3
+    newline
+    jbit wide five
+    bump a4 step4
+    jmp draw
+step4:
+    bump b4 draw
+    flip a4
+    bump a5 step5
+    jmp draw
+step5:
+    bump b5 draw
+    flip a5
+    bump a6 step6
+    jmp draw
+step6:
+    bump b6 draw
+    flip a6
+    bump a7 step7
+    jmp draw
+step7:
+    bump b7 draw
+    flip a7
+    halt
+five:
+    bump a4 at4
+    jmp draw
+at4:
+    bump b4 low4
+    flip c4
+    jmp draw
+low4:
+    bump c4 first4
+    flip a4
+    flip b4
+    jmp carry4
+first4:
+    flip c4
+    jmp draw
+carry4:
+    bump a5 at5
+    jmp draw
+at5:
+    bump b5 low5
+    flip c5
+    jmp draw
+low5:
+    bump c5 first5
+    flip a5
+    flip b5
+    jmp carry5
+first5:
+    flip c5
+    jmp draw
+carry5:
+    bump a6 at6
+    jmp draw
+at6:
+    bump b6 low6
+    flip c6
+    jmp draw
+low6:
+    bump c6 first6
+    flip a6
+    flip b6
+    jmp carry6
+first6:
+    flip c6
+    jmp draw
+carry6:
+    bump a7 at7
+    jmp draw
+at7:
+    bump b7 low7
+    flip c7
+    jmp draw
+low7:
+    bump c7 first7
+    flip a7
+    flip b7
+    jmp carry7
+first7:
+    flip c7
+    jmp draw
+carry7:
+    halt
+; In the binary stack a pixel is black where the low row and
+; column bits agree and their eight-cell band bits differ.
+binary:
+    jbit a5 bottom
+    jbit a4 bands
+    jmp space
+bottom:
+    jbit a4 space
+bands:
+    jbit a0 dark
+    out "# # # # "
+    jmp group
+dark:
+    out " # # # #"
+    jmp group
+space:
+    out "        "
+group:
+    bump a4 binary
+    bump a2 binary
+    bump a3 binary
+    newline
+    bump a0 binary
+    bump b0 binary
+    bump b1 binary
+    bump a5 binary
+    bump b2 binary
+    bump b3 binary
+    halt

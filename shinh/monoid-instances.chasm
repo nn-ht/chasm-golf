@@ -1,0 +1,228 @@
+; Generate the six lists of each instance. Offset the letter codes by six
+; so that z is 31 and the five-bit limit wraps after the final instance.
+    flip n0
+    flip n1
+    flip n2
+instance:
+    out "instance ("
+first:
+    flip d1
+    flip d2
+element:
+    jbit empty identity
+    jbit body letter
+    out "Monoid "
+letter:
+    jbit d4 ge16
+    jbit d3 ge8
+    jbit d0 ge7
+    out 'a'
+    jmp suffix
+ge7:
+    out 'b'
+    jmp suffix
+ge8:
+    jbit d2 ge12
+    jbit d1 ge10
+    jbit d0 ge9
+    out 'c'
+    jmp suffix
+ge9:
+    out 'd'
+    jmp suffix
+ge10:
+    jbit d0 ge11
+    out 'e'
+    jmp suffix
+ge11:
+    out 'f'
+    jmp suffix
+ge12:
+    jbit d1 ge14
+    jbit d0 ge13
+    out 'g'
+    jmp suffix
+ge13:
+    out 'h'
+    jmp suffix
+ge14:
+    jbit d0 ge15
+    out 'i'
+    jmp suffix
+ge15:
+    out 'j'
+    jmp suffix
+ge16:
+    jbit d3 ge24
+    jbit d2 ge20
+    jbit d1 ge18
+    jbit d0 ge17
+    out 'k'
+    jmp suffix
+ge17:
+    out 'l'
+    jmp suffix
+ge18:
+    jbit d0 ge19
+    out 'm'
+    jmp suffix
+ge19:
+    out 'n'
+    jmp suffix
+ge20:
+    jbit d1 ge22
+    jbit d0 ge21
+    out 'o'
+    jmp suffix
+ge21:
+    out 'p'
+    jmp suffix
+ge22:
+    jbit d0 ge23
+    out 'q'
+    jmp suffix
+ge23:
+    out 'r'
+    jmp suffix
+ge24:
+    jbit d2 ge28
+    jbit d1 ge26
+    jbit d0 ge25
+    out 's'
+    jmp suffix
+ge25:
+    out 't'
+    jmp suffix
+ge26:
+    jbit d0 ge27
+    out 'u'
+    jmp suffix
+ge27:
+    out 'v'
+    jmp suffix
+ge28:
+    jbit d1 ge30
+    jbit d0 ge29
+    out 'w'
+    jmp suffix
+ge29:
+    out 'x'
+    jmp suffix
+ge30:
+    jbit d0 ge31
+    out 'y'
+    jmp suffix
+ge31:
+    out 'z'
+    jmp suffix
+suffix:
+    jbit one x1
+    jbit two x2
+    jbit combine repeat
+    jmp advance
+repeat:
+    bump tail other
+x2:
+    out '2'
+    jmp advance
+x1:
+    out '1'
+    jmp advance
+other:
+    out "1 `mappend` "
+    jmp letter
+identity:
+    out "mempty"
+advance:
+    jbit d0 set0
+    jbit n0 comma
+    jmp match0
+set0:
+    jbit n0 match0
+    jmp comma
+match0:
+    jbit d1 set1
+    jbit n1 comma
+    jmp match1
+set1:
+    jbit n1 match1
+    jmp comma
+match1:
+    jbit d2 set2
+    jbit n2 comma
+    jmp match2
+set2:
+    jbit n2 match2
+    jmp comma
+match2:
+    jbit d3 set3
+    jbit n3 comma
+    jmp match3
+set3:
+    jbit n3 match3
+    jmp comma
+match3:
+    jbit d4 set4
+    jbit n4 comma
+    jmp match4
+set4:
+    jbit n4 match4
+    jmp comma
+match4:
+    out ')'
+wrap:
+    bump d0 wrap
+    bump d1 wrap
+    bump d2 wrap
+    bump d3 wrap
+    bump d4 wrap
+    jbit combine close
+    jbit two result
+    jbit one right
+    jbit empty left
+    jbit body empties
+    flip body
+    jmp names
+empties:
+    flip empty
+    out " where\n    mempty = ("
+    jmp first
+names:
+    out " => Monoid ("
+    jmp first
+left:
+    flip empty
+    flip one
+    out "\n    ("
+    jmp first
+right:
+    flip one
+    flip two
+    out " `mappend` ("
+    jmp first
+result:
+    flip two
+    flip combine
+    out " = ("
+    jmp first
+close:
+    flip combine
+    flip body
+    out "\n\n"
+    bump n0 instance
+    bump n1 instance
+    bump n2 instance
+    bump n3 instance
+    bump n4 instance
+done: halt
+comma:
+    out ','
+    jbit body inc
+    out ' '
+inc:
+    bump d0 element
+    bump d1 element
+    bump d2 element
+    bump d3 element
+    bump d4 element
+    halt

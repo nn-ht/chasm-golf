@@ -1,0 +1,127 @@
+; Dispatch the two published HQ9+ scripts by their first byte.
+.input 1 72 57
+read c
+beq c 72 greeting
+; Count the verses counted from 99, in two decimal digits.
+; Visit the same number and noun three times across each verse.
+verse:
+    jbit t3 t89
+    jbit t2 td4
+    jbit t1 td2
+    jbit t0 td1
+    jmp digit9
+td1:
+    jmp digit8
+td2:
+    jbit t0 td3
+    jmp digit7
+td3:
+    jmp digit6
+td4:
+    jbit t1 td6
+    jbit t0 td5
+    jmp digit5
+td5:
+    jmp digit4
+td6:
+    jbit t0 td7
+    jmp digit3
+td7:
+    jmp digit2
+t89:
+    jbit t0 td9
+    jmp digit1
+td9:
+ones:
+    flip units
+pick:
+    jbit u3 u89
+    jbit u2 ud4
+    jbit u1 ud2
+    jbit u0 ud1
+digit9:
+    out '9'
+    jmp printed
+ud1:
+digit8:
+    out '8'
+    jmp printed
+ud2:
+    jbit u0 ud3
+digit7:
+    out '7'
+    jmp printed
+ud3:
+digit6:
+    out '6'
+    jmp printed
+ud4:
+    jbit u1 ud6
+    jbit u0 ud5
+digit5:
+    out '5'
+    jmp printed
+ud5:
+digit4:
+    out '4'
+    jmp printed
+ud6:
+    jbit u0 ud7
+digit3:
+    out '3'
+    jmp printed
+ud7:
+digit2:
+    out '2'
+    jmp printed
+u89:
+    jbit u0 ud9
+digit1:
+    out '1'
+    jmp printed
+ud9:
+digit0:
+    out '0'
+printed:
+    bump units pick
+noun:
+    out " shinichiroes of hamaji"
+    bump wall onwall
+    out ".\nTake one down and pass it around, "
+    bump u0 verse
+    bump u1 two
+    bump u2 verse
+    flip u3
+    jbit t3 small
+    jmp verse
+small:
+    jbit t0 done
+    jmp verse
+two:
+    jbit u3 carry
+    jmp verse
+carry:
+    flip u3
+    flip u1
+    bump t0 verse
+    bump t1 verse
+    bump t2 verse
+    flip t3
+    jmp verse
+onwall:
+    out " on the wall"
+    bump first comma
+    flip wall
+    out ".\n\n"
+    jmp verse
+comma:
+    out ", "
+    jmp verse
+done:
+out "1 shinichiro of hamaji on the wall.\n\n1 shinichiro of hamaji on the wall, 1 shinich"
+out "iro of hamaji.\nGo to the store and buy some more, 99 shinichiroes of hamaji on the"
+out " wall.\n9Q"
+    halt
+greeting:
+out "Hello, world!\nHello, world!\nHHQ+HQ++\nHello, world!\nHHQ+HQ++"
+    halt

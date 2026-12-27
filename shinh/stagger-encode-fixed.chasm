@@ -1,0 +1,91 @@
+.input 1 "Code golf\nFrom Wikipedia, the free encyclopedia\nJump to: navig" "Remember when you ran away and I got on my knees and begged yo"
+.input 63 "ation, search\nAn example round of code golf running on 4clojur" "u not to\nleave because I'd go berserk?? Well...\nYou left me an"
+.input 125 "e.com, showing the problem expressed as a series of unit tests" "yhow and then the days got worse and worse and now you see\nI'v"
+.input 187 ", special requirements for the round's problem, and a results " "e gone completely out of my mind.. And..\n\nThey're coming to ta"
+.input 249 "graph (the \"league\") with a personal score.\n\nCode golf is a ty" "ke me away, ha-haaa!!\nThey're coming to take me away, ho-ho, h"
+.input 311 "pe of recreational computer programming competition in which p" "ee-hee, ha-haaa\nTo the funny farm. Where life is beautiful all"
+.input 373 "articipants strive to achieve the shortest possible code that " " the time and I'll be\nhappy to see those nice young men in the"
+.input 435 "implements a certain algorithm. Such tournaments may also be n" "ir clean white coats and they're\ncoming to take me away, ha-ha"
+.input 497 "amed with the programming language used (for example Perl golf" "aa!!!!!\n\nYou thought it was a joke and so you laughed, you lau"
+.input 559 ").\nContents\n\n    1 History\n    2 Etymology\n    3 Languages des" "ghed when I had said\nthat loosing you would make me flip my li"
+.input 621 "igned specifically for golfing\n    4 Types of code golf\n    5 " "d.. RIGHT???\nI know you laughed, I heard you laugh, you laughe"
+.input 683 "Tournaments by language\n    6 See also\n    7 External links\n  " "d you laughed and\nlaughed and then you left, but now you know "
+.input 745 "  8 References\n\nHistory\n\nWhilst the term was apparently first " "I'm utterly mad... And..\n\nThey're coming to take me away, ha-h"
+.input 807 "used in 1999 with Perl,[1] and later popularised through the u" "aaa,\nThey're coming to take me away, ho-ho, hee-hee, ha-haaa.\n"
+.input 869 "se of Perl to write a program that performed RSA encryption,[2" "To the happy home. With trees and flowers and chirping birds a"
+.input 931 "] similar informal competition was known to have been popular " "nd basket\nweavers who sit and smile and twiddle their thumbs a"
+.input 993 "with earlier APL hackers and probably others. Today the term h" "nd toes and they're\ncoming to take me away, ha-haaa!!!\n\nI cook"
+.input 1055 "as grown to be applied to a wide variety of languages.\nEtymolo" "ed your food, I cleaned your house, and this is how you pay me"
+.input 1117 "gy\n\nThe term is derived from the similarity of its scoring sys" " back\nfor all my kind unselfish loving deeds.. Huh??\nWell you "
+.input 1179 "tem with that of conventional golf - ie: participants seek to " "just wait, they'll find you yet and when they do they'll put y"
+.input 1241 "achieve the lowest possible score, rather than the highest as " "ou\nin the ASPCA, you mangy mutt!!! And...\n\nThey're coming to t"
+.input 1303 "is the standard in most sports' scoring systems.\nLanguages des" "ake me away, ha-haaa.\nThey're coming to take me away, ho-ho, h"
+.input 1365 "igned specifically for golfing\n\nSeveral new languages have bee" "ee-hee, ha-haaa.\nTo the funny farm, where life is beautiful al"
+.input 1427 "n created specifically with code golfing in mind. The most wel" "l the time and I'll be happy\nto see those nice young men in th"
+.input 1489 "l-known examples are Golfscript and Flogscript, both stack-bas" "eir clean white coats and they're coming\nto take me away, ha-h"
+.input 1551 "ed Turing-complete languages which provide powerful constructs" "aaa!!!\nTo the happy home, with trees and flowers and chirping "
+.input 1613 " for concisely expressing ideas in code.\nTypes of code golf\n\nS" "birds and basket\nweavers who sit and smile and twiddle their t"
+.input 1675 "ome code golf questions, such as those posed on general progra" "humbs and toes and they're\ncoming to take me away, ha-haa!!!\nT"
+.input 1737 "mming sites, may not require implementation in a specific prog" "o the funny farm, where life is beautiful all the time... (fad"
+.input 1799 "ramming language. However, this is limits the style of problem" "e out)\n\nHey, buddy!\nYes officer..\nYou a head?\nNo, but I'm catc"
+.input 1861 "s that it is possible for the problem designers to pose (for e" "hing up, ha ha ha.... "
+.input 1923 "xample, by limiting the use of certain language features). In " ""
+.input 1985 "addition, the creation of such 'open' questions has resulted i" ""
+.input 2047 "n the design of code golf specific programming language dialec" ""
+.input 2109 "ts such as REBMU (a dialect of REBOL). Both online and live co" ""
+.input 2171 "mpetitions may also include time limits.\nTournaments by langua" ""
+.input 2233 "ge\n\n    A+, Ada, Arc, Asymptote, Awk, Bash, BASIC, bc, Befunge" ""
+.input 2295 ", Brainfuck, C, C#, C++, Clojure, COBOL, Common Lisp, Curry, C" ""
+.input 2357 "yan, D, dc, DOS, Erlang, FerNANDo, fish, FlogScript, Forth, Fo" ""
+.input 2419 "rtran, GNU Assembler, Go, GolfScript, goruby, Grass, Groovy, H" ""
+.input 2481 "askell, Io, J, Java, Javascript, JVM, Kite, Lazy-K, GNU LilyPo" ""
+.input 2543 "nd, LMNtal, Logo, Lua, GNU m4, Maxima, Mind, Minus, Nemerle, O" ""
+.input 2605 "bjective-C, Pascal, Pefunge, Perl, Perl 6, PHP, Postscript, Pr" ""
+.input 2667 "olog, Python, QCL, R, REBOL, Ruby, Scala, Scheme, sed, Smallta" ""
+.input 2729 "lk, Tcl, Universal Lambda, Unlambda, VHDL, vi, wake, Whirl, Wh" ""
+.input 2791 "itespace, x86, Xtal, Z80, zsh\n        Ongoing\n            Anar" ""
+.input 2853 "chy Golf (online)[3]\n    Clojure\n        Ongoing\n            4" ""
+.input 2915 "clojure.com (online)[4]\n    K\n        Ongoing\n            Kona" ""
+.input 2977 " code golf (online)\n    PHP\n        Ongoing\n            phpGol" ""
+.input 3039 "f (online)\n    Perl\n        Historical\n            2000, July:" ""
+.input 3101 " Perl Golf Apocalypse at Perl Conference 4.0, Monterey Califor" ""
+.input 3163 "nia.\n    Perl, PHP, Ruby and Python\n        Ongoing\n          " ""
+.input 3225 "  CodeGolf (online)\n    Vim\n        Ongoing\n            VimGol" ""
+.input 3287 "f\n\nSee also\n\n    Perl pastimes\n\nExternal links\n\n    StackOverf" ""
+.input 3349 "low.com: Questions tagged with 'code-golf'\n    CodeGolf.StackE" ""
+.input 3411 "xchange.com: Questions and answers on programming puzzles and " ""
+.input 3473 "code golf\n\nReferences\n\n    ^ Greg Bacon (1999-05-28). \"Re: Inc" ""
+.input 3535 "rementing a value in a slice\". comp.lang.perl.misc. (Web link)" ""
+.input 3597 ". Retrieved 2011-07-12.\n    ^ Back, Adam. \"RSA in 5 lines of p" ""
+.input 3659 "erl\". Retrieved 2011-01-10.\n    ^ \"Anarchy Golf\".\n    ^ \"4cloj" ""
+.input 3721 "ure League\". Retrieved 2011-07-24. \"While the primary purpose " ""
+.input 3783 "of 4clojure.com is to teach Clojure \"by doing\", you may also c" ""
+.input 3845 "hoose to compete for the shortest solution. This is affectiona" ""
+.input 3907 "tely known as code golf: the lower your score the better, get " ""
+.input 3969 "it? If you choose to participate, we'll score your correct sol" ""
+.input 4031 "utions based on the number of non-whitespace characters (and s" ""
+.input 4093 "ome more metrics in the future). We'll also provide a chart sh" ""
+.input 4155 "owing how you stack up compared to everyone else on the site.\"" ""
+.input 4217 eof eof
+; Copy odd positions and put even positions on a stack.
+; Pop the stack at the end of the line, reversing the second half.
+odd:
+    read c
+    beq c 10 flush
+    beq c eof flush
+    write c
+    read c
+    beq c 10 flush
+    beq c eof flush
+    push c
+    jmp odd
+flush:
+    null K end
+    pop v
+    write v
+    jmp flush
+end:
+    beq c eof done
+    newline
+    jmp odd
+done: halt

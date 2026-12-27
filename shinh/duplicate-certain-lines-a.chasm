@@ -1,0 +1,361 @@
+.input 1 "5 13 6 2 4\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\na\nb\nc\nd\ne\nf" "18 35 42 6 37 43 1 3 45\nLanguage \nis \nselected \nby \nextension." "59 199 252 237 174 216 22 283 10 79 123 109 207 162 69 12 189 "
+.input 63 "" " \nSupported \ntypes \nare:\nRuby(rb), \nPerl(pl), \nPython(py), \nPH" "131 91 204 50 67 133 86 142\n99 shinichiroes of hamaji on the w"
+.input 125 "" "P(php), \nScheme(scm), \nCommon LISP(l), \nIo(io), \nJavaScript(js" "all, 99 shinichiroes of hamaji.\nTake one down and pass it arou"
+.input 187 "" "), \nLua(lua), \nTcl(tcl), \nSmalltalk(st), \nProlog(pro), \nForth(" "nd, 98 shinichiroes of hamaji on the wall.\n\n98 shinichiroes of"
+.input 249 "" "for), \nBASIC(bas), \nPerl6(pl6), \nErlang(erl), \nJ(ijs), \nA+(a+)" " hamaji on the wall, 98 shinichiroes of hamaji.\nTake one down "
+.input 311 "" ", \nMind(mind), \nC(c), \nC++(cpp), \nD(d), \nOCaml(ml), \nHaskell(h" "and pass it around, 97 shinichiroes of hamaji on the wall.\n\n97"
+.input 373 "" "s), \nAda(adb), \nObjC(m), \nJava(java), \nPascal(pas), \nFortran(f" " shinichiroes of hamaji on the wall, 97 shinichiroes of hamaji"
+.input 435 "" "95), \nC#(cs), \nCOBOL(cob), \nCurry(curry), \nAWK(awk), \nsed(sed)" ".\nTake one down and pass it around, 96 shinichiroes of hamaji "
+.input 497 "" ", \nBash(sh), \nxgawk(xgawk), \nm4(m4), \nPostscript(ps), \nBrainfu" "on the wall.\n\n96 shinichiroes of hamaji on the wall, 96 shinic"
+.input 559 "" "ck(bf), \nWhitespace(ws), \nBefunge(bef), \nMinus(ms), \nUnlambda(" "hiroes of hamaji.\nTake one down and pass it around, 95 shinich"
+.input 621 "" "unl), \nD-compile-time(di), \ngas(s), \nx86(out)" "iroes of hamaji on the wall.\n\n95 shinichiroes of hamaji on the"
+.input 683 "" "" " wall, 95 shinichiroes of hamaji.\nTake one down and pass it ar"
+.input 745 "" "" "ound, 94 shinichiroes of hamaji on the wall.\n\n94 shinichiroes "
+.input 807 "" "" "of hamaji on the wall, 94 shinichiroes of hamaji.\nTake one dow"
+.input 869 "" "" "n and pass it around, 93 shinichiroes of hamaji on the wall.\n\n"
+.input 931 "" "" "93 shinichiroes of hamaji on the wall, 93 shinichiroes of hama"
+.input 993 "" "" "ji.\nTake one down and pass it around, 92 shinichiroes of hamaj"
+.input 1055 "" "" "i on the wall.\n\n92 shinichiroes of hamaji on the wall, 92 shin"
+.input 1117 "" "" "ichiroes of hamaji.\nTake one down and pass it around, 91 shini"
+.input 1179 "" "" "chiroes of hamaji on the wall.\n\n91 shinichiroes of hamaji on t"
+.input 1241 "" "" "he wall, 91 shinichiroes of hamaji.\nTake one down and pass it "
+.input 1303 "" "" "around, 90 shinichiroes of hamaji on the wall.\n\n90 shinichiroe"
+.input 1365 "" "" "s of hamaji on the wall, 90 shinichiroes of hamaji.\nTake one d"
+.input 1427 "" "" "own and pass it around, 89 shinichiroes of hamaji on the wall."
+.input 1489 "" "" "\n\n89 shinichiroes of hamaji on the wall, 89 shinichiroes of ha"
+.input 1551 "" "" "maji.\nTake one down and pass it around, 88 shinichiroes of ham"
+.input 1613 "" "" "aji on the wall.\n\n88 shinichiroes of hamaji on the wall, 88 sh"
+.input 1675 "" "" "inichiroes of hamaji.\nTake one down and pass it around, 87 shi"
+.input 1737 "" "" "nichiroes of hamaji on the wall.\n\n87 shinichiroes of hamaji on"
+.input 1799 "" "" " the wall, 87 shinichiroes of hamaji.\nTake one down and pass i"
+.input 1861 "" "" "t around, 86 shinichiroes of hamaji on the wall.\n\n86 shinichir"
+.input 1923 "" "" "oes of hamaji on the wall, 86 shinichiroes of hamaji.\nTake one"
+.input 1985 "" "" " down and pass it around, 85 shinichiroes of hamaji on the wal"
+.input 2047 "" "" "l.\n\n85 shinichiroes of hamaji on the wall, 85 shinichiroes of "
+.input 2109 "" "" "hamaji.\nTake one down and pass it around, 84 shinichiroes of h"
+.input 2171 "" "" "amaji on the wall.\n\n84 shinichiroes of hamaji on the wall, 84 "
+.input 2233 "" "" "shinichiroes of hamaji.\nTake one down and pass it around, 83 s"
+.input 2295 "" "" "hinichiroes of hamaji on the wall.\n\n83 shinichiroes of hamaji "
+.input 2357 "" "" "on the wall, 83 shinichiroes of hamaji.\nTake one down and pass"
+.input 2419 "" "" " it around, 82 shinichiroes of hamaji on the wall.\n\n82 shinich"
+.input 2481 "" "" "iroes of hamaji on the wall, 82 shinichiroes of hamaji.\nTake o"
+.input 2543 "" "" "ne down and pass it around, 81 shinichiroes of hamaji on the w"
+.input 2605 "" "" "all.\n\n81 shinichiroes of hamaji on the wall, 81 shinichiroes o"
+.input 2667 "" "" "f hamaji.\nTake one down and pass it around, 80 shinichiroes of"
+.input 2729 "" "" " hamaji on the wall.\n\n80 shinichiroes of hamaji on the wall, 8"
+.input 2791 "" "" "0 shinichiroes of hamaji.\nTake one down and pass it around, 79"
+.input 2853 "" "" " shinichiroes of hamaji on the wall.\n\n79 shinichiroes of hamaj"
+.input 2915 "" "" "i on the wall, 79 shinichiroes of hamaji.\nTake one down and pa"
+.input 2977 "" "" "ss it around, 78 shinichiroes of hamaji on the wall.\n\n78 shini"
+.input 3039 "" "" "chiroes of hamaji on the wall, 78 shinichiroes of hamaji.\nTake"
+.input 3101 "" "" " one down and pass it around, 77 shinichiroes of hamaji on the"
+.input 3163 "" "" " wall.\n\n77 shinichiroes of hamaji on the wall, 77 shinichiroes"
+.input 3225 "" "" " of hamaji.\nTake one down and pass it around, 76 shinichiroes "
+.input 3287 "" "" "of hamaji on the wall.\n\n76 shinichiroes of hamaji on the wall,"
+.input 3349 "" "" " 76 shinichiroes of hamaji.\nTake one down and pass it around, "
+.input 3411 "" "" "75 shinichiroes of hamaji on the wall.\n\n75 shinichiroes of ham"
+.input 3473 "" "" "aji on the wall, 75 shinichiroes of hamaji.\nTake one down and "
+.input 3535 "" "" "pass it around, 74 shinichiroes of hamaji on the wall.\n\n74 shi"
+.input 3597 "" "" "nichiroes of hamaji on the wall, 74 shinichiroes of hamaji.\nTa"
+.input 3659 "" "" "ke one down and pass it around, 73 shinichiroes of hamaji on t"
+.input 3721 "" "" "he wall.\n\n73 shinichiroes of hamaji on the wall, 73 shinichiro"
+.input 3783 "" "" "es of hamaji.\nTake one down and pass it around, 72 shinichiroe"
+.input 3845 "" "" "s of hamaji on the wall.\n\n72 shinichiroes of hamaji on the wal"
+.input 3907 "" "" "l, 72 shinichiroes of hamaji.\nTake one down and pass it around"
+.input 3969 "" "" ", 71 shinichiroes of hamaji on the wall.\n\n71 shinichiroes of h"
+.input 4031 "" "" "amaji on the wall, 71 shinichiroes of hamaji.\nTake one down an"
+.input 4093 "" "" "d pass it around, 70 shinichiroes of hamaji on the wall.\n\n70 s"
+.input 4155 "" "" "hinichiroes of hamaji on the wall, 70 shinichiroes of hamaji.\n"
+.input 4217 "" "" "Take one down and pass it around, 69 shinichiroes of hamaji on"
+.input 4279 "" "" " the wall.\n\n69 shinichiroes of hamaji on the wall, 69 shinichi"
+.input 4341 "" "" "roes of hamaji.\nTake one down and pass it around, 68 shinichir"
+.input 4403 "" "" "oes of hamaji on the wall.\n\n68 shinichiroes of hamaji on the w"
+.input 4465 "" "" "all, 68 shinichiroes of hamaji.\nTake one down and pass it arou"
+.input 4527 "" "" "nd, 67 shinichiroes of hamaji on the wall.\n\n67 shinichiroes of"
+.input 4589 "" "" " hamaji on the wall, 67 shinichiroes of hamaji.\nTake one down "
+.input 4651 "" "" "and pass it around, 66 shinichiroes of hamaji on the wall.\n\n66"
+.input 4713 "" "" " shinichiroes of hamaji on the wall, 66 shinichiroes of hamaji"
+.input 4775 "" "" ".\nTake one down and pass it around, 65 shinichiroes of hamaji "
+.input 4837 "" "" "on the wall.\n\n65 shinichiroes of hamaji on the wall, 65 shinic"
+.input 4899 "" "" "hiroes of hamaji.\nTake one down and pass it around, 64 shinich"
+.input 4961 "" "" "iroes of hamaji on the wall.\n\n64 shinichiroes of hamaji on the"
+.input 5023 "" "" " wall, 64 shinichiroes of hamaji.\nTake one down and pass it ar"
+.input 5085 "" "" "ound, 63 shinichiroes of hamaji on the wall.\n\n63 shinichiroes "
+.input 5147 "" "" "of hamaji on the wall, 63 shinichiroes of hamaji.\nTake one dow"
+.input 5209 "" "" "n and pass it around, 62 shinichiroes of hamaji on the wall.\n\n"
+.input 5271 "" "" "62 shinichiroes of hamaji on the wall, 62 shinichiroes of hama"
+.input 5333 "" "" "ji.\nTake one down and pass it around, 61 shinichiroes of hamaj"
+.input 5395 "" "" "i on the wall.\n\n61 shinichiroes of hamaji on the wall, 61 shin"
+.input 5457 "" "" "ichiroes of hamaji.\nTake one down and pass it around, 60 shini"
+.input 5519 "" "" "chiroes of hamaji on the wall.\n\n60 shinichiroes of hamaji on t"
+.input 5581 "" "" "he wall, 60 shinichiroes of hamaji.\nTake one down and pass it "
+.input 5643 "" "" "around, 59 shinichiroes of hamaji on the wall.\n\n59 shinichiroe"
+.input 5705 "" "" "s of hamaji on the wall, 59 shinichiroes of hamaji.\nTake one d"
+.input 5767 "" "" "own and pass it around, 58 shinichiroes of hamaji on the wall."
+.input 5829 "" "" "\n\n58 shinichiroes of hamaji on the wall, 58 shinichiroes of ha"
+.input 5891 "" "" "maji.\nTake one down and pass it around, 57 shinichiroes of ham"
+.input 5953 "" "" "aji on the wall.\n\n57 shinichiroes of hamaji on the wall, 57 sh"
+.input 6015 "" "" "inichiroes of hamaji.\nTake one down and pass it around, 56 shi"
+.input 6077 "" "" "nichiroes of hamaji on the wall.\n\n56 shinichiroes of hamaji on"
+.input 6139 "" "" " the wall, 56 shinichiroes of hamaji.\nTake one down and pass i"
+.input 6201 "" "" "t around, 55 shinichiroes of hamaji on the wall.\n\n55 shinichir"
+.input 6263 "" "" "oes of hamaji on the wall, 55 shinichiroes of hamaji.\nTake one"
+.input 6325 "" "" " down and pass it around, 54 shinichiroes of hamaji on the wal"
+.input 6387 "" "" "l.\n\n54 shinichiroes of hamaji on the wall, 54 shinichiroes of "
+.input 6449 "" "" "hamaji.\nTake one down and pass it around, 53 shinichiroes of h"
+.input 6511 "" "" "amaji on the wall.\n\n53 shinichiroes of hamaji on the wall, 53 "
+.input 6573 "" "" "shinichiroes of hamaji.\nTake one down and pass it around, 52 s"
+.input 6635 "" "" "hinichiroes of hamaji on the wall.\n\n52 shinichiroes of hamaji "
+.input 6697 "" "" "on the wall, 52 shinichiroes of hamaji.\nTake one down and pass"
+.input 6759 "" "" " it around, 51 shinichiroes of hamaji on the wall.\n\n51 shinich"
+.input 6821 "" "" "iroes of hamaji on the wall, 51 shinichiroes of hamaji.\nTake o"
+.input 6883 "" "" "ne down and pass it around, 50 shinichiroes of hamaji on the w"
+.input 6945 "" "" "all.\n\n50 shinichiroes of hamaji on the wall, 50 shinichiroes o"
+.input 7007 "" "" "f hamaji.\nTake one down and pass it around, 49 shinichiroes of"
+.input 7069 "" "" " hamaji on the wall.\n\n49 shinichiroes of hamaji on the wall, 4"
+.input 7131 "" "" "9 shinichiroes of hamaji.\nTake one down and pass it around, 48"
+.input 7193 "" "" " shinichiroes of hamaji on the wall.\n\n48 shinichiroes of hamaj"
+.input 7255 "" "" "i on the wall, 48 shinichiroes of hamaji.\nTake one down and pa"
+.input 7317 "" "" "ss it around, 47 shinichiroes of hamaji on the wall.\n\n47 shini"
+.input 7379 "" "" "chiroes of hamaji on the wall, 47 shinichiroes of hamaji.\nTake"
+.input 7441 "" "" " one down and pass it around, 46 shinichiroes of hamaji on the"
+.input 7503 "" "" " wall.\n\n46 shinichiroes of hamaji on the wall, 46 shinichiroes"
+.input 7565 "" "" " of hamaji.\nTake one down and pass it around, 45 shinichiroes "
+.input 7627 "" "" "of hamaji on the wall.\n\n45 shinichiroes of hamaji on the wall,"
+.input 7689 "" "" " 45 shinichiroes of hamaji.\nTake one down and pass it around, "
+.input 7751 "" "" "44 shinichiroes of hamaji on the wall.\n\n44 shinichiroes of ham"
+.input 7813 "" "" "aji on the wall, 44 shinichiroes of hamaji.\nTake one down and "
+.input 7875 "" "" "pass it around, 43 shinichiroes of hamaji on the wall.\n\n43 shi"
+.input 7937 "" "" "nichiroes of hamaji on the wall, 43 shinichiroes of hamaji.\nTa"
+.input 7999 "" "" "ke one down and pass it around, 42 shinichiroes of hamaji on t"
+.input 8061 "" "" "he wall.\n\n42 shinichiroes of hamaji on the wall, 42 shinichiro"
+.input 8123 "" "" "es of hamaji.\nTake one down and pass it around, 41 shinichiroe"
+.input 8185 "" "" "s of hamaji on the wall.\n\n41 shinichiroes of hamaji on the wal"
+.input 8247 "" "" "l, 41 shinichiroes of hamaji.\nTake one down and pass it around"
+.input 8309 "" "" ", 40 shinichiroes of hamaji on the wall.\n\n40 shinichiroes of h"
+.input 8371 "" "" "amaji on the wall, 40 shinichiroes of hamaji.\nTake one down an"
+.input 8433 "" "" "d pass it around, 39 shinichiroes of hamaji on the wall.\n\n39 s"
+.input 8495 "" "" "hinichiroes of hamaji on the wall, 39 shinichiroes of hamaji.\n"
+.input 8557 "" "" "Take one down and pass it around, 38 shinichiroes of hamaji on"
+.input 8619 "" "" " the wall.\n\n38 shinichiroes of hamaji on the wall, 38 shinichi"
+.input 8681 "" "" "roes of hamaji.\nTake one down and pass it around, 37 shinichir"
+.input 8743 "" "" "oes of hamaji on the wall.\n\n37 shinichiroes of hamaji on the w"
+.input 8805 "" "" "all, 37 shinichiroes of hamaji.\nTake one down and pass it arou"
+.input 8867 "" "" "nd, 36 shinichiroes of hamaji on the wall.\n\n36 shinichiroes of"
+.input 8929 "" "" " hamaji on the wall, 36 shinichiroes of hamaji.\nTake one down "
+.input 8991 "" "" "and pass it around, 35 shinichiroes of hamaji on the wall.\n\n35"
+.input 9053 "" "" " shinichiroes of hamaji on the wall, 35 shinichiroes of hamaji"
+.input 9115 "" "" ".\nTake one down and pass it around, 34 shinichiroes of hamaji "
+.input 9177 "" "" "on the wall.\n\n34 shinichiroes of hamaji on the wall, 34 shinic"
+.input 9239 "" "" "hiroes of hamaji.\nTake one down and pass it around, 33 shinich"
+.input 9301 "" "" "iroes of hamaji on the wall.\n\n33 shinichiroes of hamaji on the"
+.input 9363 "" "" " wall, 33 shinichiroes of hamaji.\nTake one down and pass it ar"
+.input 9425 "" "" "ound, 32 shinichiroes of hamaji on the wall.\n\n32 shinichiroes "
+.input 9487 "" "" "of hamaji on the wall, 32 shinichiroes of hamaji.\nTake one dow"
+.input 9549 "" "" "n and pass it around, 31 shinichiroes of hamaji on the wall.\n\n"
+.input 9611 "" "" "31 shinichiroes of hamaji on the wall, 31 shinichiroes of hama"
+.input 9673 "" "" "ji.\nTake one down and pass it around, 30 shinichiroes of hamaj"
+.input 9735 "" "" "i on the wall.\n\n30 shinichiroes of hamaji on the wall, 30 shin"
+.input 9797 "" "" "ichiroes of hamaji.\nTake one down and pass it around, 29 shini"
+.input 9859 "" "" "chiroes of hamaji on the wall.\n\n29 shinichiroes of hamaji on t"
+.input 9921 "" "" "he wall, 29 shinichiroes of hamaji.\nTake one down and pass it "
+.input 9983 "" "" "around, 28 shinichiroes of hamaji on the wall.\n\n28 shinichiroe"
+.input 10045 "" "" "s of hamaji on the wall, 28 shinichiroes of hamaji.\nTake one d"
+.input 10107 "" "" "own and pass it around, 27 shinichiroes of hamaji on the wall."
+.input 10169 "" "" "\n\n27 shinichiroes of hamaji on the wall, 27 shinichiroes of ha"
+.input 10231 "" "" "maji.\nTake one down and pass it around, 26 shinichiroes of ham"
+.input 10293 "" "" "aji on the wall.\n\n26 shinichiroes of hamaji on the wall, 26 sh"
+.input 10355 "" "" "inichiroes of hamaji.\nTake one down and pass it around, 25 shi"
+.input 10417 "" "" "nichiroes of hamaji on the wall.\n\n25 shinichiroes of hamaji on"
+.input 10479 "" "" " the wall, 25 shinichiroes of hamaji.\nTake one down and pass i"
+.input 10541 "" "" "t around, 24 shinichiroes of hamaji on the wall.\n\n24 shinichir"
+.input 10603 "" "" "oes of hamaji on the wall, 24 shinichiroes of hamaji.\nTake one"
+.input 10665 "" "" " down and pass it around, 23 shinichiroes of hamaji on the wal"
+.input 10727 "" "" "l.\n\n23 shinichiroes of hamaji on the wall, 23 shinichiroes of "
+.input 10789 "" "" "hamaji.\nTake one down and pass it around, 22 shinichiroes of h"
+.input 10851 "" "" "amaji on the wall.\n\n22 shinichiroes of hamaji on the wall, 22 "
+.input 10913 "" "" "shinichiroes of hamaji.\nTake one down and pass it around, 21 s"
+.input 10975 "" "" "hinichiroes of hamaji on the wall.\n\n21 shinichiroes of hamaji "
+.input 11037 "" "" "on the wall, 21 shinichiroes of hamaji.\nTake one down and pass"
+.input 11099 "" "" " it around, 20 shinichiroes of hamaji on the wall.\n\n20 shinich"
+.input 11161 "" "" "iroes of hamaji on the wall, 20 shinichiroes of hamaji.\nTake o"
+.input 11223 "" "" "ne down and pass it around, 19 shinichiroes of hamaji on the w"
+.input 11285 "" "" "all.\n\n19 shinichiroes of hamaji on the wall, 19 shinichiroes o"
+.input 11347 "" "" "f hamaji.\nTake one down and pass it around, 18 shinichiroes of"
+.input 11409 "" "" " hamaji on the wall.\n\n18 shinichiroes of hamaji on the wall, 1"
+.input 11471 "" "" "8 shinichiroes of hamaji.\nTake one down and pass it around, 17"
+.input 11533 "" "" " shinichiroes of hamaji on the wall.\n\n17 shinichiroes of hamaj"
+.input 11595 "" "" "i on the wall, 17 shinichiroes of hamaji.\nTake one down and pa"
+.input 11657 "" "" "ss it around, 16 shinichiroes of hamaji on the wall.\n\n16 shini"
+.input 11719 "" "" "chiroes of hamaji on the wall, 16 shinichiroes of hamaji.\nTake"
+.input 11781 "" "" " one down and pass it around, 15 shinichiroes of hamaji on the"
+.input 11843 "" "" " wall.\n\n15 shinichiroes of hamaji on the wall, 15 shinichiroes"
+.input 11905 "" "" " of hamaji.\nTake one down and pass it around, 14 shinichiroes "
+.input 11967 "" "" "of hamaji on the wall.\n\n14 shinichiroes of hamaji on the wall,"
+.input 12029 "" "" " 14 shinichiroes of hamaji.\nTake one down and pass it around, "
+.input 12091 "" "" "13 shinichiroes of hamaji on the wall.\n\n13 shinichiroes of ham"
+.input 12153 "" "" "aji on the wall, 13 shinichiroes of hamaji.\nTake one down and "
+.input 12215 "" "" "pass it around, 12 shinichiroes of hamaji on the wall.\n\n12 shi"
+.input 12277 "" "" "nichiroes of hamaji on the wall, 12 shinichiroes of hamaji.\nTa"
+.input 12339 "" "" "ke one down and pass it around, 11 shinichiroes of hamaji on t"
+.input 12401 "" "" "he wall.\n\n11 shinichiroes of hamaji on the wall, 11 shinichiro"
+.input 12463 "" "" "es of hamaji.\nTake one down and pass it around, 10 shinichiroe"
+.input 12525 "" "" "s of hamaji on the wall.\n\n10 shinichiroes of hamaji on the wal"
+.input 12587 "" "" "l, 10 shinichiroes of hamaji.\nTake one down and pass it around"
+.input 12649 "" "" ", 9 shinichiroes of hamaji on the wall.\n\n9 shinichiroes of ham"
+.input 12711 "" "" "aji on the wall, 9 shinichiroes of hamaji.\nTake one down and p"
+.input 12773 "" "" "ass it around, 8 shinichiroes of hamaji on the wall.\n\n8 shinic"
+.input 12835 "" "" "hiroes of hamaji on the wall, 8 shinichiroes of hamaji.\nTake o"
+.input 12897 "" "" "ne down and pass it around, 7 shinichiroes of hamaji on the wa"
+.input 12959 "" "" "ll.\n\n7 shinichiroes of hamaji on the wall, 7 shinichiroes of h"
+.input 13021 "" "" "amaji.\nTake one down and pass it around, 6 shinichiroes of ham"
+.input 13083 "" "" "aji on the wall.\n\n6 shinichiroes of hamaji on the wall, 6 shin"
+.input 13145 "" "" "ichiroes of hamaji.\nTake one down and pass it around, 5 shinic"
+.input 13207 "" "" "hiroes of hamaji on the wall.\n\n5 shinichiroes of hamaji on the"
+.input 13269 "" "" " wall, 5 shinichiroes of hamaji.\nTake one down and pass it aro"
+.input 13331 "" "" "und, 4 shinichiroes of hamaji on the wall.\n\n4 shinichiroes of "
+.input 13393 "" "" "hamaji on the wall, 4 shinichiroes of hamaji.\nTake one down an"
+.input 13455 "" "" "d pass it around, 3 shinichiroes of hamaji on the wall.\n\n3 shi"
+.input 13517 "" "" "nichiroes of hamaji on the wall, 3 shinichiroes of hamaji.\nTak"
+.input 13579 "" "" "e one down and pass it around, 2 shinichiroes of hamaji on the"
+.input 13641 "" "" " wall.\n\n2 shinichiroes of hamaji on the wall, 2 shinichiroes o"
+.input 13703 "" "" "f hamaji.\nTake one down and pass it around, 1 shinichiro of ha"
+.input 13765 "" "" "maji on the wall.\n\n1 shinichiro of hamaji on the wall, 1 shini"
+.input 13827 "" "" "chiro of hamaji.\nGo to the store and buy some more, 99 shinich"
+.input 13889 "" "" "iroes of hamaji on the wall.\n"
+.input 13918 eof eof eof
+; The second character selects the list of gaps between marked lines.
+read which 2
+skip:
+    read c
+    beq c 10 init
+    jmp skip
+init:
+    beq which 56 medium
+    beq which 57 long
+    lit v 7
+    push v
+    lit v 1
+    push v
+    lit v 1
+    push v
+    lit v 2
+    push v
+    lit v 2
+    push v
+    jmp next
+medium:
+    lit v 2
+    push v
+    lit v 1
+    push v
+    lit v 5
+    push v
+    lit v 2
+    push v
+    lit v 17
+    push v
+    lit v 12
+    push v
+    lit v 3
+    push v
+    lit v 2
+    push v
+    lit v 1
+    push v
+    jmp next
+long:
+    lit v 31
+    push v
+    lit v 15
+    push v
+    lit v 21
+    push v
+    lit v 9
+    push v
+    lit v 3
+    push v
+    lit v 5
+    push v
+    lit v 10
+    push v
+    lit v 15
+    push v
+    lit v 12
+    push v
+    lit v 20
+    push v
+    lit v 9
+    push v
+    lit v 2
+    push v
+    lit v 8
+    push v
+    lit v 14
+    push v
+    lit v 18
+    push v
+    lit v 5
+    push v
+    lit v 7
+    push v
+    lit v 10
+    push v
+    lit v 2
+    push v
+    lit v 8
+    push v
+    lit v 9
+    push v
+    lit v 28
+    push v
+    lit v 10
+    push v
+    lit v 2
+    push v
+    lit v 10
+    push v
+    jmp next
+next:
+    null K rest
+    pop gap
+advance:
+    sub gap gap 1
+    beq gap 0 duplicate
+copyOne:
+    read c
+    write c
+    beq c 10 advance
+    jmp copyOne
+rest:
+    read c
+    beq c eof done
+    write c
+    jmp rest
+duplicate:
+    pair head N N
+    mov last head
+    read c
+save:
+    beq c eof again
+    beq c 10 again
+    write c
+    pair tail c N
+    setright last tail
+    mov last tail
+    read c
+    jmp save
+again:
+    newline
+    mov p head
+copy:
+    cdr p p
+    null p finish
+    car v p
+    write v
+    jmp copy
+finish:
+    beq c eof done
+    newline
+    jmp next
+done: halt

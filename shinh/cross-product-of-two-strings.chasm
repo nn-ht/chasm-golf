@@ -1,0 +1,48 @@
+; Keep both words in reading order. For each letter of the
+; first word walk the entire second word, printing a pair at a time.
+line:
+    read c
+    beq c eof done
+    pair left c N
+    mov last left
+more:
+    read c
+    beq c 32 second
+    pair next c N
+    setright last next
+    mov last next
+    jmp more
+second:
+    read c
+    pair right c N
+    mov last right
+store:
+    read c
+    beq c 10 first
+    beq c eof first
+    pair next c N
+    setright last next
+    mov last next
+    jmp store
+first:
+    car a left
+    mov tail right
+show:
+    car b tail
+    write a
+    write b
+    cdr tail tail
+    null tail outer
+    jmp space
+outer:
+    cdr left left
+    null left end
+    mov tail right
+    car a left
+space:
+    out 32
+    jmp show
+end:
+    newline
+    jmp line
+done: halt

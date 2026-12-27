@@ -3,7 +3,7 @@
 Dis, Malbolge and Malbolge Unshackled programs written in [chasm](https://github.com/nn-ht/chasm).
 
 - [Code Golf Stack Exchange](#challenges) has 74 entries for 57 questions. See the [program notes](notes.md) for input formats, scoring rules and special builds.
-- [Anarchy Golf](shinh/) has 1641 listings and 1642 Malbolge programs for 1661 challenges, including 30 proven byte minima under the [stated rules](shinh/#machine-rules) for the published examples.
+- [Anarchy Golf](shinh/) has 1686 listings and 1687 Malbolge programs for 1706 challenges, including 30 proven byte minima under the [stated rules](shinh/#machine-rules) for the published examples.
 - [code.golf](code.golf/) has 74 listings and 222 images. The assembler evaluates programs such as [FizzBuzz](code.golf/fizz-buzz.chasm) and the [dragon curve](code.golf/dragon-curve.chasm) before choosing an output layout.
 
 ## Build

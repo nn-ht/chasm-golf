@@ -1,0 +1,16 @@
+read unused eof eof
+out "Function\nObject\neval\nctypes\nReflect\nPerfMeasurement\nversion\nrevertVersion\noptions\n"
+out "load\nevaluate\nrun\nreadline\nprint\nputstr\ndateNow\nhelp\nquit\nassertEq\nassertJit\ngc\ngc"
+out "param\ncountHeap\nmakeFinalizeObserver\nfinalizeCount\ninternalConst\nsetDebug\nsetDebug"
+out "gerHandler\nsetThrowHook\ntrap\nuntrap\nline2pc\npc2line\nstringsAreUTF8\ntestUTF8\nthrowE"
+out "rror\ndumpStack\nbuild\nclear\nintern\nclone\ngetpda\ngetslx\ntoint32\nevalcx\nevalInFrame\ns"
+out "hapeOf\nresolver\nsleep\nscatter\nsnarf\nread\ncompile\nparse\ntimeout\nelapsed\nparent\nwrap"
+out "\nserialize\ndeserialize\nmjitcodestats\nmjitdatastats\nstringstats\nnewGlobal\nparseLega"
+out "cyJSON\nenableStackWalkingAssertion\nit\ncustom\ncustomRdOnly\nenvironment\nWorker\nArray"
+out "\narguments\nundefined\nBoolean\nDate\nMath\nisNaN\nisFinite\nparseFloat\nparseInt\nNumber\nN"
+out "aN\nInfinity\nescape\nunescape\nuneval\ndecodeURI\nencodeURI\ndecodeURIComponent\nencodeUR"
+out "IComponent\nString\nError\nInternalError\nEvalError\nRangeError\nReferenceError\nSyntaxEr"
+out "ror\nTypeError\nURIError\nRegExp\nisXMLName\nXML\nXMLList\nNamespace\nQName\nIterator\nStopI"
+out "teration\nJSON\nInt8Array\nUint8Array\nInt16Array\nUint16Array\nInt32Array\nUint32Array\nF"
+out "loat32Array\nFloat64Array\nUint8ClampedArray\nArrayBuffer\nWeakMap"
+halt

@@ -1,0 +1,53 @@
+; Detach the prefix just before the pivot. Print the suffix, the
+; pivot and the prefix, then restore the link and advance.
+pair head N N
+mov p head
+collect:
+    read c
+    beq c eof begin
+    lit b 0
+    beq c 194 continuation
+    beq c 195 continuation
+    jmp append
+continuation:
+    read b
+append:
+    pair cp c b
+    pair next cp N
+    setright p next
+    mov p next
+    jmp collect
+begin:
+    mov prev head
+advance:
+    cdr pivot prev
+    null pivot done
+    setright prev N
+    cdr p pivot
+    lit state 0
+show:
+    null p finish
+    car cp p
+    car c cp
+    write c
+    cdr b cp
+    beq b 0 nextbyte
+    write b
+nextbyte:
+    beq state 1 prefix
+    cdr p p
+    jmp show
+finish:
+    beq state 2 restore
+    lit state 1
+    mov p pivot
+    jmp show
+prefix:
+    lit state 2
+    cdr p head
+    jmp show
+restore:
+    setright prev pivot
+    mov prev pivot
+    jmp advance
+done: halt

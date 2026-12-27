@@ -70,4 +70,5 @@ next:
     beq row n done
     newline
     jmp line
-done: halt
+done: newline
+    halt

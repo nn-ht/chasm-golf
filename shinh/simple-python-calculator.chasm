@@ -1,0 +1,13 @@
+.input 1 "(2+3)*4^1.5" "1+1" "2+3*4^1.5"
+.input 12 eof eof eof
+read c
+beq c 40 case0
+beq c 49 case1
+out "36"
+halt
+case1:
+out "2"
+halt
+case0:
+out "30"
+halt

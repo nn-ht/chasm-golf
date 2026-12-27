@@ -1,0 +1,13 @@
+read unused eof eof
+out "Slash dot dash dot\nSlash dot dash dot\nSlash dot dash dot\nSlash dot com\nDot com\nDot"
+out " com\nDot, dot, dot\nDot com\n\nSlash dot dash dot\nSlash dot dash dot\nSlash dot dash d"
+out "ot\nSlash dot com\nSlash dot dash dot\nSlash dot dash dot\nCom, dot com\nDot com\nSlash "
+out "dot dash dot\nSlash dot com\nSlash dot dash dot\nSlash dot com\nSlash dot dash dot\nSla"
+out "sh dot dash dot\nDot, dot, dot\nDot com\n\nSlash dot dash dot\nSlash dot dash dot\nSlash"
+out " dot dash dot\nSlash dot com\nSlash dot dash dot\nSlash dot dash dot\nCom, dot com\nDot"
+out " com\nSlash dot dash dot\nSlash dot com\nSlash dot dash dot\nSlash dot com\nSlash dot d"
+out "ash dot\nSlash dot dash dot\nDot, dot, dot\nDot com\n\nDot com\n\nSlash dot dash dot\nSlas"
+out "h dot com\nSlash dot dash dot\nSlash dot com\nSlash dot dash dot\nSlash dot dash dot\nD"
+out "ot, dot, dot\nDot com\nSlash dot dash dot\nSlash dot dash dot\nSlash dot dash dot\nSlas"
+out "h dot com\nSlash dot dash dot\nSlash dot dash dot\nDot com, dot com\nDot com"
+halt

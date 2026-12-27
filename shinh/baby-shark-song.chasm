@@ -1,0 +1,16 @@
+read unused eof eof
+out "Baby shark, doo doo doo doo doo doo\nBaby shark, doo doo doo doo doo doo\nBaby shark"
+out ", doo doo doo doo doo doo\nBaby shark!\nMommy shark, doo doo doo doo doo doo\nMommy s"
+out "hark, doo doo doo doo doo doo\nMommy shark, doo doo doo doo doo doo\nMommy shark!\nDa"
+out "ddy shark, doo doo doo doo doo doo\nDaddy shark, doo doo doo doo doo doo\nDaddy shar"
+out "k, doo doo doo doo doo doo\nDaddy shark!\nGrandma shark, doo doo doo doo doo doo\nGra"
+out "ndma shark, doo doo doo doo doo doo\nGrandma shark, doo doo doo doo doo doo\nGrandma"
+out " shark!\nGrandpa shark, doo doo doo doo doo doo\nGrandpa shark, doo doo doo doo doo "
+out "doo\nGrandpa shark, doo doo doo doo doo doo\nGrandpa shark!\nLet's go hunt, doo doo d"
+out "oo doo doo doo\nLet's go hunt, doo doo doo doo doo doo\nLet's go hunt, doo doo doo d"
+out "oo doo doo\nLet's go hunt!\nRun away, doo doo doo doo doo doo\nRun away, doo doo doo "
+out "doo doo doo\nRun away, doo doo doo doo doo doo\nRun away!\nSafe at last, doo doo doo "
+out "doo doo doo\nSafe at last, doo doo doo doo doo doo\nSafe at last, doo doo doo doo do"
+out "o doo\nSafe at last!\nIt's the end, doo doo doo doo doo doo\nIt's the end, doo doo do"
+out "o doo doo doo\nIt's the end, doo doo doo doo doo doo\nIt's the end!"
+halt

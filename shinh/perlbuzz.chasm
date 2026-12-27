@@ -1,0 +1,143 @@
+.input 1 eof
+; The Perl diagnostics have period fifteen. Skip multiples of
+; five, advancing the residue modulo three an extra time at the gap.
+; Start at line one and advance before printing a diagnostic.
+    flip a
+    flip b
+next:
+    bump u0 increment
+    bump u1 increment
+    bump u2 gap
+    bump t0 gap
+    bump t1 even
+    bump t2 gap
+    flip t3
+    jmp gap
+even:
+    jbit t3 end
+gap:
+    bump a step
+    jmp increment
+step:
+    bump b increment
+    flip a
+increment:
+    bump a odd
+    ; Remainder two. Only the leading semicolon diagnostic is
+    ; present at positions congruent to eleven modulo fifteen.
+    jbit u0 number
+    jbit u1 number
+    jmp semicolon
+odd:
+    bump b first
+    flip a
+    jmp next
+first:
+    jbit u1 number
+    jbit u0 next
+number:
+    out "Number found where operator expected at test.pl line "
+    jmp tens
+semicolon:
+    flip single
+    out "Semicolon seems to be missing at test.pl line "
+tens:
+    jbit t3 tat8
+    jbit t2 tat4
+    jbit t1 tat2
+    jbit t0 tat1
+    jmp units
+tat1:
+    out '1'
+    jmp units
+tat2:
+    jbit t0 tat3
+    out '2'
+    jmp units
+tat3:
+    out '3'
+    jmp units
+tat4:
+    jbit t1 tat6
+    jbit t0 tat5
+    out '4'
+    jmp units
+tat5:
+    out '5'
+    jmp units
+tat6:
+    jbit t0 tat7
+    out '6'
+    jmp units
+tat7:
+    out '7'
+    jmp units
+tat8:
+    jbit t0 tat9
+    out '8'
+    jmp units
+tat9:
+    out '9'
+    jmp units
+units:
+    jbit u2 uat4
+    jbit u1 uat2
+    jbit u0 uat1
+    out '1'
+    jmp suffix
+uat1:
+    out '2'
+    jmp suffix
+uat2:
+    jbit u0 uat3
+    out '3'
+    jmp suffix
+uat3:
+    out '4'
+    jmp suffix
+uat4:
+    jbit u1 uat6
+    jbit u0 uat5
+    out '6'
+    jmp suffix
+uat5:
+    out '7'
+    jmp suffix
+uat6:
+    jbit u0 uat7
+    out '8'
+    jmp suffix
+uat7:
+    out '9'
+    jmp suffix
+suffix:
+    jbit single period
+    bump second near
+    out "\"\n\t(Missing semicolon on previous line?)\n"
+    jbit a follow
+    jmp semicolon
+follow:
+    jbit u0 both
+    jmp next
+both:
+    jbit u1 semicolon
+    jmp next
+period:
+    flip single
+    out ".\n"
+    jmp next
+near:
+    out ", near \""
+    jbit a word
+    jmp tens
+word:
+    out "Fizz"
+    jbit u1 line
+    out "Buzz"
+line:
+    newline
+    jmp tens
+end:
+    out "syntax error at test.pl line 2, near \"2\"\n"
+    out "Execution of test.pl aborted due to compilation errors."
+    halt

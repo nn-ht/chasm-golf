@@ -1,0 +1,80 @@
+; Use the sixth byte to select a published morphism.
+; Every generation appends its new letters to the next list.
+; The third sample starts at 9 as in the published output.
+.input 6 49 50 51
+    read rule 6
+    lit i 10
+    lit c '0'
+    beq rule '3' special
+    jmp start
+special:
+    lit c '9'
+start:
+    pair word c N
+generation:
+    pair head N N
+    mov last head
+symbol:
+    car c word
+    write c
+    beq i 1 advance
+    beq rule '1' binary
+    beq rule '3' mixed
+    add a c 1
+    beq a 58 wrap
+    jmp nextDigit
+wrap:
+    lit a '0'
+nextDigit:
+    add b a 1
+    beq b 58 zero
+    jmp two
+zero:
+    lit b '0'
+    jmp two
+binary:
+    mov a c
+    sub b 97 c
+    jmp two
+mixed:
+    beq c '0' n3
+    beq c '4' twice
+    beq c '2' once
+    lit a '0'
+    pair tail a N
+    setright last tail
+    mov last tail
+    lit a '9'
+    lit b '9'
+    beq c '9' two
+    lit b '4'
+    jmp two
+n3:
+    lit a '9'
+    lit b '3'
+    jmp two
+once:
+    lit b '2'
+    jmp one
+twice:
+    lit a '2'
+    lit b '2'
+two:
+    pair tail a N
+    setright last tail
+    mov last tail
+one:
+    pair tail b N
+    setright last tail
+    mov last tail
+advance:
+    cdr word word
+    null word finish
+    jmp symbol
+finish:
+    sub i i 1
+    beq i 0 done
+    newline
+    cdr word head
+    jmp generation
+done: halt

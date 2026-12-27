@@ -1,0 +1,16 @@
+; The descending byte and its position sum to 32 modulo 94.
+; None of these positions can hold the byte it prints.
+flip f4
+flip f5
+again:
+out "~}|{zyxwvutsrqponmlkjihgfedcba`_^]\\[ZYXWVUTSRQPONMLKJIHGFEDCBA@?>=<;:9876543210/.-"
+out ",+*)('&%$#\"!"
+    bump f0 again
+    bump f1 again
+    bump f2 again
+    bump f3 again
+    bump f4 again
+    bump f5 again
+    bump f6 again
+    bump f7 again
+    halt

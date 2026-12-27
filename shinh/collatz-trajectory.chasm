@@ -1,0 +1,29 @@
+; Follow the judge's list, which includes 36 despite its later peak of 52.
+; After 1 and 2, print 4k except for k congruent to 3 modulo 4.
+read tmp eof eof
+out "1\n2"
+lit k 1
+next:
+    mod r k 4
+    beq r 3 skip
+    newline
+    blt k 25 small
+    div d k 25
+    add d d '0'
+    write d
+small:
+    mod x k 25
+    mul x x 4
+    blt k 3 units
+    div d x 10
+    add d d '0'
+    write d
+units:
+    mod d x 10
+    add d d '0'
+    write d
+skip:
+    beq k 100 done
+    add k k 1
+    jmp next
+done: halt
