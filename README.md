@@ -76,10 +76,10 @@ Sizes count the program bytes only. For points challenges, the Bytes column refe
 | [Modulus summation](https://codegolf.stackexchange.com/q/150563) | `mu` | [126,338](150563/150563.mu) | 126,338 bytes |
 | [Musical notes](https://codegolf.stackexchange.com/q/190013) | `mb` | [278](190013/190013.mb) | 278 bytes |
 | [Normalized Malbolge translator](https://codegolf.stackexchange.com/q/190971) | `mu` | [104,790](190971/190971.mu) | 104,790 bytes |
-| [Numbers with prime substrings](https://codegolf.stackexchange.com/q/90042) | `mb` | [852](90042/90042.mb) | 852 bytes |
+| [Numbers with prime substrings](https://codegolf.stackexchange.com/q/90042) | `mb` | [832](90042/90042.mb) | 832 bytes |
 | [Numbers with prime substrings](https://codegolf.stackexchange.com/q/90042) | `mu` | [1,030](90042/90042.mu) | 1,030 bytes |
 | [Obfuscated Hello World](https://codegolf.stackexchange.com/q/307) | `dis` | [81](307/307.dis) | 81 bytes |
-| [Output the inventory sequence](https://codegolf.stackexchange.com/q/273438) | `mb` | [1,037](273438/273438.mb) | 1,037 bytes |
+| [Output the inventory sequence](https://codegolf.stackexchange.com/q/273438) | `mb` | [1,028](273438/273438.mb) | 1,028 bytes |
 | [Output the sign](https://codegolf.stackexchange.com/q/103822) | `mb` | [103](103822/103822.mb) | 103 bytes |
 | [Output the sign](https://codegolf.stackexchange.com/q/103822) | `mu` | [107](103822/103822.mu) | 107 bytes |
 | [Output two numbers](https://codegolf.stackexchange.com/q/242075) | `mb` | [26](242075/) | 233,333,334 gap |

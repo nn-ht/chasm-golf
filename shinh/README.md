@@ -2,7 +2,7 @@
 
 The 1686 listings below cover 1706 challenges. Comparisons with [other scores](http://golf.shinh.org/l.rb?mal) and tie labels reflect a snapshot of the leaderboard. Seventeen of the ties and the 13 programs marked **Minimum** have proven minimum lengths under the machine rules below for the published examples. The bound for **wat** assumes a case-insensitive letter ban.
 
-The local scores match 1684 entries by `nn-ht` on Anarchy Golf. The other 22 exceed the upload limit. Each problem link gives the published inputs and expected outputs. Most entries reproduce only the published examples. Some print fixed replies. Others use specific input bytes to choose a reply. For example, **print the numeros 1 to 100** follows the sample, which skips 73. Several challenges share an identical program.
+The leaderboard snapshot covers 1684 challenges entered by `nn-ht` on Anarchy Golf. Local scores include subsequent improvements. The other 22 exceed the upload limit. Each problem link gives the published inputs and expected outputs. Most entries reproduce only the published examples. Some print fixed replies. Others use specific input bytes to choose a reply. For example, **print the numeros 1 to 100** follows the sample, which skips 73. Several challenges share an identical program.
 
 The [alternative listings](alternatives/) preserve five earlier programs, including the general solution to Some Pattern. The submitted Segs and both Some Pattern programs use tables for the published strings. For the earlier Reapeated Printing FIXED instruction counts, use the alternative that omits the trailing newline. To try the general Some Pattern solution, run `../chasm/chasm -t mb -o /tmp/pattern shinh/alternatives/some-pattern.chasm` from the repository root.
 
@@ -72,7 +72,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [fibo combo numbers](http://golf.shinh.org/p.rb?fibo+combo+numbers) | [19336 bytes](fibo-combo-numbers.mal) | 19336 | [Assembly](fibo-combo-numbers.chasm) |
 | [Five Little Ducks \_ Next Verse](http://golf.shinh.org/p.rb?Five+Little+Ducks+_+Next+Verse) | [1395 bytes](five-little-ducks-next-verse.mal) | 1395 | [Assembly](five-little-ducks-next-verse.chasm) · [Submission](http://golf.shinh.org/reveal.rb?Five+Little+Ducks+_+Next+Verse/nn-ht_1798291987&mal) |
 | [Hilbert Curve](http://golf.shinh.org/p.rb?Hilbert+Curve) | [966 bytes](hilbert-curve.mal) | 966 | [Assembly](hilbert-curve.chasm) |
-| [hot potato](http://golf.shinh.org/p.rb?hot+potato) | [1087 bytes](hot-potato.mal) | 1087 | [Assembly](hot-potato.chasm) · [Submission](http://golf.shinh.org/reveal.rb?hot+potato/nn-ht_1798291996&mal) |
+| [hot potato](http://golf.shinh.org/p.rb?hot+potato) | [1036 bytes](hot-potato.mal) | 1036 | [Assembly](hot-potato.chasm) · [Submission](http://golf.shinh.org/reveal.rb?hot+potato/nn-ht_1798291996&mal) |
 | [How can you produce it 4](http://golf.shinh.org/p.rb?How+can+you+produce+it+4) | [6924 bytes](how-can-you-produce-it-4.mal) | 6924 | [Assembly](how-can-you-produce-it-4.chasm) |
 | [HQ9 plus Interpreter](http://golf.shinh.org/p.rb?HQ9+plus+Interpreter) | [19084 bytes](hq9-plus-interpreter.mal) | 19084 | [Assembly](hq9-plus-interpreter.chasm) (three samples only) · [Submission](http://golf.shinh.org/reveal.rb?HQ9+plus+Interpreter/nn-ht_1798303969&mal) |
 | [HQ9Plus](http://golf.shinh.org/p.rb?HQ9Plus) | [18689 bytes](hq9plus.mal) | 18689 | [Assembly](hq9plus.chasm) |
@@ -101,7 +101,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [mystery js problem 2](http://golf.shinh.org/p.rb?mystery+js+problem+2) | [50 bytes](mystery-js-problem-2.mal) | 50 | [Assembly](mystery-js-problem-2.chasm) · [Submission](http://golf.shinh.org/reveal.rb?mystery+js+problem+2/nn-ht_1798292079&mal) (Malbolge, requested JavaScript) |
 | [Not Quine](http://golf.shinh.org/p.rb?Not+Quine) | [19552 bytes](not-quine.mal) | 19552 | [Assembly](not-quine.chasm) · [Counts](not-quine.cost) · [Submission](http://golf.shinh.org/reveal.rb?Not+Quine/nn-ht_1798292461&mal) |
 | [numeros 0 to krausraus](http://golf.shinh.org/p.rb?numeros+0+to+krausraus) | [19618 bytes](numeros-0-to-krausraus.mal) | 19618 | [Assembly](numeros-0-to-krausraus.chasm) · [Submission](http://golf.shinh.org/reveal.rb?numeros+0+to+krausraus/nn-ht_1798311303&mal) |
-| [Numers that do not exceed themselves on their Collatz trajectory](http://golf.shinh.org/p.rb?Numers+that+do+not+exceed+themselves+on+their+Collatz+trajectory) | [1364 bytes](collatz-trajectory.mal) | 1364 | [Assembly](collatz-trajectory.chasm) |
+| [Numers that do not exceed themselves on their Collatz trajectory](http://golf.shinh.org/p.rb?Numers+that+do+not+exceed+themselves+on+their+Collatz+trajectory) | [1278 bytes](collatz-trajectory.mal) | 1278 | [Assembly](collatz-trajectory.chasm) |
 | [Old MacDonald](http://golf.shinh.org/p.rb?Old+MacDonald) | [7203 bytes](old-macdonald.mal) | 7203 | [Assembly](old-macdonald.chasm) · [Submission](http://golf.shinh.org/reveal.rb?Old+MacDonald/nn-ht_1798292018&mal) |
 | [Old Magician](http://golf.shinh.org/p.rb?Old+Magician) | [19524 bytes](old-magician.mal) | 19524 | [Assembly](old-magician.chasm) |
 | [ON bit fixed](http://golf.shinh.org/p.rb?ON+bit+fixed) | [14868 bytes](on-bit-fixed.mal) | 14868 | [Assembly](on-bit-fixed.chasm) |
@@ -116,7 +116,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [plus equals OR](http://golf.shinh.org/p.rb?plus+equals+OR) | [14448 bytes](plus-equals-or.mal) | 14448 | [Assembly](plus-equals-or.chasm) |
 | [Prime ruin](http://golf.shinh.org/p.rb?Prime+ruin) | [17644 bytes](prime-ruin.mal) | 17644 | [Assembly](prime-ruin.chasm) |
 | [Prime Substrings](http://golf.shinh.org/p.rb?Prime+Substrings) | [17738 bytes](prime-substrings.mal) | 17738 | [Assembly](prime-substrings.chasm) |
-| [Primey Factory](http://golf.shinh.org/p.rb?Primey+Factory) | [1247 bytes](primey-factory.mal) | 1247 | [Assembly](primey-factory.chasm) |
+| [Primey Factory](http://golf.shinh.org/p.rb?Primey+Factory) | [1201 bytes](primey-factory.mal) | 1201 | [Assembly](primey-factory.chasm) |
 | [Print number list](http://golf.shinh.org/p.rb?Print+number+list) | [12850 bytes](print-number-list.mal) | 12850 | [Assembly](print-number-list.chasm) |
 | [Print out a lot \_56K BEWARE\_](http://golf.shinh.org/p.rb?Print+out+a+lot+_56K+BEWARE_) | [12192 bytes](print-out-a-lot-56k-beware.mal) | 12192 | [Assembly](print-out-a-lot-56k-beware.chasm) |
 | [print this triangle](http://golf.shinh.org/p.rb?print+this+triangle) | [29792 bytes](print-this-triangle.mal) | local only | [Assembly](print-this-triangle.chasm) |
@@ -187,13 +187,13 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [7 Segment Numbers](http://golf.shinh.org/p.rb?7+Segment+Numbers) | [360 bytes](seven-segment.mal) | 360 | [Assembly](seven-segment.chasm) |
 | [A Few Good Digits](http://golf.shinh.org/p.rb?A+Few+Good+Digits) | [16050 bytes](good-digits.mal) | 16050 | [Assembly](good-digits.chasm) |
 | [A plus B problem](http://golf.shinh.org/p.rb?A+plus+B+problem) | [2258 bytes](a-plus-b-problem.mal) | 2258 | [Assembly](a-plus-b-problem.chasm) |
-| [A014062](http://golf.shinh.org/p.rb?A014062) | [1481 bytes](a014062.mal) | 1481 | [Assembly](a014062.chasm) |
+| [A014062](http://golf.shinh.org/p.rb?A014062) | [1418 bytes](a014062.mal) | 1418 | [Assembly](a014062.chasm) |
 | [Accumulated value](http://golf.shinh.org/p.rb?Accumulated+value) | [2495 bytes](accumulated-value.mal) | 2495 | [Assembly](accumulated-value.chasm) |
 | [add a trailing space](http://golf.shinh.org/p.rb?add+a+trailing+space) | [586 bytes](trailing-space.mal) | 586 | [Assembly](trailing-space.chasm) |
 | [Adjacent bits swapped factorial 1000](http://golf.shinh.org/p.rb?Adjacent+bits+swapped+factorial+1000) | [11631 bytes](swapped-factorial.mal) | 11631 | [Assembly](swapped-factorial.chasm) |
 | [All Expressions](http://golf.shinh.org/p.rb?All+Expressions) | [3461 bytes](all-expressions.mal) | 3461 | [Assembly](all-expressions.chasm) |
 | [alphabet maze](http://golf.shinh.org/p.rb?alphabet+maze) | [1014 bytes](alphabet-maze.mal) | 1014 | [Assembly](alphabet-maze.chasm) |
-| [alternating harmonic series](http://golf.shinh.org/p.rb?alternating+harmonic+series) | [924 bytes](alternating.mal) | 924 | [Assembly](alternating.chasm) |
+| [alternating harmonic series](http://golf.shinh.org/p.rb?alternating+harmonic+series) | [900 bytes](alternating.mal) | 900 | [Assembly](alternating.chasm) |
 | [Anarchic Antarctic Scene](http://golf.shinh.org/p.rb?Anarchic+Antarctic+Scene) | [9862 bytes](anarchic-antarctic-scene.mal) | 9862 | [Assembly](anarchic-antarctic-scene.chasm) |
 | [Arecibo message](http://golf.shinh.org/p.rb?Arecibo+message) | [4278 bytes](arecibo-message.mal) | 4278 | [Assembly](arecibo-message.chasm) |
 | [Arithmetic Numbers Small](http://golf.shinh.org/p.rb?Arithmetic+Numbers+Small) | [14566 bytes](arithmetic-small.mal) | 14566 | [Assembly](arithmetic-small.chasm) |
@@ -215,7 +215,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [Booklet Printing](http://golf.shinh.org/p.rb?Booklet+Printing) | [3307 bytes](booklet-printing.mal) | 3307 | [Assembly](booklet-printing.chasm) |
 | [bowling scorer](http://golf.shinh.org/p.rb?bowling+scorer) | [496 bytes](bowling-scorer.mal) | 496 | [Assembly](bowling-scorer.chasm) |
 | [Brainfuck Very Simple](http://golf.shinh.org/p.rb?Brainfuck+Very+Simple) | [2620 bytes](brainfuck-very-simple.mal) | 2620 | [Assembly](brainfuck-very-simple.chasm) |
-| [BuzzFib](http://golf.shinh.org/p.rb?BuzzFib) | [1759 bytes](buzzfib.mal) | 1759 | [Assembly](buzzfib.chasm) |
+| [BuzzFib](http://golf.shinh.org/p.rb?BuzzFib) | [1709 bytes](buzzfib.mal) | 1709 | [Assembly](buzzfib.chasm) |
 | [CahartcreS awppnig](http://golf.shinh.org/p.rb?CahartcreS+awppnig) | [317 bytes](swapped-characters.mal) | 317 | [Assembly](swapped-characters.chasm) |
 | [Card Sharp](http://golf.shinh.org/p.rb?Card+Sharp) | [10448 bytes](card-sharp.mal) | 10448 | [Assembly](card-sharp.chasm) |
 | [Cat](http://golf.shinh.org/p.rb?Cat) | [6459 bytes](cat.mal) | 6459 | [Assembly](cat.chasm) |
@@ -266,17 +266,17 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [Farenheit to Celcius](http://golf.shinh.org/p.rb?Farenheit+to+Celcius) | [109 bytes](fahrenheit.mal) | 109 | [Assembly](fahrenheit.chasm) |
 | [FibBuzz](http://golf.shinh.org/p.rb?FibBuzz) | [4221 bytes](fibbuzz.mal) | 4221 | [Assembly](fibbuzz.chasm) |
 | [Fibonacci Number](http://golf.shinh.org/p.rb?Fibonacci+Number) | [188 bytes](fibonacci-number.mal) | 188 | [Assembly](fibonacci-number.chasm) |
-| [Fibonacci Numbers](http://golf.shinh.org/p.rb?Fibonacci+Numbers) | [1292 bytes](fibonacci.mal) | 1292 | [Assembly](fibonacci.chasm) |
+| [Fibonacci Numbers](http://golf.shinh.org/p.rb?Fibonacci+Numbers) | [1262 bytes](fibonacci.mal) | 1262 | [Assembly](fibonacci.chasm) |
 | [Fill](http://golf.shinh.org/p.rb?Fill) | [313 bytes](fill.mal) | 313 | [Assembly](fill.chasm) |
 | [fill dots](http://golf.shinh.org/p.rb?fill+dots) | [1291 bytes](fill-dots.mal) | 1291 | [Assembly](fill-dots.chasm) |
 | [Five Little Ducks](http://golf.shinh.org/p.rb?Five+Little+Ducks) | [4684 bytes](five-ducks.mal) | 4684 | [Assembly](five-ducks.chasm) |
 | [Fixed Rows](http://golf.shinh.org/p.rb?Fixed+Rows) | [364 bytes](fixed-rows.mal) | 364 | [Assembly](fixed-rows.chasm) |
-| [FizzBuzz](http://golf.shinh.org/p.rb?FizzBuzz) | [1810 bytes](fizzbuzz.mal) | 1810 | [Assembly](fizzbuzz.chasm) |
-| [foofoo_free sequence](http://golf.shinh.org/p.rb?foofoo_free+sequence) | [1261 bytes](foofoo-free-sequence.mal) | 1261 | [Assembly](foofoo-free-sequence.chasm) |
+| [FizzBuzz](http://golf.shinh.org/p.rb?FizzBuzz) | [1714 bytes](fizzbuzz.mal) | 1714 | [Assembly](fizzbuzz.chasm) |
+| [foofoo_free sequence](http://golf.shinh.org/p.rb?foofoo_free+sequence) | [1260 bytes](foofoo-free-sequence.mal) | 1260 | [Assembly](foofoo-free-sequence.chasm) |
 | [for for number loop](http://golf.shinh.org/p.rb?for+for+number+loop) | [1382 bytes](number-loop.mal) | 1382 | [Assembly](number-loop.chasm) |
 | [Fourteen digit number](http://golf.shinh.org/p.rb?Fourteen+digit+number) | [67 bytes](fourteen.mal) | 67 | [Assembly](fourteen.chasm) |
 | [Fractal Plus](http://golf.shinh.org/p.rb?Fractal+Plus) | [10514 bytes](fractal-plus.mal) | 10514 | [Assembly](fractal-plus.chasm) |
-| [from 1 to 100](http://golf.shinh.org/p.rb?from+1+to+100) | [1476 bytes](one-to-hundred.mal) | 1476 | [Assembly](one-to-hundred.chasm) |
+| [from 1 to 100](http://golf.shinh.org/p.rb?from+1+to+100) | [1438 bytes](one-to-hundred.mal) | 1438 | [Assembly](one-to-hundred.chasm) |
 | [Garbage Collector Golf](http://golf.shinh.org/p.rb?Garbage+Collector+Golf) | [190 bytes](garbage-collector.mal) | 190 | [Assembly](garbage-collector.chasm) |
 | [Generalized FizzBuzz](http://golf.shinh.org/p.rb?Generalized+FizzBuzz) | [10004 bytes](generalized-fizzbuzz.mal) | 10004 | [Assembly](generalized-fizzbuzz.chasm) |
 | [Gijswijts sequence](http://golf.shinh.org/p.rb?Gijswijts+sequence) | [10980 bytes](gijswijt.mal) | 10980 | [Assembly](gijswijt.chasm) |
@@ -284,11 +284,11 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [Golden ratio](http://golf.shinh.org/p.rb?Golden+ratio) | [527 bytes](golden-ratio-100.mal) | 527 | [Assembly](golden-ratio-100.chasm) |
 | [Golfy ARrays](http://golf.shinh.org/p.rb?Golfy+ARrays) | [91 bytes](golfy-arrays.mal) | 91 | [Assembly](golfy-arrays.chasm) |
 | [Golfy Arrays with test cases](http://golf.shinh.org/p.rb?Golfy+Arrays+with+test+cases) | [2160 bytes](golfy-arrays-tests.mal) | 2160 | [Assembly](golfy-arrays-tests.chasm) |
-| [Golomb Sequence](http://golf.shinh.org/p.rb?Golomb+Sequence) | [4203 bytes](golomb-sequence.mal) | 4203 | [Assembly](golomb-sequence.chasm) |
+| [Golomb Sequence](http://golf.shinh.org/p.rb?Golomb+Sequence) | [4194 bytes](golomb-sequence.mal) | 4194 | [Assembly](golomb-sequence.chasm) |
 | [google](http://golf.shinh.org/p.rb?google) | [335 bytes](google.mal) | 335 | [Assembly](google.chasm) |
 | [graphs](http://golf.shinh.org/p.rb?graphs) | [797 bytes](graphs.mal) | 797 | [Assembly](graphs.chasm) |
 | [Greatest Common Divisor](http://golf.shinh.org/p.rb?Greatest+Common+Divisor) | [95 bytes](greatest-common-divisor.mal) | 95 | [Assembly](greatest-common-divisor.chasm) |
-| [guess what a little harder](http://golf.shinh.org/p.rb?guess+what+a+little+harder) | [953 bytes](guess-what-a-little-harder.mal) | 953 | [Assembly](guess-what-a-little-harder.chasm) |
+| [guess what a little harder](http://golf.shinh.org/p.rb?guess+what+a+little+harder) | [928 bytes](guess-what-a-little-harder.mal) | 928 | [Assembly](guess-what-a-little-harder.chasm) |
 | [guess what simple](http://golf.shinh.org/p.rb?guess+what+simple) | [4261 bytes](guess-what-simple.mal) | 4261 | [Assembly](guess-what-simple.chasm) |
 | [Hamming Numbers](http://golf.shinh.org/p.rb?Hamming+Numbers) | [2483 bytes](hamming-numbers.mal) | 2483 | [Assembly](hamming-numbers.chasm) |
 | [Harshad numbers](http://golf.shinh.org/p.rb?Harshad+numbers) | [8620 bytes](harshad.mal) | 8620 | [Assembly](harshad.chasm) |
@@ -296,12 +296,12 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [hello world](http://golf.shinh.org/p.rb?hello+world) | [66 bytes](greeting.mal) | 66 | [Assembly](greeting.chasm) |
 | [hello World](http://golf.shinh.org/p.rb?hello+World) | [66 bytes](restricted.mal) | 66 | [Assembly](restricted.chasm) · [Weights](restricted.cost) |
 | [Hello world](http://golf.shinh.org/p.rb?Hello+world) | [19150 bytes](long-hello-record.mal) | 19150 | [Assembly](long-hello.chasm) · [Schedule](long-hello-record.cost) · [66 bytes](long-hello.mal) |
-| [Highly Composite Numbers](http://golf.shinh.org/p.rb?Highly+Composite+Numbers) | [3882 bytes](highly-composite.mal) | 3882 | [Assembly](highly-composite.chasm) |
+| [Highly Composite Numbers](http://golf.shinh.org/p.rb?Highly+Composite+Numbers) | [3647 bytes](highly-composite.mal) | 3647 | [Assembly](highly-composite.chasm) |
 | [Hole in one](http://golf.shinh.org/p.rb?Hole+in+one) | [5337 bytes](hole-in-one.mal) | 5337 | [Assembly](hole-in-one.chasm) |
 | [How can you produce it](http://golf.shinh.org/p.rb?How+can+you+produce+it) | [315 bytes](produce.mal) | 315 | [Assembly](produce.chasm) |
 | [How can you produce it 2](http://golf.shinh.org/p.rb?How+can+you+produce+it+2) | [5306 bytes](produce-2.mal) | 5306 | [Assembly](produce-2.chasm) |
 | [How can you produce it 3](http://golf.shinh.org/p.rb?How+can+you+produce+it+3) | [613 bytes](how-can-you-produce-it-3.mal) | 613 | [Assembly](how-can-you-produce-it-3.chasm) |
-| [I love you](http://golf.shinh.org/p.rb?I+love+you) | [874 bytes](i-love-you.mal) | 874 | [Assembly](i-love-you.chasm) |
+| [I love you](http://golf.shinh.org/p.rb?I+love+you) | [872 bytes](i-love-you.mal) | 872 | [Assembly](i-love-you.chasm) |
 | [identity matrix](http://golf.shinh.org/p.rb?identity+matrix) | [4858 bytes](identity-matrix.mal) | 4858 | [Assembly](identity-matrix.chasm) |
 | [infix to postfix](http://golf.shinh.org/p.rb?infix+to+postfix) | [3742 bytes](infix-to-postfix.mal) | 3742 | [Assembly](infix-to-postfix.chasm) |
 | [invert case](http://golf.shinh.org/p.rb?invert+case) | [147 bytes](invert-case.mal) | 147 | [Assembly](invert-case.chasm) |
@@ -314,7 +314,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [L system](http://golf.shinh.org/p.rb?L+system) | [813 bytes](l-system.mal) | 813 | [Assembly](l-system.chasm) |
 | [Large Number](http://golf.shinh.org/p.rb?Large+Number) | [7498 bytes](large-number.mal) | 7498 | [Assembly](large-number.chasm) |
 | [Large Number 3](http://golf.shinh.org/p.rb?Large+Number+3) | [755 bytes](large-number-3.mal) | 755 | [Assembly](large-number-3.chasm) |
-| [Large Number 4](http://golf.shinh.org/p.rb?Large+Number+4) | [874 bytes](large-number-4.mal) | 874 | [Assembly](large-number-4.chasm) |
+| [Large Number 4](http://golf.shinh.org/p.rb?Large+Number+4) | [853 bytes](large-number-4.mal) | 853 | [Assembly](large-number-4.chasm) |
 | [Large Number EASY](http://golf.shinh.org/p.rb?Large+Number+EASY) | [6006 bytes](large-number-easy.mal) | 6006 | [Assembly](large-number-easy.chasm) |
 | [Large Number Incorrect Hint Edition](http://golf.shinh.org/p.rb?Large+Number+Incorrect+Hint+Edition) | [11566 bytes](large-number-hint.mal) | 11566 | [Assembly](large-number-hint.chasm) |
 | [LCS](http://golf.shinh.org/p.rb?LCS) | [662 bytes](lcs.mal) | 662 | [Assembly](lcs.chasm) |
@@ -339,16 +339,16 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [Negatenary](http://golf.shinh.org/p.rb?Negatenary) | [5724 bytes](negatenary.mal) | 5724 | [Assembly](negatenary.chasm) |
 | [Negative 6](http://golf.shinh.org/p.rb?Negative+6) | [10 bytes](negative-6.mal) | 10 | [Assembly](negative-6.chasm) · **Tie** |
 | [Negative Nine](http://golf.shinh.org/p.rb?Negative+Nine) | [1574 bytes](negative-nine.mal) | 1574 | [Assembly](negative-nine.chasm) |
-| [Nest Tower](http://golf.shinh.org/p.rb?Nest+Tower) | [1143 bytes](nest-tower.mal) | 1143 | [Assembly](nest-tower.chasm) |
+| [Nest Tower](http://golf.shinh.org/p.rb?Nest+Tower) | [1134 bytes](nest-tower.mal) | 1134 | [Assembly](nest-tower.chasm) |
 | [Next Permutation](http://golf.shinh.org/p.rb?Next+Permutation) | [1410 bytes](next-permutation.mal) | 1410 | [Assembly](next-permutation.chasm) |
 | [nimi ku suli](http://golf.shinh.org/p.rb?nimi+ku+suli) | [3777 bytes](nimi-ku-suli.mal) | 3777 | [Assembly](nimi-ku-suli.chasm) |
 | [Non Unique Arrays](http://golf.shinh.org/p.rb?Non+Unique+Arrays) | [1284 bytes](non-unique.mal) | 1284 | [Assembly](non-unique.chasm) |
 | [NOT gate 2](http://golf.shinh.org/p.rb?NOT+gate+2) | [53 bytes](not-2.mal) | 53 | [Assembly](not-2.chasm) |
-| [not PI](http://golf.shinh.org/p.rb?not+PI) | [819 bytes](not-pi.mal) | 819 | [Assembly](not-pi.chasm) |
+| [not PI](http://golf.shinh.org/p.rb?not+PI) | [818 bytes](not-pi.mal) | 818 | [Assembly](not-pi.chasm) |
 | [Number lines](http://golf.shinh.org/p.rb?Number+lines) | [628 bytes](number-lines.mal) | 628 | [Assembly](number-lines.chasm) |
 | [number lines reverse](http://golf.shinh.org/p.rb?number+lines+reverse) | [1963 bytes](number-lines-reverse.mal) | 1963 | [Assembly](number-lines-reverse.chasm) |
-| [Number mountain](http://golf.shinh.org/p.rb?Number+mountain) | [1482 bytes](number-mountain.mal) | 1482 | [Assembly](number-mountain.chasm) |
-| [Number Sequence II](http://golf.shinh.org/p.rb?Number+Sequence+II) | [2187 bytes](number-sequence-ii.mal) | 2187 | [Assembly](number-sequence-ii.chasm) |
+| [Number mountain](http://golf.shinh.org/p.rb?Number+mountain) | [1386 bytes](number-mountain.mal) | 1386 | [Assembly](number-mountain.chasm) |
+| [Number Sequence II](http://golf.shinh.org/p.rb?Number+Sequence+II) | [2073 bytes](number-sequence-ii.mal) | 2073 | [Assembly](number-sequence-ii.chasm) |
 | [Numeral system](http://golf.shinh.org/p.rb?Numeral+system) | [540 bytes](numeral-system.mal) | 540 | [Assembly](numeral-system.chasm) |
 | [Numeric Diamonds](http://golf.shinh.org/p.rb?Numeric+Diamonds) | [2797 bytes](numeric-diamonds.mal) | 2797 | [Assembly](numeric-diamonds.chasm) |
 | [One char CAT unlimited](http://golf.shinh.org/p.rb?One+char+CAT+unlimited) | [3 bytes](one-char-cat-unlimited.mal) | 3 | [Assembly](one-char-cat-unlimited.chasm) · **Tie** |
@@ -356,7 +356,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [Pair Spacing 1](http://golf.shinh.org/p.rb?Pair+Spacing+1) | [879 bytes](pair-spacing-1.mal) | 879 | [Assembly](pair-spacing-1.chasm) |
 | [Pair Spacing 2](http://golf.shinh.org/p.rb?Pair+Spacing+2) | [1080 bytes](pair-spacing-2.mal) | 1080 | [Assembly](pair-spacing-2.chasm) |
 | [Pair Spacing 3](http://golf.shinh.org/p.rb?Pair+Spacing+3) | [1231 bytes](pair-spacing-3.mal) | 1231 | [Assembly](pair-spacing-3.chasm) |
-| [Palindromic formula](http://golf.shinh.org/p.rb?Palindromic+formula) | [1180 bytes](palindromic-formula.mal) | 1180 | [Assembly](palindromic-formula.chasm) |
+| [Palindromic formula](http://golf.shinh.org/p.rb?Palindromic+formula) | [1176 bytes](palindromic-formula.mal) | 1176 | [Assembly](palindromic-formula.chasm) |
 | [palindromize](http://golf.shinh.org/p.rb?palindromize) | [6286 bytes](palindromize.mal) | 6286 | [Assembly](palindromize.chasm) |
 | [parsrc DOT sh CSV parser](http://golf.shinh.org/p.rb?parsrc+DOT+sh+CSV+parser) | [2675 bytes](parsrc-dot-sh-csv-parser.mal) | 2675 | [Assembly](parsrc-dot-sh-csv-parser.chasm) |
 | [pascal triangle](http://golf.shinh.org/p.rb?pascal+triangle) | [15090 bytes](pascal-triangle.mal) | 15090 | [Assembly](pascal-triangle.chasm) |
@@ -367,7 +367,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [Phone Key Pad](http://golf.shinh.org/p.rb?Phone+Key+Pad) | [12398 bytes](phone-key-pad.mal) | 12398 | [Assembly](phone-key-pad.chasm) |
 | [pretty maze](http://golf.shinh.org/p.rb?pretty+maze) | [13420 bytes](pretty-maze.mal) | 13420 | [Assembly](pretty-maze.chasm) |
 | [prime numbers](http://golf.shinh.org/p.rb?prime+numbers) | [2513 bytes](prime-numbers.mal) | 2513 | [Assembly](prime-numbers.chasm) |
-| [Primes](http://golf.shinh.org/p.rb?Primes) | [359 bytes](first-25-primes.mal) | 359 | [Assembly](first-25-primes.chasm) |
+| [Primes](http://golf.shinh.org/p.rb?Primes) | [357 bytes](first-25-primes.mal) | 357 | [Assembly](first-25-primes.chasm) |
 | [Primey Factory EX](http://golf.shinh.org/p.rb?Primey+Factory+EX) | [865 bytes](primey-factory-ex.mal) | 865 | [Assembly](primey-factory-ex.chasm) |
 | [print  somtthing](http://golf.shinh.org/p.rb?print++somtthing) | [2552 bytes](somtthing.mal) | 2552 | [Assembly](somtthing.chasm) |
 | [Print a difficult string unlimited](http://golf.shinh.org/p.rb?Print+a+difficult+string+unlimited) | [50 bytes](difficult.mal) | 50 | [Assembly](difficult.chasm) |
@@ -412,7 +412,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [Success](http://golf.shinh.org/p.rb?Success) | [28 bytes](success.mal) | 28 | [Assembly](success.chasm) |
 | [Sum of all permutations](http://golf.shinh.org/p.rb?Sum+of+all+permutations) | [669 bytes](sum-of-all-permutations.mal) | 669 | [Assembly](sum-of-all-permutations.chasm) |
 | [sum of all permutations no leading 0](http://golf.shinh.org/p.rb?sum+of+all+permutations+no+leading+0) | [608 bytes](sum-of-all-permutations-no-leading-0.mal) | 608 | [Assembly](sum-of-all-permutations-no-leading-0.chasm) |
-| [sum of divisors of n](http://golf.shinh.org/p.rb?sum+of+divisors+of+n) | [1667 bytes](sum-of-divisors-of-n.mal) | 1667 | [Assembly](sum-of-divisors-of-n.chasm) |
+| [sum of divisors of n](http://golf.shinh.org/p.rb?sum+of+divisors+of+n) | [1621 bytes](sum-of-divisors-of-n.mal) | 1621 | [Assembly](sum-of-divisors-of-n.chasm) |
 | [Sum the numbers](http://golf.shinh.org/p.rb?Sum+the+numbers) | [129 bytes](sum-numbers.mal) | 129 | [Assembly](sum-numbers.chasm) |
 | [Summing up Last digits](http://golf.shinh.org/p.rb?Summing+up+Last+digits) | [4349 bytes](summing-up-last-digits.mal) | 4349 | [Assembly](summing-up-last-digits.chasm) |
 | [Swap case](http://golf.shinh.org/p.rb?Swap+case) | [2236 bytes](swap-case.mal) | 2236 | [Assembly](swap-case.chasm) |
@@ -475,10 +475,10 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [2 to 69](http://golf.shinh.org/p.rb?2+to+69) | [85 bytes](2-to-69.mal) | 85 | [Assembly](2-to-69.chasm) |
 | [20 char wrap splitting on spaces](http://golf.shinh.org/p.rb?20+char+wrap+splitting+on+spaces) | [16364 bytes](20-char-wrap-splitting-on-spaces.mal) | 16364 | [Assembly](20-char-wrap-splitting-on-spaces.chasm) |
 | [2020 calendar](http://golf.shinh.org/p.rb?2020+calendar) | [5314 bytes](2020-calendar.mal) | 5314 | [Assembly](2020-calendar.chasm) |
-| [2025](http://golf.shinh.org/p.rb?2025) | [1140 bytes](2025.mal) | 1140 | [Assembly](2025.chasm) |
+| [2025](http://golf.shinh.org/p.rb?2025) | [1117 bytes](2025.mal) | 1117 | [Assembly](2025.chasm) |
 | [24 hour clock](http://golf.shinh.org/p.rb?24+hour+clock) | [1607 bytes](24-hour-clock.mal) | 1607 | [Assembly](24-hour-clock.chasm) |
 | [257](http://golf.shinh.org/p.rb?257) | [593 bytes](bases.mal) | 593 | [Assembly](bases.chasm) |
-| [27](http://golf.shinh.org/p.rb?27) | [2199 bytes](27.mal) | 2199 | [Assembly](27.chasm) |
+| [27](http://golf.shinh.org/p.rb?27) | [2130 bytes](27.mal) | 2130 | [Assembly](27.chasm) |
 | [27c3_Generate C](http://golf.shinh.org/p.rb?27c3_Generate+C) | [2774 bytes](27c3-generate-c.mal) | 2774 | [Assembly](27c3-generate-c.chasm) |
 | [313 equals 151](http://golf.shinh.org/p.rb?313+equals+151) | [3818 bytes](313-equals-151.mal) | 3818 | [Assembly](313-equals-151.chasm) |
 | [32 div 0](http://golf.shinh.org/p.rb?32+div+0) | [150 bytes](32-div-0.mal) | 150 | [Assembly](32-div-0.chasm) |
@@ -497,17 +497,17 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [A familiar face](http://golf.shinh.org/p.rb?A+familiar+face) | [489 bytes](a-familiar-face.mal) | 489 | [Assembly](a-familiar-face.chasm) |
 | [A Japanese counting system](http://golf.shinh.org/p.rb?A+Japanese+counting+system) | [2749 bytes](a-japanese-counting-system.mal) | 2749 | [Assembly](a-japanese-counting-system.chasm) |
 | [A plus B plus C](http://golf.shinh.org/p.rb?A+plus+B+plus+C) | [7 bytes](a-plus-b-plus-c.mal) | 7 | [Assembly](a-plus-b-plus-c.chasm) · **Minimum** |
-| [a prime number](http://golf.shinh.org/p.rb?a+prime+number) | [633 bytes](a-prime-number.mal) | 633 | [Assembly](a-prime-number.chasm) |
+| [a prime number](http://golf.shinh.org/p.rb?a+prime+number) | [626 bytes](a-prime-number.mal) | 626 | [Assembly](a-prime-number.chasm) |
 | [a problem entirely unrelated to bananas](http://golf.shinh.org/p.rb?a+problem+entirely+unrelated+to+bananas) | [1925 bytes](a-problem-entirely-unrelated-to-bananas.mal) | 1925 | [Assembly](a-problem-entirely-unrelated-to-bananas.chasm) |
 | [A000217](http://golf.shinh.org/p.rb?+A000217) | [672 bytes](a000217.mal) | 672 | [Assembly](a000217.chasm) |
 | [A001037](http://golf.shinh.org/p.rb?A001037) | [349 bytes](a001037.mal) | 349 | [Assembly](a001037.chasm) |
-| [A001037 long](http://golf.shinh.org/p.rb?A001037+long) | [1826 bytes](a001037-long.mal) | 1826 | [Assembly](a001037-long.chasm) |
-| [A005836](http://golf.shinh.org/p.rb?A005836) | [1981 bytes](a005836.mal) | 1981 | [Assembly](a005836.chasm) |
+| [A001037 long](http://golf.shinh.org/p.rb?A001037+long) | [1689 bytes](a001037-long.mal) | 1689 | [Assembly](a001037-long.chasm) |
+| [A005836](http://golf.shinh.org/p.rb?A005836) | [1882 bytes](a005836.mal) | 1882 | [Assembly](a005836.chasm) |
 | [A006520](http://golf.shinh.org/p.rb?A006520) | [11133 bytes](a006520.mal) | 11133 | [Assembly](a006520.chasm) |
-| [A006530](http://golf.shinh.org/p.rb?A006530) | [1300 bytes](a006530.mal) | 1300 | [Assembly](a006530.chasm) |
+| [A006530](http://golf.shinh.org/p.rb?A006530) | [1270 bytes](a006530.mal) | 1270 | [Assembly](a006530.chasm) |
 | [A045718](http://golf.shinh.org/p.rb?A045718) | [1617 bytes](a045718.mal) | 1617 | [Assembly](a045718.chasm) |
 | [A057755](http://golf.shinh.org/p.rb?A057755) | [383 bytes](a057755.mal) | 383 | [Assembly](a057755.chasm) |
-| [A069800](http://golf.shinh.org/p.rb?A069800) | [1677 bytes](a069800.mal) | 1677 | [Assembly](a069800.chasm) |
+| [A069800](http://golf.shinh.org/p.rb?A069800) | [1646 bytes](a069800.mal) | 1646 | [Assembly](a069800.chasm) |
 | [aaa](http://golf.shinh.org/p.rb?aaa) | [14584 bytes](aaa.mal) | 14584 | [Assembly](aaa.chasm) |
 | [aaaaaaaaaaaaaaaaaaaaaaaaa](http://golf.shinh.org/p.rb?aaaaaaaaaaaaaaaaaaaaaaaaa) | [18866 bytes](a-155-records.mal) | 18866 | [Assembly](a-155-records.chasm) |
 | [ab abcb abccb](http://golf.shinh.org/p.rb?ab+abcb+abccb) | [134 bytes](ab-abcb-abccb.mal) | 134 | [Assembly](ab-abcb-abccb.chasm) |
@@ -548,7 +548,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [An afaik unnamed involution](http://golf.shinh.org/p.rb?An+afaik+unnamed+involution) | [5646 bytes](an-afaik-unnamed-involution.mal) | 5646 | [Assembly](an-afaik-unnamed-involution.chasm) |
 | [An ineffective skyscraper](http://golf.shinh.org/p.rb?An+ineffective+skyscraper) | [659 bytes](an-ineffective-skyscraper.mal) | 659 | [Assembly](an-ineffective-skyscraper.chasm) |
 | [Angle difference](http://golf.shinh.org/p.rb?Angle+difference) | [1835 bytes](angle-difference.mal) | 1835 | [Assembly](angle-difference.chasm) |
-| [Anno Satanae](http://golf.shinh.org/p.rb?Anno+Satanae) | [717 bytes](anno-satanae.mal) | 717 | [Assembly](anno-satanae.chasm) |
+| [Anno Satanae](http://golf.shinh.org/p.rb?Anno+Satanae) | [715 bytes](anno-satanae.mal) | 715 | [Assembly](anno-satanae.chasm) |
 | [Another square root problem](http://golf.shinh.org/p.rb?Another+square+root+problem) | [92 bytes](square-root.mal) | 92 | [Assembly](square-root.chasm) |
 | [Another Table](http://golf.shinh.org/p.rb?Another+Table) | [717 bytes](another-table.mal) | 717 | [Assembly](another-table.chasm) |
 | [Anti_Kolakoski](http://golf.shinh.org/p.rb?Anti_Kolakoski) | [10907 bytes](anti-kolakoski.mal) | 10907 | [Assembly](anti-kolakoski.chasm) |
@@ -613,7 +613,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [Birthday wishes generator](http://golf.shinh.org/p.rb?Birthday+wishes+generator) | [1885 bytes](birthday-wishes-generator.mal) | 1885 | [Assembly](birthday-wishes-generator.chasm) |
 | [Bisection](http://golf.shinh.org/p.rb?Bisection) | [2215 bytes](bisection.mal) | 2215 | [Assembly](bisection.chasm) |
 | [Bitwise Sequence](http://golf.shinh.org/p.rb?Bitwise+Sequence) | [8016 bytes](bitwise-sequence.mal) | 8016 | [Assembly](bitwise-sequence.chasm) |
-| [BizzFuzz](http://golf.shinh.org/p.rb?BizzFuzz) | [1949 bytes](bizzfuzz.mal) | 1949 | [Assembly](bizzfuzz.chasm) |
+| [BizzFuzz](http://golf.shinh.org/p.rb?BizzFuzz) | [1853 bytes](bizzfuzz.mal) | 1853 | [Assembly](bizzfuzz.chasm) |
 | [Blackjack](http://golf.shinh.org/p.rb?Blackjack) | [2627 bytes](blackjack.mal) | 2627 | [Assembly](blackjack.chasm) |
 | [Blood Type Compatibility](http://golf.shinh.org/p.rb?Blood+Type+Compatibility) | [558 bytes](blood-type-compatibility.mal) | 558 | [Assembly](blood-type-compatibility.chasm) |
 | [Bloody Mary](http://golf.shinh.org/p.rb?Bloody+Mary) | [1867 bytes](bloody-mary.mal) | 1867 | [Assembly](bloody-mary.chasm) |
@@ -663,7 +663,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [Carriage no return](http://golf.shinh.org/p.rb?Carriage+no+return) | [17590 bytes](carriage-no-return.mal) | 17590 | [Assembly](carriage-no-return.chasm) |
 | [Casual Quaternions](http://golf.shinh.org/p.rb?Casual+Quaternions) | [871 bytes](casual-quaternions.mal) | 871 | [Assembly](casual-quaternions.chasm) |
 | [Cat program](http://golf.shinh.org/p.rb?Cat+program) | [496 bytes](cat-program.mal) | 496 | [Assembly](cat-program.chasm) |
-| [CBT](http://golf.shinh.org/p.rb?CBT) | [1076 bytes](cbt.mal) | 1076 | [Assembly](cbt.chasm) |
+| [CBT](http://golf.shinh.org/p.rb?CBT) | [1046 bytes](cbt.mal) | 1046 | [Assembly](cbt.chasm) |
 | [Center text](http://golf.shinh.org/p.rb?Center+text) | [2882 bytes](center-text.mal) | 2882 | [Assembly](center-text.chasm) |
 | [Central binomial coefficient](http://golf.shinh.org/p.rb?Central+binomial+coefficient) | [303 bytes](central-binomial-coefficient.mal) | 303 | [Assembly](central-binomial-coefficient.chasm) |
 | [Central binomial coefficient 2](http://golf.shinh.org/p.rb?Central+binomial+coefficient+2) | [444 bytes](central-binomial-coefficient-2.mal) | 444 | [Assembly](central-binomial-coefficient-2.chasm) |
@@ -715,7 +715,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [Compound interest](http://golf.shinh.org/p.rb?Compound+interest) | [5494 bytes](compound-interest.mal) | 5494 | [Assembly](compound-interest.chasm) |
 | [compress letter rectangles](http://golf.shinh.org/p.rb?compress+letter+rectangles) | [1437 bytes](compress-letter-rectangles.mal) | 1437 | [Assembly](compress-letter-rectangles.chasm) |
 | [compression challenge but not in the way you think](http://golf.shinh.org/p.rb?compression+challenge+but+not+in+the+way+you+think) | [4303 bytes](compression-challenge-but-not-in-the-way-you-think.mal) | 4303 | [Assembly](compression-challenge-but-not-in-the-way-you-think.chasm) |
-| [concat all signed bytes](http://golf.shinh.org/p.rb?concat+all+signed+bytes) | [2996 bytes](concat-all-signed-bytes.mal) | 2996 | [Assembly](concat-all-signed-bytes.chasm) |
+| [concat all signed bytes](http://golf.shinh.org/p.rb?concat+all+signed+bytes) | [2825 bytes](concat-all-signed-bytes.mal) | 2825 | [Assembly](concat-all-signed-bytes.chasm) |
 | [Concentric Circles](http://golf.shinh.org/p.rb?Concentric+Circles) | [13716 bytes](concentric-circles.mal) | 13716 | [Assembly](concentric-circles.chasm) |
 | [Connect Digits](http://golf.shinh.org/p.rb?Connect+Digits) | [3193 bytes](connect-digits.mal) | 3193 | [Assembly](connect-digits.chasm) |
 | [Connected](http://golf.shinh.org/p.rb?Connected) | [1300 bytes](connected.mal) | 1300 | [Assembly](connected.chasm) |
@@ -731,13 +731,13 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [Count diamonds level 3](http://golf.shinh.org/p.rb?Count+diamonds+level+3) | [1295 bytes](count-diamonds-level-3.mal) | 1295 | [Assembly](count-diamonds-level-3.chasm) |
 | [count down](http://golf.shinh.org/p.rb?count+down) | [1957 bytes](count-down.mal) | 1957 | [Assembly](count-down.chasm) |
 | [Count in Base 10](http://golf.shinh.org/p.rb?Count+in+Base+10) | [2381 bytes](count-in-base-10.mal) | 2381 | [Assembly](count-in-base-10.chasm) |
-| [Count in Base 2](http://golf.shinh.org/p.rb?Count+in+Base+2) | [2119 bytes](count-in-base-2.mal) | 2119 | [Assembly](count-in-base-2.chasm) |
-| [Count in French](http://golf.shinh.org/p.rb?Count+in+French) | [2640 bytes](count-in-french.mal) | 2640 | [Assembly](count-in-french.chasm) |
+| [Count in Base 2](http://golf.shinh.org/p.rb?Count+in+Base+2) | [1950 bytes](count-in-base-2.mal) | 1950 | [Assembly](count-in-base-2.chasm) |
+| [Count in French](http://golf.shinh.org/p.rb?Count+in+French) | [2494 bytes](count-in-french.mal) | 2494 | [Assembly](count-in-french.chasm) |
 | [count lattice](http://golf.shinh.org/p.rb?count+lattice) | [1998 bytes](count-lattice.mal) | 1998 | [Assembly](count-lattice.chasm) |
-| [count lattice2](http://golf.shinh.org/p.rb?count+lattice2) | [1392 bytes](count-lattice2.mal) | 1392 | [Assembly](count-lattice2.chasm) |
+| [count lattice2](http://golf.shinh.org/p.rb?count+lattice2) | [1370 bytes](count-lattice2.mal) | 1370 | [Assembly](count-lattice2.chasm) |
 | [Count of circles in a number aka 2581](http://golf.shinh.org/p.rb?Count+of+circles+in+a+number+aka+2581) | [438 bytes](count-of-circles-in-a-number-aka-2581.mal) | 438 | [Assembly](count-of-circles-in-a-number-aka-2581.chasm) |
 | [Count the Overlap](http://golf.shinh.org/p.rb?Count+the+Overlap) | [3149 bytes](count-the-overlap.mal) | 3149 | [Assembly](count-the-overlap.chasm) |
-| [count to 12](http://golf.shinh.org/p.rb?count+to+12) | [768 bytes](count-to-12.mal) | 768 | [Assembly](count-to-12.chasm) |
+| [count to 12](http://golf.shinh.org/p.rb?count+to+12) | [757 bytes](count-to-12.mal) | 757 | [Assembly](count-to-12.chasm) |
 | [count trailing LFs](http://golf.shinh.org/p.rb?count+trailing+LFs) | [270 bytes](count-trailing-lfs.mal) | 270 | [Assembly](count-trailing-lfs.chasm) |
 | [count up digits](http://golf.shinh.org/p.rb?count+up+digits) | [6727 bytes](count-up-digits.mal) | 6727 | [Assembly](count-up-digits.chasm) |
 | [Counting Adventure 10](http://golf.shinh.org/p.rb?Counting+Adventure+10) | [672 bytes](counting-adventure-10.mal) | 672 | [Assembly](counting-adventure-10.chasm) |
@@ -748,7 +748,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [Cube Nets](http://golf.shinh.org/p.rb?Cube+Nets) | [822 bytes](cube-nets.mal) | 822 | [Assembly](cube-nets.chasm) |
 | [cube root](http://golf.shinh.org/p.rb?cube+root) | [95 bytes](cube-root.mal) | 95 | [Assembly](cube-root.chasm) |
 | [cumulative max folding](http://golf.shinh.org/p.rb?cumulative+max+folding) | [2714 bytes](cumulative-max-folding.mal) | 2714 | [Assembly](cumulative-max-folding.chasm) |
-| [Cup size magic](http://golf.shinh.org/p.rb?Cup+size+magic) | [1733 bytes](cup-size-magic.mal) | 1733 | [Assembly](cup-size-magic.chasm) |
+| [Cup size magic](http://golf.shinh.org/p.rb?Cup+size+magic) | [1684 bytes](cup-size-magic.mal) | 1684 | [Assembly](cup-size-magic.chasm) |
 | [Cut Down](http://golf.shinh.org/p.rb?Cut+Down) | [1510 bytes](cut-down.mal) | 1510 | [Assembly](cut-down.chasm) |
 | [Cut Down FIXED](http://golf.shinh.org/p.rb?Cut+Down+FIXED) | [1519 bytes](cut-down-fixed.mal) | 1519 | [Assembly](cut-down-fixed.chasm) |
 | [cut string](http://golf.shinh.org/p.rb?cut+string) | [297 bytes](cut-string.mal) | 297 | [Assembly](cut-string.chasm) |
@@ -777,7 +777,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [different letters parity](http://golf.shinh.org/p.rb?different+letters+parity) | [286 bytes](different-letters-parity.mal) | 286 | [Assembly](different-letters-parity.chasm) |
 | [differentiation](http://golf.shinh.org/p.rb?differentiation) | [16734 bytes](differentiation.mal) | 16734 | [Assembly](differentiation.chasm) |
 | [Digit depth](http://golf.shinh.org/p.rb?Digit+depth) | [852 bytes](digit-depth.mal) | 852 | [Assembly](digit-depth.chasm) |
-| [Digit disjoint Numbers](http://golf.shinh.org/p.rb?Digit+disjoint+Numbers) | [1571 bytes](digit-disjoint-numbers.mal) | 1571 | [Assembly](digit-disjoint-numbers.chasm) |
+| [Digit disjoint Numbers](http://golf.shinh.org/p.rb?Digit+disjoint+Numbers) | [1462 bytes](digit-disjoint-numbers.mal) | 1462 | [Assembly](digit-disjoint-numbers.chasm) |
 | [Digit Octagon](http://golf.shinh.org/p.rb?Digit+Octagon) | [1450 bytes](digit-octagon.mal) | 1450 | [Assembly](digit-octagon.chasm) |
 | [Digit Pyramid](http://golf.shinh.org/p.rb?Digit+Pyramid) | [1193 bytes](digit-pyramid.mal) | 1193 | [Assembly](digit-pyramid.chasm) |
 | [digit square](http://golf.shinh.org/p.rb?digit+square) | [685 bytes](digit-square.mal) | 685 | [Assembly](digit-square.chasm) |
@@ -806,8 +806,8 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [Double Period](http://golf.shinh.org/p.rb?Double+Period) | [6483 bytes](double-period.mal) | 6483 | [Assembly](double-period.chasm) |
 | [Double quote](http://golf.shinh.org/p.rb?Double+quote) | [342 bytes](double-quote.mal) | 342 | [Assembly](double-quote.chasm) |
 | [double quotes](http://golf.shinh.org/p.rb?double+quotes) | [707 bytes](double-quotes.mal) | 707 | [Assembly](double-quotes.chasm) |
-| [Doubly Triangular Numbers](http://golf.shinh.org/p.rb?Doubly+Triangular+Numbers) | [1361 bytes](doubly-triangular-numbers.mal) | 1361 | [Assembly](doubly-triangular-numbers.chasm) |
-| [DozzFizzBuzz](http://golf.shinh.org/p.rb?DozzFizzBuzz) | [3460 bytes](dozzfizzbuzz.mal) | 3460 | [Assembly](dozzfizzbuzz.chasm) |
+| [Doubly Triangular Numbers](http://golf.shinh.org/p.rb?Doubly+Triangular+Numbers) | [1328 bytes](doubly-triangular-numbers.mal) | 1328 | [Assembly](doubly-triangular-numbers.chasm) |
+| [DozzFizzBuzz](http://golf.shinh.org/p.rb?DozzFizzBuzz) | [3336 bytes](dozzfizzbuzz.mal) | 3336 | [Assembly](dozzfizzbuzz.chasm) |
 | [Dragon curve](http://golf.shinh.org/p.rb?Dragon+curve) | [10488 bytes](dragon-curve.mal) | 10488 | [Assembly](dragon-curve.chasm) |
 | [Draw fences](http://golf.shinh.org/p.rb?Draw+fences) | [5512 bytes](draw-fences.mal) | 5512 | [Assembly](draw-fences.chasm) |
 | [Driveways](http://golf.shinh.org/p.rb?Driveways) | [1634 bytes](driveways.mal) | 1634 | [Assembly](driveways.chasm) |
@@ -818,7 +818,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [duplicates](http://golf.shinh.org/p.rb?duplicates) | [3756 bytes](duplicates.mal) | 3756 | [Assembly](duplicates.chasm) |
 | [e or x](http://golf.shinh.org/p.rb?e+or+x) | [2431 bytes](e-or-x.mal) | 2431 | [Assembly](e-or-x.chasm) |
 | [e2](http://golf.shinh.org/p.rb?e2) | [952 bytes](e2.mal) | 952 | [Assembly](e2.chasm) |
-| [Earnharder Numbers](http://golf.shinh.org/p.rb?Earnharder+Numbers) | [775 bytes](earnharder-numbers.mal) | 775 | [Assembly](earnharder-numbers.chasm) |
+| [Earnharder Numbers](http://golf.shinh.org/p.rb?Earnharder+Numbers) | [758 bytes](earnharder-numbers.mal) | 758 | [Assembly](earnharder-numbers.chasm) |
 | [Earnhardt Numbers](http://golf.shinh.org/p.rb?Earnhardt+Numbers) | [132 bytes](earnhardt-numbers.mal) | 132 | [Assembly](earnhardt-numbers.chasm) |
 | [Easy function](http://golf.shinh.org/p.rb?Easy+function) | [1312 bytes](easy-function.mal) | 1312 | [Assembly](easy-function.chasm) |
 | [Easy JS problem](http://golf.shinh.org/p.rb?Easy+JS+problem) | [183 bytes](easy-js-problem.mal) | 183 | [Assembly](easy-js-problem.chasm) |
@@ -832,20 +832,20 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [eight hundred](http://golf.shinh.org/p.rb?eight+hundred) | [1247 bytes](eight-hundred.mal) | 1247 | [Assembly](eight-hundred.chasm) |
 | [Ejection](http://golf.shinh.org/p.rb?Ejection) | [1200 bytes](ejection.mal) | 1200 | [Assembly](ejection.chasm) |
 | [Ejection simplified](http://golf.shinh.org/p.rb?Ejection+simplified) | [952 bytes](ejection-simplified.mal) | 952 | [Assembly](ejection-simplified.chasm) |
-| [EKG Sequence](http://golf.shinh.org/p.rb?EKG+Sequence) | [1534 bytes](ekg-sequence.mal) | 1534 | [Assembly](ekg-sequence.chasm) |
+| [EKG Sequence](http://golf.shinh.org/p.rb?EKG+Sequence) | [1467 bytes](ekg-sequence.mal) | 1467 | [Assembly](ekg-sequence.chasm) |
 | [electronic dice](http://golf.shinh.org/p.rb?electronic+dice) | [9931 bytes](electronic-dice.mal) | 9931 | [Assembly](electronic-dice.chasm) |
 | [Elias delta to Fibonacci](http://golf.shinh.org/p.rb?Elias+delta+to+Fibonacci) | [7452 bytes](elias-delta-to-fibonacci.mal) | 7452 | [Assembly](elias-delta-to-fibonacci.chasm) |
 | [Ellipse circumference](http://golf.shinh.org/p.rb?Ellipse+circumference) | [5643 bytes](ellipse-circumference.mal) | 5643 | [Assembly](ellipse-circumference.chasm) |
-| [embed](http://golf.shinh.org/p.rb?embed) | [4466 bytes](embed.mal) | 4466 | [Assembly](embed.chasm) |
+| [embed](http://golf.shinh.org/p.rb?embed) | [4298 bytes](embed.mal) | 4298 | [Assembly](embed.chasm) |
 | [Encoder decoder](http://golf.shinh.org/p.rb?Encoder+decoder) | [16772 bytes](encoder-decoder.mal) | 16772 | [Assembly](encoder-decoder.chasm) |
 | [Engineering notation](http://golf.shinh.org/p.rb?Engineering+notation) | [662 bytes](engineering-notation.mal) | 662 | [Assembly](engineering-notation.chasm) |
 | [Equal Temperament](http://golf.shinh.org/p.rb?Equal+Temperament) | [644 bytes](equal-temperament.mal) | 644 | [Assembly](equal-temperament.chasm) |
 | [Equation](http://golf.shinh.org/p.rb?Equation) | [396 bytes](equation.mal) | 396 | [Assembly](equation.chasm) |
-| [Equation Pyramid](http://golf.shinh.org/p.rb?Equation+Pyramid) | [1487 bytes](equation-pyramid.mal) | 1487 | [Assembly](equation-pyramid.chasm) |
+| [Equation Pyramid](http://golf.shinh.org/p.rb?Equation+Pyramid) | [1478 bytes](equation-pyramid.mal) | 1478 | [Assembly](equation-pyramid.chasm) |
 | [Equation Ziggurat](http://golf.shinh.org/p.rb?Equation+Ziggurat) | [1139 bytes](equation-ziggurat.mal) | 1139 | [Assembly](equation-ziggurat.chasm) |
 | [Equations](http://golf.shinh.org/p.rb?Equations) | [356 bytes](equations.mal) | 356 | [Assembly](equations.chasm) |
 | [Error result](http://golf.shinh.org/p.rb?Error+result) | [56 bytes](error-result.mal) | 56 | [Assembly](error-result.chasm) |
-| [euler constant](http://golf.shinh.org/p.rb?euler+constant) | [2202 bytes](euler-constant.mal) | 2202 | [Assembly](euler-constant.chasm) |
+| [euler constant](http://golf.shinh.org/p.rb?euler+constant) | [2023 bytes](euler-constant.mal) | 2023 | [Assembly](euler-constant.chasm) |
 | [euro denominations](http://golf.shinh.org/p.rb?euro+denominations) | [15239 bytes](euro-denominations.mal) | 15239 | [Assembly](euro-denominations.chasm) |
 | [Eval teh einput](http://golf.shinh.org/p.rb?Eval+teh+einput) | [77 bytes](eval-teh-einput.mal) | 77 | [Assembly](eval-teh-einput.chasm) |
 | [Evaluate as Python II](http://golf.shinh.org/p.rb?Evaluate+as+Python+II) | [3523 bytes](evaluate-as-python-ii.mal) | 3523 | [Assembly](evaluate-as-python-ii.chasm) |
@@ -890,8 +890,8 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [fix Hollerith encoding](http://golf.shinh.org/p.rb?fix+Hollerith+encoding) | [591 bytes](fix-hollerith-encoding.mal) | 591 | [Assembly](fix-hollerith-encoding.chasm) |
 | [Fixed Print O](http://golf.shinh.org/p.rb?Fixed+Print+O) | [17 bytes](print-o.mal) | 17 | [Assembly](print-o.chasm) |
 | [FIXED4 Maths Guessing Game 3IN1](http://golf.shinh.org/p.rb?FIXED4+Maths+Guessing+Game+3IN1) | [2710 bytes](fixed4-maths-guessing-game-3in1.mal) | 2710 | [Assembly](fixed4-maths-guessing-game-3in1.chasm) |
-| [FizzFizz](http://golf.shinh.org/p.rb?FizzFizz) | [2181 bytes](fizzfizz.mal) | 2181 | [Assembly](fizzfizz.chasm) |
-| [FizzFizzBuzzBuzz](http://golf.shinh.org/p.rb?FizzFizzBuzzBuzz) | [2181 bytes](fizzfizzbuzzbuzz.mal) | 2181 | [Assembly](fizzfizzbuzzbuzz.chasm) |
+| [FizzFizz](http://golf.shinh.org/p.rb?FizzFizz) | [2172 bytes](fizzfizz.mal) | 2172 | [Assembly](fizzfizz.chasm) |
+| [FizzFizzBuzzBuzz](http://golf.shinh.org/p.rb?FizzFizzBuzzBuzz) | [2172 bytes](fizzfizzbuzzbuzz.mal) | 2172 | [Assembly](fizzfizzbuzzbuzz.chasm) |
 | [flipped chessboard](http://golf.shinh.org/p.rb?flipped+chessboard) | [897 bytes](flipped.mal) | 897 | [Assembly](flipped.chasm) |
 | [floor log2](http://golf.shinh.org/p.rb?floor+log2) | [8303 bytes](floor-log2.mal) | 8303 | [Assembly](floor-log2.chasm) |
 | [flower](http://golf.shinh.org/p.rb?flower) | [1629 bytes](flower.mal) | 1629 | [Assembly](flower.chasm) |
@@ -965,7 +965,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [hard exercise](http://golf.shinh.org/p.rb?hard+exercise) | [421 bytes](hard-exercise.mal) | 421 | [Assembly](hard-exercise.chasm) |
 | [Hard Exercise](http://golf.shinh.org/p.rb?Hard+Exercise) | [429 bytes](hard-exercise-1433.mal) | 429 | [Assembly](hard-exercise-1433.chasm) |
 | [hardcode or not](http://golf.shinh.org/p.rb?hardcode+or+not) | [232 bytes](hardcode-or-not.mal) | 232 | [Assembly](hardcode-or-not.chasm) |
-| [Hashbrown Sequence](http://golf.shinh.org/p.rb?Hashbrown+Sequence) | [1338 bytes](hashbrown-sequence.mal) | 1338 | [Assembly](hashbrown-sequence.chasm) |
+| [Hashbrown Sequence](http://golf.shinh.org/p.rb?Hashbrown+Sequence) | [1255 bytes](hashbrown-sequence.mal) | 1255 | [Assembly](hashbrown-sequence.chasm) |
 | [HCPC points on this side of a line](http://golf.shinh.org/p.rb?HCPC+points+on+this+side+of+a+line) | [95 bytes](hcpc-points-on-this-side-of-a-line.mal) | 95 | [Assembly](hcpc-points-on-this-side-of-a-line.chasm) |
 | [HCPC Print ASCII building](http://golf.shinh.org/p.rb?HCPC+Print+ASCII+building) | [257 bytes](building.mal) | 257 | [Assembly](building.chasm) |
 | [Heavy Rotation](http://golf.shinh.org/p.rb?Heavy+Rotation) | [10864 bytes](heavy-rotation.mal) | 10864 | [Assembly](heavy-rotation.chasm) |
@@ -981,17 +981,17 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [Helloworld](http://golf.shinh.org/p.rb?Helloworld) | [19150 bytes](long-hello-record.mal) | 19150 | [Assembly](long-hello.chasm) · [Schedule](long-hello-record.cost) · [66 bytes](long-hello.mal) |
 | [Helloworldless Hello world](http://golf.shinh.org/p.rb?Helloworldless+Hello+world) | [89 bytes](helloworldless.mal) | 89 | [Assembly](helloworldless.chasm) |
 | [Hex offender](http://golf.shinh.org/p.rb?Hex+offender) | [2625 bytes](hex-offender.mal) | 2625 | [Assembly](hex-offender.chasm) |
-| [hex table](http://golf.shinh.org/p.rb?hex+table) | [1347 bytes](hex-table.mal) | 1347 | [Assembly](hex-table.chasm) |
+| [hex table](http://golf.shinh.org/p.rb?hex+table) | [1293 bytes](hex-table.mal) | 1293 | [Assembly](hex-table.chasm) |
 | [hexagon 2nd fixed](http://golf.shinh.org/p.rb?hexagon+2nd+fixed) | [4696 bytes](hexagon-2nd-fixed.mal) | 4696 | [Assembly](hexagon-2nd-fixed.chasm) |
 | [Hexdraw](http://golf.shinh.org/p.rb?Hexdraw) | [693 bytes](hexdraw.mal) | 693 | [Assembly](hexdraw.chasm) |
-| [Hiff Numbers](http://golf.shinh.org/p.rb?Hiff+Numbers) | [1344 bytes](hiff-numbers.mal) | 1344 | [Assembly](hiff-numbers.chasm) |
+| [Hiff Numbers](http://golf.shinh.org/p.rb?Hiff+Numbers) | [1323 bytes](hiff-numbers.mal) | 1323 | [Assembly](hiff-numbers.chasm) |
 | [Hilbert Curve FIXED](http://golf.shinh.org/p.rb?Hilbert+Curve+FIXED) | [9034 bytes](hilbert-curve-fixed.mal) | 9034 | [Assembly](hilbert-curve-fixed.chasm) |
 | [hkl](http://golf.shinh.org/p.rb?hkl) | [9533 bytes](hkl.mal) | 9533 | [Assembly](hkl.chasm) |
 | [Hofstadter Q sequence](http://golf.shinh.org/p.rb?Hofstadter+Q+sequence) | [5124 bytes](hofstadter-q-sequence.mal) | 5124 | [Assembly](hofstadter-q-sequence.chasm) |
 | [Hog Rider](http://golf.shinh.org/p.rb?Hog+Rider) | [76 bytes](hog-rider.mal) | 76 | [Assembly](hog-rider.chasm) |
 | [holey rectangles](http://golf.shinh.org/p.rb?holey+rectangles) | [2563 bytes](holey-rectangles.mal) | 2563 | [Assembly](holey-rectangles.chasm) |
 | [hopping number](http://golf.shinh.org/p.rb?hopping+number) | [1655 bytes](hopping-number.mal) | 1655 | [Assembly](hopping-number.chasm) |
-| [hopping number fixed](http://golf.shinh.org/p.rb?hopping+number+fixed) | [1713 bytes](hopping-number-fixed.mal) | 1713 | [Assembly](hopping-number-fixed.chasm) |
+| [hopping number fixed](http://golf.shinh.org/p.rb?hopping+number+fixed) | [1589 bytes](hopping-number-fixed.mal) | 1589 | [Assembly](hopping-number-fixed.chasm) |
 | [horsegun numbers](http://golf.shinh.org/p.rb?horsegun+numbers) | [6787 bytes](horsegun-numbers.mal) | 6787 | [Assembly](horsegun-numbers.chasm) |
 | [House of Santa Claus](http://golf.shinh.org/p.rb?House+of+Santa+Claus) | [2950 bytes](house-of-santa-claus.mal) | 2950 | [Assembly](house-of-santa-claus.chasm) |
 | [How did youtube film you](http://golf.shinh.org/p.rb?How+did+youtube+film+you) | [8234 bytes](how-did-youtube-film-you.mal) | 8234 | [Assembly](how-did-youtube-film-you.chasm) |
@@ -1007,7 +1007,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [i wrote this on my phone at the airport](http://golf.shinh.org/p.rb?i+wrote+this+on+my+phone+at+the+airport) | [799 bytes](i-wrote-this-on-my-phone-at-the-airport.mal) | 799 | [Assembly](i-wrote-this-on-my-phone-at-the-airport.chasm) |
 | [ieee754](http://golf.shinh.org/p.rb?ieee754) | [3754 bytes](ieee754.mal) | 3754 | [Assembly](ieee754.chasm) |
 | [If youre happy and you know it](http://golf.shinh.org/p.rb?If+youre+happy+and+you+know+it) | [1136 bytes](if-youre-happy-and-you-know-it.mal) | 1136 | [Assembly](if-youre-happy-and-you-know-it.chasm) |
-| [Immediately Falling Odds](http://golf.shinh.org/p.rb?Immediately+Falling+Odds) | [1129 bytes](falling-odds.mal) | 1129 | [Assembly](falling-odds.chasm) |
+| [Immediately Falling Odds](http://golf.shinh.org/p.rb?Immediately+Falling+Odds) | [1091 bytes](falling-odds.mal) | 1091 | [Assembly](falling-odds.chasm) |
 | [Implement MiniStringFuck](http://golf.shinh.org/p.rb?Implement+MiniStringFuck) | [489 bytes](implement-ministringfuck.mal) | 489 | [Assembly](implement-ministringfuck.chasm) |
 | [Implement Pluso](http://golf.shinh.org/p.rb?Implement+Pluso) | [436 bytes](implement-pluso.mal) | 436 | [Assembly](implement-pluso.chasm) |
 | [Included in Circle](http://golf.shinh.org/p.rb?Included+in+Circle) | [5589 bytes](included-in-circle.mal) | 5589 | [Assembly](included-in-circle.chasm) |
@@ -1038,7 +1038,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [is prime easy](http://golf.shinh.org/p.rb?is+prime+easy) | [145 bytes](is-prime-easy.mal) | 145 | [Assembly](is-prime-easy.chasm) |
 | [Is Trivia Done Yet](http://golf.shinh.org/p.rb?Is+Trivia+Done+Yet) | [7708 bytes](is-trivia-done-yet.mal) | 7708 | [Assembly](is-trivia-done-yet.chasm) |
 | [ISBN2](http://golf.shinh.org/p.rb?ISBN2) | [9081 bytes](isbn2.mal) | 9081 | [Assembly](isbn2.chasm) |
-| [It is almost my brithday so here is a series of numbers](http://golf.shinh.org/p.rb?It+is+almost+my+brithday+so+here+is+a+series+of+numbers) | [1740 bytes](it-is-almost-my-brithday-so-here-is-a-series-of-number.mal) | 1740 | [Assembly](it-is-almost-my-brithday-so-here-is-a-series-of-number.chasm) |
+| [It is almost my brithday so here is a series of numbers](http://golf.shinh.org/p.rb?It+is+almost+my+brithday+so+here+is+a+series+of+numbers) | [1658 bytes](it-is-almost-my-brithday-so-here-is-a-series-of-number.mal) | 1658 | [Assembly](it-is-almost-my-brithday-so-here-is-a-series-of-number.chasm) |
 | [Iterative Root](http://golf.shinh.org/p.rb?Iterative+Root) | [745 bytes](iterative-root.mal) | 745 | [Assembly](iterative-root.chasm) |
 | [its raining cats and dogs](http://golf.shinh.org/p.rb?its+raining+cats+and+dogs) | [638 bytes](its-raining-cats-and-dogs.mal) | 638 | [Assembly](its-raining-cats-and-dogs.chasm) |
 | [Jack o lantern generator](http://golf.shinh.org/p.rb?Jack+o+lantern+generator) | [3244 bytes](jack-o-lantern-generator.mal) | 3244 | [Assembly](jack-o-lantern-generator.chasm) |
@@ -1051,7 +1051,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [Just Checking II](http://golf.shinh.org/p.rb?Just+Checking+II) | [2242 bytes](just-checking-ii.mal) | 2242 | [Assembly](just-checking-ii.chasm) |
 | [Just Filter 1](http://golf.shinh.org/p.rb?Just+Filter+1) | [297 bytes](just-filter-1.mal) | 297 | [Assembly](just-filter-1.chasm) |
 | [kaggle cg scoring](http://golf.shinh.org/p.rb?kaggle+cg+scoring) | [1839 bytes](kaggle-cg-scoring.mal) | 1839 | [Assembly](kaggle-cg-scoring.chasm) |
-| [Kaprekar numbers](http://golf.shinh.org/p.rb?Kaprekar+numbers) | [1913 bytes](kaprekar-numbers.mal) | 1913 | [Assembly](kaprekar-numbers.chasm) |
+| [Kaprekar numbers](http://golf.shinh.org/p.rb?Kaprekar+numbers) | [1819 bytes](kaprekar-numbers.mal) | 1819 | [Assembly](kaprekar-numbers.chasm) |
 | [kaprekars constant](http://golf.shinh.org/p.rb?kaprekars+constant) | [19 bytes](kaprekars-constant.mal) | 19 | [Assembly](kaprekars-constant.chasm) |
 | [kaprekars routine](http://golf.shinh.org/p.rb?kaprekars+routine) | [501 bytes](kaprekars-routine.mal) | 501 | [Assembly](kaprekars-routine.chasm) |
 | [kibou to zetsu](http://golf.shinh.org/p.rb?kibou+to+zetsu) | [152 bytes](kibou-to-zetsu.mal) | 152 | [Assembly](kibou-to-zetsu.chasm) |
@@ -1065,7 +1065,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [Lambda](http://golf.shinh.org/p.rb?Lambda) | [1117 bytes](lambda.mal) | 1117 | [Assembly](lambda.chasm) |
 | [Langtons Ant](http://golf.shinh.org/p.rb?Langtons+Ant) | [8670 bytes](langtons-ant.mal) | 8670 | [Assembly](langtons-ant.chasm) |
 | [Language type](http://golf.shinh.org/p.rb?Language+type) | [2158 bytes](language-type.mal) | 2158 | [Assembly](language-type.chasm) |
-| [Large Number Unknown Edition](http://golf.shinh.org/p.rb?Large+Number+Unknown+Edition) | [1281 bytes](large-number-unknown-edition.mal) | 1281 | [Assembly](large-number-unknown-edition.chasm) |
+| [Large Number Unknown Edition](http://golf.shinh.org/p.rb?Large+Number+Unknown+Edition) | [1251 bytes](large-number-unknown-edition.mal) | 1251 | [Assembly](large-number-unknown-edition.chasm) |
 | [last non zero](http://golf.shinh.org/p.rb?last+non+zero) | [698 bytes](last-non-zero.mal) | 698 | [Assembly](last-non-zero.chasm) |
 | [LASTDIGIT2](http://golf.shinh.org/p.rb?LASTDIGIT2) | [926 bytes](lastdigit2.mal) | 926 | [Assembly](lastdigit2.chasm) |
 | [LASTDIGIT2 fixed and remixed](http://golf.shinh.org/p.rb?LASTDIGIT2+fixed+and+remixed) | [1821 bytes](lastdigit2-fixed-and-remixed.mal) | 1821 | [Assembly](lastdigit2-fixed-and-remixed.chasm) |
@@ -1084,7 +1084,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [Length of FizzBuzz](http://golf.shinh.org/p.rb?Length+of+FizzBuzz) | [935 bytes](length-of-fizzbuzz.mal) | 935 | [Assembly](length-of-fizzbuzz.chasm) |
 | [Less than chain](http://golf.shinh.org/p.rb?Less+than+chain) | [2593 bytes](less-than-chain.mal) | 2593 | [Assembly](less-than-chain.chasm) |
 | [Letter Primes](http://golf.shinh.org/p.rb?Letter+Primes) | [1053 bytes](letter-primes.mal) | 1053 | [Assembly](letter-primes.chasm) |
-| [Letterbox Sequence](http://golf.shinh.org/p.rb?Letterbox+Sequence) | [1391 bytes](letterbox-sequence.mal) | 1391 | [Assembly](letterbox-sequence.chasm) |
+| [Letterbox Sequence](http://golf.shinh.org/p.rb?Letterbox+Sequence) | [1357 bytes](letterbox-sequence.mal) | 1357 | [Assembly](letterbox-sequence.chasm) |
 | [Levenshtein Distance](http://golf.shinh.org/p.rb?Levenshtein+Distance) | [98 bytes](levenshtein-distance.mal) | 98 | [Assembly](levenshtein-distance.chasm) |
 | [Leyland numbers](http://golf.shinh.org/p.rb?Leyland+numbers) | [2588 bytes](leyland-numbers.mal) | 2588 | [Assembly](leyland-numbers.chasm) |
 | [Life game](http://golf.shinh.org/p.rb?Life+game) | [344 bytes](life-game.mal) | 344 | [Assembly](life-game.chasm) |
@@ -1104,7 +1104,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [Long Division](http://golf.shinh.org/p.rb?Long+Division) | [2387 bytes](long-division.mal) | 2387 | [Assembly](long-division.chasm) |
 | [Long Division FIXED](http://golf.shinh.org/p.rb?Long+Division+FIXED) | [2124 bytes](long-division-fixed.mal) | 2124 | [Assembly](long-division-fixed.chasm) |
 | [Long Evils](http://golf.shinh.org/p.rb?Long+Evils) | [10015 bytes](long-evils.mal) | 10015 | [Assembly](long-evils.chasm) |
-| [Long FizzBuzz](http://golf.shinh.org/p.rb?Long+FizzBuzz) | [1831 bytes](long-fizzbuzz.mal) | 1831 | [Assembly](long-fizzbuzz.chasm) |
+| [Long FizzBuzz](http://golf.shinh.org/p.rb?Long+FizzBuzz) | [1822 bytes](long-fizzbuzz.mal) | 1822 | [Assembly](long-fizzbuzz.chasm) |
 | [Long Niven Numbers](http://golf.shinh.org/p.rb?Long+Niven+Numbers) | [4044 bytes](long-niven-numbers.mal) | 4044 | [Assembly](long-niven-numbers.chasm) |
 | [Long Pi](http://golf.shinh.org/p.rb?Long+Pi) | [4602 bytes](long-pi-1811.mal) | 4602 | [Assembly](long-pi-1811.chasm) |
 | [Long Pi 2](http://golf.shinh.org/p.rb?Long+Pi+2) | [4602 bytes](long-pi.mal) | 4602 | [Assembly](long-pi.chasm) |
@@ -1118,8 +1118,8 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [Luhn Algorithm FIXED](http://golf.shinh.org/p.rb?Luhn+Algorithm+FIXED) | [6852 bytes](luhn-algorithm-fixed.mal) | 6852 | [Assembly](luhn-algorithm-fixed.chasm) |
 | [Luhn Sum](http://golf.shinh.org/p.rb?Luhn+Sum) | [3496 bytes](luhn-sum.mal) | 3496 | [Assembly](luhn-sum.chasm) |
 | [Luke Two](http://golf.shinh.org/p.rb?Luke+Two) | [13285 bytes](luke-two.mal) | 13285 | [Assembly](luke-two.chasm) |
-| [M plus D equals Y](http://golf.shinh.org/p.rb?M+plus+D+equals+Y) | [1474 bytes](m-plus-d-equals-y.mal) | 1474 | [Assembly](m-plus-d-equals-y.chasm) |
-| [M plus D equals Y FIXED](http://golf.shinh.org/p.rb?M+plus+D+equals+Y+FIXED) | [1513 bytes](m-plus-d-equals-y-fixed.mal) | 1513 | [Assembly](m-plus-d-equals-y-fixed.chasm) |
+| [M plus D equals Y](http://golf.shinh.org/p.rb?M+plus+D+equals+Y) | [1449 bytes](m-plus-d-equals-y.mal) | 1449 | [Assembly](m-plus-d-equals-y.chasm) |
+| [M plus D equals Y FIXED](http://golf.shinh.org/p.rb?M+plus+D+equals+Y+FIXED) | [1504 bytes](m-plus-d-equals-y-fixed.mal) | 1504 | [Assembly](m-plus-d-equals-y-fixed.chasm) |
 | [main](http://golf.shinh.org/p.rb?main) | [21 bytes](main.mal) | 21 | [Assembly](main.chasm) · **Tie** |
 | [Major Scales](http://golf.shinh.org/p.rb?Major+Scales) | [13069 bytes](major-scales.mal) | 13069 | [Assembly](major-scales.chasm) |
 | [make 100](http://golf.shinh.org/p.rb?make+100) | [142 bytes](make-100.mal) | 142 | [Assembly](make-100.chasm) |
@@ -1226,7 +1226,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [Normal Distribution Table](http://golf.shinh.org/p.rb?Normal+Distribution+Table) | [11499 bytes](normal-distribution-table.mal) | 11499 | [Assembly](normal-distribution-table.chasm) |
 | [Normalise path](http://golf.shinh.org/p.rb?Normalise+path) | [5653 bytes](normalise-path.mal) | 5653 | [Assembly](normalise-path.chasm) |
 | [not echo](http://golf.shinh.org/p.rb?not+echo) | [283 bytes](not-echo.mal) | 283 | [Assembly](not-echo.chasm) |
-| [Not FizzBuzz](http://golf.shinh.org/p.rb?Not+FizzBuzz) | [2729 bytes](not-fizzbuzz.mal) | 2729 | [Assembly](not-fizzbuzz.chasm) |
+| [Not FizzBuzz](http://golf.shinh.org/p.rb?Not+FizzBuzz) | [2577 bytes](not-fizzbuzz.mal) | 2577 | [Assembly](not-fizzbuzz.chasm) |
 | [NOT gate](http://golf.shinh.org/p.rb?NOT+gate) | [53 bytes](not.mal) | 53 | [Assembly](not.chasm) |
 | [Not Pascal Triangle](http://golf.shinh.org/p.rb?Not+Pascal+Triangle) | [3937 bytes](not-pascal-triangle.mal) | 3937 | [Assembly](not-pascal-triangle.chasm) |
 | [Not Random](http://golf.shinh.org/p.rb?Not+Random) | [1298 bytes](not-random.mal) | 1298 | [Assembly](not-random.chasm) |
@@ -1247,7 +1247,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [number stairs](http://golf.shinh.org/p.rb?number+stairs) | [272 bytes](number-stairs.mal) | 272 | [Assembly](number-stairs.chasm) |
 | [Number Triangle](http://golf.shinh.org/p.rb?Number+Triangle) | [1495 bytes](number-triangle.mal) | 1495 | [Assembly](number-triangle.chasm) |
 | [Numbering](http://golf.shinh.org/p.rb?Numbering) | [1906 bytes](numbering.mal) | 1906 | [Assembly](numbering.chasm) |
-| [Numbers Cap](http://golf.shinh.org/p.rb?Numbers+Cap) | [459 bytes](numbers-cap.mal) | 459 | [Assembly](numbers-cap.chasm) |
+| [Numbers Cap](http://golf.shinh.org/p.rb?Numbers+Cap) | [456 bytes](numbers-cap.mal) | 456 | [Assembly](numbers-cap.chasm) |
 | [numeros 1 to 324](http://golf.shinh.org/p.rb?numeros+1+to+324) | [6126 bytes](numeros-1-to-324.mal) | 6126 | [Assembly](numeros-1-to-324.chasm) |
 | [numof 1 bits in 0 to 255](http://golf.shinh.org/p.rb?numof+1+bits+in+0+to+255) | [994 bytes](numof-1-bits-in-0-to-255.mal) | 994 | [Assembly](numof-1-bits-in-0-to-255.chasm) |
 | [numwarp](http://golf.shinh.org/p.rb?numwarp) | [2450 bytes](numwarp.mal) | 2450 | [Assembly](numwarp.chasm) |
@@ -1268,7 +1268,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [Oyster](http://golf.shinh.org/p.rb?Oyster) | [1064 bytes](oyster.mal) | 1064 | [Assembly](oyster.chasm) |
 | [Oyster2](http://golf.shinh.org/p.rb?Oyster2) | [2577 bytes](oyster2.mal) | 2577 | [Assembly](oyster2.chasm) |
 | [PalindromemordnilaP](http://golf.shinh.org/p.rb?PalindromemordnilaP) | [231 bytes](palindromemordnilap.mal) | 231 | [Assembly](palindromemordnilap.chasm) |
-| [Palindromic prime](http://golf.shinh.org/p.rb?Palindromic+prime) | [1062 bytes](palindromic-prime.mal) | 1062 | [Assembly](palindromic-prime.chasm) |
+| [Palindromic prime](http://golf.shinh.org/p.rb?Palindromic+prime) | [1013 bytes](palindromic-prime.mal) | 1013 | [Assembly](palindromic-prime.chasm) |
 | [Pandigital Roman Numerals](http://golf.shinh.org/p.rb?Pandigital+Roman+Numerals) | [300 bytes](pandigital-roman-numerals.mal) | 300 | [Assembly](pandigital-roman-numerals.chasm) |
 | [paper sizes](http://golf.shinh.org/p.rb?paper+sizes) | [798 bytes](paper-sizes.mal) | 798 | [Assembly](paper-sizes.chasm) |
 | [paren matching](http://golf.shinh.org/p.rb?paren+matching) | [917 bytes](paren-matching.mal) | 917 | [Assembly](paren-matching.chasm) |
@@ -1282,9 +1282,9 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [Peak Detection](http://golf.shinh.org/p.rb?Peak+Detection) | [1194 bytes](peak-detection.mal) | 1194 | [Assembly](peak-detection.chasm) |
 | [Peano arithmetic](http://golf.shinh.org/p.rb?Peano+arithmetic) | [402 bytes](peano-arithmetic.mal) | 402 | [Assembly](peano-arithmetic.chasm) |
 | [Peculiar Prime Printer](http://golf.shinh.org/p.rb?Peculiar+Prime+Printer) | [2005 bytes](peculiar-prime-printer.mal) | 2005 | [Assembly](peculiar-prime-printer.chasm) |
-| [Pendulum](http://golf.shinh.org/p.rb?Pendulum) | [1424 bytes](pendulum.mal) | 1424 | [Assembly](pendulum.chasm) |
+| [Pendulum](http://golf.shinh.org/p.rb?Pendulum) | [1401 bytes](pendulum.mal) | 1401 | [Assembly](pendulum.chasm) |
 | [Perfect power logarithms](http://golf.shinh.org/p.rb?Perfect+power+logarithms) | [4252 bytes](perfect-power-logarithms.mal) | 4252 | [Assembly](perfect-power-logarithms.chasm) |
-| [perfect square free](http://golf.shinh.org/p.rb?perfect+square+free) | [1652 bytes](perfect-square-free.mal) | 1652 | [Assembly](perfect-square-free.chasm) |
+| [perfect square free](http://golf.shinh.org/p.rb?perfect+square+free) | [1577 bytes](perfect-square-free.mal) | 1577 | [Assembly](perfect-square-free.chasm) |
 | [Period of first differences](http://golf.shinh.org/p.rb?Period+of+first+differences) | [1340 bytes](period-of-first-differences.mal) | 1340 | [Assembly](period-of-first-differences.chasm) |
 | [Perl Special Variables](http://golf.shinh.org/p.rb?Perl+Special+Variables) | [1190 bytes](perl-special-variables.mal) | 1190 | [Assembly](perl-special-variables.chasm) |
 | [Pernicious Numbers EASY](http://golf.shinh.org/p.rb?Pernicious+Numbers+EASY) | [486 bytes](pernicious-numbers-easy.mal) | 486 | [Assembly](pernicious-numbers-easy.chasm) |
@@ -1316,9 +1316,9 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [Power Tree](http://golf.shinh.org/p.rb?Power+Tree) | [2115 bytes](power-tree.mal) | 2115 | [Assembly](power-tree.chasm) |
 | [Power Tree slow](http://golf.shinh.org/p.rb?Power+Tree+slow) | [1905 bytes](power-tree-slow.mal) | 1905 | [Assembly](power-tree-slow.chasm) |
 | [Power Type](http://golf.shinh.org/p.rb?Power+Type) | [14729 bytes](power-type.mal) | 14729 | [Assembly](power-type.chasm) |
-| [PowerBuzz](http://golf.shinh.org/p.rb?PowerBuzz) | [1637 bytes](powerbuzz.mal) | 1637 | [Assembly](powerbuzz.chasm) |
+| [PowerBuzz](http://golf.shinh.org/p.rb?PowerBuzz) | [1563 bytes](powerbuzz.mal) | 1563 | [Assembly](powerbuzz.chasm) |
 | [PPAP](http://golf.shinh.org/p.rb?PPAP) | [493 bytes](ppap.mal) | 493 | [Assembly](ppap.chasm) |
-| [Practical Numbers](http://golf.shinh.org/p.rb?Practical+Numbers) | [2058 bytes](practical-numbers.mal) | 2058 | [Assembly](practical-numbers.chasm) |
+| [Practical Numbers](http://golf.shinh.org/p.rb?Practical+Numbers) | [1895 bytes](practical-numbers.mal) | 1895 | [Assembly](practical-numbers.chasm) |
 | [Pragraph counter](http://golf.shinh.org/p.rb?Pragraph+counter) | [94 bytes](pragraph-counter.mal) | 94 | [Assembly](pragraph-counter.chasm) |
 | [prefectual capitals](http://golf.shinh.org/p.rb?prefectual+capitals) | [4433 bytes](prefectual-capitals.mal) | 4433 | [Assembly](prefectual-capitals.chasm) |
 | [prefix to postfix](http://golf.shinh.org/p.rb?prefix+to+postfix) | [6947 bytes](prefix-to-postfix.mal) | 6947 | [Assembly](prefix-to-postfix.chasm) |
@@ -1327,7 +1327,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [press row](http://golf.shinh.org/p.rb?press+row) | [1924 bytes](press-row.mal) | 1924 | [Assembly](press-row.chasm) |
 | [Pretty Fractions](http://golf.shinh.org/p.rb?Pretty+Fractions) | [1668 bytes](pretty-fractions.mal) | 1668 | [Assembly](pretty-fractions.chasm) |
 | [Primarily Prime Primes](http://golf.shinh.org/p.rb?Primarily+Prime+Primes) | [1133 bytes](primarily-prime-primes.mal) | 1133 | [Assembly](primarily-prime-primes.chasm) |
-| [Prime differences](http://golf.shinh.org/p.rb?Prime+differences) | [1248 bytes](prime-differences.mal) | 1248 | [Assembly](prime-differences.chasm) |
+| [Prime differences](http://golf.shinh.org/p.rb?Prime+differences) | [1244 bytes](prime-differences.mal) | 1244 | [Assembly](prime-differences.chasm) |
 | [Prime Digit Sum](http://golf.shinh.org/p.rb?Prime+Digit+Sum) | [69 bytes](prime-digit-sum.mal) | 69 | [Assembly](prime-digit-sum.chasm) |
 | [Prime Knot](http://golf.shinh.org/p.rb?Prime+Knot) | [272 bytes](prime-knot.mal) | 272 | [Assembly](prime-knot.chasm) |
 | [Prime Modular Inverse](http://golf.shinh.org/p.rb?Prime+Modular+Inverse) | [3243 bytes](prime-modular-inverse.mal) | 3243 | [Assembly](prime-modular-inverse.chasm) |
@@ -1346,8 +1346,8 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [Print challenge EASY](http://golf.shinh.org/p.rb?Print+challenge+EASY) | [5 bytes](print-challenge-easy.mal) | 5 | [Assembly](print-challenge-easy.chasm) · **Tie** |
 | [print current date](http://golf.shinh.org/p.rb?print+current+date) | [58 bytes](print-current-date.mal) | 58 | [Assembly](print-current-date.chasm) |
 | [Print curve](http://golf.shinh.org/p.rb?Print+curve) | [7 bytes](print-curve.mal) | 7 | [Assembly](print-curve.chasm) · **Tie** |
-| [Print Fractions](http://golf.shinh.org/p.rb?Print+Fractions) | [1725 bytes](print-fractions.mal) | 1725 | [Assembly](print-fractions.chasm) |
-| [Print Fractions 2 Electric Telugu](http://golf.shinh.org/p.rb?Print+Fractions+2+Electric+Telugu) | [4722 bytes](print-fractions-2-electric-telugu.mal) | 4722 | [Assembly](print-fractions-2-electric-telugu.chasm) |
+| [Print Fractions](http://golf.shinh.org/p.rb?Print+Fractions) | [1693 bytes](print-fractions.mal) | 1693 | [Assembly](print-fractions.chasm) |
+| [Print Fractions 2 Electric Telugu](http://golf.shinh.org/p.rb?Print+Fractions+2+Electric+Telugu) | [4263 bytes](print-fractions-2-electric-telugu.mal) | 4263 | [Assembly](print-fractions-2-electric-telugu.chasm) |
 | [Print HhX](http://golf.shinh.org/p.rb?Print+HhX+) | [17 bytes](print-hhx.mal) | 17 | [Assembly](print-hhx.chasm) · **Tie** |
 | [Print line number prefix](http://golf.shinh.org/p.rb?Print+line+number+prefix) | [920 bytes](print-line-number-prefix.mal) | 920 | [Assembly](print-line-number-prefix.chasm) |
 | [Print Nothing](http://golf.shinh.org/p.rb?Print+Nothing) | [17 bytes](literal-zero.mal) | 17 | [Assembly](literal-zero.chasm) · **Minimum** |
@@ -1362,7 +1362,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [print the 2nd](http://golf.shinh.org/p.rb?print+the+2nd) | [1484 bytes](print-the-2nd.mal) | 1484 | [Assembly](print-the-2nd.chasm) |
 | [print the numbers _ v1](http://golf.shinh.org/p.rb?print+the+numbers+_+v1) | [480 bytes](numbers-v1.mal) | 480 | [Assembly](numbers-v1.chasm) |
 | [print the numbers _ v2](http://golf.shinh.org/p.rb?print+the+numbers+_+v2) | [537 bytes](numbers-v2.mal) | 537 | [Assembly](numbers-v2.chasm) |
-| [print the numeros 1 to 100](http://golf.shinh.org/p.rb?print+the+numeros+1+to+100) | [1463 bytes](numeros.mal) | 1463 | [Assembly](numeros.chasm) |
+| [print the numeros 1 to 100](http://golf.shinh.org/p.rb?print+the+numeros+1+to+100) | [1401 bytes](numeros.mal) | 1401 | [Assembly](numeros.chasm) |
 | [print this text v5](http://golf.shinh.org/p.rb?print+this+text+v5) | [4884 bytes](print-text-v5.mal) | 4884 | [Assembly](print-text-v5.chasm) |
 | [PrinterOriented Banner](http://golf.shinh.org/p.rb?PrinterOriented+Banner) | [16986 bytes](printeroriented-banner.mal) | 16986 | [Assembly](printeroriented-banner.chasm) |
 | [private key generation](http://golf.shinh.org/p.rb?private+key+generation) | [6 bytes](private-key-generation.mal) | 6 | [Assembly](private-key-generation.chasm) · **Minimum** |
@@ -1374,7 +1374,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [PubSubHubbub](http://golf.shinh.org/p.rb?PubSubHubbub) | [67 bytes](pubsubhubbub.mal) | 67 | [Assembly](pubsubhubbub.chasm) |
 | [putter golf for Ruby kaigi](http://golf.shinh.org/p.rb?putter+golf+for+Ruby+kaigi) | [22 bytes](hello.mal) | 22 | [Assembly](hello.chasm) |
 | [Puyo Puyo](http://golf.shinh.org/p.rb?Puyo+Puyo) | [1476 bytes](puyo-puyo.mal) | 1476 | [Assembly](puyo-puyo.chasm) |
-| [Pythagorean Days](http://golf.shinh.org/p.rb?Pythagorean+Days) | [472 bytes](pythagorean-days.mal) | 472 | [Assembly](pythagorean-days.chasm) |
+| [Pythagorean Days](http://golf.shinh.org/p.rb?Pythagorean+Days) | [470 bytes](pythagorean-days.mal) | 470 | [Assembly](pythagorean-days.chasm) |
 | [Pythagorean triple](http://golf.shinh.org/p.rb?Pythagorean+triple) | [17391 bytes](pythagorean-triple.mal) | 17391 | [Assembly](pythagorean-triple.chasm) |
 | [Pythagorean triple fixed](http://golf.shinh.org/p.rb?Pythagorean+triple+fixed) | [17391 bytes](pythagorean-triple.mal) | 17391 | [Assembly](pythagorean-triple.chasm) |
 | [python formatting tragedy](http://golf.shinh.org/p.rb?python+formatting+tragedy) | [1440 bytes](python-formatting-tragedy.mal) | 1440 | [Assembly](python-formatting-tragedy.chasm) |
@@ -1391,7 +1391,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [Range Analysis](http://golf.shinh.org/p.rb?Range+Analysis) | [3147 bytes](range-analysis.mal) | 3147 | [Assembly](range-analysis.chasm) |
 | [Ranking](http://golf.shinh.org/p.rb?Ranking) | [4254 bytes](ranking.mal) | 4254 | [Assembly](ranking.chasm) |
 | [Ranking __REVENGE__](http://golf.shinh.org/p.rb?Ranking+__REVENGE__) | [5052 bytes](ranking-revenge.mal) | 5052 | [Assembly](ranking-revenge.chasm) |
-| [Raus Sequence](http://golf.shinh.org/p.rb?Raus+Sequence) | [853 bytes](raus-sequence.mal) | 853 | [Assembly](raus-sequence.chasm) |
+| [Raus Sequence](http://golf.shinh.org/p.rb?Raus+Sequence) | [851 bytes](raus-sequence.mal) | 851 | [Assembly](raus-sequence.chasm) |
 | [read calculator words](http://golf.shinh.org/p.rb?read+calculator+words) | [2876 bytes](read-calculator-words.mal) | 2876 | [Assembly](read-calculator-words.chasm) |
 | [Read Diagonally](http://golf.shinh.org/p.rb?Read+Diagonally) | [3449 bytes](read-diagonally.mal) | 3449 | [Assembly](read-diagonally.chasm) |
 | [Read EAN13 barcodes](http://golf.shinh.org/p.rb?Read+EAN13+barcodes) | [5847 bytes](read-ean13-barcodes.mal) | 5847 | [Assembly](read-ean13-barcodes.chasm) |
@@ -1400,7 +1400,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [Real Zero](http://golf.shinh.org/p.rb?Real+Zero) | [14 bytes](real-zero.mal) | 14 | [Assembly](real-zero.chasm) · **Minimum** |
 | [Reapeated Printing](http://golf.shinh.org/p.rb?Reapeated+Printing) | [341 bytes](reapeated-printing.mal) | 341 | [Assembly](reapeated-printing.chasm) |
 | [Recamans sequence](http://golf.shinh.org/p.rb?Recamans+sequence) | [1319 bytes](recamans-sequence.mal) | 1319 | [Assembly](recamans-sequence.chasm) |
-| [Recamans sequence FIXED](http://golf.shinh.org/p.rb?Recamans+sequence+FIXED) | [1027 bytes](recamans-sequence-fixed.mal) | 1027 | [Assembly](recamans-sequence-fixed.chasm) |
+| [Recamans sequence FIXED](http://golf.shinh.org/p.rb?Recamans+sequence+FIXED) | [1026 bytes](recamans-sequence-fixed.mal) | 1026 | [Assembly](recamans-sequence-fixed.chasm) |
 | [Recreate the symbol string](http://golf.shinh.org/p.rb?Recreate+the+symbol+string) | [366 bytes](recreate-the-symbol-string.mal) | 366 | [Assembly](recreate-the-symbol-string.chasm) |
 | [rect](http://golf.shinh.org/p.rb?rect) | [1257 bytes](rect.mal) | 1257 | [Assembly](rect.chasm) |
 | [rectangle problem](http://golf.shinh.org/p.rb?rectangle+problem) | [2480 bytes](rectangle-area.mal) | 2480 | [Assembly](rectangle-area.chasm) |
@@ -1417,7 +1417,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [repeat line](http://golf.shinh.org/p.rb?repeat+line) | [4870 bytes](repeat-line.mal) | 4870 | [Assembly](repeat-line.chasm) |
 | [Repeated Number](http://golf.shinh.org/p.rb?Repeated+Number) | [997 bytes](repeated-number.mal) | 997 | [Assembly](repeated-number.chasm) |
 | [repeated permutation](http://golf.shinh.org/p.rb?repeated+permutation) | [3026 bytes](repeated-permutation.mal) | 3026 | [Assembly](repeated-permutation.chasm) |
-| [Repeated Triangularization](http://golf.shinh.org/p.rb?Repeated+Triangularization) | [2196 bytes](triangularization.mal) | 2196 | [Assembly](triangularization.chasm) |
+| [Repeated Triangularization](http://golf.shinh.org/p.rb?Repeated+Triangularization) | [2190 bytes](triangularization.mal) | 2190 | [Assembly](triangularization.chasm) |
 | [Replace exercise](http://golf.shinh.org/p.rb?Replace+exercise) | [453 bytes](replace-exercise.mal) | 453 | [Assembly](replace-exercise.chasm) |
 | [Replace exercise 2](http://golf.shinh.org/p.rb?Replace+exercise+2) | [195 bytes](replace-exercise-2.mal) | 195 | [Assembly](replace-exercise-2.chasm) |
 | [replace last occurrence](http://golf.shinh.org/p.rb?replace+last+occurrence) | [6459 bytes](cat.mal) | 6459 | [Assembly](cat.chasm) |
@@ -1437,7 +1437,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [rising number](http://golf.shinh.org/p.rb?rising+number) | [5665 bytes](rising-number.mal) | 5665 | [Assembly](rising-number.chasm) |
 | [Rock Around the Clock](http://golf.shinh.org/p.rb?Rock+Around+the+Clock) | [684 bytes](rock-around-the-clock.mal) | 684 | [Assembly](rock-around-the-clock.chasm) |
 | [rock paper scissors blank](http://golf.shinh.org/p.rb?rock+paper+scissors+blank) | [1106 bytes](rock-paper-scissors-blank.mal) | 1106 | [Assembly](rock-paper-scissors-blank.chasm) |
-| [Rockstar 2](http://golf.shinh.org/p.rb?Rockstar+2) | [1043 bytes](rockstar-2.mal) | 1043 | [Assembly](rockstar-2.chasm) |
+| [Rockstar 2](http://golf.shinh.org/p.rb?Rockstar+2) | [969 bytes](rockstar-2.mal) | 969 | [Assembly](rockstar-2.chasm) |
 | [rockstar arithmetic](http://golf.shinh.org/p.rb?rockstar+arithmetic) | [3298 bytes](rockstar-arithmetic.mal) | 3298 | [Assembly](rockstar-arithmetic.chasm) |
 | [Rolling division](http://golf.shinh.org/p.rb?Rolling+division) | [811 bytes](rolling-division.mal) | 811 | [Assembly](rolling-division.chasm) |
 | [Roman numeral](http://golf.shinh.org/p.rb?Roman+numeral) | [6820 bytes](roman-numeral.mal) | 6820 | [Assembly](roman-numeral.chasm) |
@@ -1453,17 +1453,17 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [RPN calculator FIXED NO REALLY](http://golf.shinh.org/p.rb?RPN+calculator+FIXED+NO+REALLY) | [424 bytes](rpn-calculator-fixed-no-really.mal) | 424 | [Assembly](rpn-calculator-fixed-no-really.chasm) |
 | [RPS winner](http://golf.shinh.org/p.rb?RPS+winner) | [4971 bytes](rps-winner.mal) | 4971 | [Assembly](rps-winner.chasm) |
 | [Ruby](http://golf.shinh.org/p.rb?Ruby) | [10938 bytes](ruby.mal) | 10938 | [Assembly](ruby.chasm) |
-| [Ruby Quine](http://golf.shinh.org/p.rb?Ruby+Quine) | [383 bytes](ruby-quine.mal) | 383 | [Assembly](ruby-quine.chasm) |
+| [Ruby Quine](http://golf.shinh.org/p.rb?Ruby+Quine) | [381 bytes](ruby-quine.mal) | 381 | [Assembly](ruby-quine.chasm) |
 | [Rule 30](http://golf.shinh.org/p.rb?Rule+30) | [2586 bytes](rule-30.mal) | 2586 | [Assembly](rule-30.chasm) |
 | [Runge Kutta](http://golf.shinh.org/p.rb?Runge+Kutta) | [3314 bytes](runge-kutta.mal) | 3314 | [Assembly](runge-kutta.chasm) |
-| [Same sum FIXED](http://golf.shinh.org/p.rb?Same+sum+FIXED) | [1170 bytes](same-sum-fixed.mal) | 1170 | [Assembly](same-sum-fixed.chasm) |
+| [Same sum FIXED](http://golf.shinh.org/p.rb?Same+sum+FIXED) | [1164 bytes](same-sum-fixed.mal) | 1164 | [Assembly](same-sum-fixed.chasm) |
 | [sandglass](http://golf.shinh.org/p.rb?sandglass) | [4999 bytes](sandglass.mal) | 4999 | [Assembly](sandglass.chasm) |
 | [SAT solver](http://golf.shinh.org/p.rb?SAT+solver) | [1041 bytes](sat-solver.mal) | 1041 | [Assembly](sat-solver.chasm) |
 | [scrabble](http://golf.shinh.org/p.rb?scrabble) | [2582 bytes](scrabble-701.mal) | 2582 | [Assembly](scrabble-701.chasm) |
 | [Scrabble Score](http://golf.shinh.org/p.rb?Scrabble+Score) | [2374 bytes](scrabble-score.mal) | 2374 | [Assembly](scrabble-score.chasm) |
 | [Scrabble score](http://golf.shinh.org/p.rb?Scrabble+score) | [1641 bytes](scrabble-score-653.mal) | 1641 | [Assembly](scrabble-score-653.chasm) |
 | [scrrable fix](http://golf.shinh.org/p.rb?scrrable+fix) | [2534 bytes](scrrable-fix.mal) | 2534 | [Assembly](scrrable-fix.chasm) |
-| [Secretly Satanic Numbers](http://golf.shinh.org/p.rb?Secretly+Satanic+Numbers) | [1050 bytes](secretly-satanic-numbers.mal) | 1050 | [Assembly](secretly-satanic-numbers.chasm) |
+| [Secretly Satanic Numbers](http://golf.shinh.org/p.rb?Secretly+Satanic+Numbers) | [1031 bytes](secretly-satanic-numbers.mal) | 1031 | [Assembly](secretly-satanic-numbers.chasm) |
 | [Security Door](http://golf.shinh.org/p.rb?Security+Door) | [1427 bytes](security-door.mal) | 1427 | [Assembly](security-door.chasm) |
 | [see you in 2023 losers](http://golf.shinh.org/p.rb?see+you+in+2023+losers) | [107 bytes](see-you-in-2023-losers.mal) | 107 | [Assembly](see-you-in-2023-losers.chasm) |
 | [Self Numbers](http://golf.shinh.org/p.rb?Self+Numbers) | [6864 bytes](self-numbers.mal) | 6864 | [Assembly](self-numbers.chasm) |
@@ -1478,7 +1478,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [Shogi Matrix](http://golf.shinh.org/p.rb?Shogi+Matrix) | [685 bytes](shogi-matrix.mal) | 685 | [Assembly](shogi-matrix.chasm) |
 | [Short Print O](http://golf.shinh.org/p.rb?Short+Print+O) | [17 bytes](print-o.mal) | 17 | [Assembly](print-o.chasm) |
 | [Short time Print O](http://golf.shinh.org/p.rb?Short+time+Print+O) | [17 bytes](print-o.mal) | 17 | [Assembly](print-o.chasm) |
-| [Shorter Roman Numerals](http://golf.shinh.org/p.rb?Shorter+Roman+Numerals) | [1029 bytes](shorter-roman-numerals.mal) | 1029 | [Assembly](shorter-roman-numerals.chasm) |
+| [Shorter Roman Numerals](http://golf.shinh.org/p.rb?Shorter+Roman+Numerals) | [1028 bytes](shorter-roman-numerals.mal) | 1028 | [Assembly](shorter-roman-numerals.chasm) |
 | [shortest non occuring sequence](http://golf.shinh.org/p.rb?shortest+non+occuring+sequence) | [368 bytes](shortest-non-occuring-sequence.mal) | 368 | [Assembly](shortest-non-occuring-sequence.chasm) |
 | [Sierpinski Carpet](http://golf.shinh.org/p.rb?Sierpinski+Carpet) | [3168 bytes](sierpinski-carpet.mal) | 3168 | [Assembly](sierpinski-carpet.chasm) |
 | [Sierpinski Fractal](http://golf.shinh.org/p.rb?Sierpinski+Fractal) | [4902 bytes](sierpinski-fractal.mal) | 4902 | [Assembly](sierpinski-fractal.chasm) |
@@ -1496,17 +1496,17 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [simple swizzle problem](http://golf.shinh.org/p.rb?simple+swizzle+problem) | [193 bytes](simple-swizzle-problem.mal) | 193 | [Assembly](simple-swizzle-problem.chasm) |
 | [Simple table of divisors](http://golf.shinh.org/p.rb?Simple+table+of+divisors) | [5675 bytes](simple-table-of-divisors.mal) | 5675 | [Assembly](simple-table-of-divisors.chasm) |
 | [Simultaneous Equations FIXXED](http://golf.shinh.org/p.rb?Simultaneous+Equations+FIXXED) | [630 bytes](simultaneous-equations-fixxed.mal) | 630 | [Assembly](simultaneous-equations-fixxed.chasm) |
-| [Sisyphus Sequence](http://golf.shinh.org/p.rb?Sisyphus+Sequence) | [1512 bytes](sisyphus-sequence.mal) | 1512 | [Assembly](sisyphus-sequence.chasm) |
+| [Sisyphus Sequence](http://golf.shinh.org/p.rb?Sisyphus+Sequence) | [1447 bytes](sisyphus-sequence.mal) | 1447 | [Assembly](sisyphus-sequence.chasm) |
 | [Six or more](http://golf.shinh.org/p.rb?Six+or+more) | [5142 bytes](six-or-more.mal) | 5142 | [Assembly](six-or-more.chasm) |
 | [six seven sequence](http://golf.shinh.org/p.rb?six+seven+sequence) | [12592 bytes](six-seven-sequence.mal) | 12592 | [Assembly](six-seven-sequence.chasm) |
-| [Skip triangular numbers](http://golf.shinh.org/p.rb?Skip+triangular+numbers) | [1262 bytes](skip-triangular-numbers.mal) | 1262 | [Assembly](skip-triangular-numbers.chasm) |
+| [Skip triangular numbers](http://golf.shinh.org/p.rb?Skip+triangular+numbers) | [1256 bytes](skip-triangular-numbers.mal) | 1256 | [Assembly](skip-triangular-numbers.chasm) |
 | [slope lines](http://golf.shinh.org/p.rb?slope+lines) | [10588 bytes](slope-lines.mal) | 10588 | [Assembly](slope-lines.chasm) |
 | [Small Change](http://golf.shinh.org/p.rb?Small+Change) | [1370 bytes](small-change.mal) | 1370 | [Assembly](small-change.chasm) |
 | [Small Harshad numbers](http://golf.shinh.org/p.rb?Small+Harshad+numbers) | [443 bytes](small-harshad-numbers.mal) | 443 | [Assembly](small-harshad-numbers.chasm) |
-| [Small kaprekar numbers](http://golf.shinh.org/p.rb?Small+kaprekar+numbers) | [1461 bytes](small-kaprekar-numbers.mal) | 1461 | [Assembly](small-kaprekar-numbers.chasm) |
-| [Small kaprekar numbers 2](http://golf.shinh.org/p.rb?Small+kaprekar+numbers+2) | [451 bytes](small-kaprekar-numbers-2.mal) | 451 | [Assembly](small-kaprekar-numbers-2.chasm) |
+| [Small kaprekar numbers](http://golf.shinh.org/p.rb?Small+kaprekar+numbers) | [1365 bytes](small-kaprekar-numbers.mal) | 1365 | [Assembly](small-kaprekar-numbers.chasm) |
+| [Small kaprekar numbers 2](http://golf.shinh.org/p.rb?Small+kaprekar+numbers+2) | [448 bytes](small-kaprekar-numbers-2.mal) | 448 | [Assembly](small-kaprekar-numbers-2.chasm) |
 | [Small nivens](http://golf.shinh.org/p.rb?Small+nivens) | [443 bytes](small-nivens.mal) | 443 | [Assembly](small-nivens.chasm) |
-| [Smaller kaprekar number](http://golf.shinh.org/p.rb?Smaller+kaprekar+number) | [451 bytes](smaller-kaprekar-number.mal) | 451 | [Assembly](smaller-kaprekar-number.chasm) |
+| [Smaller kaprekar number](http://golf.shinh.org/p.rb?Smaller+kaprekar+number) | [448 bytes](smaller-kaprekar-number.mal) | 448 | [Assembly](smaller-kaprekar-number.chasm) |
 | [SMB3 15 bit LFSR](http://golf.shinh.org/p.rb?SMB3+15+bit+LFSR) | [2730 bytes](smb3-15-bit-lfsr.mal) | 2730 | [Assembly](smb3-15-bit-lfsr.chasm) |
 | [SMETANA](http://golf.shinh.org/p.rb?SMETANA) | [868 bytes](smetana.mal) | 868 | [Assembly](smetana.chasm) |
 | [Smiley face](http://golf.shinh.org/p.rb?Smiley+face) | [3309 bytes](smiley-face.mal) | 3309 | [Assembly](smiley-face.chasm) |
@@ -1514,7 +1514,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [Snake](http://golf.shinh.org/p.rb?Snake) | [346 bytes](snake.mal) | 346 | [Assembly](snake.chasm) |
 | [Snake fixed](http://golf.shinh.org/p.rb?Snake+fixed) | [423 bytes](snake-fixed.mal) | 423 | [Assembly](snake-fixed.chasm) |
 | [sndige](http://golf.shinh.org/p.rb?sndige) | [32 bytes](sndige.mal) | 32 | [Assembly](sndige.chasm) |
-| [snidge triangle edition](http://golf.shinh.org/p.rb?snidge+triangle+edition) | [706 bytes](snidge-triangle-edition.mal) | 706 | [Assembly](snidge-triangle-edition.chasm) |
+| [snidge triangle edition](http://golf.shinh.org/p.rb?snidge+triangle+edition) | [697 bytes](snidge-triangle-edition.mal) | 697 | [Assembly](snidge-triangle-edition.chasm) |
 | [Snowfall](http://golf.shinh.org/p.rb?Snowfall) | [5558 bytes](snowfall.mal) | 5558 | [Assembly](snowfall.chasm) |
 | [Sokoban](http://golf.shinh.org/p.rb?Sokoban) | [1437 bytes](sokoban.mal) | 1437 | [Assembly](sokoban.chasm) |
 | [Solar Leap Years](http://golf.shinh.org/p.rb?Solar+Leap+Years) | [11532 bytes](solar-leap-years.mal) | 11532 | [Assembly](solar-leap-years.chasm) |
@@ -1527,7 +1527,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [sort sequence](http://golf.shinh.org/p.rb?sort+sequence) | [1589 bytes](sort-sequence.mal) | 1589 | [Assembly](sort-sequence.chasm) |
 | [Sort Suffixes](http://golf.shinh.org/p.rb?Sort+Suffixes) | [15694 bytes](sort-suffixes.mal) | 15694 | [Assembly](sort-suffixes.chasm) |
 | [Space Index](http://golf.shinh.org/p.rb?Space+Index) | [8324 bytes](space-index.mal) | 8324 | [Assembly](space-index.chasm) |
-| [Sphenic Numbers](http://golf.shinh.org/p.rb?Sphenic+Numbers) | [1943 bytes](sphenic-numbers.mal) | 1943 | [Assembly](sphenic-numbers.chasm) |
+| [Sphenic Numbers](http://golf.shinh.org/p.rb?Sphenic+Numbers) | [1793 bytes](sphenic-numbers.mal) | 1793 | [Assembly](sphenic-numbers.chasm) |
 | [Split into multiples of 7](http://golf.shinh.org/p.rb?Split+into+multiples+of+7) | [8478 bytes](split-into-multiples-of-7.mal) | 8478 | [Assembly](split-into-multiples-of-7.chasm) |
 | [Spoken Numbers](http://golf.shinh.org/p.rb?Spoken+Numbers) | [17441 bytes](spoken-numbers.mal) | 17441 | [Assembly](spoken-numbers.chasm) |
 | [spreadsheet](http://golf.shinh.org/p.rb?spreadsheet) | [6463 bytes](spreadsheet.mal) | 6463 | [Assembly](spreadsheet.chasm) |
@@ -1552,7 +1552,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [Steps to Miles](http://golf.shinh.org/p.rb?Steps+to+Miles) | [1983 bytes](steps-to-miles.mal) | 1983 | [Assembly](steps-to-miles.chasm) |
 | [Stern lines](http://golf.shinh.org/p.rb?Stern+lines) | [13359 bytes](stern-original.mal) | 13359 | [Assembly](stern-original.chasm) |
 | [Stern lines FIXED](http://golf.shinh.org/p.rb?Stern+lines+FIXED) | [9674 bytes](stern.mal) | 9674 | [Assembly](stern.chasm) |
-| [Stirling Numbers](http://golf.shinh.org/p.rb?Stirling+Numbers) | [1059 bytes](stirling-numbers.mal) | 1059 | [Assembly](stirling-numbers.chasm) |
+| [Stirling Numbers](http://golf.shinh.org/p.rb?Stirling+Numbers) | [1030 bytes](stirling-numbers.mal) | 1030 | [Assembly](stirling-numbers.chasm) |
 | [stop](http://golf.shinh.org/p.rb?stop) | [5510 bytes](stop.mal) | 5510 | [Assembly](stop.chasm) |
 | [Stop at anomalous data](http://golf.shinh.org/p.rb?Stop+at+anomalous+data) | [167 bytes](stop-at-anomalous-data.mal) | 167 | [Assembly](stop-at-anomalous-data.chasm) |
 | [Stop five after nonzero](http://golf.shinh.org/p.rb?Stop+five+after+nonzero) | [817 bytes](stop-five-after-nonzero.mal) | 817 | [Assembly](stop-five-after-nonzero.chasm) |
@@ -1584,10 +1584,10 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [SumCount](http://golf.shinh.org/p.rb?SumCount) | [138 bytes](sumcount.mal) | 138 | [Assembly](sumcount.chasm) |
 | [Sumo Record By Day](http://golf.shinh.org/p.rb?Sumo+Record+By+Day) | [3911 bytes](sumo-record-by-day.mal) | 3911 | [Assembly](sumo-record-by-day.chasm) |
 | [swab](http://golf.shinh.org/p.rb?swab) | [6897 bytes](swab.mal) | 6897 | [Assembly](swab.chasm) |
-| [swap adjacent bits](http://golf.shinh.org/p.rb?swap+adjacent+bits) | [1671 bytes](swap-adjacent-bits.mal) | 1671 | [Assembly](swap-adjacent-bits.chasm) |
+| [swap adjacent bits](http://golf.shinh.org/p.rb?swap+adjacent+bits) | [1594 bytes](swap-adjacent-bits.mal) | 1594 | [Assembly](swap-adjacent-bits.chasm) |
 | [swap lowest two](http://golf.shinh.org/p.rb?swap+lowest+two) | [10862 bytes](swap-lowest-two.mal) | 10862 | [Assembly](swap-lowest-two.chasm) |
 | [Swap The Characters](http://golf.shinh.org/p.rb?Swap+The+Characters) | [3475 bytes](swap-the-characters.mal) | 3475 | [Assembly](swap-the-characters.chasm) |
-| [Swapped Pair Naturals](http://golf.shinh.org/p.rb?Swapped+Pair+Naturals) | [1493 bytes](swapped-pairs.mal) | 1493 | [Assembly](swapped-pairs.chasm) |
+| [Swapped Pair Naturals](http://golf.shinh.org/p.rb?Swapped+Pair+Naturals) | [1468 bytes](swapped-pairs.mal) | 1468 | [Assembly](swapped-pairs.chasm) |
 | [Swoosh](http://golf.shinh.org/p.rb?Swoosh) | [1222 bytes](swoosh.mal) | 1222 | [Assembly](swoosh.chasm) |
 | [Symmetric matrix](http://golf.shinh.org/p.rb?Symmetric+matrix) | [2091 bytes](symmetric-matrix.mal) | 2091 | [Assembly](symmetric-matrix.chasm) |
 | [Syracuse](http://golf.shinh.org/p.rb?Syracuse) | [5292 bytes](syracuse.mal) | 5292 | [Assembly](syracuse.chasm) |
@@ -1612,7 +1612,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [thats a lot of active problems](http://golf.shinh.org/p.rb?thats+a+lot+of+active+problems) | [145 bytes](thats-a-lot-of-active-problems.mal) | 145 | [Assembly](thats-a-lot-of-active-problems.chasm) |
 | [The B Programming Language](http://golf.shinh.org/p.rb?The+B+Programming+Language) | [2896 bytes](the-b-programming-language.mal) | 2896 | [Assembly](the-b-programming-language.chasm) |
 | [The Eight Billion Names of God](http://golf.shinh.org/p.rb?The+Eight+Billion+Names+of+God) | [1613 bytes](the-eight-billion-names-of-god.mal) | 1613 | [Assembly](the-eight-billion-names-of-god.chasm) |
-| [The Golden Ratio](http://golf.shinh.org/p.rb?The+Golden+Ratio) | [2157 bytes](golden-ratio.mal) | 2157 | [Assembly](golden-ratio.chasm) |
+| [The Golden Ratio](http://golf.shinh.org/p.rb?The+Golden+Ratio) | [2046 bytes](golden-ratio.mal) | 2046 | [Assembly](golden-ratio.chasm) |
 | [the langs of code dot golf](http://golf.shinh.org/p.rb?the+langs+of+code+dot+golf) | [1530 bytes](the-langs-of-code-dot-golf.mal) | 1530 | [Assembly](the-langs-of-code-dot-golf.chasm) |
 | [The list digit](http://golf.shinh.org/p.rb?The+list+digit) | [5295 bytes](the-list-digit.mal) | 5295 | [Assembly](the-list-digit.chasm) |
 | [The Nth power of X](http://golf.shinh.org/p.rb?The+Nth+power+of+X) | [43 bytes](the-nth-power-of-x.mal) | 43 | [Assembly](the-nth-power-of-x.chasm) |
@@ -1635,9 +1635,9 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [tic tac toe](http://golf.shinh.org/p.rb?tic+tac+toe) | [544 bytes](tic-tac-toe-722.mal) | 544 | [Assembly](tic-tac-toe-722.chasm) |
 | [tic tac toe winner](http://golf.shinh.org/p.rb?tic+tac+toe+winner) | [2417 bytes](tic-tac-toe-winner.mal) | 2417 | [Assembly](tic-tac-toe-winner.chasm) |
 | [Time Arithmetic](http://golf.shinh.org/p.rb?Time+Arithmetic) | [5334 bytes](time-arithmetic.mal) | 5334 | [Assembly](time-arithmetic.chasm) |
-| [Time wave sequence of Terrance McKenna](http://golf.shinh.org/p.rb?Time+wave+sequence+of+Terrance+McKenna) | [1036 bytes](time-wave-sequence-of-terrance-mckenna.mal) | 1036 | [Assembly](time-wave-sequence-of-terrance-mckenna.chasm) |
+| [Time wave sequence of Terrance McKenna](http://golf.shinh.org/p.rb?Time+wave+sequence+of+Terrance+McKenna) | [989 bytes](time-wave-sequence-of-terrance-mckenna.mal) | 989 | [Assembly](time-wave-sequence-of-terrance-mckenna.chasm) |
 | [Timeout](http://golf.shinh.org/p.rb?Timeout) | [21 bytes](timeout.mal) | 21 | [Assembly](timeout.chasm) |
-| [Tinder sequence](http://golf.shinh.org/p.rb?Tinder+sequence) | [414 bytes](tinder-sequence.mal) | 414 | [Assembly](tinder-sequence.chasm) |
+| [Tinder sequence](http://golf.shinh.org/p.rb?Tinder+sequence) | [412 bytes](tinder-sequence.mal) | 412 | [Assembly](tinder-sequence.chasm) |
 | [toggleCASE](http://golf.shinh.org/p.rb?toggleCASE) | [1634 bytes](togglecase.mal) | 1634 | [Assembly](togglecase.chasm) |
 | [toki pona numbers](http://golf.shinh.org/p.rb?toki+pona+numbers) | [1408 bytes](toki-pona-numbers.mal) | 1408 | [Assembly](toki-pona-numbers.chasm) |
 | [Tongue Twisters](http://golf.shinh.org/p.rb?Tongue+Twisters) | [2611 bytes](tongue-twisters.mal) | 2611 | [Assembly](tongue-twisters.chasm) |
@@ -1654,7 +1654,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [Triangle ASCII art](http://golf.shinh.org/p.rb?Triangle+ASCII+art) | [8602 bytes](triangle-art.mal) | 8602 | [Assembly](triangle-art.chasm) |
 | [Triangle Inequality](http://golf.shinh.org/p.rb?Triangle+Inequality) | [4895 bytes](triangle-inequality.mal) | 4895 | [Assembly](triangle-inequality.chasm) |
 | [Triangular Text](http://golf.shinh.org/p.rb?Triangular+Text) | [2013 bytes](triangular-text.mal) | 2013 | [Assembly](triangular-text.chasm) |
-| [Tribonacci Sequence](http://golf.shinh.org/p.rb?Tribonacci+Sequence) | [712 bytes](tribonacci-sequence.mal) | 712 | [Assembly](tribonacci-sequence.chasm) |
+| [Tribonacci Sequence](http://golf.shinh.org/p.rb?Tribonacci+Sequence) | [706 bytes](tribonacci-sequence.mal) | 706 | [Assembly](tribonacci-sequence.chasm) |
 | [trimming](http://golf.shinh.org/p.rb?trimming) | [1068 bytes](trimming.mal) | 1068 | [Assembly](trimming.chasm) |
 | [trivial encoder](http://golf.shinh.org/p.rb?trivial+encoder) | [3622 bytes](trivial-encoder.mal) | 3622 | [Assembly](trivial-encoder.chasm) |
 | [Truth Machine](http://golf.shinh.org/p.rb?Truth+Machine) | [10131 bytes](truth-machine.mal) | 10131 | [Assembly](truth-machine.chasm) |
@@ -1678,7 +1678,7 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [uniq words](http://golf.shinh.org/p.rb?uniq+words) | [4041 bytes](uniq-words.mal) | 4041 | [Assembly](uniq-words.chasm) |
 | [Unsighned int Max](http://golf.shinh.org/p.rb?Unsighned+int+Max) | [50 bytes](unsighned-int-max.mal) | 50 | [Assembly](unsighned-int-max.chasm) |
 | [Up and Down](http://golf.shinh.org/p.rb?Up+and+Down) | [3647 bytes](up-and-down.mal) | 3647 | [Assembly](up-and-down.chasm) |
-| [Updown numbers](http://golf.shinh.org/p.rb?Updown+numbers) | [1043 bytes](updown-numbers.mal) | 1043 | [Assembly](updown-numbers.chasm) |
+| [Updown numbers](http://golf.shinh.org/p.rb?Updown+numbers) | [1024 bytes](updown-numbers.mal) | 1024 | [Assembly](updown-numbers.chasm) |
 | [UPPERCASE](http://golf.shinh.org/p.rb?UPPERCASE) | [356 bytes](uppercase-980.mal) | 356 | [Assembly](uppercase-980.chasm) |
 | [uppercase the 17th letter](http://golf.shinh.org/p.rb?uppercase+the+17th+letter) | [4076 bytes](uppercase-the-17th-letter.mal) | 4076 | [Assembly](uppercase-the-17th-letter.chasm) |
 | [Uppercase the string](http://golf.shinh.org/p.rb?Uppercase+the+string) | [671 bytes](uppercase-the-string.mal) | 671 | [Assembly](uppercase-the-string.chasm) |
@@ -1699,14 +1699,14 @@ The Collatz listing follows the published sequence, which includes 36. HQ9Plus, 
 | [vo we  l   spa    ci     ng](http://golf.shinh.org/p.rb?vo+we++l+++spa++++ci+++++ng) | [450 bytes](vo-we-l-spa-ci-ng.mal) | 450 | [Assembly](vo-we-l-spa-ci-ng.chasm) |
 | [Vowel Heavy](http://golf.shinh.org/p.rb?Vowel+Heavy) | [1739 bytes](vowel-heavy.mal) | 1739 | [Assembly](vowel-heavy.chasm) |
 | [vowel match](http://golf.shinh.org/p.rb?vowel+match) | [3608 bytes](vowel-match.mal) | 3608 | [Assembly](vowel-match.chasm) |
-| [W Operator](http://golf.shinh.org/p.rb?W+Operator) | [1763 bytes](w-operator.mal) | 1763 | [Assembly](w-operator.chasm) |
+| [W Operator](http://golf.shinh.org/p.rb?W+Operator) | [1680 bytes](w-operator.mal) | 1680 | [Assembly](w-operator.chasm) |
 | [wan nyan counter](http://golf.shinh.org/p.rb?wan+nyan+counter) | [7591 bytes](wan-nyan-counter.mal) | 7591 | [Assembly](wan-nyan-counter.chasm) |
 | [wat](http://golf.shinh.org/p.rb?wat) | [19 bytes](wat.mal) | 19 | [Assembly](wat.chasm) · [Weights](wat.cost) · **Minimum** |
 | [wave line](http://golf.shinh.org/p.rb?wave+line) | [4712 bytes](wave-line.mal) | 4712 | [Assembly](wave-line.chasm) |
 | [weekday names](http://golf.shinh.org/p.rb?weekday+names) | [322 bytes](weekday-names.mal) | 322 | [Assembly](weekday-names.chasm) |
 | [What have I got in my  POCKET](http://golf.shinh.org/p.rb?What+have+I+got+in+my++POCKET) | [628 bytes](what-have-i-got-in-my-pocket.mal) | 628 | [Assembly](what-have-i-got-in-my-pocket.chasm) |
-| [What sound does a duck and a chicken make](http://golf.shinh.org/p.rb?What+sound+does+a+duck+and+a+chicken+make) | [1108 bytes](what-sound-does-a-duck-and-a-chicken-make.mal) | 1108 | [Assembly](what-sound-does-a-duck-and-a-chicken-make.chasm) |
-| [What sound does a duck make](http://golf.shinh.org/p.rb?What+sound+does+a+duck+make) | [1054 bytes](quack.mal) | 1054 | [Assembly](quack.chasm) |
+| [What sound does a duck and a chicken make](http://golf.shinh.org/p.rb?What+sound+does+a+duck+and+a+chicken+make) | [1086 bytes](what-sound-does-a-duck-and-a-chicken-make.mal) | 1086 | [Assembly](what-sound-does-a-duck-and-a-chicken-make.chasm) |
+| [What sound does a duck make](http://golf.shinh.org/p.rb?What+sound+does+a+duck+make) | [1045 bytes](quack.mal) | 1045 | [Assembly](quack.chasm) |
 | [where is max](http://golf.shinh.org/p.rb?where+is+max) | [698 bytes](where-is-max.mal) | 698 | [Assembly](where-is-max.chasm) |
 | [Where Is Waldo](http://golf.shinh.org/p.rb?Where+Is+Waldo) | [2270 bytes](where-is-waldo.mal) | 2270 | [Assembly](where-is-waldo.chasm) |
 | [Whitespaceless Hello world](http://golf.shinh.org/p.rb?Whitespaceless+Hello+world) | [66 bytes](greeting.mal) | 66 | [Assembly](greeting.chasm) |
