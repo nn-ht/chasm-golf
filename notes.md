@@ -27,7 +27,7 @@ To generate JavaScript instead, place the arrow function prefix before the eleve
 
 ## Biggest Irreducible Hello World
 
-Both [the 304-byte entry](196824/record.mb) and [the 64-byte version](196824/196824.mb) print `Hello, World!` on empty input. They use [the same assembly](196824/196824.chasm) and halt after 206 and 54 instructions respectively. The longer version matches the [304-byte score](https://codegolf.stackexchange.com/a/305327). Its [schedule](196824/record.cost) spaces the reads and places two transfers through the initial memory fill. The [padding search](196824/padding.py) reduces the number of legal subsequences by varying the cells skipped by the first jump.
+Both [the 304-byte entry](196824/record.mb) and [the 61-byte version](196824/196824.mb) print `Hello, World!` on empty input. They use [the same assembly](196824/196824.chasm) and halt after 206 and 59 instructions respectively. The longer version matches the [304-byte score](https://codegolf.stackexchange.com/a/305327). Its [schedule](196824/record.cost) spaces the reads and places two transfers through the initial memory fill. The [padding search](196824/padding.py) reduces the number of legal subsequences by varying the cells skipped by the first jump.
 
 Only `b` can start a successful subsequence of the longer version. The jump translates cell 98 and fetches cell 99. All shorter initializations through length 99 fail one of these checks. Taking each legal next glyph at its earliest occurrence leaves 4,073,912,956 distinct candidates. Only the complete program succeeds. Run the independent check from the repository root with a sibling chasm checkout.
 
@@ -61,7 +61,7 @@ cmp art.mb 10532/10532.mb
 
 The [158-byte program](201650/201650.mb) uses 43 distinct characters whose ASCII values sum to 2,931. The [weights](201650/201650.cost) guide the assembler. The challenge counts each character once.
 
-The [64-byte version](55422/55422.mb) uses 46 distinct characters and scores 3,752. It reuses the [Hello, World! assembly](55422/55422.chasm) with empty standard input. The longer program never reads input.
+The [61-byte version](55422/55422.mb) uses 45 distinct characters and scores 3,603. It reuses the [Hello, World! assembly](55422/55422.chasm) with empty standard input. The longer program never reads input.
 
 ```sh
 ../chasm/chasm -golf=201650/201650.cost -t mb -o out 201650/201650.chasm
@@ -268,4 +268,4 @@ The sizes below count the files in this repository. Earlier published answers ma
 | [Hello, World!](https://codegolf.stackexchange.com/a/305035) | `.dis` | 107 | [Greeting](55422/55422.chasm) |
 | [Fixed text](https://codegolf.stackexchange.com/a/305040) | `.mb` | 452 | [Fixed text](117842/117842.chasm) |
 | [Number spiral](https://codegolf.stackexchange.com/a/305036) | `.mb` | 1,272 | [Spiral](code.golf/number-spiral.chasm) |
-| [Fizz Buzz](https://codegolf.stackexchange.com/a/305034) | `.mb` | 1,700 | [Fizz Buzz](code.golf/fizz-buzz.chasm) |
+| [Fizz Buzz](https://codegolf.stackexchange.com/a/305034) | `.mb` | 1,664 | [Fizz Buzz](code.golf/fizz-buzz.chasm) |

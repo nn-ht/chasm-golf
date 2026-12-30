@@ -38,7 +38,7 @@ Sizes count the program bytes only. For points challenges, the Bytes column refe
 | [All 16 two-input logic gates](https://codegolf.stackexchange.com/q/82938) | `mu` | [738](82938/) | 738 bytes |
 | [Alphabet table](https://codegolf.stackexchange.com/q/86986) | `mb` | [3,579](86986/86986.mb) | 3,579 bytes |
 | [Average of your code](https://codegolf.stackexchange.com/q/207258) | `mb` | [6](207258/207258.mb) | 6 bytes |
-| [Biggest Irreducible Hello World](https://codegolf.stackexchange.com/q/196824) | `mb` | [304](196824/record.mb) | [304 bytes](notes.md#biggest-irreducible-hello-world) · [64 bytes](196824/196824.mb) |
+| [Biggest Irreducible Hello World](https://codegolf.stackexchange.com/q/196824) | `mb` | [304](196824/record.mb) | [304 bytes](notes.md#biggest-irreducible-hello-world) · [61 bytes](196824/196824.mb) |
 | [Code Bowling](https://codegolf.stackexchange.com/q/112827) | `mb` | [74](112827/112827.mb) | 36 points |
 | [Dad jokes are fun](https://codegolf.stackexchange.com/q/185872) | `mb` | [11,723](185872/185872.mb) | 11,723 bytes |
 | [Descending letters](https://codegolf.stackexchange.com/q/196192) | `mu` | [42,319](196192/196192.mu) | 42,319 bytes |
@@ -53,9 +53,9 @@ Sizes count the program bytes only. For points challenges, the Bytes column refe
 | [Golden ratio](https://codegolf.stackexchange.com/q/6781) | `mb` | [79](6781/6781.mb) | 79 bytes |
 | [Hare Krishna](https://codegolf.stackexchange.com/q/117842) | `mb` | [452](117842/117842.mb) | 452 bytes |
 | [Hell0 W0rld!](https://codegolf.stackexchange.com/q/194535) | `mb` | [64](194535/194535.mb) | 4,093 points · [60 bytes](194535/short.mb) for 4,257 points |
-| [Hello ASCII World](https://codegolf.stackexchange.com/q/201650) | `mb` | [158](201650/201650.mb) | 2,931 points · [64 bytes](55422/55422.mb) for 3,752 points |
+| [Hello ASCII World](https://codegolf.stackexchange.com/q/201650) | `mb` | [158](201650/201650.mb) | 2,931 points · [61 bytes](55422/55422.mb) for 3,603 points |
 | [Hello, World!](https://codegolf.stackexchange.com/q/55422) | `dis` | [107](55422/55422.dis) | 107 bytes |
-| [Hello, World!](https://codegolf.stackexchange.com/q/55422) | `mb` | [64](55422/55422.mb) | 64 bytes |
+| [Hello, World!](https://codegolf.stackexchange.com/q/55422) | `mb` | [61](55422/55422.mb) | 61 bytes |
 | [Hexadecimal counter](https://codegolf.stackexchange.com/q/53001) | `mb` | [570](53001/53001.mb) | 570 bytes |
 | [Holy Hole In A Donut, Batman!](https://codegolf.stackexchange.com/q/53549) | `mb` | [167](53549/53549.mb) | 1,061 points · [157 bytes](53549/short.mb) for 1,085 points |
 | [I'm not the language you're looking for!](https://codegolf.stackexchange.com/q/55960) | `mb+23` | [2,943](55960/23.mb) | [2,943 bytes](notes.md#malbolge-and-23) |
