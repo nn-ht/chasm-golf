@@ -38,13 +38,13 @@ Sizes count the program bytes only. For points challenges, the Bytes column refe
 | [All 16 two-input logic gates](https://codegolf.stackexchange.com/q/82938) | `mu` | [738](82938/) | 738 bytes |
 | [Alphabet table](https://codegolf.stackexchange.com/q/86986) | `mb` | [3,579](86986/86986.mb) | 3,579 bytes |
 | [Average of your code](https://codegolf.stackexchange.com/q/207258) | `mb` | [6](207258/207258.mb) | 6 bytes |
-| [Biggest Irreducible Hello World](https://codegolf.stackexchange.com/q/196824) | `mb` | [304](196824/record.mb) | [304 bytes](notes.md#biggest-irreducible-hello-world) · [66 bytes](196824/196824.mb) |
+| [Biggest Irreducible Hello World](https://codegolf.stackexchange.com/q/196824) | `mb` | [304](196824/record.mb) | [304 bytes](notes.md#biggest-irreducible-hello-world) · [64 bytes](196824/196824.mb) |
 | [Code Bowling](https://codegolf.stackexchange.com/q/112827) | `mb` | [74](112827/112827.mb) | 36 points |
 | [Dad jokes are fun](https://codegolf.stackexchange.com/q/185872) | `mb` | [11,723](185872/185872.mb) | 11,723 bytes |
-| [Descending letters](https://codegolf.stackexchange.com/q/196192) | `mu` | [43,912](196192/196192.mu) | 43,912 bytes |
-| [Descending letters](https://codegolf.stackexchange.com/q/196192) | `mu+mb20` | [43,912](196192/196192-polyglot.mu) | 43,912 bytes |
+| [Descending letters](https://codegolf.stackexchange.com/q/196192) | `mu` | [42,319](196192/196192.mu) | 42,319 bytes |
+| [Descending letters](https://codegolf.stackexchange.com/q/196192) | `mu+mb20` | [42,319](196192/196192-polyglot.mu) | 42,319 bytes |
 | [DFTBA](https://codegolf.stackexchange.com/q/10532) | `mb` | [793](10532/10532.mb) | [144 or 169 points](notes.md#dftba) |
-| [Division by zero](https://codegolf.stackexchange.com/q/191101) | `mu` | [47,940](191101/191101.mu) | 47,940 bytes |
+| [Division by zero](https://codegolf.stackexchange.com/q/191101) | `mu` | [45,254](191101/191101.mu) | 45,254 bytes |
 | [Double Speak](https://codegolf.stackexchange.com/q/188988) | `mb` | [6,459](188988/188988.mb) | 6,459 bytes |
 | [Every byte in Dis](https://codegolf.stackexchange.com/q/287823) | `dis` | [42](287823/short.dis) | 42 bytes |
 | [Find an illegal string](https://codegolf.stackexchange.com/q/133486) | `mu` | [40](133486/133486.mu) | 2 characters |
@@ -53,29 +53,29 @@ Sizes count the program bytes only. For points challenges, the Bytes column refe
 | [Golden ratio](https://codegolf.stackexchange.com/q/6781) | `mb` | [79](6781/6781.mb) | 79 bytes |
 | [Hare Krishna](https://codegolf.stackexchange.com/q/117842) | `mb` | [452](117842/117842.mb) | 452 bytes |
 | [Hell0 W0rld!](https://codegolf.stackexchange.com/q/194535) | `mb` | [64](194535/194535.mb) | 4,093 points · [60 bytes](194535/short.mb) for 4,257 points |
-| [Hello ASCII World](https://codegolf.stackexchange.com/q/201650) | `mb` | [158](201650/201650.mb) | 2,931 points · [66 bytes](55422/55422.mb) for 4,079 points |
+| [Hello ASCII World](https://codegolf.stackexchange.com/q/201650) | `mb` | [158](201650/201650.mb) | 2,931 points · [64 bytes](55422/55422.mb) for 3,752 points |
 | [Hello, World!](https://codegolf.stackexchange.com/q/55422) | `dis` | [107](55422/55422.dis) | 107 bytes |
-| [Hello, World!](https://codegolf.stackexchange.com/q/55422) | `mb` | [66](55422/55422.mb) | 66 bytes |
+| [Hello, World!](https://codegolf.stackexchange.com/q/55422) | `mb` | [64](55422/55422.mb) | 64 bytes |
 | [Hexadecimal counter](https://codegolf.stackexchange.com/q/53001) | `mb` | [570](53001/53001.mb) | 570 bytes |
 | [Holy Hole In A Donut, Batman!](https://codegolf.stackexchange.com/q/53549) | `mb` | [167](53549/53549.mb) | 1,061 points · [157 bytes](53549/short.mb) for 1,085 points |
 | [I'm not the language you're looking for!](https://codegolf.stackexchange.com/q/55960) | `mb+23` | [2,943](55960/23.mb) | [2,943 bytes](notes.md#malbolge-and-23) |
 | [I'm not the language you're looking for!](https://codegolf.stackexchange.com/q/55960) | `mb+ws` | [927](55960/55960.mb) | 927 bytes |
-| [Identity matrix](https://codegolf.stackexchange.com/q/70365) | `mu` | [96,164](70365/70365.mu) | 96,164 bytes |
+| [Identity matrix](https://codegolf.stackexchange.com/q/70365) | `mu` | [93,626](70365/70365.mu) | 93,626 bytes |
 | [Implement a Truth-Machine](https://codegolf.stackexchange.com/q/62732) | `dis` | [21](62732/62732.dis) | 21 bytes |
 | [Implement a Truth-Machine](https://codegolf.stackexchange.com/q/62732) | `mb` | [66](62732/62732.mb) | 66 bytes |
 | [Implement a Truth-Machine](https://codegolf.stackexchange.com/q/62732) | `mu` | [66](62732/62732.mu) | 66 bytes |
 | [Implement SKI combinator calculus](https://codegolf.stackexchange.com/q/205809) | `dis` | [7,374](205809/205809.dis) | 7,374 bytes |
 | [Implement SKI combinator calculus](https://codegolf.stackexchange.com/q/205809) | `mb` | [44,349](205809/205809.mb) | 44,349 bytes |
-| [Implement SKI combinator calculus](https://codegolf.stackexchange.com/q/205809) | `mu` | [105,188](205809/205809.mu) | 105,188 bytes |
+| [Implement SKI combinator calculus](https://codegolf.stackexchange.com/q/205809) | `mu` | [102,086](205809/205809.mu) | 102,086 bytes |
 | [In Honor of Adam West](https://codegolf.stackexchange.com/q/126223) | `mu` | [947](126223/126223.mu) | 947 bytes |
 | [Interleaved digits of π and e](https://codegolf.stackexchange.com/q/138547) | `mu` | [34,380](138547/binary.mu) | 34,380 bytes |
 | [Is it an option for the ls utility specified in POSIX.1-2017?](https://codegolf.stackexchange.com/q/273996) | `dis` | [124](273996/273996.dis) | 124 bytes |
-| [Is it double speak?](https://codegolf.stackexchange.com/q/189358) | `mu` | [49,120](189358/189358.mu) | 49,120 bytes |
+| [Is it double speak?](https://codegolf.stackexchange.com/q/189358) | `mu` | [45,348](189358/189358.mu) | 45,348 bytes |
 | [Language name without using its letters](https://codegolf.stackexchange.com/q/107964) | `mb` | [53](107964/107964.mb) | 53 bytes |
 | [Make me an Easter egg!](https://codegolf.stackexchange.com/q/116477) | `mu` | [293](116477/116477.mu) | 293 bytes |
-| [Modulus summation](https://codegolf.stackexchange.com/q/150563) | `mu` | [126,338](150563/150563.mu) | 126,338 bytes |
+| [Modulus summation](https://codegolf.stackexchange.com/q/150563) | `mu` | [124,400](150563/150563.mu) | 124,400 bytes |
 | [Musical notes](https://codegolf.stackexchange.com/q/190013) | `mb` | [278](190013/190013.mb) | 278 bytes |
-| [Normalized Malbolge translator](https://codegolf.stackexchange.com/q/190971) | `mu` | [104,790](190971/190971.mu) | 104,790 bytes |
+| [Normalized Malbolge translator](https://codegolf.stackexchange.com/q/190971) | `mu` | [102,686](190971/190971.mu) | 102,686 bytes |
 | [Numbers with prime substrings](https://codegolf.stackexchange.com/q/90042) | `mb` | [832](90042/90042.mb) | 832 bytes |
 | [Numbers with prime substrings](https://codegolf.stackexchange.com/q/90042) | `mu` | [1,030](90042/90042.mu) | 1,030 bytes |
 | [Obfuscated Hello World](https://codegolf.stackexchange.com/q/307) | `dis` | [81](307/307.dis) | 81 bytes |
@@ -85,12 +85,12 @@ Sizes count the program bytes only. For points challenges, the Bytes column refe
 | [Output two numbers](https://codegolf.stackexchange.com/q/242075) | `mb` | [26](242075/) | 233,333,334 gap |
 | [Output with the same length always](https://codegolf.stackexchange.com/q/190133) | `mb` | [42](190133/190133.mb) | 42 bytes |
 | [Output your score](https://codegolf.stackexchange.com/q/160646) | `mb` | [53](160646/160646.mb) | 53 bytes |
-| [Pascal’s triangle](https://codegolf.stackexchange.com/q/3815) | `mu` | [152,000](3815/3815.mu) | 152,000 bytes |
+| [Pascal’s triangle](https://codegolf.stackexchange.com/q/3815) | `mu` | [149,180](3815/3815.mu) | 149,180 bytes |
 | [Print the compass directions](https://codegolf.stackexchange.com/q/186582) | `mb` | [107](186582/186582.mb) | 107 bytes |
 | [Print the last, middle and first character of your code](https://codegolf.stackexchange.com/q/188005) | `mb` | [11](188005/lf.mb) | 11 characters |
 | [Print the missing ASCII characters](https://codegolf.stackexchange.com/q/12368) | `mu` | [87](12368/12368.mu) | 87 bytes |
 | [Print this diamond](https://codegolf.stackexchange.com/q/8696) | `mu` | [967](8696/8696.mu) | 967 characters |
-| [Run-length decoding](https://codegolf.stackexchange.com/q/12902) | `mu` | [52,545](12902/12902.mu) | 52,545 bytes |
+| [Run-length decoding](https://codegolf.stackexchange.com/q/12902) | `mu` | [48,829](12902/12902.mu) | 48,829 bytes |
 | [Scream very loudly](https://codegolf.stackexchange.com/q/200306) | `mb` | [42](200306/200306.mb) | 42 bytes |
 | [Shortest code to produce infinite output](https://codegolf.stackexchange.com/q/13152) | `mb+mu` | [42](13152/13152.mu) | 42 bytes |
 | [Silent infinite loop](https://codegolf.stackexchange.com/q/59347) | `dis` | [0](59347/59347.dis) | 0 bytes |
